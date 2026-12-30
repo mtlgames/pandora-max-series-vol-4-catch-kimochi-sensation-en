@@ -29,10 +29,10 @@
    2072
   ],
   "jp": "…どうすんだよ？^m",
-  "en": "",
+  "en": "...So what now? The council's finally gotten serious.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    2300
   ],
   "jp": "どうするったって…^L",
-  "en": "",
+  "en": "What now? Beats me...",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    3192
   ],
   "jp": "^Cffff00ひなた^C808080や、^Cffff00しおり^C808080との話し合いでは、^m",
-  "en": "",
+  "en": "In their talk with [Cffff00]Hinata[/] and [Cffff00]Shiori[/], they had decided to strike first and give the enemy a good scare.[wait]Instead, they had been outfoxed, and they were the ones who got the scare.[wait]Coming up with another move wasn't going to be that easy.",
   "max": 68,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    4432
   ],
   "jp": "ど…どうしようか…^L",
-  "en": "",
+  "en": "Wh... What do we do...?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    4708
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    4760
   ],
   "jp": "受けて立つしかねえだろ！^L",
-  "en": "",
+  "en": "You take 'em on, what else!?",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    7192
   ],
   "jp": "^Cffff00ひなた^C808080センパイ！^L",
-  "en": "",
+  "en": "[Cffff00]Hinata[/]-senpai!",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,10 +293,10 @@
    7416
   ],
   "jp": "なーにシケたツラしてんだよ。^m",
-  "en": "",
+  "en": "What's with the long faces? There ain't one damn thing here to be lost about.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -308,7 +308,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -320,7 +320,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -353,10 +353,10 @@
    9864
   ],
   "jp": "そうよ、反対に喜ぶべきことだわ^L",
-  "en": "",
+  "en": "That's right. If anything, you ought to be delighted.",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -377,10 +377,10 @@
    10016
   ],
   "jp": "^Cffff00しおり^C808080センパイも…^m",
-  "en": "",
+  "en": "You too, [Cffff00]Shiori[/]-senpai...? What are you doing here?",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -392,7 +392,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
    10520
   ],
   "jp": "まあ、ずいぶんな態度じゃないの。^m",
-  "en": "",
+  "en": "My, what a way to greet me. I thought you'd be in trouble, so I've been looking for you.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -428,7 +428,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -440,7 +440,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -461,10 +461,10 @@
    10764
   ],
   "jp": "そ、そうだったんですか…。^m",
-  "en": "",
+  "en": "O-Oh, you were...? Thank you.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,7 +476,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -497,10 +497,10 @@
    11260
   ],
   "jp": "いいのよ、うふふ^Cff70ff♥^C808080^m",
-  "en": "",
+  "en": "Think nothing of it, hee hee♥ I did say I'd be on your side, didn't I, Wallish?",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -512,7 +512,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -524,7 +524,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -557,10 +557,10 @@
    13924
   ],
   "jp": "ウォリッシュ⁉^L",
-  "en": "",
+  "en": "Wallish!?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -581,10 +581,10 @@
    14060
   ],
   "jp": "なっ、なんでもねーよっ^C00ffff；^C808080^M",
-  "en": "",
+  "en": "I-It's nothing![gloom][wait]Anyway, [Cffff00]Shiori[/]-senpai! Why the heck should I be delighted about this!?",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -596,7 +596,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -608,7 +608,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -620,7 +620,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -641,10 +641,10 @@
    14916
   ],
   "jp": "だって、これで生徒会とあなたの対決が^m",
-  "en": "",
+  "en": "Why, because now your showdown with the student council is out in the open.",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -656,7 +656,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -665,10 +665,10 @@
    15132
   ],
   "jp": "全校生徒が、^m",
-  "en": "",
+  "en": "The entire school is watching with great interest, so they can't possibly cheat.",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -680,7 +680,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -692,7 +692,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -713,10 +713,10 @@
    15788
   ],
   "jp": "そっか、公平なジャッジを^m",
-  "en": "",
+  "en": "Got it. So we can count on fair judging.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -728,7 +728,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -737,10 +737,10 @@
    15992
   ],
   "jp": "今までは、いいがかりで退学させられる^m",
-  "en": "",
+  "en": "Up to now, they could've trumped something up and had you expelled. Not anymore.",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -752,7 +752,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -764,7 +764,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -785,10 +785,10 @@
    16240
   ],
   "jp": "そ、そういうもんか…^L",
-  "en": "",
+  "en": "I-Is that how it works...?",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -809,10 +809,10 @@
    16568
   ],
   "jp": "そういうもんなの。^m",
-  "en": "",
+  "en": "That's how it works. Meaning what you've gotta do is the same as ever.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -824,7 +824,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -836,7 +836,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -845,10 +845,10 @@
    16820
   ],
   "jp": "リメインズのこと調べたり、^m",
-  "en": "",
+  "en": "Look into Remains, practice, study your opponent. That'll do.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -860,7 +860,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -872,7 +872,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -893,10 +893,10 @@
    17480
   ],
   "jp": "あら、あなたは？^L",
-  "en": "",
+  "en": "Oh? And who might you be?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -917,10 +917,10 @@
    17920
   ],
   "jp": "１－Ｃの^Cffff00滝沢^C808080です、^Cffff00しおり^C808080センパイ。^m",
-  "en": "",
+  "en": "[Cffff00]Takizawa[/], Class 1-C, [Cffff00]Shiori[/]-senpai. I've been, well, sort of the cornerman for this guy so far.",
   "max": 68,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -932,7 +932,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -944,7 +944,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -953,10 +953,10 @@
    18224
   ],
   "jp": "…そっちは、^m",
-  "en": "",
+  "en": "...And you're [Cffff00]Hinata[/]-senpai, head of the sports clubs.",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -968,7 +968,7 @@
   "en": "",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1001,10 +1001,10 @@
    20800
   ],
   "jp": "おう、そうだよ。なるほど、^m",
-  "en": "",
+  "en": "Yep, that's me. I get it now. Maybe he did as good as he did 'cause he had a cornerman.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1016,7 +1016,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1028,7 +1028,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1049,10 +1049,10 @@
    21476
   ],
   "jp": "オレの存在なんて、ハンデ^m",
-  "en": "",
+  "en": "I'm small-time. Having me around wasn't even enough to count as a handicap.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1064,7 +1064,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1097,10 +1097,10 @@
    24048
   ],
   "jp": "そうなの、彼の味方なのね。^m",
-  "en": "",
+  "en": "I see, so you're an ally of his. Then let us all band together and help one another.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1112,7 +1112,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1133,10 +1133,10 @@
    24560
   ],
   "jp": "もちろんですよ。なんか、^m",
-  "en": "",
+  "en": "Sure thing. It's just starting to get interesting♥",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1148,7 +1148,7 @@
   "en": "",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1181,10 +1181,10 @@
    27064
   ],
   "jp": "^Cffff00しおり^C808080と組むのは、イマイチ不安^m",
-  "en": "",
+  "en": "I ain't exactly easy about teamin' up with [Cffff00]Shiori[/]. But you and me are in the same boat now, sink or swim.",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1196,7 +1196,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1208,7 +1208,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1217,10 +1217,10 @@
    27344
   ],
   "jp": "どうしても勝ってもらわなきゃ^m",
-  "en": "",
+  "en": "You've gotta win this, no matter what. And if that's what it takes, I'll team up with the devil himself!",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1232,7 +1232,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1244,7 +1244,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1265,10 +1265,10 @@
    28300
   ],
   "jp": "失礼ないい方ねえ。^M",
-  "en": "",
+  "en": "What a rude thing to say.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1277,10 +1277,10 @@
    28452
   ],
   "jp": "それじゃあ^Cffff00滝沢^C808080くん？^m",
-  "en": "",
+  "en": "Well then, [Cffff00]Takizawa[/]-kun? Is there anything you'd like to ask before we set out?",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1292,7 +1292,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1304,7 +1304,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1337,10 +1337,10 @@
    31184
   ],
   "jp": "さっきから気になってたんですけど…。^m",
-  "en": "",
+  "en": "Something's been bugging me for a while now... What's a Wallish?",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1352,7 +1352,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1385,10 +1385,10 @@
    33572
   ],
   "jp": "あら、あなたも知らないの？^m",
-  "en": "",
+  "en": "Oh, you don't know either? Wallish, you see, is.........",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1400,7 +1400,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

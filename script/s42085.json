@@ -29,10 +29,10 @@
    2076
   ],
   "jp": "ちぇっ、堅苦しいあいさつしやがって。^m",
-  "en": "",
+  "en": "Tch, there ya go with the stiff greetings. Just hearin' that kinda stuff makes me all itchy.",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    2576
   ],
   "jp": "気楽に行こうぜ、気楽によっ！^L",
-  "en": "",
+  "en": "Loosen up, will ya? Loosen up!",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    3028
   ],
   "jp": "いてっ^C00ffff；^C808080^L",
-  "en": "",
+  "en": "Ow![gloom]",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    3684
   ],
   "jp": "あはは、悪い悪い^C00ffff；^C808080^M",
-  "en": "",
+  "en": "Ahaha, my bad, my bad![gloom]",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    4292
   ],
   "jp": "……それはそうと、これから^m",
-  "en": "",
+  "en": "......By the way, I think you're in for a rough time from here on. The student council's out to crush ya.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    4600
   ],
   "jp": "生徒会…⁉^m",
-  "en": "",
+  "en": "The student council...!? That president is after ME...!?",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    4876
   ],
   "jp": "いや…怖いのは、^m",
-  "en": "",
+  "en": "Nah... The scary one's not the president so much as the vice president.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,7 +224,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    5076
   ],
   "jp": "今のところ会長は、^m",
-  "en": "",
+  "en": "Right now, looks like the president's plannin' to just sit back and watch.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,7 +248,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
    5280
   ],
   "jp": "副会長は、^Cffff00市松ちづる^C808080って女でさ、^m",
-  "en": "",
+  "en": "The vice president's this girl named [Cffff00]Chizuru Ichimatsu[/]. Word is, she's in love with the president.",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -272,7 +272,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -281,10 +281,10 @@
    5516
   ],
   "jp": "だから、生徒会のやり方に不満を^m",
-  "en": "",
+  "en": "So anybody who's got a problem with how the council does things winds up on her list.",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -296,7 +296,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -317,10 +317,10 @@
    6292
   ],
   "jp": "^Cffff00市松ちづる^C808080…？^M",
-  "en": "",
+  "en": "[Cffff00]Chizuru Ichimatsu[/]...?[wait]That girl, as pretty as a doll, is the student council's vice president, and she likes THAT president!?[wait]Aaah... Man, that's a real shock[tear]",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -332,7 +332,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -344,7 +344,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -356,7 +356,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -368,7 +368,7 @@
   "en": "",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -401,10 +401,10 @@
    7500
   ],
   "jp": "どうした？　元気がないな。^m",
-  "en": "",
+  "en": "What's wrong? You're lookin' down. Where'd all that fight from before go?",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -416,7 +416,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -437,10 +437,10 @@
    7760
   ],
   "jp": "ええ…まあ、いろいろあって……。^m",
-  "en": "",
+  "en": "Yeah... Well, it's a long story...... By the way... [Cffff00]Hinata[/]-senpai?",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -452,7 +452,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -461,10 +461,10 @@
    7920
   ],
   "jp": "そんなことをオレに話したら、^m",
-  "en": "",
+  "en": "If you tell me stuff like that, won't it put you in a bad spot, [Cffff00]Hinata[/]-senpai?",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,7 +476,7 @@
   "en": "",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -488,7 +488,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -509,10 +509,10 @@
    8840
   ],
   "jp": "ええっ…⁉　そうなんですか^C00ffff；^C808080^M",
-  "en": "",
+  "en": "Whaaat...!? Seriously?[gloom]",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -521,10 +521,10 @@
    8944
   ],
   "jp": "でも…そんなことをオレに話したら、^m",
-  "en": "",
+  "en": "But... if you tell me stuff like that, won't it put you in a bad spot, [Cffff00]Hinata[/]-senpai?",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -536,7 +536,7 @@
   "en": "",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -548,7 +548,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

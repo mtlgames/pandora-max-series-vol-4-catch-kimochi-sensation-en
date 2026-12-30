@@ -29,10 +29,10 @@
    1416
   ],
   "jp": "悪いが、ここから先には行かせねーぜ^L",
-  "en": "",
+  "en": "Sorry, dude, but this is as far as you go.",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1572
   ],
   "jp": "な…何だって？^L",
-  "en": "",
+  "en": "Wh... What?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    2460
   ],
   "jp": "^N01は、思わず尋ね返した。^m",
-  "en": "",
+  "en": "[name] asked before he could stop himself. What was [Cffff00]Ikuina[/] talking about? This made him sound just like one of the bad guys.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

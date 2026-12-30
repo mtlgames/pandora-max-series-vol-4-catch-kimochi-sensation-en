@@ -17,10 +17,10 @@
    792
   ],
   "jp": "固い音をたて、鍵が開いた^L",
-  "en": "",
+  "en": "With a hard click, the lock came open.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    2488
   ],
   "jp": "しっかし、生徒会長のヤツ…。^m",
-  "en": "",
+  "en": "Man, that council president... It ain't just his fan club. He's even got guys on his side.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    2744
   ],
   "jp": "どうかしたんですか、センパイ？^L",
-  "en": "",
+  "en": "Is something wrong, Senpai?",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    3292
   ],
   "jp": "……おう。^m",
-  "en": "",
+  "en": "......Yeah. Just thinkin' he's got a pretty decent followin' himself.",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    3496
   ],
   "jp": "まあ、さっきのヤツみたいに、^m",
-  "en": "",
+  "en": "'Course, some of 'em are probably just jealous of you, like that guy back there.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    3740
   ],
   "jp": "…そ、そうですか？^M",
-  "en": "",
+  "en": "...Y-You think so?[wait]I don't really see what's so great about the spot I'm in right now...",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -224,7 +224,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -236,7 +236,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
    4524
   ],
   "jp": "何いってんだ、^m",
-  "en": "",
+  "en": "What're you talkin' about? You got ME on your side. I'd call that a damn good spot!",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -272,7 +272,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    4760
   ],
   "jp": "ははは…そうですよねえ^L",
-  "en": "",
+  "en": "Ha ha ha... Yeah, I guess so.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
    5092
   ],
   "jp": "…てめえ、^m",
-  "en": "",
+  "en": "...Hey, you. What's with that phony laugh?",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -344,7 +344,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -365,10 +365,10 @@
    5276
   ],
   "jp": "と、とんでもない！^m",
-  "en": "",
+  "en": "N-No, not at all! Forget about that, let's hurry up and get going!",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,7 +380,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -392,7 +392,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
    5576
   ],
   "jp": "…ごまかしやがったな。^m",
-  "en": "",
+  "en": "...You just dodged the question. But eh, fine. We can have a nice, long talk about it later.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -428,7 +428,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -440,7 +440,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -449,10 +449,10 @@
    5836
   ],
   "jp": "よっしゃ、行くぜ！^L",
-  "en": "",
+  "en": "All riiight, let's get movin'!",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

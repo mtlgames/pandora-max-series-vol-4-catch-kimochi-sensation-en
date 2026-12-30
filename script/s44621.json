@@ -29,10 +29,10 @@
    1520
   ],
   "jp": "あら、どうしたの？^L",
-  "en": "",
+  "en": "Oh, what's the matter?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1676
   ],
   "jp": "…う、ううん^C00ffff；^C808080　別に用はないんだ。^m",
-  "en": "",
+  "en": "...N-No[gloom] I don't need anything. I just... wanted to see you, [Cffff00]Ayuri[/]-chan......[gloom]",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    2564
   ],
   "jp": "えっ…⁉^L",
-  "en": "",
+  "en": "Wh...!?",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    2692
   ],
   "jp": "じゃあね、^Cffff00あゆり^C808080ちゃん！^L",
-  "en": "",
+  "en": "See ya, [Cffff00]Ayuri[/]-chan!",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    4804
   ],
   "jp": "^Cffff00あゆり^C808080に向かって手を振ると、^m",
-  "en": "",
+  "en": "With a wave to [Cffff00]Ayuri[/], [name] left the nurse's office behind.",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

@@ -29,10 +29,10 @@
    1008
   ],
   "jp": "^Cffff00イクッチ^C808080…そんなことしてんのか？^L",
-  "en": "",
+  "en": "[Cffff00]Ikucchi[/]... That's what you're up to?",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1264
   ],
   "jp": "おうよ！^M",
-  "en": "",
+  "en": "You bet!",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1420
   ],
   "jp": "オレが無理矢理、この学園に来たのも、^m",
-  "en": "",
+  "en": "The whole reason I forced my way into this school was to meet a ton of cuties, dude!",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    1672
   ],
   "jp": "ああ…そうなんだ^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "Uh... Is that so?[sweat]",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    2580
   ],
   "jp": "^Cffff00あゆり^C808080を追ってきた^N01も^m",
-  "en": "",
+  "en": "[name], who had followed [Cffff00]Ayuri[/] here, was a pretty bad case himself, but he was no match for [Cffff00]Ikuina[/].[wait]And it took some nerve to go telling people a reason like that with a straight face.",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    3356
   ],
   "jp": "ある意味、尊敬するよなあ。^m",
-  "en": "",
+  "en": "In a way, I've gotta respect him. Not that I'd ever wanna be like him...[sweat]",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    5144
   ],
   "jp": "満面の笑みを浮かべた^Cffff00生稲^C808080に^m",
-  "en": "",
+  "en": "Seen off by [Cffff00]Ikuina[/], who was grinning from ear to ear, [name] left the Class 1-D room behind.",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,7 +248,7 @@
   "en": "",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -260,7 +260,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

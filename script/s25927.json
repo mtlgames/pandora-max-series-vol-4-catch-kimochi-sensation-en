@@ -557,10 +557,10 @@
    34196
   ],
   "jp": "^C00ff00■写真館とは…^C808080^m自分で設定した構図の絵を作成、保存、^m鑑賞できるコーナーです。^m写真館で選択できるコーナーには、^m『写真を撮る』、『写真を見る』、^m『写真を捨てる』、『説明を聞く』、^m『写真館を出る』が存在します^L",
-  "en": "",
+  "en": "[C00ff00]■ What Is the Photo Studio?[/][n]A corner where you can create, save and view pictures that you have composed yourself. The options in the photo studio are 'Take a Photo', 'View Photos', 'Throw Away Photos', 'Hear the Explanation' and 'Leave the Photo Studio'.",
   "max": 230,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -569,10 +569,10 @@
    34256
   ],
   "jp": "^C00ff00■写真を撮る^C808080^mここでは、自分の設定した構図の絵を^m作成、保存する事が出来ます。^m^Cff00ff１：^C808080方向キー（左スティック）の左右入力で^m背景グラフィックが切り替わり、^m○ボタンで決定します^L",
-  "en": "",
+  "en": "[C00ff00]■ Take a Photo[/][n]Here you can create and save pictures that you have composed yourself.[n][Cff00ff]1:[/] Press left and right on the directional buttons (left stick) to change the background, and press the ○ button to confirm.",
   "max": 208,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -581,10 +581,10 @@
    34316
   ],
   "jp": "^Cff00ff２：^C808080キャラクター一覧で写真を^m撮りたいキャラクターを選択し、^m○ボタンで決定。次にポーズを^m方向キー（左スティック）の左右入力で^m選択し、○ボタンで決定します。^m",
-  "en": "",
+  "en": "[Cff00ff]2:[/] Select a character to photograph from the character list and confirm with the ○ button. Next, select a pose by pressing left and right on the directional buttons (left stick), and confirm with the ○ button.",
   "max": 178,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,10 +593,10 @@
    34400
   ],
   "jp": "この手順でキャラクターを３人まで^m選択できますが、１人或いは２人で^m終了したい場合は、スタートボタンで^m選択終了出来ます^M",
-  "en": "",
+  "en": "You can select up to 3 characters this way. If you want to stop at just 1 or 2, press the START button to finish selecting.",
   "max": 122,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -605,10 +605,10 @@
    34472
   ],
   "jp": "^Cff00ff３：^C808080選択されたキャラクターは^m左から順に並んでいきます。^mまた重ね合わせも１番左が^m手前になっています。^mこの画面ではそれを変更出来ます。^m",
-  "en": "",
+  "en": "[Cff00ff]3:[/] The selected characters are lined up in order from the left. When they overlap, the leftmost one is in front. You can change this on this screen.",
   "max": 156,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -617,10 +617,10 @@
    34556
   ],
   "jp": "方向キー（左スティック）で^m移動したいキャラクターを選択し、^m○ボタンで決定します。^mその後、左右入力でキャラを移動、^m上下入力で重ねの位置を選択し、^m決まったら×ボタンで抜けます。^mＳＴＡＲＴボタンで入力終了です^L",
-  "en": "",
+  "en": "Select the character you want to move with the directional buttons (left stick) and confirm with the ○ button. Then press left and right to move the character, and up and down to choose the overlap position. When you are done, press the × button to exit. Press the START button to finish.",
   "max": 216,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -629,10 +629,10 @@
    34628
   ],
   "jp": "^Cff00ff４：^C808080最終確認画面です。^m『ＯＫ』を選択すると終了し、^m写真館メニュー画面まで^m戻ります。^m『背景を替える』を選択すると、^m",
-  "en": "",
+  "en": "[Cff00ff]4:[/] This is the final confirmation screen. Select 'OK' to finish and return to the photo studio menu. Select 'Change Background'",
   "max": 138,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -641,10 +641,10 @@
    34712
   ],
   "jp": "背景選択画面まで戻ります。^m『人物を替える』を選択すると、^mキャラクター選択画面に戻ります。^m写真館で保存出来る写真の数は^m最大３０枚です^L",
-  "en": "",
+  "en": "to return to the background selection screen. Select 'Change Characters' to return to the character selection screen. The photo studio can save up to 30 photos.",
   "max": 140,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -653,10 +653,10 @@
    34784
   ],
   "jp": "^C00ff00■写真を見る^C808080^m今までに作成した写真を鑑賞する事が^m出来ます。^m方向キー（左スティック）でリストを選択し、^m○ボタンで決定します。×ボタンを^m押すと写真館メニューに移行します。^m",
-  "en": "",
+  "en": "[C00ff00]■ View Photos[/][n]Here you can view the photos you have created so far. Select one from the list with the directional buttons (left stick) and confirm with the ○ button. Press the × button to go to the photo studio menu.",
   "max": 192,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -665,10 +665,10 @@
    34868
   ],
   "jp": "リストの背景に、現在選択されている^m写真が表示されます。^m写真選択画面で写真を選択すると、^m写真鑑賞画面に切り替わります。^mＸボタンを押すと、^m写真選択画面に戻ります^L",
-  "en": "",
+  "en": "The currently selected photo is shown behind the list. Select a photo on the photo selection screen to switch to the photo viewing screen. Press the × button to return to the photo selection screen.",
   "max": 168,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -677,10 +677,10 @@
    34940
   ],
   "jp": "^C00ff00■写真を捨てる^C808080^m今までに作成した写真を廃棄する事が^m出来ます。^m方向キー（左スティック）でリストを選択し、^m○ボタンで決定します。×ボタンを^m",
-  "en": "",
+  "en": "[C00ff00]■ Throw Away Photos[/][n]Here you can throw away the photos you have created so far. Select one from the list with the directional buttons (left stick) and confirm with the ○ button. Press the × button",
   "max": 158,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -689,10 +689,10 @@
    35024
   ],
   "jp": "押すと写真館メニューに移行します。^mリストの背景に、現在選択されている^m写真が表示されます。^m写真選択画面で写真を選択すると、^m写真は廃棄されます^L",
-  "en": "",
+  "en": "to go to the photo studio menu. The currently selected photo is shown behind the list. Select a photo on the photo selection screen to throw it away.",
   "max": 148,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -701,10 +701,10 @@
    35096
   ],
   "jp": "^C00ff00■説明を聞く^C808080^m写真館の説明を見る事が出来ます^L",
-  "en": "",
+  "en": "[C00ff00]■ Hear the Explanation[/][n]Here you can read the explanation of the photo studio.",
   "max": 62,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -713,10 +713,10 @@
    35156
   ],
   "jp": "^C00ff00■写真館を出る^C808080^m写真館を抜け出し、写真館データを^m保存するかどうかを選択後、^mおまけ選択画面に移行します^L",
-  "en": "",
+  "en": "[C00ff00]■ Leave the Photo Studio[/][n]Exits the photo studio. After choosing whether to save the photo studio data, you go to the Extras selection screen.",
   "max": 122,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -725,10 +725,10 @@
    35216
   ],
   "jp": "^Cff0000■注意^C808080^m下記の場合、各項目が選択できなく^mなります。^m写真を撮る…保存枚数が３０枚になる^m写真を見る…保存枚数が０枚になる^m写真を捨てる…保存枚数が０枚になる^L",
-  "en": "",
+  "en": "[Cff0000]■NOTE[/][n]These options can't be selected in the following cases:[n]Take a Photo: when 30 photos are saved[n]View Photos: when 0 photos are saved[n]Throw Away Photos: when 0 photos are saved",
   "max": 176,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -737,10 +737,10 @@
    26080
   ],
   "jp": "００",
-  "en": "",
+  "en": "00",
   "max": 4,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -749,10 +749,10 @@
    26192
   ],
   "jp": "０１",
-  "en": "",
+  "en": "01",
   "max": 4,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -761,10 +761,10 @@
    26304
   ],
   "jp": "０２",
-  "en": "",
+  "en": "02",
   "max": 4,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -773,10 +773,10 @@
    26416
   ],
   "jp": "０３",
-  "en": "",
+  "en": "03",
   "max": 4,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -785,10 +785,10 @@
    26528
   ],
   "jp": "０４",
-  "en": "",
+  "en": "04",
   "max": 4,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -797,10 +797,10 @@
    26640
   ],
   "jp": "０５",
-  "en": "",
+  "en": "05",
   "max": 4,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -809,10 +809,10 @@
    26752
   ],
   "jp": "０６",
-  "en": "",
+  "en": "06",
   "max": 4,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -821,10 +821,10 @@
    26864
   ],
   "jp": "０７",
-  "en": "",
+  "en": "07",
   "max": 4,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -833,10 +833,10 @@
    26976
   ],
   "jp": "０８",
-  "en": "",
+  "en": "08",
   "max": 4,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -845,10 +845,10 @@
    27088
   ],
   "jp": "０９",
-  "en": "",
+  "en": "09",
   "max": 4,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -857,10 +857,10 @@
    27200
   ],
   "jp": "１０",
-  "en": "",
+  "en": "10",
   "max": 4,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -869,10 +869,10 @@
    27312
   ],
   "jp": "１１",
-  "en": "",
+  "en": "11",
   "max": 4,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -881,10 +881,10 @@
    27424
   ],
   "jp": "１２",
-  "en": "",
+  "en": "12",
   "max": 4,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -893,10 +893,10 @@
    27536
   ],
   "jp": "１３",
-  "en": "",
+  "en": "13",
   "max": 4,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -905,10 +905,10 @@
    27648
   ],
   "jp": "１４",
-  "en": "",
+  "en": "14",
   "max": 4,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -917,10 +917,10 @@
    27760
   ],
   "jp": "１５",
-  "en": "",
+  "en": "15",
   "max": 4,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -929,10 +929,10 @@
    27872
   ],
   "jp": "１６",
-  "en": "",
+  "en": "16",
   "max": 4,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -941,10 +941,10 @@
    27984
   ],
   "jp": "１７",
-  "en": "",
+  "en": "17",
   "max": 4,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -953,10 +953,10 @@
    28096
   ],
   "jp": "１８",
-  "en": "",
+  "en": "18",
   "max": 4,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -965,10 +965,10 @@
    28208
   ],
   "jp": "１９",
-  "en": "",
+  "en": "19",
   "max": 4,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -977,10 +977,10 @@
    28320
   ],
   "jp": "２０",
-  "en": "",
+  "en": "20",
   "max": 4,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -989,10 +989,10 @@
    28432
   ],
   "jp": "２１",
-  "en": "",
+  "en": "21",
   "max": 4,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1001,10 +1001,10 @@
    28544
   ],
   "jp": "２２",
-  "en": "",
+  "en": "22",
   "max": 4,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1013,10 +1013,10 @@
    28656
   ],
   "jp": "２３",
-  "en": "",
+  "en": "23",
   "max": 4,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1025,10 +1025,10 @@
    28768
   ],
   "jp": "２４",
-  "en": "",
+  "en": "24",
   "max": 4,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1037,10 +1037,10 @@
    28880
   ],
   "jp": "２５",
-  "en": "",
+  "en": "25",
   "max": 4,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1049,10 +1049,10 @@
    28992
   ],
   "jp": "２６",
-  "en": "",
+  "en": "26",
   "max": 4,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1061,10 +1061,10 @@
    29104
   ],
   "jp": "２７",
-  "en": "",
+  "en": "27",
   "max": 4,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1073,10 +1073,10 @@
    29216
   ],
   "jp": "２８",
-  "en": "",
+  "en": "28",
   "max": 4,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1085,10 +1085,10 @@
    29328
   ],
   "jp": "２９",
-  "en": "",
+  "en": "29",
   "max": 4,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

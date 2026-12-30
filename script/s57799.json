@@ -17,7 +17,7 @@
    1764
   ],
   "jp": "ドグー",
-  "en": "Dogoo",
+  "en": "Dogu",
   "max": 6,
   "box": "append",
   "status": "done",
@@ -29,10 +29,10 @@
    1816
   ],
   "jp": "アナタ、イガイトヤリテデスネ。^m",
-  "en": "",
+  "en": "YOU ARE BETTER THAN YOU LOOK. CHALLENGE clear.",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    2016
   ],
   "jp": "やった…！^M^l",
-  "en": "",
+  "en": "Yes...!",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,7 +77,7 @@
    2096
   ],
   "jp": "ドグー",
-  "en": "Dogoo",
+  "en": "Dogu",
   "max": 6,
   "box": "append",
   "status": "done",
@@ -89,10 +89,10 @@
    2148
   ],
   "jp": "シュゴシンハ、アトヒトリ。^m",
-  "en": "",
+  "en": "ONE MORE GUARDIAN DEITY TO GO. You can do it!",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    3716
   ],
   "jp": "まだ、いるのか…^C00ffff◇^Cffffff^M",
-  "en": "",
+  "en": "There's still another one...[C00ffff]◇[Cffffff][wait]...Eh, whatever. No time for that now. Gotta get to the classroom, quick...[gloom]",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    5256
   ],
   "jp": "……よし！^m",
-  "en": "",
+  "en": "...Okay! I can still make it! I've got a little time left...!!",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    6324
   ],
   "jp": "え～っと…試験会場は、^m",
-  "en": "",
+  "en": "Uhhh... the exam room was the Class 3-A classroom on the second floor, right...?[gloom][wait]...Oh, here it is!",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,7 +248,7 @@
   "en": "",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -260,7 +260,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -293,10 +293,10 @@
    8316
   ],
   "jp": "やった！　間に合ったぞ‼^M^l",
-  "en": "",
+  "en": "Yes! I made it!!",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    8488
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,10 +317,10 @@
    8540
   ],
   "jp": "いらっしゃーーーーーーーい^Cff70ff♥^C808080^M",
-  "en": "",
+  "en": "Welcoooooooome♥",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -341,10 +341,10 @@
    9648
   ],
   "jp": "……やっぱり^C00ffff◇^Cffffff^M",
-  "en": "",
+  "en": "...I knew it[C00ffff]◇[Cffffff]",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -365,10 +365,10 @@
    10504
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -377,10 +377,10 @@
    10556
   ],
   "jp": "わたしのなまえは『もあーい』^m",
-  "en": "",
+  "en": "My name is 'Moai'! But call me 'Moamoa', 'kaaay?♥",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -392,7 +392,7 @@
   "en": "",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
    10776
   ],
   "jp": "…わかってるよ。課題をクリア^m",
-  "en": "",
+  "en": "...Yeah, I know. I've gotta clear your challenge, right?[wait]So... what is it this time?",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -428,7 +428,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -440,7 +440,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -473,10 +473,10 @@
    12820
   ],
   "jp": "すんごーくかんたんなのー。^m",
-  "en": "",
+  "en": "It's suuuper-duper easy! Just get aaall of Moamoa's questions right, and you pass!♥[wait]There's 10 questions!♥[n][W0010]...[WFFFE]But get even one of 'em wrong, and you'd better be ready for what's comin', ya hear me, punk!?",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -488,7 +488,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -500,7 +500,7 @@
   "en": "",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -512,7 +512,7 @@
   "en": "",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -524,7 +524,7 @@
   "en": "",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -536,7 +536,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -557,10 +557,10 @@
    13280
   ],
   "jp": "…は、はい！^M",
-  "en": "",
+  "en": "...Y-Yes!",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,10 +593,10 @@
    14428
   ],
   "jp": "それじゃあ、さっそくスタートなのー^Cff70ff♥^C808080^M",
-  "en": "",
+  "en": "Okaaay, let's get started!♥[wait]Question 1♥",
   "max": 54,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -608,7 +608,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -617,10 +617,10 @@
    14720
   ],
   "jp": "　次の中で、イフレー村の^m",
-  "en": "",
+  "en": "Which of these isn't one of the three best buddies of Ifuree Village? Whooo is it?",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,7 +632,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -653,10 +653,10 @@
    22652
   ],
   "jp": "ミスティ^m",
-  "en": "",
+  "en": "Misty",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -665,10 +665,10 @@
    22764
   ],
   "jp": "アーリア^m",
-  "en": "",
+  "en": "Arlia",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -677,10 +677,10 @@
    22876
   ],
   "jp": "アリエル^m",
-  "en": "",
+  "en": "Ariel",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -689,10 +689,10 @@
    22988
   ],
   "jp": "パンネ^m",
-  "en": "",
+  "en": "Panne",
   "max": 8,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

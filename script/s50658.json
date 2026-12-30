@@ -29,10 +29,10 @@
    1520
   ],
   "jp": "あれっ？　何してんだ、お前？^m",
-  "en": "",
+  "en": "Huh? What're you up to, dude? Did you settle things with that snooty chick yet?",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1744
   ],
   "jp": "いいや、まだだぜ。^m",
-  "en": "",
+  "en": "Nah, not yet. But never mind me... [Cffff00]Ikucchi[/]? What are YOU doing......?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    2548
   ],
   "jp": "へへぇ…オレは、^m",
-  "en": "",
+  "en": "Heh heh... I was just letting it sink in, dude. Like, whoa, I really got into this academy.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    2812
   ],
   "jp": "噂通り可愛い女の子が多くてハッピー^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": "Tons of cute girls, just like the rumors said! I'm so happy♥",
   "max": 54,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    3736
   ],
   "jp": "でもよ…思ったより、生徒会が^m",
-  "en": "",
+  "en": "But, dude... looks like the student council's way more outta control than I figured.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    3968
   ],
   "jp": "これから肩身の狭い思いすんのかなー^C00ffff◇^C808080^m",
-  "en": "",
+  "en": "Are we guys gonna have to keep our heads down from now on?[sweat] That's the one and only worry I've got right now...",
   "max": 54,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    4772
   ],
   "jp": "喜んだり、悲しんだり、^m",
-  "en": "",
+  "en": "Happy one second, sad the next. This guy never gets a break. ...It's like he's got a hundred faces.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,7 +248,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -260,7 +260,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -293,10 +293,10 @@
    5992
   ],
   "jp": "おっと、いけねえ。^m",
-  "en": "",
+  "en": "Whoops, my bad. I had something to take care of, dude. Later...!",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -308,7 +308,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -320,7 +320,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -341,10 +341,10 @@
    7704
   ],
   "jp": "^Cffff00生稲^C808080は、^m",
-  "en": "",
+  "en": "[Cffff00]Ikuina[/] dashed out of the classroom.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -356,7 +356,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

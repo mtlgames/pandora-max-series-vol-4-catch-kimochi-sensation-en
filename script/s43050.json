@@ -29,10 +29,10 @@
    1604
   ],
   "jp": "気をつけてね。^m",
-  "en": "",
+  "en": "Be careful, okay? I'm sure you'll be able to save [Cffff00]Shizuku[/]-chan.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    1852
   ],
   "jp": "ありがとう、^Cffff00あゆり^C808080ちゃん^L",
-  "en": "",
+  "en": "Thanks, [Cffff00]Ayuri[/]-chan.",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    2084
   ],
   "jp": "わたし、ここで待ってる。^m",
-  "en": "",
+  "en": "I'll be waiting right here. If you get tired and want to rest a little, come back here, okay?",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

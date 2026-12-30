@@ -17,10 +17,10 @@
    792
   ],
   "jp": "それに、今の^N01には、^m",
-  "en": "",
+  "en": "Besides, there was one person in particular whom [name] did not want to find out right now.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -41,10 +41,10 @@
    1424
   ],
   "jp": "^Cffff00まこと^C808080が知ったら、どうなるだろう。^m",
-  "en": "",
+  "en": "What would happen if [Cffff00]Makoto[/] found out? She might look like a child, but she was still a girl of that age.[wait]However serious she was about it, she had told [name] that she liked him.[wait]What if she learned he was living with another girl?[wait]It might wound her so deeply that it could never be undone.",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    3972
   ],
   "jp": "どうしたんだい…？^m",
-  "en": "",
+  "en": "Is something the matter...? You are looking rather pale.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    4168
   ],
   "jp": "…それにしても、^m",
-  "en": "",
+  "en": "...Still, to think that [Cffff00]Makoto[/]-kun would come along with him. I did not expect that.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,7 +224,7 @@
   "en": "",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -236,7 +236,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
    5584
   ],
   "jp": "うん、コイツはマコのこと、^m",
-  "en": "",
+  "en": "Yeah! He didn't make fun of Mako for being small or a little kid or anything!",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -272,7 +272,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -293,10 +293,10 @@
    5840
   ],
   "jp": "それに生徒会長みたいに^m",
-  "en": "",
+  "en": "Plus he's not popular with girls like you are, President! Mako likes him!",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -308,7 +308,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -320,7 +320,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -341,10 +341,10 @@
    6704
   ],
   "jp": "そうか、なら仕方ないな。^M",
-  "en": "",
+  "en": "I see. Then it cannot be helped.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -353,10 +353,10 @@
    6860
   ],
   "jp": "…これほど君を想っている^m",
-  "en": "",
+  "en": "...Though I would rather not do anything to sadden [Cffff00]Makoto[/]-kun, when she cares for you so very much.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -368,7 +368,7 @@
   "en": "",
   "max": 54,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -380,7 +380,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -401,10 +401,10 @@
    7124
   ],
   "jp": "……何が望みなんだよ^L",
-  "en": "",
+  "en": "......What is it you want?",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

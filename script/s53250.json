@@ -17,10 +17,10 @@
    1016
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29,10 +29,10 @@
    1068
   ],
   "jp": "ねえ、ちょっと…^L",
-  "en": "",
+  "en": "Hey, look...",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1744
   ],
   "jp": "えっ？　この声は……^L",
-  "en": "",
+  "en": "Huh? That voice......",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    3464
   ],
   "jp": "^Cffff00しおり^C808080センパイ！^m",
-  "en": "",
+  "en": "[Cffff00]Shiori[/]-senpai! What's up? Did you, uh, need me for something...?",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    4044
   ],
   "jp": "…ええ、実はね。^m",
-  "en": "",
+  "en": "...Yes, to tell you the truth. I had a sudden longing to see your face, and before I knew it, here I was.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    4288
   ],
   "jp": "えっ…？^m",
-  "en": "",
+  "en": "Huh...? S-Senpai... do you mean......",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    5732
   ],
   "jp": "うふふ…^Cff70ff♥^C808080^m",
-  "en": "",
+  "en": "Hee hee...♥ Many a cruel trial awaits you, but you must be strong, my dear Wallish.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,7 +248,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -260,7 +260,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    6444
   ],
   "jp": "…そうでないと、せっかくの物語が^m",
-  "en": "",
+  "en": "...Otherwise, this lovely story would never reach its climax♥",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    6656
   ],
   "jp": "物語…って？^L",
-  "en": "",
+  "en": "Story...? What story?",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
    7300
   ],
   "jp": "うふふ…まだ秘密よ^Cff70ff♥^C808080^m",
-  "en": "",
+  "en": "Hee hee... That's still a secret♥ Well then, I'll be on my way.",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -344,7 +344,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -365,10 +365,10 @@
    7508
   ],
   "jp": "教えてくださいよ、^Cffff00しおり^C808080センパイ！^L",
-  "en": "",
+  "en": "Aw, come on, tell me, [Cffff00]Shiori[/]-senpai!",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -389,10 +389,10 @@
    7752
   ],
   "jp": "うふふ…^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": "Hee hee...♥",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
    8992
   ],
   "jp": "…あら、気にしないで。急にあなたの^m",
-  "en": "",
+  "en": "...Oh, pay me no mind. I simply had a sudden longing to see your face.",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -428,7 +428,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -449,10 +449,10 @@
    9196
   ],
   "jp": "えっ…？^m",
-  "en": "",
+  "en": "Huh...? S-Senpai... do you mean......",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -464,7 +464,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -485,10 +485,10 @@
    9888
   ],
   "jp": "うふふ…^Cff70ff♥^C808080^m",
-  "en": "",
+  "en": "Hee hee...♥ When I gaze at your face, I feel my creative urges come welling up.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -500,7 +500,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -512,7 +512,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -533,10 +533,10 @@
    10132
   ],
   "jp": "創作意欲…って？^L",
-  "en": "",
+  "en": "Creative urges...?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -557,10 +557,10 @@
    10780
   ],
   "jp": "うふふ…まだ秘密よ^Cff70ff♥^C808080^m",
-  "en": "",
+  "en": "Hee hee... That's still a secret♥ Well then, I'll be on my way.",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -572,7 +572,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -593,10 +593,10 @@
    10988
   ],
   "jp": "教えてくださいよ、^Cffff00しおり^C808080センパイ！^L",
-  "en": "",
+  "en": "Aw, come on, tell me, [Cffff00]Shiori[/]-senpai!",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -617,10 +617,10 @@
    11232
   ],
   "jp": "うふふ…^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": "Hee hee...♥",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

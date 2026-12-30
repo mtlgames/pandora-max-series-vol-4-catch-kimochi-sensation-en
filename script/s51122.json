@@ -17,10 +17,10 @@
    1632
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29,10 +29,10 @@
    1684
   ],
   "jp": "早くドア閉めろよ！^m",
-  "en": "",
+  "en": "Hurry up and shut the door! They'll find out!",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1864
   ],
   "jp": "へっ？^S^m",
-  "en": "",
+  "en": "Huh?",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    2196
   ],
   "jp": "バレるって、何が…？^M",
-  "en": "",
+  "en": "Find out? About what...?",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    2468
   ],
   "jp": "ね、猫…⁉^L",
-  "en": "",
+  "en": "A c-cat...!?",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    2836
   ],
   "jp": "今朝、拾ったんだ。^m",
-  "en": "",
+  "en": "Mako found it this morning. Nobody's using the art room today, and Mako knew that, so Mako brought it here.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    3076
   ],
   "jp": "連れてきたって…^m",
-  "en": "",
+  "en": "Brought it here...? You're not planning to keep it in here, are you?[sweat]",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    3824
   ],
   "jp": "バカだなー、お前！^m",
-  "en": "",
+  "en": "Boy, are you dumb! Like anybody could do that! Mako's taking it home, duh.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -224,7 +224,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    4680
   ],
   "jp": "だから、それまで秘密だぞ？^L",
-  "en": "",
+  "en": "So it's a secret till then, got it?",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
    4828
   ],
   "jp": "ああ、^m",
-  "en": "",
+  "en": "Yeah, it'd be better if nobody found it. Okay, I won't tell.",
   "max": 8,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -272,7 +272,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    5292
   ],
   "jp": "そうか！^L",
-  "en": "",
+  "en": "Yay!",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
    6064
   ],
   "jp": "よかったなあ、ネコ！^m",
-  "en": "",
+  "en": "Isn't that great, kitty!? Just hang on a little longer, and you get to be part of Mako's family♥",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -344,7 +344,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -356,7 +356,7 @@
   "en": "",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -377,10 +377,10 @@
    6852
   ],
   "jp": "う～ん、ちょっと可愛いかも^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": "Hmm, she might be kinda cute♥",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
    8552
   ],
   "jp": "そんじゃ、頼んだぞ。^m",
-  "en": "",
+  "en": "Okay, Mako's counting on you. It's super-duper secret!",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -428,7 +428,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -449,10 +449,10 @@
    8736
   ],
   "jp": "ああ、約束するって^L",
-  "en": "",
+  "en": "Yeah, I promise.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -473,10 +473,10 @@
    10828
   ],
   "jp": "少女に向かって、^m",
-  "en": "",
+  "en": "After giving the girl a firm nod, [name] left the art room behind.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -488,7 +488,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -500,7 +500,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

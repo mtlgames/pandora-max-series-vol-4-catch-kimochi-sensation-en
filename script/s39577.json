@@ -5,10 +5,10 @@
    264
   ],
   "jp": "コンバートを開始します。^m説明を読みますか？",
-  "en": "",
+  "en": "Starting conversion. Read the instructions?",
   "max": 44,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29,10 +29,10 @@
    636
   ],
   "jp": "パンドラＭＡＸシリーズでは、^m",
-  "en": "",
+  "en": "The Pandora MAX Series lets you \"convert\" games. If your memory card holds data from MAX Series games you have played before, this system loads it to give you better stats, more items, and more extras. (Your original data will not be affected.)",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    1320
   ],
   "jp": "コンバートを終了しますか？",
-  "en": "",
+  "en": "End data conversion?",
   "max": 26,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    1556
   ],
   "jp": "使用するメモリーカード差込口を選択し^mて下さい。",
-  "en": "",
+  "en": "Select the memory card slot to use.",
   "max": 48,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    1940
   ],
   "jp": "メモリーカードをチェック中です。^m絶対に抜かないで下さい。",
-  "en": "",
+  "en": "Checking the memory card. Do not remove it.",
   "max": 58,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    2360
   ],
   "jp": "「ドラゴンナイツ・グロリアス」を^m検索中です。^m絶対に抜かないで下さい。",
-  "en": "",
+  "en": "Searching for 'Dragon Knights Glorious'. Do not remove the card.",
   "max": 72,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    2624
   ],
   "jp": "「死者の呼ぶ館」を検索中です。^m絶対に抜かないで下さい。",
-  "en": "",
+  "en": "Searching for 'Mansion of the Calling Dead'. Do not remove the card.",
   "max": 56,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    2872
   ],
   "jp": "「ラビッシュ　ブレイズン」を検索中です。^m絶対に抜かないで下さい。",
-  "en": "",
+  "en": "Searching for 'Rubbish Blazon'. Do not remove the card.",
   "max": 66,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    3200
   ],
   "jp": "「ドラゴンナイツ・グロリアス」のデータを^m読み込んでいます。^m絶対に抜かないで下さい。",
-  "en": "",
+  "en": "Loading 'Dragon Knights Glorious' data. Do not remove the card.",
   "max": 86,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    3388
   ],
   "jp": "「死者の呼ぶ館」のデータを^m読み込んでいます。^m絶対に抜かないで下さい。",
-  "en": "",
+  "en": "Loading 'Mansion of the Calling Dead' data. Do not remove the card.",
   "max": 72,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    3564
   ],
   "jp": "「ラビッシュ　ブレイズン」のデータを^m読み込んでいます。^m絶対に抜かないで下さい。",
-  "en": "",
+  "en": "Loading 'Rubbish Blazon' data. Do not remove the card.",
   "max": 82,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    4156
   ],
   "jp": "このデータでよろしいですか？",
-  "en": "",
+  "en": "Is this the right data?",
   "max": 28,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    4616
   ],
   "jp": "データをコンバート中",
-  "en": "",
+  "en": "Converting data",
   "max": 20,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
    5808
   ],
   "jp": "データのコンバートが終了しました。",
-  "en": "",
+  "en": "Data conversion is complete.",
   "max": 34,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    6108
   ],
   "jp": "他のメモリーカードのデータも^mコンバートしますか？",
-  "en": "",
+  "en": "Convert data from another memory card too?",
   "max": 50,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,10 +281,10 @@
    16164
   ],
   "jp": "データが見つかりませんでした。",
-  "en": "",
+  "en": "No data was found.",
   "max": 30,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,10 +293,10 @@
    16388
   ],
   "jp": "読み込んだデータは、正しく保存されて^mいないので使用できません。",
-  "en": "",
+  "en": "The loaded data was not saved correctly and cannot be used.",
   "max": 64,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    16640
   ],
   "jp": "データの書き込みに失敗しました。",
-  "en": "",
+  "en": "Failed to write the data.",
   "max": 32,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,10 +317,10 @@
    16860
   ],
   "jp": "読み込みに失敗しました。",
-  "en": "",
+  "en": "Failed to load the data.",
   "max": 24,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
    17084
   ],
   "jp": "書き込み途中にメモリーカードが抜かれ^mた為、書き込みに失敗しました。",
-  "en": "",
+  "en": "Writing failed because the memory card was removed partway.",
   "max": 68,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -341,10 +341,10 @@
    17352
   ],
   "jp": "読み込み途中にメモリーカードが抜かれ^mた為、読み込みに失敗しました。",
-  "en": "",
+  "en": "Loading failed because the memory card was removed partway.",
   "max": 68,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -353,10 +353,10 @@
    17620
   ],
   "jp": "メモリーカードが一杯です。",
-  "en": "",
+  "en": "The memory card is full.",
   "max": 26,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -365,10 +365,10 @@
    17832
   ],
   "jp": "メモリーカードが一杯です。",
-  "en": "",
+  "en": "The memory card is full.",
   "max": 26,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -377,10 +377,10 @@
    18044
   ],
   "jp": "フォーマットされていないメモリーカー^mドがセットされています。",
-  "en": "",
+  "en": "The memory card inserted is not formatted.",
   "max": 62,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -389,10 +389,10 @@
    18292
   ],
   "jp": "メモリーカードが差し込まれていません。",
-  "en": "",
+  "en": "No memory card is inserted.",
   "max": 38,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -401,10 +401,10 @@
    18516
   ],
   "jp": "使用されているメモリーカードは正しく^m認識できませんでした。",
-  "en": "",
+  "en": "The memory card in use could not be recognized correctly.",
   "max": 60,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
    18808
   ],
   "jp": "メモリーカードを入れ替えて下さい。",
-  "en": "",
+  "en": "Please switch memory cards.",
   "max": 34,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -425,10 +425,10 @@
    19840
   ],
   "jp": "指定のデータを読み込んでいいですか？",
-  "en": "",
+  "en": "Load the selected data?",
   "max": 36,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -447,10 +447,10 @@
   "id": "s39577_06d48",
   "ptr": [],
   "jp": "００／０２",
-  "en": "",
+  "en": "00/02",
   "max": 10,
   "box": "literal",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -459,10 +459,10 @@
    4480
   ],
   "jp": "０１／０２",
-  "en": "",
+  "en": "01/02",
   "max": 10,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -473,10 +473,10 @@
    7272
   ],
   "jp": "０２／０２",
-  "en": "",
+  "en": "02/02",
   "max": 10,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -553,10 +553,10 @@
    28228
   ],
   "jp": "ドラゴンナイツ・グロリアス",
-  "en": "",
+  "en": "Dragon Knights Glorious",
   "max": 26,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -565,10 +565,10 @@
    28336
   ],
   "jp": "死者の呼ぶ館",
-  "en": "",
+  "en": "Mansion of the Calling Dead",
   "max": 12,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -577,10 +577,10 @@
    28444
   ],
   "jp": "ラビッシュ　ブレイズン",
-  "en": "",
+  "en": "Rubbish Blazon",
   "max": 22,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

@@ -29,10 +29,10 @@
    1520
   ],
   "jp": "あら…？^m",
-  "en": "",
+  "en": "Oh...? Is your duel with [Cffff00]Iwashimizu[/]-senpai over already?",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    1748
   ],
   "jp": "いや、まだだよ。^m",
-  "en": "",
+  "en": "Nah, not yet. I've still got a little time.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    2020
   ],
   "jp": "…そうなんだ、がんばってね^L",
-  "en": "",
+  "en": "...I see. Good luck, okay?",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

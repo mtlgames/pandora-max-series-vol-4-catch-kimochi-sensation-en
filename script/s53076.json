@@ -29,10 +29,10 @@
    1840
   ],
   "jp": "あ、あの…ご主人様！^m",
-  "en": "",
+  "en": "U-Um... Master! I should like a moment of your time, if I may. Would now... be convenient?",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    2084
   ],
   "jp": "どうしたんだ、^Cffff00しずく^C808080？^m",
-  "en": "",
+  "en": "What's up, [Cffff00]Shizuku[/]? ...You're being awfully formal. Do you need me for something?",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    2416
   ],
   "jp": "…は、はい^C00ffff；^C808080　あの…用ってほどのこと^m",
-  "en": "",
+  "en": "...Y-Yes[gloom] Um... it is nothing so very important, but there is something I wish to tell you, Master...",
   "max": 54,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    2696
   ],
   "jp": "なんだよ、伝えたいことって…^L",
-  "en": "",
+  "en": "What is it you wanna tell me...?",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    3356
   ],
   "jp": "あ、あの…^C00ffff；^C808080^w20　わたしは、いつも^m",
-  "en": "",
+  "en": "U-Um...[gloom][w20] I am always on your side, Master!",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    3584
   ],
   "jp": "例え何が起ころうと、^m",
-  "en": "",
+  "en": "No matter what may happen, that alone shall never change[gloom] Please believe me...!!",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,7 +236,7 @@
   "en": "",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -248,7 +248,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    3836
   ],
   "jp": "^Cffff00しずく^C808080……^L",
-  "en": "",
+  "en": "[Cffff00]Shizuku[/]......",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,10 +293,10 @@
    4080
   ],
   "jp": "…それだけお伝えしたかったんです。^m",
-  "en": "",
+  "en": "...That was all I wished to tell you. Then I shall take my leave......",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -308,7 +308,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
    4292
   ],
   "jp": "お、おい！　もう帰るのか？^L",
-  "en": "",
+  "en": "H-Hey! You're going home already?",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -353,10 +353,10 @@
    4952
   ],
   "jp": "はい、用事は済みましたから。^m",
-  "en": "",
+  "en": "Yes, for my business here is done. When I long to see your face, I shall come again♥",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -368,7 +368,7 @@
   "en": "",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -389,10 +389,10 @@
    6192
   ],
   "jp": "^w05…^w05…^w05…^Cffff00しずく^C808080のヤツ、^m",
-  "en": "",
+  "en": "[w05]...[w05]...[w05]...[Cffff00]Shizuku[/], you're making me blush here...♥",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -404,7 +404,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -425,10 +425,10 @@
    6704
   ],
   "jp": "…それで^C00ffff；^C808080^m",
-  "en": "",
+  "en": "...And[gloom] um... there is one favor I would ask of you... Will you hear me out......?",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -440,7 +440,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -452,7 +452,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -473,10 +473,10 @@
    6964
   ],
   "jp": "お願い…？^L",
-  "en": "",
+  "en": "A favor...?",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -497,10 +497,10 @@
    7168
   ],
   "jp": "……あ、あの^C00ffff；^C808080^M",
-  "en": "",
+  "en": "......U-Um[gloom]",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -509,10 +509,10 @@
    7332
   ],
   "jp": "今日、ご主人様がお帰りになる時まで、^m",
-  "en": "",
+  "en": "Might I be allowed to wait here at the school today, until it is time for you to go home, Master?",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -524,7 +524,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -545,10 +545,10 @@
    8264
   ],
   "jp": "別に、かまわないよ^m",
-  "en": "",
+  "en": "Sure, I don't mind",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -581,10 +581,10 @@
    8496
   ],
   "jp": "遅くなるから、先に帰りな^m",
-  "en": "",
+  "en": "I'll be late, so go on ahead",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -641,10 +641,10 @@
    10248
   ],
   "jp": "ホントですか⁉^m",
-  "en": "",
+  "en": "Truly!? Then I shall wait at the place called the \"school gate\"!",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -656,7 +656,7 @@
   "en": "",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -668,7 +668,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -689,10 +689,10 @@
    10472
   ],
   "jp": "…あっ、でも、^m",
-  "en": "",
+  "en": "...Ah, but I might be kinda late...[sweat] If I am, it's okay to go home without me.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -704,7 +704,7 @@
   "en": "",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -716,7 +716,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -737,10 +737,10 @@
    10808
   ],
   "jp": "いいえ、ちゃんと待ってます！^L",
-  "en": "",
+  "en": "No, I shall be there waiting!",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -761,10 +761,10 @@
    10956
   ],
   "jp": "ホントか…？^L",
-  "en": "",
+  "en": "Really...?",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -785,10 +785,10 @@
    11160
   ],
   "jp": "………はい！^L",
-  "en": "",
+  "en": ".........Yes!",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -809,10 +809,10 @@
    11292
   ],
   "jp": "それじゃあ、オレ、できるだけ早く^m",
-  "en": "",
+  "en": "Well then, I'd better get this thing over with as fast as I can.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -824,7 +824,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -845,10 +845,10 @@
    11560
   ],
   "jp": "ありがとうございます、ご主人様^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": "Thank you so much, Master♥",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -881,10 +881,10 @@
    13580
   ],
   "jp": "…そうですか、^m",
-  "en": "",
+  "en": "...I see. Then it cannot be helped...",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -896,7 +896,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -917,10 +917,10 @@
    13768
   ],
   "jp": "…悪いな、^Cffff00しずく^C808080^L",
-  "en": "",
+  "en": "...Sorry, [Cffff00]Shizuku[/].",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -941,10 +941,10 @@
    14224
   ],
   "jp": "あ、そんな^C00ffff；^C808080　お気になさらないで^m",
-  "en": "",
+  "en": "Oh, not at all[gloom] Please do not let it trouble you, Master. Then I shall be waiting for you at home.",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -956,7 +956,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -968,7 +968,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -989,10 +989,10 @@
    14496
   ],
   "jp": "あ、ああ…^L",
-  "en": "",
+  "en": "Y-Yeah...",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1013,10 +1013,10 @@
    14700
   ],
   "jp": "…すみません、お忙しいのに^m",
-  "en": "",
+  "en": "...Forgive me for taking up your time when you are so busy...",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1028,7 +1028,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1049,10 +1049,10 @@
    14896
   ],
   "jp": "…いや、いいんだ^L",
-  "en": "",
+  "en": "...No, it's fine.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1073,10 +1073,10 @@
    15336
   ],
   "jp": "それじゃあ、がんばってくださいね。^m",
-  "en": "",
+  "en": "Then please do your very best. Master...♥",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1088,7 +1088,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

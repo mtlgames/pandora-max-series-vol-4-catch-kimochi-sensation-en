@@ -17,10 +17,10 @@
    1348
   ],
   "jp": "^N01は、入り口のところで、^m",
-  "en": "",
+  "en": "In the doorway, [name] ran right into [Cffff00]Chizuru[/], who seemed to be bringing in some documents.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    2596
   ],
   "jp": "あ…^L",
-  "en": "",
+  "en": "Ah...",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    2720
   ],
   "jp": "や、やあ…^L",
-  "en": "",
+  "en": "H-Hey there...",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    3000
   ],
   "jp": "………………^L",
-  "en": "",
+  "en": "......",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    3132
   ],
   "jp": "…まだ、怒ってるんだ？^L",
-  "en": "",
+  "en": "...You're still mad at me, huh?",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    3276
   ],
   "jp": "………………^L",
-  "en": "",
+  "en": "......",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    3948
   ],
   "jp": "この人、一生オレのこと、^m",
-  "en": "",
+  "en": "Is she gonna hold a grudge against me for the rest of my life?[sweat]",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    4996
   ],
   "jp": "……怒ってなど、いません^L",
-  "en": "",
+  "en": "......I am not... angry.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    5680
   ],
   "jp": "しゃ、しゃべったっ⁉^L",
-  "en": "",
+  "en": "Sh-She talked!?",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    6660
   ],
   "jp": "あなたに、怒りなど感じてはいません。^m",
-  "en": "",
+  "en": "I feel no anger whatsoever toward you. It is only my own lack of ability that vexes me.",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,7 +320,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -341,10 +341,10 @@
    6876
   ],
   "jp": "………………^L",
-  "en": "",
+  "en": "......",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -365,10 +365,10 @@
    7096
   ],
   "jp": "わたくしは、^m",
-  "en": "",
+  "en": "I underestimated you.",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,7 +380,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -389,10 +389,10 @@
    7460
   ],
   "jp": "自分なら負けるわけがない…。^m",
-  "en": "",
+  "en": "I could not possibly lose... That is what I believed. A foolish tale, is it not?",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -404,7 +404,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -416,7 +416,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -437,10 +437,10 @@
    7700
   ],
   "jp": "セ、センパイ…^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "S-Senpai...[sweat]",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -461,10 +461,10 @@
    7940
   ],
   "jp": "だから、あなたは気になさらないで。^m",
-  "en": "",
+  "en": "You need not trouble yourself, therefore. Please, simply leave me be.",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,7 +476,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -488,7 +488,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -509,10 +509,10 @@
    9484
   ],
   "jp": "それだけいうと、^m",
-  "en": "",
+  "en": "With only that, [Cffff00]Chizuru[/] turned her back on him.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -524,7 +524,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -557,10 +557,10 @@
    10432
   ],
   "jp": "ちょ、ちょっと…^C00ffff；^C808080^m",
-  "en": "",
+  "en": "H-Hold on...[gloom] When a girl's making a face like that, how am I supposed to just leave her be!?[gloom]",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -572,7 +572,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -584,7 +584,7 @@
   "en": "",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

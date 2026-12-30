@@ -85,14 +85,36 @@ spelling to use, "she / her / he / his" only say that a pronoun may stand in for
 | イリーシャ・ミルスター | Irisha Milstar | | | |
 | フォルキュアス | Phorkyas | | | |
 | フォルキュアス・デ・モルロー | Phorkyas de Morlot | | | |
-| ステイン | Stain | | | |
-| ステイン・エンデミオン | Stain Endymion | | | |
+| ステイン | Stein | | as in Vol. 3's patch | Stain |
+| ステイン・エンデミオン | Stein Endymion | | | |
 | ハニー | Honey | | | |
 | アルフレッド | Alfred | | | |
-| ドグー | Dogoo | | | |
+| ドグー | Dogu | | as in Vol. 3's patch | Dogoo |
 | もあもあ | Moamoa | | | |
 | ポーチェ | Porche | | | |
-| チコ | Chiko | | | |
+| チコ | Chico | | as in Vols. 1 and 3 | Chiko |
+| ターレス | Thales | | | |
+| ジレーネ | Sirene | | | |
+| テリュース | Terrius | | | |
+| カタルーシ | Catalusi | | | |
+| ガイラル | Gyral | | | |
+| スパイラル | Spiral | | | |
+| ヴィクトール | Viktor | | Count | |
+| 緋色のアリエル | Scarlet Ariel | | | |
+| もあーい | Moai | | | |
+| タートス | Tartos | | | |
+| イフレー村 | Ifuree Village | | | |
+| カーレイル | Kareil | | kingdom | |
+| ボーヘイム | Boheim | | | |
+| シルフィー | Sylphy | | | |
+| シャンドゥーラ | Shandura | | goddess in 'Legend of Oracle' | |
+| 神託の勇者 | Hero of the Oracle | | | |
+| 守護神 | Guardian Deities / guardian deity / Guardian Deity / guardian deities | | | |
+| プリル | Prill | | | |
+| ダイク | Daik | | | |
+| ボーボ | Bobo | | | |
+| 迷いの森 | Forest of the Lost | | | |
+| 浦島太郎 | Urashima Taro | | folk tale: Japanese order kept | |
 | チル | Chiru / she / her | | heroine of the 'Gocha-Chiru!' cartoon | |
 | ケロッパ | Keroppa / he / his / him | | frog friend | |
 | ブッチ | Butch / he / his / him | | | |

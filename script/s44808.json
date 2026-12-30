@@ -29,10 +29,10 @@
    1112
   ],
   "jp": "…先生をデートに誘うつもり？^L",
-  "en": "",
+  "en": "...Are you planning to ask a teacher out on a date?",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1260
   ],
   "jp": "…あ、あの^C00ffff；^C808080^m",
-  "en": "",
+  "en": "...U-Um[gloom] It's fine if you can't. I'm not trying to force you or anything...[gloom]",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    1760
   ],
   "jp": "うふふ…^Cff70ff♥^C808080^m",
-  "en": "",
+  "en": "Hee hee hee...♥ Now, whooo said you couldn't?",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    1964
   ],
   "jp": "えっ…⁉^L",
-  "en": "",
+  "en": "Huh...!?",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    2648
   ],
   "jp": "…いいわ。^m",
-  "en": "",
+  "en": "...All right. Let's have a date after school today.",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    2864
   ],
   "jp": "うふふ…生徒に口説かれるなんて、^m",
-  "en": "",
+  "en": "Hee hee hee... Being sweet-talked by a student. How thrilling. It's just lovely♥",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    3088
   ],
   "jp": "ホントですかっ⁉^S^m",
-  "en": "",
+  "en": "Really!?[sync] ...Oh, but I might be kinda late......[sweat]",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,7 +236,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -248,7 +248,7 @@
   "en": "",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    3968
   ],
   "jp": "なあに？^m",
-  "en": "",
+  "en": "What's this? You mean to keep ME waiting?",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    4152
   ],
   "jp": "あ、あの…^C00ffff；^C808080^m",
-  "en": "",
+  "en": "U-Um...[gloom] There's something I just can't get out of...[gloom] If I'm late, it's okay for you to go on home without me.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,7 +320,7 @@
   "en": "",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -332,7 +332,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -353,10 +353,10 @@
    4524
   ],
   "jp": "用事なんて、さっさと片づければいいの^Cff70ff♥^C808080^m",
-  "en": "",
+  "en": "Just get that business of yours over and done with♥ Isn't that right...?",
   "max": 56,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -368,7 +368,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -389,10 +389,10 @@
    4740
   ],
   "jp": "は、はい…！^m",
-  "en": "",
+  "en": "Y-Yes...! Then I'll go get my business out of the way, quick as I can!",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -404,7 +404,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -416,7 +416,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -437,10 +437,10 @@
    5064
   ],
   "jp": "それじゃ、あたしは保健室で待ってるわ^L",
-  "en": "",
+  "en": "Then I'll be waiting in the nurse's office.",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -461,10 +461,10 @@
    5220
   ],
   "jp": "わかりました！^L",
-  "en": "",
+  "en": "Got it!",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -485,10 +485,10 @@
    5736
   ],
   "jp": "…遅くなっちゃ、ダメよ^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": "...Don't you be late, now♥",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

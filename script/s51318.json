@@ -17,10 +17,10 @@
    1100
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29,10 +29,10 @@
    1152
   ],
   "jp": "ええ～？　そうかなあ……^L",
-  "en": "",
+  "en": "Huuuh? You think so...?",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    2064
   ],
   "jp": "少女は、大きな目を更に見開いて^m",
-  "en": "",
+  "en": "The girl opened her big eyes even wider and stared at [name]. It made her innocent face look younger still.",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 8,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    3132
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    3184
   ],
   "jp": "…そういわれてみれば、^m",
-  "en": "",
+  "en": "...Well, now that you mention it, maybe we kinda sorta did......",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    3380
   ],
   "jp": "だろ…？^L",
-  "en": "",
+  "en": "Right...?",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    4192
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    4244
   ],
   "jp": "でも、それがどーかした？^m",
-  "en": "",
+  "en": "But so what? Who even cares about that?",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    4472
   ],
   "jp": "マコは今、ひなたぼっこ中なんだ。^m",
-  "en": "",
+  "en": "Mako's busy soaking up the sun right now. So don't bug Mako!",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,7 +224,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    4664
   ],
   "jp": "あっ、ごめん！^L",
-  "en": "",
+  "en": "Oh, sorry!",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
    4836
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    4888
   ],
   "jp": "ここは、マコの特等席なんだぞ。^m",
-  "en": "",
+  "en": "This is Mako's special spot. Hardly anybody ever comes here.",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -293,10 +293,10 @@
    5116
   ],
   "jp": "でも、お前が来るんなら、^m",
-  "en": "",
+  "en": "But if you're gonna come here, Mako'll go find another one.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -308,7 +308,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
    5304
   ],
   "jp": "えっ…？^m",
-  "en": "",
+  "en": "Huh...? What's the big deal? The roof's plenty big enough...",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -344,7 +344,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -356,7 +356,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -365,10 +365,10 @@
    5564
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -377,10 +377,10 @@
    5616
   ],
   "jp": "マコがいやなの。^m",
-  "en": "",
+  "en": "Mako doesn't WANNA! No way is Mako going halfsies on her special spot!",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -392,7 +392,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
    6080
   ],
   "jp": "あっ、ま…待ってくれよ！^m",
-  "en": "",
+  "en": "Ah, w... wait up! At least tell me your name...",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -428,7 +428,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -449,10 +449,10 @@
    6768
   ],
   "jp": "^Cffff00日比野まこと^C808080^L",
-  "en": "",
+  "en": "[Cffff00]Makoto Hibino[/]!",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -473,10 +473,10 @@
    8212
   ],
   "jp": "それだけいうと、^m",
-  "en": "",
+  "en": "And with only that, the girl was gone.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -488,7 +488,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

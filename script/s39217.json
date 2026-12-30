@@ -5,10 +5,10 @@
    744
   ],
   "jp": "^Cffffffデバック選択",
-  "en": "",
+  "en": "[Cffffff]Debug Select",
   "max": 20,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,10 +17,10 @@
    800
   ],
   "jp": "^Cffffffラベル００４０",
-  "en": "",
+  "en": "[Cffffff]Label 0040",
   "max": 22,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29,10 +29,10 @@
    856
   ],
   "jp": "^Cffffffラベル１０００",
-  "en": "",
+  "en": "[Cffffff]Label 1000",
   "max": 22,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -41,10 +41,10 @@
    912
   ],
   "jp": "^Cffffffあゆりエンディング",
-  "en": "",
+  "en": "[Cffffff]Ayuri Ending",
   "max": 26,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    968
   ],
   "jp": "^Cffffffえりかエンディング",
-  "en": "",
+  "en": "[Cffffff]Erika Ending",
   "max": 26,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1024
   ],
   "jp": "^Cffffffひなたエンディング",
-  "en": "",
+  "en": "[Cffffff]Hinata Ending",
   "max": 26,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    1080
   ],
   "jp": "^Cffffff滝沢エンディング",
-  "en": "",
+  "en": "[Cffffff]Takizawa Ending",
   "max": 24,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    1136
   ],
   "jp": "^Cffffffしおりエンディング",
-  "en": "",
+  "en": "[Cffffff]Shiori Ending",
   "max": 26,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    1192
   ],
   "jp": "^Cffffff学園移動",
-  "en": "",
+  "en": "[Cffffff]Move Around School",
   "max": 16,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

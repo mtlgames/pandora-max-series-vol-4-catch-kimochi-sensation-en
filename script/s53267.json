@@ -29,10 +29,10 @@
    1832
   ],
   "jp": "ちょっといい…？^L",
-  "en": "",
+  "en": "Might I have a moment...?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1968
   ],
   "jp": "どうしたんですか、^Cffff00しおり^C808080センパイ？^L",
-  "en": "",
+  "en": "What's up, [Cffff00]Shiori[/]-senpai?",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    2212
   ],
   "jp": "ウォリッシュに、ちょっと話があるの。^m",
-  "en": "",
+  "en": "There's something I'd like to speak to you about, Wallish. ...Do you have time now?",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    2416
   ],
   "jp": "え…？　ええ。少しくらいなら^m",
-  "en": "",
+  "en": "Huh...? Sure. I can spare a little time...",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    3124
   ],
   "jp": "いやあねえ、^m",
-  "en": "",
+  "en": "Oh, you silly thing. There's no need to be so nervous.",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    3756
   ],
   "jp": "今のわたしは、勇敢な戦士を陰で見守る、^m",
-  "en": "",
+  "en": "At the moment, I'm merely Sweet Village Maiden Number One, watching over the brave warrior from the shadows♥",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    3988
   ],
   "jp": "はあ…？^L",
-  "en": "",
+  "en": "Huh...?",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    4420
   ],
   "jp": "うふふ…わからない？　わたしは、^m",
-  "en": "",
+  "en": "Hee hee... Don't you see? I'm on your side, always. Whatever may come to pass, that alone will never change.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,7 +248,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -260,7 +260,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    4932
   ],
   "jp": "例えあなたが戦に破れ倒れても…ね^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": "Even should you fall in battle, defeated...♥",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,10 +293,10 @@
    5104
   ],
   "jp": "^Cffff00しおり^C808080センパイ……^L",
-  "en": "",
+  "en": "[Cffff00]Shiori[/]-senpai......",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,10 +317,10 @@
    5564
   ],
   "jp": "…それだけ伝えておきたかったの。^M",
-  "en": "",
+  "en": "...That's all I wanted you to know.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
    5728
   ],
   "jp": "忙しいのに時間取らせて、^m",
-  "en": "",
+  "en": "Forgive me for taking up your time when you're so busy. Well then, I'll take my leave......",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -344,7 +344,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -356,7 +356,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -377,10 +377,10 @@
    5992
   ],
   "jp": "えっ！　^Cffff00しおり^C808080センパイ…？^L",
-  "en": "",
+  "en": "Huh!? [Cffff00]Shiori[/]-senpai...?",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -401,10 +401,10 @@
    6460
   ],
   "jp": "あなたに、女神シャンドゥーラの^m",
-  "en": "",
+  "en": "May the goddess Shandura watch over you...! Do your best, my dear Wallish♥",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -416,7 +416,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -428,7 +428,7 @@
   "en": "",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -449,10 +449,10 @@
    7744
   ],
   "jp": "……^Cffff00しおり^C808080センパイ、^m",
-  "en": "",
+  "en": "......[Cffff00]Shiori[/]-senpai, who the heck is the goddess Shandura...?[wait]Somebody from 'LegeOra', I guess. Probably......[sweat]",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -464,7 +464,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -476,7 +476,7 @@
   "en": "",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -488,7 +488,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -509,10 +509,10 @@
    9000
   ],
   "jp": "しおりを引き止める^m",
-  "en": "",
+  "en": "Stop Shiori from leaving",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -545,10 +545,10 @@
    9232
   ],
   "jp": "そのまま見送る^m",
-  "en": "",
+  "en": "Just watch her go",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -605,10 +605,10 @@
    10428
   ],
   "jp": "し、^Cffff00しおり^C808080センパイ！^m",
-  "en": "",
+  "en": "Sh-[Cffff00]Shiori[/]-senpai! Please, wait a second...!!",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -620,7 +620,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -641,10 +641,10 @@
    11148
   ],
   "jp": "……どうしたの？^L",
-  "en": "",
+  "en": "......Whatever is it?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -665,10 +665,10 @@
    12000
   ],
   "jp": "今日、一緒に帰りませんか？^m",
-  "en": "",
+  "en": "Want to walk home together today?",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -701,10 +701,10 @@
    12240
   ],
   "jp": "…な、なんでもありません^m",
-  "en": "",
+  "en": "...N-Never mind",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -761,10 +761,10 @@
    13780
   ],
   "jp": "まあ…⁉^L",
-  "en": "",
+  "en": "Oh my...!?",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -785,10 +785,10 @@
    13908
   ],
   "jp": "…あ、あの^C00ffff；^C808080^m",
-  "en": "",
+  "en": "...U-Um[gloom] It's fine if you can't. I'm not trying to force you or anything...[gloom]",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -800,7 +800,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -812,7 +812,7 @@
   "en": "",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -833,10 +833,10 @@
    14684
   ],
   "jp": "うふふ…いやあね、^m",
-  "en": "",
+  "en": "Hee hee... Goodness, Wallish, what an impatient boy you are♥",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -848,7 +848,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -860,7 +860,7 @@
   "en": "",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -869,10 +869,10 @@
    14944
   ],
   "jp": "誰も『いやだ』なんて^m",
-  "en": "",
+  "en": "I never said I didn't want to, now did I?",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -884,7 +884,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -905,10 +905,10 @@
    15124
   ],
   "jp": "えっ⁉　それじゃあ……^L",
-  "en": "",
+  "en": "Huh!? Then......",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -929,10 +929,10 @@
    15340
   ],
   "jp": "他に予定があるわけじゃないし、^m",
-  "en": "",
+  "en": "It isn't as though I have other plans, and if it's with you, Wallish, I don't mind at all.",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -944,7 +944,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -956,7 +956,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -977,10 +977,10 @@
    15580
   ],
   "jp": "ホントですかっ⁉^M",
-  "en": "",
+  "en": "You mean it!?[wait]...Oh, but I might be a little late......[sweat] If I am, you can go on home without me, okay?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -992,7 +992,7 @@
   "en": "",
   "max": 60,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1004,7 +1004,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1025,10 +1025,10 @@
    16164
   ],
   "jp": "うふふ…^Cff70ff♥^C808080　心配しないで。^m",
-  "en": "",
+  "en": "Hee hee...♥ Don't worry. I'll be waiting right here until your business is done, Wallish.",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1040,7 +1040,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1052,7 +1052,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1073,10 +1073,10 @@
    16664
   ],
   "jp": "ホントですか⁉^m",
-  "en": "",
+  "en": "You mean it!? Then I'll go get my business over with, lickety-split!",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1088,7 +1088,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1100,7 +1100,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1121,10 +1121,10 @@
    17416
   ],
   "jp": "それじゃあ、わたしは図書室にいるわ。^m",
-  "en": "",
+  "en": "Then I'll be in the school library. If anything should happen, do come and find me there.",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1136,7 +1136,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1148,7 +1148,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1169,10 +1169,10 @@
    17660
   ],
   "jp": "わかりました、図書室ですね！^L",
-  "en": "",
+  "en": "Got it! The school library!",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1193,10 +1193,10 @@
    18320
   ],
   "jp": "それじゃあ、また後でね^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": "Well then, I'll see you later♥",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1229,10 +1229,10 @@
    20100
   ],
   "jp": "あらあら、どうしたのかしら…？^L",
-  "en": "",
+  "en": "Dear me, whatever is the matter...?",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1253,10 +1253,10 @@
    20252
   ],
   "jp": "…す、すみません^C00ffff；^C808080^L",
-  "en": "",
+  "en": "...S-Sorry.[gloom]",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1277,10 +1277,10 @@
    20712
   ],
   "jp": "しっかりしてね、ウォリッシュ。^m",
-  "en": "",
+  "en": "Pull yourself together, Wallish. ...You are my precious hero, after all♥",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1292,7 +1292,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1304,7 +1304,7 @@
   "en": "",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1325,10 +1325,10 @@
    20972
   ],
   "jp": "は、はい…！^L",
-  "en": "",
+  "en": "Y-Yes...!",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1349,10 +1349,10 @@
    21176
   ],
   "jp": "はい、よくできました。^m",
-  "en": "",
+  "en": "There, well done. ......Farewell for now, Wallish♥",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1364,7 +1364,7 @@
   "en": "",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1397,10 +1397,10 @@
    23440
   ],
   "jp": "あなたに、女神シャンドゥーラの^m",
-  "en": "",
+  "en": "May the goddess Shandura watch over you...! Do your best, my dear Wallish♥",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1412,7 +1412,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1424,7 +1424,7 @@
   "en": "",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1445,10 +1445,10 @@
    24724
   ],
   "jp": "……^Cffff00しおり^C808080センパイ、^m",
-  "en": "",
+  "en": "......[Cffff00]Shiori[/]-senpai, who the heck is the goddess Shandura...?[wait]Somebody from 'LegeOra', I guess. Probably......[sweat]",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1460,7 +1460,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1472,7 +1472,7 @@
   "en": "",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1484,7 +1484,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

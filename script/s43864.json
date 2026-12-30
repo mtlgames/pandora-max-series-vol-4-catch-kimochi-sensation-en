@@ -17,10 +17,10 @@
    852
   ],
   "jp": "ドアを開けたのは背の低い少女だった。^M",
-  "en": "",
+  "en": "It was a short girl who opened the door.[wait][Cffff00]Shizuku[/] was petite too, but this girl was even smaller. She looked like a grade-schooler, yet she wore this academy's uniform.[wait]...So, believe it or not, she had to be a high school girl.[wait]She was gazing at [name] with no expression at all.",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    2152
   ],
   "jp": "え～と、君は……？^L",
-  "en": "",
+  "en": "Uh, and you are......?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    2364
   ],
   "jp": "…^Cffff00日比野まこと^C808080^L",
-  "en": "",
+  "en": "...[Cffff00]Makoto Hibino[/].",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    2516
   ],
   "jp": "…ってことは、君が生徒会書記の⁉^L",
-  "en": "",
+  "en": "...Wait, then you're the council secretary!?",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    2740
   ],
   "jp": "そうだよ。^m",
-  "en": "",
+  "en": "That's right. What about it?",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,7 +236,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
    2916
   ],
   "jp": "べ、別に…どうもしない…けど^L",
-  "en": "",
+  "en": "N-Nothing... Nothing at all... really.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,10 +281,10 @@
    3136
   ],
   "jp": "だったら、中に入んなよ。^m",
-  "en": "",
+  "en": "Then come on in. You're here to see the president, right?",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -296,7 +296,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -317,10 +317,10 @@
    3332
   ],
   "jp": "あ、う…うん^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "Oh, y... yeah.[sweat]",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -341,10 +341,10 @@
    4236
   ],
   "jp": "^Cffff00まこと^C808080に促されるままに、^m",
-  "en": "",
+  "en": "At [Cffff00]Makoto[/]'s urging, [name] stepped into the room.",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -356,7 +356,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

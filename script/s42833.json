@@ -29,10 +29,10 @@
    2492
   ],
   "jp": "全校生徒のみなさんに、お知らせします。^m",
-  "en": "",
+  "en": "Attention, all students. Attention, all students.",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    3556
   ],
   "jp": "…………‼^L",
-  "en": "",
+  "en": "......!!",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    5296
   ],
   "jp": "我が学園生徒会は、^m",
-  "en": "",
+  "en": "The student council of our academy has judged a certain student in Class 1-C to be a dangerous element plotting to overthrow the council.[wait]It has therefore been decided that a formal showdown with this student shall be held.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    7356
   ],
   "jp": "……！^m",
-  "en": "",
+  "en": "......! ......They got us. They're one step ahead of us again.",
   "max": 8,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    9156
   ],
   "jp": "勝負は公正なる判定の元で行われ、^m",
-  "en": "",
+  "en": "All matches will be judged fairly, and whoever is defeated in the final battle must leave this academy.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,7 +248,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -260,7 +260,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -293,10 +293,10 @@
    11104
   ],
   "jp": "おい…！^m",
-  "en": "",
+  "en": "Hey...! What's with this announcement!?",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -308,7 +308,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
    11276
   ],
   "jp": "オレが聞きてえよっ！^m",
-  "en": "",
+  "en": "That's what I'd like to know! What the heck, they never even asked me!?",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -344,7 +344,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -365,10 +365,10 @@
    11888
   ],
   "jp": "お前に覚えがない⁉^m",
-  "en": "",
+  "en": "This is news to you!? .........That's bad.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,7 +380,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
    14172
   ],
   "jp": "………………^L",
-  "en": "",
+  "en": "......",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -449,10 +449,10 @@
    15640
   ],
   "jp": "第一回戦は明日、^m",
-  "en": "",
+  "en": "The first round will be held tomorrow on the [C00ff00]sports field[/].[wait]The event will be Remains. The opponent will be the vice president of the student council, [Cffff00]Chizuru Ichimatsu[/].",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -464,7 +464,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -476,7 +476,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -488,7 +488,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -500,7 +500,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -533,10 +533,10 @@
    17128
   ],
   "jp": "みなさん、どうぞお楽しみに。^m",
-  "en": "",
+  "en": "We hope you will all look forward to it. This has been an announcement from the student council.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -548,7 +548,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -581,10 +581,10 @@
    19488
   ],
   "jp": "……^Cffff00聖悟^C808080さん…^L",
-  "en": "",
+  "en": "......[Cffff00]Seigo[/]-san...",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -617,10 +617,10 @@
    21812
   ],
   "jp": "やってくれるじゃ～ん！^m",
-  "en": "",
+  "en": "Now THAT'S what I'm talkin' about! It's finally a head-on showdown, dude♥",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,7 +632,7 @@
   "en": "",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -665,10 +665,10 @@
    24132
   ],
   "jp": "すごいぜ、お前！^L",
-  "en": "",
+  "en": "You're awesome, man!",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -689,10 +689,10 @@
    24272
   ],
   "jp": "生徒会の横暴、絶対に阻止しろよ！^L",
-  "en": "",
+  "en": "You've gotta put a stop to the council's tyranny, no matter what!",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -713,10 +713,10 @@
    24428
   ],
   "jp": "オレたちゃ、お前の味方だぜ！^L",
-  "en": "",
+  "en": "We're all on your side!",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -737,10 +737,10 @@
    24576
   ],
   "jp": "い、いや…その^C00ffff；^C808080^L",
-  "en": "",
+  "en": "N-No, uh... I mean...[gloom]",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -773,10 +773,10 @@
    26900
   ],
   "jp": "みんな、悪いな。^m",
-  "en": "",
+  "en": "Sorry, guys. His head's full of tomorrow's match right now.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -788,7 +788,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -800,7 +800,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -809,10 +809,10 @@
    27144
   ],
   "jp": "少し、そっとしといてやって^m",
-  "en": "",
+  "en": "Give him some space, all right? Hey, we've got a plan to work out for tomorrow, remember? C'mon, let's go!",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -824,7 +824,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -836,7 +836,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -857,10 +857,10 @@
    27404
   ],
   "jp": "た、^Cffff00滝沢^C808080…^L",
-  "en": "",
+  "en": "T-[Cffff00]Takizawa[/]...",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -881,10 +881,10 @@
    27856
   ],
   "jp": "早く！^L",
-  "en": "",
+  "en": "Move it!",
   "max": 8,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -905,10 +905,10 @@
    29212
   ],
   "jp": "半分引きずるようにして、^m",
-  "en": "",
+  "en": "[name] was taken out of the classroom, half dragged along the floor.[wait]The classmates left behind were none too pleased about it, of course.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -920,7 +920,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -932,7 +932,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -944,7 +944,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -977,10 +977,10 @@
    31096
   ],
   "jp": "ちぇっ、なんだよ。^m",
-  "en": "",
+  "en": "Aw, what gives? And here I was all set to cheer him on, too.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -992,7 +992,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1025,10 +1025,10 @@
    33404
   ],
   "jp": "ちょっと…聞いた、今の？^L",
-  "en": "",
+  "en": "Hey... did you hear that just now?",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1049,10 +1049,10 @@
    33552
   ],
   "jp": "アイツ、何考えてんのかしら。^m",
-  "en": "",
+  "en": "What is that guy thinking? Like he could ever beat [Cffff00]Kobayashi[/]-sama and the others.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1064,7 +1064,7 @@
   "en": "",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1085,10 +1085,10 @@
    33776
   ],
   "jp": "ほ～んと、バカじゃないの^L",
-  "en": "",
+  "en": "Seriously, how dumb can you get?",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1109,10 +1109,10 @@
    33924
   ],
   "jp": "そうよねえ。^m",
-  "en": "",
+  "en": "I know, right? Hey, [Cffff00]Kobayashi[/]-san, you're rooting for your brother, of course, aren't you?",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1124,7 +1124,7 @@
   "en": "",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1136,7 +1136,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1157,10 +1157,10 @@
    35488
   ],
   "jp": "えっ…？^m",
-  "en": "",
+  "en": "Huh...? I-I'm.........",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1172,7 +1172,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1193,10 +1193,10 @@
    36908
   ],
   "jp": "あったりまえじゃない！^m",
-  "en": "",
+  "en": "Well, obviously! Any girl would root for the student council president!",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1208,7 +1208,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1220,7 +1220,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1241,10 +1241,10 @@
    37156
   ],
   "jp": "そうそう^Cff70ff♥^C808080^m",
-  "en": "",
+  "en": "Yeah, totally♥ And if you've gotta pick a side, you want the one that looks like it'll win, right?",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1256,7 +1256,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1268,7 +1268,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1301,10 +1301,10 @@
    39572
   ],
   "jp": "…勝敗はわからないわよ。^m",
-  "en": "",
+  "en": "...You can't be sure who'll win. He just might beat them.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1316,7 +1316,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1337,10 +1337,10 @@
    41016
   ],
   "jp": "まっさかぁ！^L",
-  "en": "",
+  "en": "No waaay!",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1361,10 +1361,10 @@
    41152
   ],
   "jp": "生徒会が、^m",
-  "en": "",
+  "en": "You're saying the student council could lose to HIM?",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1376,7 +1376,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1409,10 +1409,10 @@
    43504
   ],
   "jp": "可能性はあるっていってるの。^M",
-  "en": "",
+  "en": "I'm saying it's possible.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1421,10 +1421,10 @@
    43664
   ],
   "jp": "アイツああ見えて、けっこうデキるわ。^m",
-  "en": "",
+  "en": "He may not look it, but he's actually pretty good. If he weren't, the head of the sports clubs and the head of the culture clubs wouldn't both have lost to him, would they?",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1436,7 +1436,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1448,7 +1448,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1457,10 +1457,10 @@
    43940
   ],
   "jp": "とんでもない素質を持っているか、^m",
-  "en": "",
+  "en": "Either he's got some incredible natural talent, or he's got a top-class coach and brains behind him. It has to be one or the other.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1472,7 +1472,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1484,7 +1484,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1505,10 +1505,10 @@
    44952
   ],
   "jp": "^Cffff00えりか^C808080の冷静な分析に、^m",
-  "en": "",
+  "en": "[Cffff00]Erika[/]'s cool analysis left the girls at a loss for words. She was right.[wait]Beating the student council seemed impossible.[wait]But hadn't [name] already overcome the impossible, by beating [Cffff00]Hinata[/], the head of the sports clubs, and all the others?",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1520,7 +1520,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1532,7 +1532,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1544,7 +1544,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1556,7 +1556,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1568,7 +1568,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1580,7 +1580,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

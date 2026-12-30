@@ -17,10 +17,10 @@
    1140
   ],
   "jp": "自分は、誰を心配しているのだろう？^M",
-  "en": "",
+  "en": "Who was he worried about?[wait]When he asked himself that, the face of [Cffff00]Shiori Sawa[/] rose up in [name]'s heart.[wait]She was a mysterious sort of girl, but something about her stayed on his mind.",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    2164
   ],
   "jp": "^N01は、^m",
-  "en": "",
+  "en": "[name] decided to go look for [Cffff00]Shiori[/].",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    3364
   ],
   "jp": "^Cffff00しおり^C808080は図書室にいた^L",
-  "en": "",
+  "en": "[Cffff00]Shiori[/] was in the school library.",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    4996
   ],
   "jp": "あら、ウォリッシュ^Cff70ff♥^C808080^m",
-  "en": "",
+  "en": "Why, Wallish♥ What's the matter? You look so fierce.",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    5956
   ],
   "jp": "いわれて初めて^N01は、^m",
-  "en": "",
+  "en": "Only when she said so did [name] notice how stiff his face was.[wait]He must have been tense without knowing it until he could see for himself that [Cffff00]Shiori[/] was safe.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -224,7 +224,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -236,7 +236,7 @@
   "en": "",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -248,7 +248,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -281,10 +281,10 @@
    7252
   ],
   "jp": "ウォリッシュ？^L",
-  "en": "",
+  "en": "Wallish?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    7388
   ],
   "jp": "あ、いや…^L",
-  "en": "",
+  "en": "Oh, no, it's...",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
    7592
   ],
   "jp": "なんだか、いつもと違うみたい。^m",
-  "en": "",
+  "en": "You don't seem quite yourself. Don't tell me... you lost your duel with [Cffff00]Makoto[/]-chan?",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -344,7 +344,7 @@
   "en": "",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -356,7 +356,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -377,10 +377,10 @@
    7856
   ],
   "jp": "いや、それは勝ったんですけど…って、^m",
-  "en": "",
+  "en": "No, I won that one... Wait, huh...? You knew I was having a duel?",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -392,7 +392,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -404,7 +404,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -425,10 +425,10 @@
    8300
   ],
   "jp": "ええ、^Cffff00滝沢^C808080くんが教えてくれたの。^M",
-  "en": "",
+  "en": "Why, yes. [Cffff00]Takizawa[/]-kun told me.",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,10 +437,10 @@
    8480
   ],
   "jp": "一緒に様子を見に行かないかって、^m",
-  "en": "",
+  "en": "He invited me to come along and see how you were faring. I turned him down, though...",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -452,7 +452,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -464,7 +464,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -485,10 +485,10 @@
    8708
   ],
   "jp": "どうしてですか？^m",
-  "en": "",
+  "en": "How come? I wish you'd been there...",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -500,7 +500,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -521,10 +521,10 @@
    9648
   ],
   "jp": "口に出して初めて気づいた。^m",
-  "en": "",
+  "en": "He didn't realize it until he'd said it out loud. Back when [Cffff00]Takizawa[/] had shown up with all those students in tow...[wait]Without even noticing it himself, [name] had been searching for [Cffff00]Shiori[/].[wait]And when he saw that she wasn't there, he had definitely felt a small lump in his chest.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -536,7 +536,7 @@
   "en": "",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -548,7 +548,7 @@
   "en": "",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -560,7 +560,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -572,7 +572,7 @@
   "en": "",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -584,7 +584,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -596,7 +596,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -617,10 +617,10 @@
    10580
   ],
   "jp": "そうか、オレ…^m",
-  "en": "",
+  "en": "Oh, I get it... I wanted [Cffff00]Shiori[/]-senpai to come...",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,7 +632,7 @@
   "en": "",
   "max": 54,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -665,10 +665,10 @@
    11616
   ],
   "jp": "あら、だって…あなたは負けないわ。^m",
-  "en": "",
+  "en": "Oh, but... you would never lose. You're the one I chose, after all♥",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -680,7 +680,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -701,10 +701,10 @@
    11840
   ],
   "jp": "へっ…⁉^L",
-  "en": "",
+  "en": "Huh...!?",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -725,10 +725,10 @@
    12040
   ],
   "jp": "きっと勝って、^m",
-  "en": "",
+  "en": "I was certain that you would win, and that you would come to bring me the news.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -740,7 +740,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -752,7 +752,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -761,10 +761,10 @@
    12288
   ],
   "jp": "その通りだったでしょう？^L",
-  "en": "",
+  "en": "And I was right, wasn't I?",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -785,10 +785,10 @@
    12432
   ],
   "jp": "セ、センパイ…^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "S-Senpai...[sweat]",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -809,10 +809,10 @@
    12656
   ],
   "jp": "うふふ^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": "Hee hee♥",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -833,10 +833,10 @@
    12800
   ],
   "jp": "^Cffff00しおり^C808080センパイ、^m",
-  "en": "",
+  "en": "[Cffff00]Shiori[/]-senpai, I... I came here to warn you![wait]After what happened today, the council president's gotta be at the end of his rope.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -848,7 +848,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -860,7 +860,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -872,7 +872,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -893,10 +893,10 @@
    13412
   ],
   "jp": "彼が、暴走するかもしれないってこと？^M",
-  "en": "",
+  "en": "You mean that he may do something rash?",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -905,10 +905,10 @@
    13904
   ],
   "jp": "…そうね、あり得ない話ではないわ。^m",
-  "en": "",
+  "en": "...Yes, it isn't out of the question. When a perfectionist like our president strays from the path even once, what follows is frightening indeed.",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -920,7 +920,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -932,7 +932,7 @@
   "en": "",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -941,10 +941,10 @@
    14192
   ],
   "jp": "…それで、忠告をしに来てくれたのね。^m",
-  "en": "",
+  "en": "...And so you came to warn me. That makes me very happy...♥",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -956,7 +956,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -977,10 +977,10 @@
    14408
   ],
   "jp": "あ、いや…^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "Oh, uh, no...[sweat]",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1001,10 +1001,10 @@
    15096
   ],
   "jp": "……なんていうか、^m",
-  "en": "",
+  "en": "...How do I put this... It's really hard to keep up with her...[sweat]",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1016,7 +1016,7 @@
   "en": "",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1049,10 +1049,10 @@
    16128
   ],
   "jp": "あなたが心配してくれるんだもの、^m",
-  "en": "",
+  "en": "With you worrying over me, I shall take every care.[wait]But you know, I'm far more worried about you than about myself.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1064,7 +1064,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1076,7 +1076,7 @@
   "en": "",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1085,10 +1085,10 @@
    16400
   ],
   "jp": "生徒会長は、きっと何か仕掛けてくるわ。^m",
-  "en": "",
+  "en": "The student council president is sure to set some trap for you.[wait]Do be careful... for my sake.",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1100,7 +1100,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1121,10 +1121,10 @@
    17020
   ],
   "jp": "し、^Cffff00しおり^C808080センパイ…^L",
-  "en": "",
+  "en": "[Cffff00]Shiori[/]-senpai...",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1145,10 +1145,10 @@
    17248
   ],
   "jp": "ね、約束^Cff70ff♥^C808080^m",
-  "en": "",
+  "en": "Promise me, all right♥ I couldn't bear it if you were hurt...",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1160,7 +1160,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1181,10 +1181,10 @@
    17448
   ],
   "jp": "^Cffff00しおり^C808080センパイ…約束します^L",
-  "en": "",
+  "en": "[Cffff00]Shiori[/]-senpai... I promise.",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1205,10 +1205,10 @@
    18364
   ],
   "jp": "いいながら^m",
-  "en": "",
+  "en": "As he spoke, he gently reached out a hand to [Cffff00]Shiori[/]. For the first time, he was the one who wanted to touch her...",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1220,7 +1220,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1232,7 +1232,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1265,10 +1265,10 @@
    19916
   ],
   "jp": "よかったぁ^Cff70ff♥^C808080^m",
-  "en": "",
+  "en": "Oh, I'm so glad♥ You see, I'm making a cosplay outfit for you at this very moment♥",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1280,7 +1280,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1292,7 +1292,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1301,10 +1301,10 @@
    20196
   ],
   "jp": "ケガされたら、今度のコミケに^m",
-  "en": "",
+  "en": "If you got hurt, my dear, we'd never be ready in time for the next Comiket...♥",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1316,7 +1316,7 @@
   "en": "",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1337,10 +1337,10 @@
    20416
   ],
   "jp": "あ…そうですか^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "Oh... is that so.[sweat]",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

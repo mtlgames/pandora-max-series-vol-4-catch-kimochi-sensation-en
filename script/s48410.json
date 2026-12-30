@@ -29,10 +29,10 @@
    1692
   ],
   "jp": "…絶対に、^m",
-  "en": "",
+  "en": "...Let's save [Cffff00]Shizuku[/]-chan, no matter what.",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1892
   ],
   "jp": "^Cffff00あゆり^C808080ちゃん…^L",
-  "en": "",
+  "en": "[Cffff00]Ayuri[/]-chan...",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    2796
   ],
   "jp": "^N01は、^Cffff00あゆり^C808080を見つめた。^m",
-  "en": "",
+  "en": "[name] gazed at [Cffff00]Ayuri[/]. She was acting cheerful, but there was no way she wasn't hurting.[wait]Tyrant though he was, the president must have trusted [Cffff00]Ayuri[/], his stepsister.[wait]And in the end, she had betrayed that trust. Kindhearted as she was, [Cffff00]Ayuri[/] was surely blaming herself.",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    4332
   ],
   "jp": "どうしたの…？^L",
-  "en": "",
+  "en": "Is something wrong...?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    4468
   ],
   "jp": "………………^L",
-  "en": "",
+  "en": "......",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    4996
   ],
   "jp": "もしかして…具合でも悪くなった？^m",
-  "en": "",
+  "en": "Are you... maybe not feeling well? You should rest a little......",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    5192
   ],
   "jp": "……ううん、オレはだいじょうぶだよ。^m",
-  "en": "",
+  "en": "......Nah, I'm okay. Let's go, [Cffff00]Ayuri[/]-chan!",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,7 +320,7 @@
   "en": "",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -341,10 +341,10 @@
    5808
   ],
   "jp": "う、うんっ^C00ffff；^C808080^L",
-  "en": "",
+  "en": "O-Okay![gloom]",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -365,10 +365,10 @@
    6708
   ],
   "jp": "^Cffff00あゆり^C808080が、照れながらうなずく。^m",
-  "en": "",
+  "en": "[Cffff00]Ayuri[/] nodded bashfully. Together, she and [name] climbed the stairs.",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,7 +380,7 @@
   "en": "",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -392,7 +392,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

@@ -17,10 +17,10 @@
    792
   ],
   "jp": "固い音をたて、鍵が開いた^L",
-  "en": "",
+  "en": "With a hard click, the lock came open.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    2488
   ],
   "jp": "さあ、行こうぜ^L",
-  "en": "",
+  "en": "C'mon, let's go.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    2624
   ],
   "jp": "………………ああ^L",
-  "en": "",
+  "en": "..................Yeah.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    3064
   ],
   "jp": "…なんだ、^m",
-  "en": "",
+  "en": "...What? Got something you wanna say?",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    3252
   ],
   "jp": "ああ、うん…。^m",
-  "en": "",
+  "en": "Yeah, well... ......[Cffff00]Takizawa[/], you're a lot tougher in a fight than you look, right?[wait]So... how come you're leaving all the duels to me?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    3672
   ],
   "jp": "なんで…って、^m",
-  "en": "",
+  "en": "How come...? 'Cause this is your fight. I'm the second, the observer, the lookout.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,7 +224,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -236,7 +236,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    3932
   ],
   "jp": "前にも、いったはずだろ？^L",
-  "en": "",
+  "en": "Told you that before, didn't I?",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    4076
   ],
   "jp": "わかった、わかった^C00ffff；^C808080^m",
-  "en": "",
+  "en": "Okay, okay.[gloom] I was just asking.",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    4472
   ],
   "jp": "^Cffff00イクッチ^C808080があまりにもバカで、^m",
-  "en": "",
+  "en": "[Cffff00]Ikucchi[/] was being such a dumbass, my hand kinda slipped. Won't happen again.",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,7 +320,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -332,7 +332,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -341,10 +341,10 @@
    4864
   ],
   "jp": "もともと、オレは頭脳派なんだからさ。^m",
-  "en": "",
+  "en": "I'm the brains here, anyway. I'll leave the manual labor to you.",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -356,7 +356,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -377,10 +377,10 @@
    5072
   ],
   "jp": "けっ、抜かしてろっ！^L",
-  "en": "",
+  "en": "Hah, yeah, keep talking!",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

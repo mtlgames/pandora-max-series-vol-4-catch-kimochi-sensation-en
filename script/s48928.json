@@ -17,10 +17,10 @@
    1060
   ],
   "jp": "^Cffff00今後、正門に戻ることで、^m",
-  "en": "",
+  "en": "[Cffff00]From now on, you can save by returning to the front gate.[/]",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    2992
   ],
   "jp": "今日はお休みよ。^m",
-  "en": "",
+  "en": "There's no school today. What are you here for?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    3264
   ],
   "jp": "いや、その…^L",
-  "en": "",
+  "en": "Well, uh...",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    3400
   ],
   "jp": "…ねぇ、怪しくない？^L",
-  "en": "",
+  "en": "...Hey, isn't he kinda suspicious?",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    3544
   ],
   "jp": "やっぱり、そう思う？^L",
-  "en": "",
+  "en": "So you think so, too?",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    3688
   ],
   "jp": "変よね、どう考えても^L",
-  "en": "",
+  "en": "Yeah, he's weird, no matter how you look at it.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    3828
   ],
   "jp": "ちょ…ちょっと待ってくれ！^m",
-  "en": "",
+  "en": "W... Wait a second! I'm not some kind of creep, okay?[wait]I go to this school, and I've just got some business with the council president...[gloom]",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -224,7 +224,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -236,7 +236,7 @@
   "en": "",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
    4156
   ],
   "jp": "^Cffff00聖悟^C808080様に用事ですって⁉^L",
-  "en": "",
+  "en": "Business with [Cffff00]Seigo[/]-sama!?",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,10 +281,10 @@
    4320
   ],
   "jp": "やっぱり、聞いていた通りね^L",
-  "en": "",
+  "en": "So it's just like we were told.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    4468
   ],
   "jp": "お、おい…？^L",
-  "en": "",
+  "en": "H-Hey...?",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
    4604
   ],
   "jp": "あんたを通すわけには、いかないわ^L",
-  "en": "",
+  "en": "We can't let you through.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -353,10 +353,10 @@
    4756
   ],
   "jp": "な…なんでだよ⁉^L",
-  "en": "",
+  "en": "Wh... Why not!?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -377,10 +377,10 @@
    4896
   ],
   "jp": "あたし達はね、^m",
-  "en": "",
+  "en": "We're here to protect [Cffff00]Seigo[/]-sama from thugs like you!",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -392,7 +392,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -404,7 +404,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -425,10 +425,10 @@
    5152
   ],
   "jp": "…そうよ。^m",
-  "en": "",
+  "en": "...That's right. We are the [dim][Cff00ff]'Seigo Kobayashi Fan Club'[/][/dim]!!",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -440,7 +440,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -452,7 +452,7 @@
   "en": "",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -473,10 +473,10 @@
    5396
   ],
   "jp": "^Cffff00聖悟^C808080様の敵は、^m",
-  "en": "",
+  "en": "[Cffff00]Seigo[/]-sama's enemies are our sworn foes!",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -488,7 +488,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -509,10 +509,10 @@
    5596
   ],
   "jp": "ファ、ファンクラブって…^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "F-Fan club...?[sweat]",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -533,10 +533,10 @@
    6512
   ],
   "jp": "^Cffff00聖悟^C808080に人気があるのは、^m",
-  "en": "",
+  "en": "[name] had thought he knew how popular [Cffff00]Seigo[/] was.[wait]......But who'd have guessed he had an actual fan club?[sweat][wait]He was less surprised than a little appalled.",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -548,7 +548,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -560,7 +560,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -572,7 +572,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -584,7 +584,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -596,7 +596,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

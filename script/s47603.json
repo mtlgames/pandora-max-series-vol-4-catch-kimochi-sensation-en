@@ -17,10 +17,10 @@
    792
   ],
   "jp": "固い音をたて、鍵が開いた^L",
-  "en": "",
+  "en": "With a hard click, the lock came open.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29,10 +29,10 @@
    840
   ],
   "jp": "^N01は深呼吸をして、^m",
-  "en": "",
+  "en": "[name] took a deep breath and set foot on the stairs leading up to the roof.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

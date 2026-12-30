@@ -29,10 +29,10 @@
    1536
   ],
   "jp": "あら、どうしたの？^m",
-  "en": "",
+  "en": "Oh, what's the matter? Do you need something from the nurse's office?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1716
   ],
   "jp": "い、いや…別に……^C00ffff；^C808080^m",
-  "en": "",
+  "en": "N-No... not really......[gloom] What about you, [Cffff00]Ayuri[/]-chan? What are you doing...?",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    2028
   ],
   "jp": "わたし…？^m",
-  "en": "",
+  "en": "Me...? I'm filling in the logbook.",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    2212
   ],
   "jp": "日誌？^L",
-  "en": "",
+  "en": "Logbook?",
   "max": 8,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    2428
   ],
   "jp": "そうよ、何人保健室に来て、^m",
-  "en": "",
+  "en": "That's right. How many people came to the nurse's office, how many were hurt, and how many were sick.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    2700
   ],
   "jp": "使った薬は何か、とか…全部つけるの^L",
-  "en": "",
+  "en": "What medicine we used... I write it all down.",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    2856
   ],
   "jp": "へえ…大変そうだな^L",
-  "en": "",
+  "en": "Wow... Sounds like a lot of work.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    3084
   ],
   "jp": "慣れれば、そうでもないわよ^L",
-  "en": "",
+  "en": "It's not so bad once you get used to it.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    3232
   ],
   "jp": "…そっか。^m",
-  "en": "",
+  "en": "...I see. Well, I'm gonna get going. Good luck with it, [Cffff00]Ayuri[/]-chan.",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -296,7 +296,7 @@
   "en": "",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -317,10 +317,10 @@
    4068
   ],
   "jp": "うん、ありがとう^L",
-  "en": "",
+  "en": "Okay, thank you.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -341,10 +341,10 @@
    6156
   ],
   "jp": "^Cffff00あゆり^C808080の笑顔に手を振って、^m",
-  "en": "",
+  "en": "Waving back at [Cffff00]Ayuri[/]'s smiling face, [name] left the nurse's office behind.",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -356,7 +356,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

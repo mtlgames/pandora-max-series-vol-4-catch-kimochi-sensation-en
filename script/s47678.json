@@ -17,10 +17,10 @@
    792
   ],
   "jp": "固い音をたて、鍵が開いた^L",
-  "en": "",
+  "en": "With a hard click, the lock came open.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    2528
   ],
   "jp": "おいおい…^C00ffff◇^C808080^m",
-  "en": "",
+  "en": "Whoa, whoa...[sweat] We're headed for the student council room, ain't we? What're we gonna do on the roof?",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    2784
   ],
   "jp": "何か…気になるんですよ^L",
-  "en": "",
+  "en": "Something about it... just bugs me.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    3000
   ],
   "jp": "…屋上に、何かあるっていうのか？^L",
-  "en": "",
+  "en": "...You sayin' there's somethin' up on the roof?",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    3152
   ],
   "jp": "…そんなこと、わかりませんよ^C00ffff；^C808080^m",
-  "en": "",
+  "en": "...I don't know that for sure.[gloom] It's just... kind of a feeling......",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    3552
   ],
   "jp": "わかった。^m",
-  "en": "",
+  "en": "Gotcha. If you feel that strongly about it, let's go check out the roof.",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    4120
   ],
   "jp": "ついでに新鮮な空気でも吸って、^m",
-  "en": "",
+  "en": "And while we're at it, we can suck down some fresh air and get our strength back...! Pretty genius, huh?",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,7 +236,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -248,7 +248,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    4348
   ],
   "jp": "はい…！^L",
-  "en": "",
+  "en": "Yes, ma'am...!",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,10 +293,10 @@
    4548
   ],
   "jp": "よっしゃ、行くぜ！^L",
-  "en": "",
+  "en": "All riiight, let's get movin'!",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

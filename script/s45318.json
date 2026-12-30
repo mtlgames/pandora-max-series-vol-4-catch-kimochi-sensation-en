@@ -29,10 +29,10 @@
    1732
   ],
   "jp": "ほっほっほっ…。^m",
-  "en": "",
+  "en": "Ho ho ho... You're not half bad, young fellow.[wait]As a prize for beating me, I'll give you something nice. Here!",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    2020
   ],
   "jp": "あの、これは……？^L",
-  "en": "",
+  "en": "Um, what's this......?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    2160
   ],
   "jp": "ワシの孫が作った『^Cff00ff肩叩き券^C808080』じゃよ。^m",
-  "en": "",
+  "en": "A '[Cff00ff]Massage Coupon[/]' my grandchild made for me. I was given a whole stack of them, so I thought I'd share one with you, my boy.",
   "max": 54,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    2580
   ],
   "jp": "は、はあ……^C00ffff◇^C808080^m",
-  "en": "",
+  "en": "O-Oh......[sweat] Thank you very much.",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    3576
   ],
   "jp": "^N01は、^m",
-  "en": "",
+  "en": "[name] got the '[Cff00ff]Massage Coupon[/]'!",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    4532
   ],
   "jp": "今のお前さんの調子なら、^m",
-  "en": "",
+  "en": "The way you're going now, my boy, you might just beat that president of yours.[wait]...Well, do your best, for what it's worth. And as for that bothersome barrier, see that you take responsibility and tidy it away properly.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -260,7 +260,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -272,7 +272,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -296,7 +296,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -317,10 +317,10 @@
    6204
   ],
   "jp": "そういい残すと、^m",
-  "en": "",
+  "en": "With those parting words, the old man left the staff room.[sync] [name] had been played like a fiddle.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -332,7 +332,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -344,7 +344,7 @@
   "en": "",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -356,7 +356,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -389,10 +389,10 @@
    7224
   ],
   "jp": "……っと、いけねっ！^m",
-  "en": "",
+  "en": "......Whoops, shoot! This is no time to be messing around here[gloom]",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -404,7 +404,7 @@
   "en": "",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

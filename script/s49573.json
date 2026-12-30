@@ -29,10 +29,10 @@
    1520
   ],
   "jp": "ああ、おたくか。^m",
-  "en": "",
+  "en": "Oh. It's you. Was the information on [Cffff00]Hinata Iwashimizu[/] of any use?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    1756
   ],
   "jp": "あっ、いえ^C00ffff；^C808080　まだ……です^L",
-  "en": "",
+  "en": "Oh, no.[gloom] Not... yet.",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    2008
   ],
   "jp": "いいかい…？^m",
-  "en": "",
+  "en": "Listen... Information is at its best while it's fresh.",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    2228
   ],
   "jp": "『古くなった情報には価値がない』^m",
-  "en": "",
+  "en": "\"Outdated information has no value.\" That would be no exaggeration. Keep it in mind.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    2512
   ],
   "jp": "まあ…でも、僕の情報は、^m",
-  "en": "",
+  "en": "Well... my information is fresher and more reliable than anyone's. You don't need to worry.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    2780
   ],
   "jp": "おたくと^Cffff00岩清水^C808080の勝負が終る頃には、^m",
-  "en": "",
+  "en": "By the time your duel with [Cffff00]Iwashimizu[/] is over, it will have been updated to the latest version......",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    3008
   ],
   "jp": "あ、ありがとうございます^C00ffff；^C808080^m",
-  "en": "",
+  "en": "Th-Thank you very much.[gloom] I'll make really good use of the info you gave me, Senpai...[gloom]",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,7 +248,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -260,7 +260,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -281,10 +281,10 @@
    5244
   ],
   "jp": "倉田に礼をいうと、^N01は、^m",
-  "en": "",
+  "en": "[name] thanked Kurata and left the Class 2-A room.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -296,7 +296,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

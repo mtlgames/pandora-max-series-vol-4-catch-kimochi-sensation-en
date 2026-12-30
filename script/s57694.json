@@ -29,10 +29,10 @@
    880
   ],
   "jp": "あらあら、^m",
-  "en": "",
+  "en": "Well, well, you are being quite good, yes?[wait]Oh, very well. I am recognizing that you clear this challenge.",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    1172
   ],
   "jp": "やったー！^M^l",
-  "en": "",
+  "en": "Yesss!",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    1304
   ],
   "jp": "ワタシの他に守護神はあと２人デス。^m",
-  "en": "",
+  "en": "Besides me, is two more guardian deities. You do your best, okay? And now, adios, amigo!",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    2944
   ],
   "jp": "な、なんだったんだ。^m",
-  "en": "",
+  "en": "Wh-What was that? That... thing just now...[C00ffff]◇[Cffffff][wait]...Whoops! Gotta get to the classroom, quick...[gloom]",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    4424
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    4476
   ],
   "jp": "オッマッタッセーーーーーーー^Cff70ff♥^C808080^M",
-  "en": "",
+  "en": "SORRY TO KEEP YOU WAAAAAAAITING♥",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
    5188
   ],
   "jp": "こ、この声……またか^C00FFFF▽^C808080^M",
-  "en": "",
+  "en": "Th-That voice... Not again[C00FFFF]▽[/]",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,10 +281,10 @@
    6452
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,10 +293,10 @@
    6504
   ],
   "jp": "ワタシノナマエハ『ドグー』^M^l",
-  "en": "",
+  "en": "MY NAME IS 'DOGU'.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,10 +317,10 @@
    6652
   ],
   "jp": "コイツの出す課題も、^m",
-  "en": "",
+  "en": "I bet I've gotta clear this guy's challenge, too, huh?[C00ffff]◇[Cffffff]",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -332,7 +332,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -344,7 +344,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -365,7 +365,7 @@
    8628
   ],
   "jp": "ドグー",
-  "en": "Dogoo",
+  "en": "Dogu",
   "max": 6,
   "box": "append",
   "status": "done",
@@ -377,10 +377,10 @@
    8680
   ],
   "jp": "モンダイハ、シゴクカンタン。^m",
-  "en": "",
+  "en": "THE QUESTIONS ARE VERY SIMPLE. YOU LOOK AT THE PERSON I SHOW YOU. YOU GUESS THE NAME.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -392,7 +392,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -404,7 +404,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -413,7 +413,7 @@
    8880
   ],
   "jp": "ドグー",
-  "en": "Dogoo",
+  "en": "Dogu",
   "max": 6,
   "box": "append",
   "status": "done",
@@ -425,10 +425,10 @@
    8932
   ],
   "jp": "モンダイハ、ゼンブデ５モン。^m",
-  "en": "",
+  "en": "THERE ARE 5 QUESTIONS IN ALL. IF YOU DO NOT ANSWER IN 10 SECONDS, YOU FAIL.[wait]IF YOU GET EVEN 1 WRONG, YOU ALSO FAIL.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -440,7 +440,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -452,7 +452,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -464,7 +464,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -476,7 +476,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -497,10 +497,10 @@
    9280
   ],
   "jp": "トホホ…^C00ffff◇^Cffffff　やっぱり……^C00ffff◇^Cffffff^M^l",
-  "en": "",
+  "en": "Aw, man...[C00ffff]◇[Cffffff] I knew it...[C00ffff]◇[Cffffff]",
   "max": 62,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -509,7 +509,7 @@
    9408
   ],
   "jp": "ドグー",
-  "en": "Dogoo",
+  "en": "Dogu",
   "max": 6,
   "box": "append",
   "status": "done",
@@ -521,10 +521,10 @@
    9460
   ],
   "jp": "デハ、モンダイデス。^M^l",
-  "en": "",
+  "en": "NOW, THE QUESTION.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -545,7 +545,7 @@
    11572
   ],
   "jp": "ドグー",
-  "en": "Dogoo",
+  "en": "Dogu",
   "max": 6,
   "box": "append",
   "status": "done",
@@ -557,10 +557,10 @@
    11624
   ],
   "jp": "ダイ１モン、^m",
-  "en": "",
+  "en": "QUESTION 1. WHO IS THIS PERSON?",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -572,7 +572,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -593,10 +593,10 @@
    19532
   ],
   "jp": "クリスチアーネ・ウルビス^m",
-  "en": "",
+  "en": "Christiane Urbis",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -605,10 +605,10 @@
    19660
   ],
   "jp": "アリエル・ティジフォーネ^m",
-  "en": "",
+  "en": "Ariel Tisiphone",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -617,10 +617,10 @@
    19788
   ],
   "jp": "ミリアム・カタルーシ^m",
-  "en": "",
+  "en": "Miriam Catalusi",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -629,10 +629,10 @@
    19912
   ],
   "jp": "ジレーネ・ミルスター^m",
-  "en": "",
+  "en": "Sirene Milstar",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

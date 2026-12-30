@@ -29,10 +29,10 @@
    900
   ],
   "jp": "なあ…もう終わったんだから、^m",
-  "en": "",
+  "en": "Look... it's over now, so can't we just leave it at that......?",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1812
   ],
   "jp": "なんだよ！^m",
-  "en": "",
+  "en": "What the heck, dude! You finally got to be the hero! Be happy about it, would ya!?",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    2048
   ],
   "jp": "そんな気分じゃねえよ^L",
-  "en": "",
+  "en": "I'm not in the mood.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    2260
   ],
   "jp": "ちぇっ！　おかしなヤツ～‼^L",
-  "en": "",
+  "en": "Tch! You're one weird dude!!",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    3460
   ],
   "jp": "大勝負の後で疲れてるのさ。^m",
-  "en": "",
+  "en": "He's wiped out from the big duel. Let's get out of here.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    3648
   ],
   "jp": "…ああ^L",
-  "en": "",
+  "en": "...Yeah.",
   "max": 8,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

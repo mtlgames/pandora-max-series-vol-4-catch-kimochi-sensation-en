@@ -29,10 +29,10 @@
    1312
   ],
   "jp": "ああ、おたくか。^M",
-  "en": "",
+  "en": "Oh. It's you.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -41,10 +41,10 @@
    1460
   ],
   "jp": "まだ、データが気になるのかい？^m",
-  "en": "",
+  "en": "Still curious about the data? I don't mind sharing it. What's your answer...?",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

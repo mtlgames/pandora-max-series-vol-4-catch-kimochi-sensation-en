@@ -29,10 +29,10 @@
    1692
   ],
   "jp": "…さて、そろそろ行こうぜ^L",
-  "en": "",
+  "en": "...Well, let's get moving.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1836
   ],
   "jp": "ちょ、ちょっと待て⁉^m",
-  "en": "",
+  "en": "H-Hold on a sec!? [Cffff00]Takizawa[/]... what'd you just say!?",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    2232
   ],
   "jp": "…お前、^m",
-  "en": "",
+  "en": "...You were seriously gonna go in there alone?",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    2432
   ],
   "jp": "見つかったら、^m",
-  "en": "",
+  "en": "If they catch you, that's the end of it, right? Try using your h[w10]-[w10]e-a[w10]-d!",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    2692
   ],
   "jp": "なんだよ、そのいい方ムカつくな⁉^L",
-  "en": "",
+  "en": "What's with that attitude!? You're ticking me off, man!",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    2916
   ],
   "jp": "ムカついてんのはこっちだ、バカ^L",
-  "en": "",
+  "en": "I'm the one who's ticked off, stupid.",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    3068
   ],
   "jp": "…えっ？^L",
-  "en": "",
+  "en": "...Huh?",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    3268
   ],
   "jp": "お前、さっき会った時、^m",
-  "en": "",
+  "en": "When we met up back there, you suspected me, didn't you?",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,7 +248,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
    3464
   ],
   "jp": "なんでオレがいるのか？^m",
-  "en": "",
+  "en": "Why's he here? Is he a spy for the council president? ...That's what you were thinking.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -272,7 +272,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    4764
   ],
   "jp": "^N01はギクッとした。^m",
-  "en": "",
+  "en": "[name] flinched. It was true. When he had spotted [Cffff00]Takizawa[/] at the front gate, the thought had crossed his mind.[wait]'What if [Cffff00]Takizawa[/] is a spy...?' It had felt like a bucket of ice water over the head.[wait]If he was, then they had as good as laid every card they held on the table. In the end, it had all been in his imagination, but...",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,7 +320,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -332,7 +332,7 @@
   "en": "",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -344,7 +344,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -356,7 +356,7 @@
   "en": "",
   "max": 54,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -368,7 +368,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -380,7 +380,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -392,7 +392,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -404,7 +404,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -437,10 +437,10 @@
    6104
   ],
   "jp": "………………^L",
-  "en": "",
+  "en": "......",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -461,10 +461,10 @@
    6236
   ],
   "jp": "…た、^Cffff00滝沢^C808080…悪い。^m",
-  "en": "",
+  "en": "...T-[Cffff00]Takizawa[/]... Sorry. I... I've been kinda wound up...[gloom]",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,7 +476,7 @@
   "en": "",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -497,10 +497,10 @@
    6532
   ],
   "jp": "…ふん、だろうな。^M",
-  "en": "",
+  "en": "...Hmph, figures.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -509,10 +509,10 @@
    6684
   ],
   "jp": "オレが向こう側についてたら、^m",
-  "en": "",
+  "en": "If I were on their side, I'd be a lot sneakier about it. I'd take my time and back you into a corner.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -524,7 +524,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -536,7 +536,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -545,10 +545,10 @@
    6940
   ],
   "jp": "自分から尻尾巻いて逃げ出すくらいにな^L",
-  "en": "",
+  "en": "Till you tucked your tail and ran away all on your own.",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -569,10 +569,10 @@
    7096
   ],
   "jp": "^Cffff00滝沢^C808080…^L",
-  "en": "",
+  "en": "[Cffff00]Takizawa[/]...",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,10 +593,10 @@
    7428
   ],
   "jp": "さあ、行こうぜ。^m",
-  "en": "",
+  "en": "C'mon, let's go. If I let you go alone, you couldn't even call for help when you got caught.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -608,7 +608,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -620,7 +620,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -629,10 +629,10 @@
    7680
   ],
   "jp": "お前に、しくじってもらっちゃ^m",
-  "en": "",
+  "en": "I can't have you screwing this up.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -644,7 +644,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -665,10 +665,10 @@
    7868
   ],
   "jp": "ああ…わかってるよ^L",
-  "en": "",
+  "en": "Yeah... I know.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -689,10 +689,10 @@
    9208
   ],
   "jp": "がんばってね、ふたりとも！^L",
-  "en": "",
+  "en": "Good luck, both of you!",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

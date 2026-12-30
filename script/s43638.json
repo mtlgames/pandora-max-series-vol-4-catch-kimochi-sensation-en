@@ -29,10 +29,10 @@
    2092
   ],
   "jp": "よく、がんばられましたね。^m",
-  "en": "",
+  "en": "You did very well indeed. ......Now then, please rest your body for a little while.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    2336
   ],
   "jp": "ああ、わかった^L",
-  "en": "",
+  "en": "Yeah, okay.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    3224
   ],
   "jp": "答えながら^N01は、^m",
-  "en": "",
+  "en": "As he answered, [name] swung his arms around in circles.[wait][Cffff00]Shizuku[/] looked up at him in puzzlement.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    4664
   ],
   "jp": "ご主人様？^L",
-  "en": "",
+  "en": "Master?",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    4796
   ],
   "jp": "いや…なんか、肩こってんだよな。^m",
-  "en": "",
+  "en": "Nah... it's just, my shoulders are kinda stiff. My arms, too...",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    5384
   ],
   "jp": "お疲れなのでしょう。^m",
-  "en": "",
+  "en": "You must be tired. Allow me to give you a little massage.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,7 +248,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    6800
   ],
   "jp": "そういうと、^m",
-  "en": "",
+  "en": "With that, [Cffff00]Shizuku[/] stepped around behind [name].",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -317,10 +317,10 @@
    7752
   ],
   "jp": "あ、おい…^L",
-  "en": "",
+  "en": "Oh, hey...",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -341,10 +341,10 @@
    7956
   ],
   "jp": "遠慮なさらないでください。^m",
-  "en": "",
+  "en": "Please, do not hold back on my account. If the muscles are not properly loosened, it may lead to an unexpected injury.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -356,7 +356,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -368,7 +368,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -389,10 +389,10 @@
    10216
   ],
   "jp": "小さな手が^N01の肩に掛かる。^m",
-  "en": "",
+  "en": "Small hands settled on [name]'s shoulders. With just the right amount of pressure, they kneaded his tight muscles pleasantly loose.[wait][Cffff00]Shizuku[/] seemed to know a thing or two about massage as well.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -404,7 +404,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -416,7 +416,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -428,7 +428,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -440,7 +440,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -473,10 +473,10 @@
    11664
   ],
   "jp": "いかがですか、ご主人様…？^L",
-  "en": "",
+  "en": "How does that feel, Master...?",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -497,10 +497,10 @@
    12564
   ],
   "jp": "後ろから、^Cffff00しずく^C808080が尋ねる。^m",
-  "en": "",
+  "en": "[Cffff00]Shizuku[/] asked from behind him. Her warm breath brushed his ear. There was a ticklish sort of feeling in the pit of his stomach.[wait][Cffff00]She[/] was close enough for him to hear her breathing. For some reason his heart was all in a flutter, and he couldn't turn around.",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -512,7 +512,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -524,7 +524,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -536,7 +536,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -548,7 +548,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -560,7 +560,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -572,7 +572,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -605,10 +605,10 @@
    13852
   ],
   "jp": "ご主人様…？^L",
-  "en": "",
+  "en": "Master...?",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -629,10 +629,10 @@
    14824
   ],
   "jp": "^Cffff00しずく^C808080が、^N01の表情を^m",
-  "en": "",
+  "en": "[Cffff00]Shizuku[/] tried to peer at the look on [name]'s face. Which, inevitably, pressed her right up against him...",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -644,7 +644,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -656,7 +656,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -689,10 +689,10 @@
    15836
   ],
   "jp": "うっ……⁉^m",
-  "en": "",
+  "en": "Urk......!? ...Th-This is...[sweat]",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -704,7 +704,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -725,10 +725,10 @@
    16920
   ],
   "jp": "^N01の背中に、^m",
-  "en": "",
+  "en": "Something soft was pressed against [name]'s back. It couldn't be [Cffff00]Shizuku[/]'s... could it!?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -740,7 +740,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -752,7 +752,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -773,10 +773,10 @@
    19948
   ],
   "jp": "…確信はない。^m",
-  "en": "",
+  "en": "...He wasn't certain. Nor could he think of any way to make sure.[wait]But this warm, soft something against his back... The blood rushed straight to [name]'s head.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -788,7 +788,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -800,7 +800,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -812,7 +812,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -824,7 +824,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -845,10 +845,10 @@
    20736
   ],
   "jp": "マジかよ…⁉^L",
-  "en": "",
+  "en": "You've gotta be kidding me...!?",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -881,10 +881,10 @@
    21692
   ],
   "jp": "あの、ご主人様…？^L",
-  "en": "",
+  "en": "Um, Master...?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -905,10 +905,10 @@
    22584
   ],
   "jp": "黙り込んだ^N01を心配して、^m",
-  "en": "",
+  "en": "Worried by [name]'s silence, [Cffff00]Shizuku[/] called out to him.[wait]Since she leaned out over his shoulder to do it, she ended up pressed even closer.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -920,7 +920,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -932,7 +932,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -944,7 +944,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -977,10 +977,10 @@
    23720
   ],
   "jp": "まあ、ご主人様⁉^m",
-  "en": "",
+  "en": "Goodness, Master!? Your face is bright red! Whatever is the matter!?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -992,7 +992,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1004,7 +1004,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1025,10 +1025,10 @@
    25624
   ],
   "jp": "慌てて^Cffff00しずく^C808080が、^m",
-  "en": "",
+  "en": "In a fluster, [Cffff00]Shizuku[/] came around in front of [name].",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1040,7 +1040,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1073,10 +1073,10 @@
    26648
   ],
   "jp": "お熱でもあるんでしょうか⁉^L",
-  "en": "",
+  "en": "Could it be that you have a fever!?",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1097,10 +1097,10 @@
    27548
   ],
   "jp": "上気した額に、^m",
-  "en": "",
+  "en": "A small, cool hand was laid on his flushed forehead.[wait]That brought [Cffff00]Shizuku[/]'s chest, wrapped in that outlandish outfit of hers, right into [name]'s view.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1112,7 +1112,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1124,7 +1124,7 @@
   "en": "",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1136,7 +1136,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1148,7 +1148,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1169,10 +1169,10 @@
    29100
   ],
   "jp": "さ…さっきのは、^m",
-  "en": "",
+  "en": "S-So what I felt just now... really was... THAT, huh...?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1184,7 +1184,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1205,10 +1205,10 @@
    29936
   ],
   "jp": "目が離せない。^m",
-  "en": "",
+  "en": "He couldn't look away. Some mysterious gravity seemed to be at work.[wait]Close range or not, if he kept staring at her chest like this, he'd have no right to complain about being called a pervert.[wait]He knew that, and yet he couldn't help looking.[wait]He had to get back to his usual self before [Cffff00]Shizuku[/] noticed...",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1220,7 +1220,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1232,7 +1232,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1244,7 +1244,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1256,7 +1256,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1268,7 +1268,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1280,7 +1280,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1292,7 +1292,7 @@
   "en": "",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1304,7 +1304,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1337,10 +1337,10 @@
    31332
   ],
   "jp": "ご主人様？^L",
-  "en": "",
+  "en": "Master?",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1373,10 +1373,10 @@
    33352
   ],
   "jp": "^Bわあっ！^b^L",
-  "en": "",
+  "en": "[dim]Whoa![/dim]",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1397,10 +1397,10 @@
    33556
   ],
   "jp": "平熱のようですが、一応、^m",
-  "en": "",
+  "en": "Your temperature appears to be normal, but perhaps you had better go to bed early tonight, just to be safe...",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1412,7 +1412,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1433,10 +1433,10 @@
    33756
   ],
   "jp": "あ…ああ^C00ffff；^C808080　うん、そう…そうだな。^m",
-  "en": "",
+  "en": "Y-Yeah[gloom] Uh-huh, right... Right. Maybe I'll do that, yeah...[sweat]",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1448,7 +1448,7 @@
   "en": "",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1469,10 +1469,10 @@
    34388
   ],
   "jp": "ご主人様…元気を出してくださいね。^m",
-  "en": "",
+  "en": "Master... Please do not lose heart. I know it must be difficult, but I am on your side, always.",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1484,7 +1484,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1496,7 +1496,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1517,10 +1517,10 @@
    35188
   ],
   "jp": "^Cffff00しずく^C808080…^L",
-  "en": "",
+  "en": "[Cffff00]Shizuku[/]...",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1541,10 +1541,10 @@
    37704
   ],
   "jp": "あの、^Cffff00まこと^C808080って子との勝負の前に、^m",
-  "en": "",
+  "en": "Maybe I should see somebody before my match with that [Cffff00]Makoto[/] girl...? I've still got time to visit 4 places.",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1556,7 +1556,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1568,7 +1568,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

@@ -29,10 +29,10 @@
    1808
   ],
   "jp": "よう、やっぱり来たな！^L",
-  "en": "",
+  "en": "Yo, I knew you'd come!",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1952
   ],
   "jp": "ひ、^Cffff00ひなた^C808080センパイ⁉^L",
-  "en": "",
+  "en": "[Cffff00]H-Hinata[/]-senpai!?",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    2196
   ],
   "jp": "生徒会長の動きが、^m",
-  "en": "",
+  "en": "I got a feelin' the council president was up to somethin' fishy.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    2416
   ],
   "jp": "どうせお前絡みだろうから、^m",
-  "en": "",
+  "en": "Figured it had to do with you, so I waited here.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    2608
   ],
   "jp": "ひ、ひとりで忍び込んで…ですか⁉^m",
-  "en": "",
+  "en": "Y-You snuck in... all by yourself!? That's dangerous!",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    2888
   ],
   "jp": "こうでもしなきゃ、^m",
-  "en": "",
+  "en": "How else was I supposed to go along with ya!?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    3080
   ],
   "jp": "えっ？^L",
-  "en": "",
+  "en": "Huh?",
   "max": 8,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    3444
   ],
   "jp": "確か…てめえ、^m",
-  "en": "",
+  "en": "Pretty sure... you're the one who said you'd protect me, damn it!? How're ya gonna do that if we ain't together?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,7 +248,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -260,7 +260,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    3712
   ],
   "jp": "あれは、オレをパートナーにしたって^m",
-  "en": "",
+  "en": "Didn't that mean you were makin' me your partner!?",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    3912
   ],
   "jp": "生徒会長が何を企んでるのか、^m",
-  "en": "",
+  "en": "We've got no idea what the council president's plotting![sync] You don't have to come all this way just to share the blame with me.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,7 +320,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -332,7 +332,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -344,7 +344,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -365,10 +365,10 @@
    4452
   ],
   "jp": "^Bバッカヤロウ‼^b^m",
-  "en": "",
+  "en": "[dim]You IDIOT!![/dim] Don't you underestimate me!",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,7 +380,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -389,10 +389,10 @@
    4668
   ],
   "jp": "オレがついてくんだから、^m",
-  "en": "",
+  "en": "With me taggin' along, there won't BE any blame! If anything happens, I'll protect ya!!",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -404,7 +404,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -416,7 +416,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -437,10 +437,10 @@
    4932
   ],
   "jp": "は…^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "Uh...[sweat]",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -461,10 +461,10 @@
    5312
   ],
   "jp": "なんか文句あるのか！^L",
-  "en": "",
+  "en": "Ya got a problem with that!?",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -485,10 +485,10 @@
    5452
   ],
   "jp": "い、いや…。こんなに^m",
-  "en": "",
+  "en": "N-No... I was just thinking, there can't be many women who can say \"I'll protect you\" and make it sound so right......",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -500,7 +500,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -512,7 +512,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -533,10 +533,10 @@
    5796
   ],
   "jp": "バカにしてんのか⁉^L",
-  "en": "",
+  "en": "You makin' fun of me!?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -557,10 +557,10 @@
    5936
   ],
   "jp": "まさか！^m",
-  "en": "",
+  "en": "No way! I'm honestly happy. And I'll protect you, Senpai, just like I promised!",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -572,7 +572,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -584,7 +584,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -605,10 +605,10 @@
    6416
   ],
   "jp": "そんじゃ、ついてっていいんだな⁉^L",
-  "en": "",
+  "en": "So I can come with ya, right!?",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -629,10 +629,10 @@
    7336
   ],
   "jp": "子供のように開けっぴろげな笑顔。^m",
-  "en": "",
+  "en": "Her smile was as open as a child's. Because she threw her feelings straight at him, he could feel just how strong they were.[wait]For some reason, her flushed cheeks were dazzling to [name].",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -644,7 +644,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -656,7 +656,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -668,7 +668,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -680,7 +680,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -713,10 +713,10 @@
    9000
   ],
   "jp": "じゃあ行こうぜ！^m",
-  "en": "",
+  "en": "Then let's go! All we gotta do is find the president and beat him to a pulp, right!?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -728,7 +728,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -740,7 +740,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -761,10 +761,10 @@
    9228
   ],
   "jp": "そんな簡単な話じゃないんだけど…^C00ffff◇^C808080^m",
-  "en": "",
+  "en": "It's not quite that simple...[sweat] Well, I'll fill you in on the way.",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -776,7 +776,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -797,10 +797,10 @@
    10204
   ],
   "jp": "いいながら、^m",
-  "en": "",
+  "en": "As he said it, [name] held out his left arm.",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -812,7 +812,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -845,10 +845,10 @@
    11948
   ],
   "jp": "えっ…^C00ffff；^C808080^L",
-  "en": "",
+  "en": "Huh...?[gloom]",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -869,10 +869,10 @@
    12092
   ],
   "jp": "パートナーでしょ？^m",
-  "en": "",
+  "en": "We're partners, aren't we? Let's go, [Cffff00]Hinata[/]-senpai♥",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -884,7 +884,7 @@
   "en": "",
   "max": 62,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -905,10 +905,10 @@
    12552
   ],
   "jp": "…お、おうっ！^L",
-  "en": "",
+  "en": "...Y-Yeah!",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -929,10 +929,10 @@
    13440
   ],
   "jp": "小麦色の右手が、^m",
-  "en": "",
+  "en": "A suntanned right hand took [name]'s left arm.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -944,7 +944,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -953,10 +953,10 @@
    14380
   ],
   "jp": "エスコートされるなど、^m",
-  "en": "",
+  "en": "It had to be the first time anyone had ever escorted her.[sync] [Cffff00]Hinata[/], always brimming with confidence, suddenly had the face of a bashful girl.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -968,7 +968,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -980,7 +980,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -992,7 +992,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1025,10 +1025,10 @@
    15536
   ],
   "jp": "い…行こうぜっ^L",
-  "en": "",
+  "en": "L-Let's go!",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1049,10 +1049,10 @@
    15672
   ],
   "jp": "はい…‼^L",
-  "en": "",
+  "en": "Yes...!!",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

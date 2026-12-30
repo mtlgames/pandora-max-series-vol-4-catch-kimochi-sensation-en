@@ -29,10 +29,10 @@
    2408
   ],
   "jp": "……………………^L",
-  "en": "",
+  "en": "......",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    3296
   ],
   "jp": "彼の名前は、^Cffff00^N00^N01^C808080。^m",
-  "en": "",
+  "en": "His name was [Cffff00][name] [family][/]. A perfectly ordinary boy in the middle of his high school entrance exams.[w05]..[w05]. At least, he was until this moment.",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    4524
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    4576
   ],
   "jp": "おはよう！^L",
-  "en": "",
+  "en": "Good morning!",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    4708
   ],
   "jp": "わ…わあっ！　ほ、^Cffff00^Cffff00本間^C808080^C808080さんっ^L",
-  "en": "",
+  "en": "Wh... Whoa! H-[Cffff00][Cffff00]Honma[/][/]-san!",
   "max": 62,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    6688
   ],
   "jp": "これが^N00^N01の^m",
-  "en": "",
+  "en": "This was [Cffff00]Ayuri Honma[/], the secret crush of [name] [family]. Smart and kind to everyone, she had been the class idol all through junior high.[wait]To get into the same high school as her, [name] had buckled down and studied twelve hours a day, every day.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -224,7 +224,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -236,7 +236,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    7052
   ],
   "jp": "^N01の頭の中には、^m",
-  "en": "",
+  "en": "There was nothing in [name]'s head but going to the same high school as her. What kind of high school was it, exactly? The question had never once crossed his mind...",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -260,7 +260,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -272,7 +272,7 @@
   "en": "",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -296,7 +296,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -308,7 +308,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -341,10 +341,10 @@
    8772
   ],
   "jp": "どうしたの？^m",
-  "en": "",
+  "en": "What's wrong? You're just standing here, staring into space... Have you gone to see the exam results yet?",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -356,7 +356,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -368,7 +368,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -389,10 +389,10 @@
    9008
   ],
   "jp": "ううん、まだだけど…^L",
-  "en": "",
+  "en": "Uh-uh, not yet...",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
    9452
   ],
   "jp": "そうなんだ、よかった！^m",
-  "en": "",
+  "en": "Oh, good! We're the only two who applied to this high school, aren't we?",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -428,7 +428,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -440,7 +440,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -449,10 +449,10 @@
    9700
   ],
   "jp": "実をいうと、少し不安だったんだ。^m",
-  "en": "",
+  "en": "To tell you the truth, I was a little nervous. You'll come and look with me, won't you?",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -464,7 +464,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -485,10 +485,10 @@
    10452
   ],
   "jp": "かわいいなあ、^Cffff00本間^C808080さん…。^M",
-  "en": "",
+  "en": "Man, [Cffff00]Honma[/]-san's so cute...[wait]I wonder if she noticed I was too nervous to go check the results.[wait]And she invited me along like it was nothing. She's got a sweet heart, too♥",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -500,7 +500,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -512,7 +512,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -524,7 +524,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -536,7 +536,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -548,7 +548,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -581,10 +581,10 @@
    11920
   ],
   "jp": "どうしたの…？^L",
-  "en": "",
+  "en": "Is something wrong...?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -605,10 +605,10 @@
    12112
   ],
   "jp": "あっ、ご…ごめん^C00ffff；^C808080^m",
-  "en": "",
+  "en": "Oh, s-sorry![gloom] ...Shall we go?",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -620,7 +620,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -653,10 +653,10 @@
    14960
   ],
   "jp": "受験番号は何番なの？^L",
-  "en": "",
+  "en": "What's your examinee number?",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -677,10 +677,10 @@
    15100
   ],
   "jp": "え～と、１５１５番だ^L",
-  "en": "",
+  "en": "Uh, let's see... 1515.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -701,10 +701,10 @@
    15312
   ],
   "jp": "わたしは１４９２番だから…^L",
-  "en": "",
+  "en": "Mine's 1492, so...",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -725,10 +725,10 @@
    16096
   ],
   "jp": "^Cffff00本間^C808080さんは楽勝だぜ。^M",
-  "en": "",
+  "en": "[Cffff00]Honma[/]-san's a shoo-in.[wait]I mean, she's the perfect honor student: top marks and total pulkritood. The problem here is me[gloom][wait]I can't even remember how you spell \"pulkritood\"...[wait]And the reason a guy like me pushed his luck and applied to this school[wait]is that I heard [Cffff00]Honma[/]-san was applying.[wait]......Not that I'd ever tell anybody that, of course.",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -740,7 +740,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -752,7 +752,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -764,7 +764,7 @@
   "en": "",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -776,7 +776,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -788,7 +788,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -800,7 +800,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -812,7 +812,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -824,7 +824,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -836,7 +836,7 @@
   "en": "",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -848,7 +848,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -860,7 +860,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -872,7 +872,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -905,10 +905,10 @@
    17736
   ],
   "jp": "……くん？^m",
-  "en": "",
+  "en": "......-kun? Hey... are you even listening to me!?",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -920,7 +920,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -941,10 +941,10 @@
    17928
   ],
   "jp": "えっ…⁉^L",
-  "en": "",
+  "en": "Huh...!?",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -965,10 +965,10 @@
    18128
   ],
   "jp": "今日、なんだかボーッとしてるね。^m",
-  "en": "",
+  "en": "You seem kind of out of it today. Are you feeling sick? Are you okay?",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -980,7 +980,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1001,10 +1001,10 @@
    18336
   ],
   "jp": "いや、そんなことないよ。^m",
-  "en": "",
+  "en": "No, it's nothing like that. I was just thinking about something.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1016,7 +1016,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1037,10 +1037,10 @@
    18600
   ],
   "jp": "それならいいの。^m",
-  "en": "",
+  "en": "Then that's all right. After all, today we have to celebrate.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1052,7 +1052,7 @@
   "en": "",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1064,7 +1064,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1085,10 +1085,10 @@
    18932
   ],
   "jp": "お祝い？^m",
-  "en": "",
+  "en": "Celebrate?[w05]..[w05]. Wait, you don't mean...!?",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1100,7 +1100,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1121,10 +1121,10 @@
    19444
   ],
   "jp": "合格おめでとう！^m",
-  "en": "",
+  "en": "Congratulations, you passed! ...So we'll be going to the same school again from April.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1136,7 +1136,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1148,7 +1148,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1169,10 +1169,10 @@
    20220
   ],
   "jp": "……ラ、^m",
-  "en": "",
+  "en": "......L-[dim]LUCKYYYYYY!![/dim]",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1184,7 +1184,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1217,10 +1217,10 @@
    21200
   ],
   "jp": "^w05…^w05…^w05…ということは、^m",
-  "en": "",
+  "en": "[w05]...[w05]...[w05]...So that means you got in too, [Cffff00]Honma[/]-san. Congratulations![wait]I mean, well... unlike me, it's only natural you'd pass, [Cffff00]Honma[/]-san.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1232,7 +1232,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1244,7 +1244,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1256,7 +1256,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1268,7 +1268,7 @@
   "en": "",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1289,10 +1289,10 @@
    21652
   ],
   "jp": "そんなことないわ。^m",
-  "en": "",
+  "en": "That's not true at all. Anyway, this seems like a good time. There's something I'd like to ask you.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1304,7 +1304,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1316,7 +1316,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1325,10 +1325,10 @@
    22268
   ],
   "jp": "これからは、わたしのこと『^Cffff00本間^C808080』って^m",
-  "en": "",
+  "en": "From now on, instead of calling me \"[Cffff00]Honma[/],\" by my last name, could you call me by my first name?",
   "max": 54,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1340,7 +1340,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1352,7 +1352,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1361,10 +1361,10 @@
    22544
   ],
   "jp": "『^Cffff00あゆり^C808080』って…^L",
-  "en": "",
+  "en": "Just \"[Cffff00]Ayuri[/]\"...",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1385,10 +1385,10 @@
    23296
   ],
   "jp": "な、名前で呼んで⁉^m",
-  "en": "",
+  "en": "C-Call her by her first name!? What's this all of a sudden...!?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1400,7 +1400,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1421,10 +1421,10 @@
    24104
   ],
   "jp": "オレのことが好きなのかも…？^m",
-  "en": "",
+  "en": "Maybe she likes me...?",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1457,10 +1457,10 @@
    24344
   ],
   "jp": "彼女なりの友情の現れさ^m",
-  "en": "",
+  "en": "It's just her way of being friends",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1493,10 +1493,10 @@
    24580
   ],
   "jp": "何か事情があるのかな…？^m",
-  "en": "",
+  "en": "Maybe she's got some reason...?",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1529,10 +1529,10 @@
    24816
   ],
   "jp": "少し馴れ馴れしいんじゃないか？^m",
-  "en": "",
+  "en": "Isn't that a little too familiar?",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1589,10 +1589,10 @@
    26992
   ],
   "jp": "どうしたの…？^m",
-  "en": "",
+  "en": "What's the matter...? If you stare at me like that... I'll get embarrassed...",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1604,7 +1604,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1616,7 +1616,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1637,10 +1637,10 @@
    27240
   ],
   "jp": "えっ⁉　ああ、ごめんよ！^L",
-  "en": "",
+  "en": "Huh!? Oh, s-sorry!",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1661,10 +1661,10 @@
    27688
   ],
   "jp": "ねっ…！　これからは、^m",
-  "en": "",
+  "en": "Okay...? From now on, call me by my first name. Or... would you rather not?",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1676,7 +1676,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1688,7 +1688,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1721,10 +1721,10 @@
    28940
   ],
   "jp": "ねっ、いいでしょう？^L",
-  "en": "",
+  "en": "Please? It's okay, isn't it?",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1745,10 +1745,10 @@
    29080
   ],
   "jp": "そ、そうだね…^w05でも……^L",
-  "en": "",
+  "en": "Y-Yeah, I guess...[w05] But......",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1769,10 +1769,10 @@
    29300
   ],
   "jp": "…………ダメかしら？^L",
-  "en": "",
+  "en": "......Is that a no?",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1805,10 +1805,10 @@
    30680
   ],
   "jp": "ねっ、いいでしょう？^L",
-  "en": "",
+  "en": "Please? It's okay, isn't it?",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1829,10 +1829,10 @@
    30820
   ],
   "jp": "そ、そうなんだ。^w05でも……^L",
-  "en": "",
+  "en": "O-Oh, I see.[w05] But......",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1853,10 +1853,10 @@
    31272
   ],
   "jp": "……………いやかしら？^L",
-  "en": "",
+  "en": "......You'd rather not?",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1889,10 +1889,10 @@
    32864
   ],
   "jp": "ごめんね、迷惑だったかしら？^L",
-  "en": "",
+  "en": "I'm sorry. Was that too much to ask?",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1913,10 +1913,10 @@
    33012
   ],
   "jp": "えっ⁉　ど、どうして…？^L",
-  "en": "",
+  "en": "Huh!? Wh-Why would you say that...?",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1949,10 +1949,10 @@
    34520
   ],
   "jp": "だって……今、^m",
-  "en": "",
+  "en": "Well...... just now, you looked like it was a huge bother... ......Did you hate the idea that much?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1964,7 +1964,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1976,7 +1976,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

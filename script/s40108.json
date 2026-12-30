@@ -29,10 +29,10 @@
    1160
   ],
   "jp": "全校生徒のみなさんに、お知らせします。^m",
-  "en": "",
+  "en": "Attention, all students. Attention, all students.",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1476
   ],
   "jp": "………！^L",
-  "en": "",
+  "en": "......!",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    1608
   ],
   "jp": "まもなく生徒会主催の、^m",
-  "en": "",
+  "en": "The Remains duel, hosted by the student council, will begin shortly.[wait]It will be held on the school [C00ff00]sports field[/]. We hope you will all come and watch.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    2296
   ],
   "jp": "…マジかよ？^m",
-  "en": "",
+  "en": "...Are you serious? I've gotta duel in front of an audience?",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    4608
   ],
   "jp": "行け行け～っ！^L",
-  "en": "",
+  "en": "Go, gooo!",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    4748
   ],
   "jp": "がんばれよぉっ！^L",
-  "en": "",
+  "en": "You can do iiit!",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
    6752
   ],
   "jp": "^Cffff00市松^C808080センパ～～～イ^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": "[Cffff00]Ichimatsu[/]-senpaaaaai♥",
   "max": 54,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,10 +281,10 @@
    6928
   ],
   "jp": "ファイトですぅっ！^L",
-  "en": "",
+  "en": "You've got thiiis!",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,10 +317,10 @@
    9216
   ],
   "jp": "…始めましょうか^L",
-  "en": "",
+  "en": "...Shall we begin?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -341,10 +341,10 @@
    9352
   ],
   "jp": "あ、ああ…いいぜ^L",
-  "en": "",
+  "en": "Y-Yeah... I'm ready.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -365,10 +365,10 @@
    9560
   ],
   "jp": "勝負の方法は、あなたも知っての通り^m",
-  "en": "",
+  "en": "As you are aware, our duel shall be a game of Remains. I have absolutely no intention of losing.",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,7 +380,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -392,7 +392,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
    10008
   ],
   "jp": "……いいえ、負けられないのですわ^L",
-  "en": "",
+  "en": "......No. I cannot afford to lose.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,10 +437,10 @@
    10160
   ],
   "jp": "えっ？^L",
-  "en": "",
+  "en": "Huh?",
   "max": 8,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -461,10 +461,10 @@
    10360
   ],
   "jp": "参ります！^L",
-  "en": "",
+  "en": "Have at you!",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

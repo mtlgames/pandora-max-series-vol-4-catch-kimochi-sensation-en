@@ -29,10 +29,10 @@
    1044
   ],
   "jp": "ちょっと待ってくださいよ！^m",
-  "en": "",
+  "en": "Wait a second, please! Senpai!!",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1692
   ],
   "jp": "……どうしたんだ？^L",
-  "en": "",
+  "en": "......What's wrong?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    2544
   ],
   "jp": "今日、一緒に帰りませんか？^m",
-  "en": "",
+  "en": "Want to walk home together today?",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    2784
   ],
   "jp": "…な、なんでもありません^m",
-  "en": "",
+  "en": "...N-Never mind",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

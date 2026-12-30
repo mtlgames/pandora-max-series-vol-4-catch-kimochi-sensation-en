@@ -29,10 +29,10 @@
    968
   ],
   "jp": "たった今から、勝負してやるさ^L",
-  "en": "",
+  "en": "I'll take you on right here and now.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1188
   ],
   "jp": "マコは、その方が嬉しいな。^m",
-  "en": "",
+  "en": "Mako likes that better. Okay, come with me to the [C00ff00]art room[/].",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    4036
   ],
   "jp": "^N01は、^Cffff00まこと^C808080に連れられて、^m",
-  "en": "",
+  "en": "[Cffff00]Makoto[/] led [name] to the deserted [C00ff00]art room[/]. [Cffff00]Seigo[/] came along too, as her guardian, you might say.",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    5172
   ],
   "jp": "それじゃあ、始めるよ^L",
-  "en": "",
+  "en": "Okay, let's start!",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

@@ -29,10 +29,10 @@
    1508
   ],
   "jp": "せ、^Cffff00瀬戸^C808080…⁉^L",
-  "en": "",
+  "en": "[Cffff00]S-Seto[/]...!?",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1892
   ],
   "jp": "シッ！　静かにしてよ。^m",
-  "en": "",
+  "en": "Shh! Be quiet! What if somebody comes!?",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    2100
   ],
   "jp": "あ…悪い^C00ffff◇^C808080^m",
-  "en": "",
+  "en": "Oh... sorry.[sweat] ......But [Cffff00]Seto[/], what are you doing here?[sync] Do you like the president so much that you'd come to school on a Sunday?",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    3428
   ],
   "jp": "^Bバッカじゃないのっ‼^b^L",
-  "en": "",
+  "en": "[dim]Are you STUPID!?[/dim]",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    3572
   ],
   "jp": "うわっ、シーッ！^m",
-  "en": "",
+  "en": "Whoa, shhh! Keep it down, [Cffff00]Seto[/]![gloom]",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 54,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    4328
   ],
   "jp": "………………｜^L",
-  "en": "",
+  "en": "......[anger]",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    4604
   ],
   "jp": "なんで怒ってるんだよ？^m",
-  "en": "",
+  "en": "What are you mad about? You make no sense.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -260,7 +260,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -281,10 +281,10 @@
    4884
   ],
   "jp": "……ほらっ！^L",
-  "en": "",
+  "en": "......Here!",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    5816
   ],
   "jp": "^N01は、^m",
-  "en": "",
+  "en": "[name] got '[Cff00ff]Seigo Info A[/]'!",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,7 +320,7 @@
   "en": "",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -353,10 +353,10 @@
    6776
   ],
   "jp": "これを、オレに渡しに来たのか？^L",
-  "en": "",
+  "en": "Did you come here to give me this?",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -377,10 +377,10 @@
    7164
   ],
   "jp": "た…たまたま通りがかったのよ。^m",
-  "en": "",
+  "en": "I-I just happened to be passing by. And so......[gloom]",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -392,7 +392,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
    7368
   ],
   "jp": "…あのさあ、^Cffff00瀬戸^C808080？^m",
-  "en": "",
+  "en": "...Hey, [Cffff00]Seto[/]? You're so smart, so why do you make such dumb excuses?",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -428,7 +428,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -440,7 +440,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -461,10 +461,10 @@
    8296
   ],
   "jp": "わ、悪かったわねっ！^m",
-  "en": "",
+  "en": "E-Excuse me for being dumb! I knew it, you ARE a jerk!",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,7 +476,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -497,10 +497,10 @@
    8508
   ],
   "jp": "あーもう、また大声出すし…^C00ffff◇^C808080^m",
-  "en": "",
+  "en": "Oh, c'mon, there you go shouting again...[sweat] But thanks♥ I'll put this to good use.",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -512,7 +512,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -524,7 +524,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -545,10 +545,10 @@
    9632
   ],
   "jp": "と…当然でしょ、^m",
-  "en": "",
+  "en": "W-Well, naturally. You had MY help, after all.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -560,7 +560,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -581,10 +581,10 @@
    9824
   ],
   "jp": "ハイハイ…^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "Yeah, yeah...[sweat]",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -605,10 +605,10 @@
    10060
   ],
   "jp": "じゃあ…あたし、帰るわ。^m",
-  "en": "",
+  "en": "Well... I'm going home. Don't you dare let my hard work go to waste.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -620,7 +620,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -641,10 +641,10 @@
    11552
   ],
   "jp": "ぷいと顔を背け、^m",
-  "en": "",
+  "en": "Turning her face away with a huff, [Cffff00]Erika[/] walked out.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -656,7 +656,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

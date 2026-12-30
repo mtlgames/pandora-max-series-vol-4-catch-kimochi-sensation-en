@@ -29,10 +29,10 @@
    2268
   ],
   "jp": "ああ…では、ホームルームを終わる。^m",
-  "en": "",
+  "en": "Okay... that's it for homeroom. Class rep, if you would.",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    4772
   ],
   "jp": "起立！　礼…！^L",
-  "en": "",
+  "en": "All rise! And bow...!",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    5972
   ],
   "jp": "よし、放課後だ。^m",
-  "en": "",
+  "en": "All right, school's out. Maybe I should see somebody before I go duel the head of the culture clubs?[wait]If I start now, I can hit four places.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

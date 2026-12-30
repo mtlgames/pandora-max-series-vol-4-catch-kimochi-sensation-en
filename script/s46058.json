@@ -17,10 +17,10 @@
    1264
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29,10 +29,10 @@
    1316
   ],
   "jp": "そうだったか？^m",
-  "en": "",
+  "en": "Did we? ......Hmmm. Sorry, I'm drawin' a blank.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    1536
   ],
   "jp": "い、いえ…気にしないでください^C00ffff；^C808080^L",
-  "en": "",
+  "en": "N-No... please don't worry about it[gloom]",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    1888
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    1940
   ],
   "jp": "まあ、とにかく部活を何かやっとけよ。^m",
-  "en": "",
+  "en": "Well, anyway, just make sure you join some kinda club. You've got the chance, so why not? You might even find out you've got a talent for somethin'.",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    2204
   ],
   "jp": "は、はあ…^L",
-  "en": "",
+  "en": "Y-Yeah...",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    2424
   ],
   "jp": "迷ったら相談に乗ってやるぜ。^m",
-  "en": "",
+  "en": "If you can't make up your mind, come talk to me. Name's [Cffff00]Hinata Iwashimizu[/].",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    2640
   ],
   "jp": "あっ、オレは…^N00^N01です^L",
-  "en": "",
+  "en": "Oh, I'm... [name] [family].",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    3376
   ],
   "jp": "おう！　じゃあな…‼^M",
-  "en": "",
+  "en": "Yo! See ya around...!!",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

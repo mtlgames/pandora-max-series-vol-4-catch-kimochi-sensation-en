@@ -17,10 +17,10 @@
    628
   ],
   "jp": "…あれ？　入口のところに誰かいる。^m",
-  "en": "",
+  "en": "...Huh? Somebody's at the entrance. From behind, it looks like......",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    2376
   ],
   "jp": "い、^Cffff00岩清水^C808080センパイ！^m",
-  "en": "",
+  "en": "I-[Cffff00]Iwashimizu[/]-senpai! What are you doing here...!? I thought you said... you'd be waiting at the [C00ff00]sports field[/]...",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    2720
   ],
   "jp": "おう！　その通りだぜ‼^L",
-  "en": "",
+  "en": "Yo! Damn right I did!!",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    2864
   ],
   "jp": "それじゃあ、なんで？^m",
-  "en": "",
+  "en": "Then why are you here? You don't think I'm gonna ditch, do you...?",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    3392
   ],
   "jp": "別に…お前が逃げるなんて、^m",
-  "en": "",
+  "en": "Nah... It never even crossed my mind that ya might run.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    4048
   ],
   "jp": "ただ…勝負の前に、^m",
-  "en": "",
+  "en": "I just... figured I'd get a look at your face before the duel.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,7 +224,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    4240
   ],
   "jp": "は、はあ……？^L",
-  "en": "",
+  "en": "Uh, huh......?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    4448
   ],
   "jp": "そんなに気にすんなって！^m",
-  "en": "",
+  "en": "Don't let it bug ya! It ain't a big deal. Well, I'll be waitin' at the [C00ff00]sports field[/]!!",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -296,7 +296,7 @@
   "en": "",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -317,10 +317,10 @@
    5740
   ],
   "jp": "…なんだったんだ、いったい？^L",
-  "en": "",
+  "en": "...What on earth was that about?",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -353,10 +353,10 @@
    6852
   ],
   "jp": "^Cffff00ひなた^C808080センパイ！^L",
-  "en": "",
+  "en": "[Cffff00]Hinata[/]-senpai!",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -377,10 +377,10 @@
    7844
   ],
   "jp": "おう！　偶然だな^L",
-  "en": "",
+  "en": "Yo! What a coincidence!",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -401,10 +401,10 @@
    7980
   ],
   "jp": "あいかわらず、元気そうですね^L",
-  "en": "",
+  "en": "You're as full of energy as ever.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -425,10 +425,10 @@
    8200
   ],
   "jp": "…ったりまえだろ！^m",
-  "en": "",
+  "en": "...Damn right I am! I'm built different from all the trainin' I do!",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -440,7 +440,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -452,7 +452,7 @@
   "en": "",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -473,10 +473,10 @@
    8424
   ],
   "jp": "ハハハ…そうですね^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "Hahaha... You sure are[sweat]",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -497,10 +497,10 @@
    8652
   ],
   "jp": "おう！　そんじゃあな‼^L",
-  "en": "",
+  "en": "Yo! Catch ya later!!",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

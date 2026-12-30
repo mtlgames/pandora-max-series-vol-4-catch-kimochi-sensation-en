@@ -29,10 +29,10 @@
    2060
   ],
   "jp": "あなた…いつもの^Cffff00滝沢^C808080くんじゃないわ。^m",
-  "en": "",
+  "en": "You're... not the [Cffff00]Takizawa[/]-kun we know. What in the world has gotten into you!?",
   "max": 54,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    2708
   ],
   "jp": "いつものオレ……か。^m",
-  "en": "",
+  "en": "The me you know...... huh. Then tell me, Kobayashi-san.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    2908
   ],
   "jp": "今までのオレと、今のオレ…。^m",
-  "en": "",
+  "en": "The me up till now, and the me right here... You sayin' you know which one's the real me?",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    3764
   ],
   "jp": "えっ…？　そ、それは……^L",
-  "en": "",
+  "en": "Huh...? W-Well......",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    3908
   ],
   "jp": "おい…！^m",
-  "en": "",
+  "en": "Hey...! What the heck's gotten into you, [Cffff00]Takizawa[/]!?",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 54,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

@@ -17,10 +17,10 @@
    1132
   ],
   "jp": "家のドアを開けたとたん、^m",
-  "en": "",
+  "en": "The moment he opened the front door, he was wrapped in a warm aroma.[wait][Cffff00]Shizuku[/] had prepared dinner for him.[wait]It had been a long time since he'd had a meal that was neither his own cooking nor a convenience store boxed lunch.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    3132
   ],
   "jp": "すみません、^m",
-  "en": "",
+  "en": "Forgive me for borrowing your kitchen without permission...",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    3316
   ],
   "jp": "いいって、そんなこと。^M",
-  "en": "",
+  "en": "Hey, don't worry about it.[wait]I haven't had food somebody made for me in ages. Thanks♥",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    3916
   ],
   "jp": "こんなに喜んでいただけるなんて…。^m",
-  "en": "",
+  "en": "I never dreamed you would be so pleased... I-I am not terribly confident about the taste, however.",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,7 +224,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -236,7 +236,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
    4164
   ],
   "jp": "いーよ、いーよ^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": "It's fine, it's fine♥",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,10 +281,10 @@
    5068
   ],
   "jp": "多少マズくても、自分以外の、^m",
-  "en": "",
+  "en": "So what if it tasted a little bad? Someone else had made it, and a girl at that. That was more than good enough.[wait][name] took his place at the table in high spirits. Lined up before him were rice, grilled fish and pickles.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -296,7 +296,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -308,7 +308,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -320,7 +320,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -332,7 +332,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -344,7 +344,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -353,10 +353,10 @@
    5376
   ],
   "jp": "みそ汁の具が、^m",
-  "en": "",
+  "en": "The miso soup, crammed with a jumble of ingredients, was a bit on the rustic side, but of course that was no great problem.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -368,7 +368,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -380,7 +380,7 @@
   "en": "",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -392,7 +392,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -425,10 +425,10 @@
    6404
   ],
   "jp": "いっただきま～す^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": "Let's eeeeat♥",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -449,10 +449,10 @@
    7312
   ],
   "jp": "^Cffff00しずく^C808080が嬉しそうに見守る前で、^m",
-  "en": "",
+  "en": "As [Cffff00]Shizuku[/] happily looked on, [name] took a sip of the miso soup.[wait]The fragrant liquid slid down his throat, along with a sourness that stabbed at his tongue.",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -464,7 +464,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -476,7 +476,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -488,7 +488,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -500,7 +500,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -533,10 +533,10 @@
    8416
   ],
   "jp": "………ん？^L",
-  "en": "",
+  "en": "......Hm?",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -557,10 +557,10 @@
    9144
   ],
   "jp": "みそ汁って…普通すっぱいか？^m",
-  "en": "",
+  "en": "Is miso soup... supposed to be sour? I've got... kind of a bad feeling about this......",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -572,7 +572,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -605,10 +605,10 @@
    10100
   ],
   "jp": "…あのさ。^m",
-  "en": "",
+  "en": "...Hey, um. What's in this miso soup?",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -620,7 +620,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -641,10 +641,10 @@
    10608
   ],
   "jp": "えっ、お口に合いませんでしたか？^L",
-  "en": "",
+  "en": "Oh! Is it not to your liking?",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -665,10 +665,10 @@
    10760
   ],
   "jp": "いや、合わないっつーか、^m",
-  "en": "",
+  "en": "No, it's not that I don't like it, it's just sorta... making me all tingwy......",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -680,7 +680,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -701,10 +701,10 @@
    11772
   ],
   "jp": "しゃべっている途中から、^m",
-  "en": "",
+  "en": "Halfway through the sentence, his tongue stopped cooperating.[wait]His arms and legs were tingling, and the strength had gone out of them. This was starting to look very bad.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -716,7 +716,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -728,7 +728,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -740,7 +740,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -773,10 +773,10 @@
    12912
   ],
   "jp": "あのう…今、なんと？^L",
-  "en": "",
+  "en": "Um... What was that you said?",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -797,10 +797,10 @@
    13804
   ],
   "jp": "^Cffff00しずく^C808080が、困ったように、^m",
-  "en": "",
+  "en": "[Cffff00]Shizuku[/] peered at [name], looking troubled.[wait]Desperate to get his meaning across somehow, he forced his mouth open.",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -812,7 +812,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -824,7 +824,7 @@
   "en": "",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -836,7 +836,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -848,7 +848,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -881,10 +881,10 @@
    14884
   ],
   "jp": "か…かららがひびれへ…ひゃべれね…^L",
-  "en": "",
+  "en": "M... My body'sh all numb... Can't shpeak...",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -905,10 +905,10 @@
    15552
   ],
   "jp": "…何かの呪文ですか、ご主人様？^L",
-  "en": "",
+  "en": "...Is that some sort of incantation, Master?",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -929,10 +929,10 @@
    16456
   ],
   "jp": "スッとぼけた^Cffff00しずく^C808080の言葉に、^m",
-  "en": "",
+  "en": "At this gloriously clueless remark from [Cffff00]Shizuku[/], even more of his strength drained away.",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -944,7 +944,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -965,10 +965,10 @@
    17100
   ],
   "jp": "…お前が、^m",
-  "en": "",
+  "en": "...YOU put something in the miso soup, didn't you!!",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -980,7 +980,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1001,10 +1001,10 @@
    17944
   ],
   "jp": "どんなに思っても、もう口にも^m",
-  "en": "",
+  "en": "However hard he thought it, he could no longer say it aloud. [name] slid slowly off his chair. His whole body was too numb to stay sitting up.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1016,7 +1016,7 @@
   "en": "",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1028,7 +1028,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1040,7 +1040,7 @@
   "en": "",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1052,7 +1052,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1085,10 +1085,10 @@
    19096
   ],
   "jp": "ご主人様⁉^M",
-  "en": "",
+  "en": "Master!?",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1097,10 +1097,10 @@
    19240
   ],
   "jp": "ご主人様、もうお休みですか？^m",
-  "en": "",
+  "en": "Master, are you retiring for the night already? You shall catch cold if you sleep in such a place.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1112,7 +1112,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1133,10 +1133,10 @@
    19984
   ],
   "jp": "あいつ…まだボケ続けてやがる…^L",
-  "en": "",
+  "en": "She's STILL playing the airhead...",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1157,10 +1157,10 @@
    20920
   ],
   "jp": "本人は真面目なのが、また始末に悪い。^m",
-  "en": "",
+  "en": "What made it even worse was that she was perfectly serious. He had taken her for the sweet, devoted type. Who would have guessed she was a bona fide airhead...?",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1172,7 +1172,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1184,7 +1184,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1193,10 +1193,10 @@
    21628
   ],
   "jp": "とんだ誤算を嘆く間もなく、^m",
-  "en": "",
+  "en": "With no time even to lament his gross miscalculation, [name] passed out.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1208,7 +1208,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1217,10 +1217,10 @@
    21804
   ],
   "jp": "…どのくらい、たったのだろう^L",
-  "en": "",
+  "en": "...How much time had gone by?",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1253,10 +1253,10 @@
    23868
   ],
   "jp": "…ご主人様、しっかりしてください^L",
-  "en": "",
+  "en": "...Master, please, hold on.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1277,10 +1277,10 @@
    24772
   ],
   "jp": "気づくと、^Cffff00しずく^C808080が見下ろしていた。^m",
-  "en": "",
+  "en": "When he came to, [Cffff00]Shizuku[/] was looking down at him. At some point, [name]'s head had come to rest on [Cffff00]Shizuku[/]'s neatly folded lap.",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1292,7 +1292,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1304,7 +1304,7 @@
   "en": "",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1337,10 +1337,10 @@
    26328
   ],
   "jp": "もう、だいじょうぶですよ。^m",
-  "en": "",
+  "en": "You will be all right now. The antidote will take effect very soon.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1352,7 +1352,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1373,10 +1373,10 @@
    27284
   ],
   "jp": "……そういえば、^m",
-  "en": "",
+  "en": "......Now that she mentioned it, his body did seem to be feeling lighter. The numbness in his fingertips was nearly gone, too.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1388,7 +1388,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1400,7 +1400,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1433,10 +1433,10 @@
    28796
   ],
   "jp": "すみません、ご主人様。^m",
-  "en": "",
+  "en": "Forgive me, Master. To think that a paralysis drug had gotten mixed in......",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1448,7 +1448,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1460,7 +1460,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1481,10 +1481,10 @@
    29040
   ],
   "jp": "しびれ薬が混ざってたぁっ⁉^L",
-  "en": "",
+  "en": "A paralysis drug got mixed IN!?",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1517,10 +1517,10 @@
    30140
   ],
   "jp": "う…っ^L",
-  "en": "",
+  "en": "Ugh...",
   "max": 8,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1541,10 +1541,10 @@
    30780
   ],
   "jp": "ダメですよ、ご主人様！^m",
-  "en": "",
+  "en": "You must not, Master! Please do not move so suddenly![gloom]",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1556,7 +1556,7 @@
   "en": "",
   "max": 54,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1577,10 +1577,10 @@
    31000
   ],
   "jp": "うるせえ、誰のせいだと思ってんだ！^m",
-  "en": "",
+  "en": "Oh, shut up! Whose fault do you think this is!? That's the first time I've ever had a dinner laced with a paralysis drug!",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1592,7 +1592,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1604,7 +1604,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1625,10 +1625,10 @@
    31876
   ],
   "jp": "も…申し訳ありませんでした。^m",
-  "en": "",
+  "en": "I-I am terribly sorry. I believe it must have fallen out of my sleeve. I shall make everything over again at once...",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1640,7 +1640,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1652,7 +1652,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1673,10 +1673,10 @@
    32136
   ],
   "jp": "いらねえよ^L",
-  "en": "",
+  "en": "Don't bother.",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1697,10 +1697,10 @@
    32340
   ],
   "jp": "でも…それじゃあ、^m",
-  "en": "",
+  "en": "But... then what of your dinner, Master......?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1712,7 +1712,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1733,10 +1733,10 @@
    32584
   ],
   "jp": "コンビニで、^m",
-  "en": "",
+  "en": "I'll just go buy a boxed lunch at the convenience store or something!",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1748,7 +1748,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1781,10 +1781,10 @@
    34508
   ],
   "jp": "…ったく！^m",
-  "en": "",
+  "en": "...Sheesh! What did I do to deserve getting drugged in my own house...?[tear]",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1796,7 +1796,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1808,7 +1808,7 @@
   "en": "",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1829,10 +1829,10 @@
    35700
   ],
   "jp": "ご主人様……^L",
-  "en": "",
+  "en": "Master......",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1853,10 +1853,10 @@
    35832
   ],
   "jp": "……お前なぁ。^m",
-  "en": "",
+  "en": "......Look, you. I'm the one who feels like crying here. You get that, right?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1868,7 +1868,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1880,7 +1880,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1901,10 +1901,10 @@
    36136
   ],
   "jp": "………………はい^L",
-  "en": "",
+  "en": "......Yes.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1925,10 +1925,10 @@
    36272
   ],
   "jp": "…お前の分も何か買ってくるから、^m",
-  "en": "",
+  "en": "...I'll pick up something for you, too, so clean up the kitchen or whatever while you wait.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1940,7 +1940,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1961,10 +1961,10 @@
    36992
   ],
   "jp": "………………はい！^L",
-  "en": "",
+  "en": "......Yes, Master!",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1985,10 +1985,10 @@
    38804
   ],
   "jp": "………あ～あ。^m",
-  "en": "",
+  "en": "......Oh, man. And here I thought I'd finally escaped from convenience store food...",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2000,7 +2000,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2012,7 +2012,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2033,10 +2033,10 @@
    39696
   ],
   "jp": "ひとつため息をついて、^m",
-  "en": "",
+  "en": "[name] heaved a sigh, then muttered under his breath.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2048,7 +2048,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2081,10 +2081,10 @@
    40640
   ],
   "jp": "……もしかして、^m",
-  "en": "",
+  "en": "......Maybe this is just my unlucky year...",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2096,7 +2096,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

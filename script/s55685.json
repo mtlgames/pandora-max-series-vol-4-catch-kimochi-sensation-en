@@ -5,10 +5,10 @@
    9028
   ],
   "jp": "うわっ！",
-  "en": "",
+  "en": "Whoa!",
   "max": 8,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,10 +17,10 @@
    9032
   ],
   "jp": "きゃっ！",
-  "en": "",
+  "en": "Eek!",
   "max": 8,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29,10 +29,10 @@
    9036
   ],
   "jp": "あ、あの…^C00ffff；^C808080^m…だいじょうぶ^mですか？^S^mしっかりして…！",
-  "en": "",
+  "en": "U-Um...[gloom] ...Are you okay?[sync][n]Please, hang on...!",
   "max": 74,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -41,10 +41,10 @@
    9040
   ],
   "jp": "…誰かの声がする。^mでも…誰の……？",
-  "en": "",
+  "en": "...I hear somebody's voice. But... whose...?",
   "max": 36,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    9044
   ],
   "jp": "あれ、ここは…？",
-  "en": "",
+  "en": "Huh? Where am I...?",
   "max": 16,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    9048
   ],
   "jp": "気がついた？",
-  "en": "",
+  "en": "Are you awake?",
   "max": 12,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    9052
   ],
   "jp": "雪白センセイ…？",
-  "en": "",
+  "en": "Yukishiro-sensei...?",
   "max": 16,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    9056
   ],
   "jp": "君、校門で^m女の子とぶつかって^m気絶してたのよ",
-  "en": "",
+  "en": "You ran into a girl at the gate and got knocked out cold.",
   "max": 46,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    9060
   ],
   "jp": "ええっ⁉^S^mそれで…ぶつかった^m相手の女の子は…",
-  "en": "",
+  "en": "Whaaat!?[sync][n]Then... what about the girl I ran into...?",
   "max": 48,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    9064
   ],
   "jp": "君が下敷きに^mなったおかげで、^S^mかすり傷ひとつ、^mついてないわ。^mお手柄ね",
-  "en": "",
+  "en": "Since you broke her fall,[sync][n]she doesn't have so much as a scratch. Good job.",
   "max": 76,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    9068
   ],
   "jp": "は、はあ…^C00ffff◇^C808080",
-  "en": "",
+  "en": "O-Oh...[sweat]",
   "max": 28,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    9072
   ],
   "jp": "ふふっ^Cff70ff♥^C808080^m君のこと心配して^m外に来てるわよ。^S^m……ほら",
-  "en": "",
+  "en": "Heh heh♥ She was so worried, she's waiting outside.[sync][n]...See?",
   "max": 72,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    9076
   ],
   "jp": "市松センパイ！^mそれに…瀬戸？^S^mもしかして、^mオレとぶつかった^m女の子って…",
-  "en": "",
+  "en": "Ichimatsu-senpai! And... Seto?[sync][n]Wait, is the girl I ran into...?",
   "max": 78,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    9080
   ],
   "jp": "瀬戸？^m市松センパイ？",
-  "en": "",
+  "en": "Seto? Ichimatsu-senpai?",
   "max": 22,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    9084
   ],
   "jp": "違うわよ。^S^mあたしは、^mあんたを運ぶのを^m手伝っただけ！",
-  "en": "",
+  "en": "Not me.[sync][n]I just helped carry you here!",
   "max": 58,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    9088
   ],
   "jp": "えっ…⁉^mそれじゃあ……",
-  "en": "",
+  "en": "Huh...!? Then that means...",
   "max": 24,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    9092
   ],
   "jp": "…わたくしですわ",
-  "en": "",
+  "en": "...It was I.",
   "max": 16,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    9096
   ],
   "jp": "市松センパイ…",
-  "en": "",
+  "en": "Ichimatsu-senpai...",
   "max": 14,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    9100
   ],
   "jp": "わたくし、少々^m考えごとをしており^mましたので……",
-  "en": "",
+  "en": "I was somewhat lost in thought at the time...",
   "max": 50,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    9104
   ],
   "jp": "…本当に、^m申し訳ありません",
-  "en": "",
+  "en": "...I am truly very sorry.",
   "max": 28,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    9108
   ],
   "jp": "べ、別に…^C00ffff；^C808080^mオレはだいじょうぶ^mですから…^C00ffff；^C808080^S^mセンパイの方こそ、^mだいじょうぶ^mなんですか…？",
-  "en": "",
+  "en": "N-No, really...[gloom] I'm perfectly okay...[gloom][sync][n]Are you okay, though, Senpai...?",
   "max": 130,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
    9112
   ],
   "jp": "ええ、ありがとう。^S^mでは…わたくしは、^mこれで失礼します。^mお大事に…",
-  "en": "",
+  "en": "Yes, thank you.[sync][n]Now... if you will excuse me. Do take care...",
   "max": 72,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    9116
   ],
   "jp": "はい…^Cff70ff♥^C808080",
-  "en": "",
+  "en": "Yes, ma'am...♥",
   "max": 24,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,10 +281,10 @@
    9120
   ],
   "jp": "それじゃ、^mあたしも行くわ",
-  "en": "",
+  "en": "Well, I'm going, too.",
   "max": 26,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,10 +293,10 @@
    9124
   ],
   "jp": "あっ！　瀬戸‼",
-  "en": "",
+  "en": "Oh! Seto!!",
   "max": 14,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    9128
   ],
   "jp": "何…？",
-  "en": "",
+  "en": "What...?",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,10 +317,10 @@
    9132
   ],
   "jp": "悪かったな、^m迷惑かけて…",
-  "en": "",
+  "en": "Sorry for all the trouble...",
   "max": 26,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
    9136
   ],
   "jp": "別にこれくらい^mなんてことないわ。^S^m気にしないで、^mいいから。^m…じゃあね",
-  "en": "",
+  "en": "A little thing like this was no trouble.[sync][n]You don't have to worry about it. ...Bye.",
   "max": 76,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -341,10 +341,10 @@
    9140
   ],
   "jp": "さあ、君も！^m元気になったんなら^mもう帰りなさい",
-  "en": "",
+  "en": "You, too, sweetie! If you're all better, off you go.",
   "max": 48,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -353,10 +353,10 @@
    9144
   ],
   "jp": "…はい、ありがとう^mございました",
-  "en": "",
+  "en": "...Okay. Thank you very much.",
   "max": 32,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -365,10 +365,10 @@
    9148
   ],
   "jp": "うわっ！",
-  "en": "",
+  "en": "Whoa!",
   "max": 8,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -377,10 +377,10 @@
    9152
   ],
   "jp": "きゃあ！",
-  "en": "",
+  "en": "Eek!",
   "max": 8,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -389,10 +389,10 @@
    9156
   ],
   "jp": "あれ、ここは…？",
-  "en": "",
+  "en": "Huh? Where am I...?",
   "max": 16,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -401,10 +401,10 @@
    9160
   ],
   "jp": "気がついた？",
-  "en": "",
+  "en": "Are you awake?",
   "max": 12,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
    9164
   ],
   "jp": "雪白センセイ…？^mオレ、もしかして^mまた……？",
-  "en": "",
+  "en": "Yukishiro-sensei...? Did I... do it again...?",
   "max": 46,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -425,10 +425,10 @@
    9168
   ],
   "jp": "君、校門で、^mあたしとぶつかって^m倒れちゃったのよ。^S^m失礼しちゃうわ",
-  "en": "",
+  "en": "You ran into me at the front gate and keeled over.[sync][n]How rude of you.",
   "max": 70,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,10 +437,10 @@
    9172
   ],
   "jp": "す、すみません^C00ffff；^C808080",
-  "en": "",
+  "en": "S-Sorry[gloom]",
   "max": 32,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -449,10 +449,10 @@
    9176
   ],
   "jp": "…以後、^m気をつけるように！^mわかったわね？",
-  "en": "",
+  "en": "...Do be more careful from now on! Understood?",
   "max": 44,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -461,10 +461,10 @@
    9180
   ],
   "jp": "は、はい！^m……それじゃ、^m失礼します…‼",
-  "en": "",
+  "en": "Y-Yes, ma'am! ...Well, I'd better be going...!!",
   "max": 42,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -473,10 +473,10 @@
    9184
   ],
   "jp": "…ま、まさか、^mもうぶつかることは^mないよな…^C00ffff◇^C808080^S^m……でも、^m２度あることは^m３度あるっていうし^S^m他の場所へ行こう",
-  "en": "",
+  "en": "...I-I can't possibly run into anybody else, right...?[sweat][sync][n]...But they do say bad things come in threes.[sync][n]Let's go someplace else...",
   "max": 134,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

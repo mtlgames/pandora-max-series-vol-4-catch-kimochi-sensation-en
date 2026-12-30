@@ -17,10 +17,10 @@
    1116
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29,10 +29,10 @@
    1168
   ],
   "jp": "そうか、まあ大切なことだからな。^m",
-  "en": "",
+  "en": "Yeah? Well, it's a big decision. Anyway, just make sure you join some kinda club.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1408
   ],
   "jp": "せっかくの機会だし、自分の才能を^m",
-  "en": "",
+  "en": "You've got the chance, so why not? You might even find out you've got a talent for somethin'.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    1612
   ],
   "jp": "は、はあ…^L",
-  "en": "",
+  "en": "Y-Yeah...",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    1832
   ],
   "jp": "迷ったら相談に乗ってやるぜ。^m",
-  "en": "",
+  "en": "If you can't make up your mind, come talk to me. Name's [Cffff00]Hinata Iwashimizu[/].",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    2048
   ],
   "jp": "あっ、オレは…^N00^N01です^L",
-  "en": "",
+  "en": "Oh, I'm... [name] [family].",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    2784
   ],
   "jp": "おう！　じゃあな…‼^L",
-  "en": "",
+  "en": "Yo! See ya around...!!",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

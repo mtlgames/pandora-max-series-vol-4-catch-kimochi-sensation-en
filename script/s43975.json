@@ -17,10 +17,10 @@
    932
   ],
   "jp": "別に行きたい場所もないし、^m",
-  "en": "",
+  "en": "There's nowhere I really wanna go. Maybe I'll just head home...",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1712
   ],
   "jp": "う～ん、何事もなく時間が過ぎたな。^m",
-  "en": "",
+  "en": "Hmm, the time went by and nothing happened. Feels like kind of a waste, but... oh well.",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    3000
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    3052
   ],
   "jp": "わあっ！^L",
-  "en": "",
+  "en": "Waaah!",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    3932
   ],
   "jp": "急に吹きつけた風と共に、^m",
-  "en": "",
+  "en": "Along with a sudden gust of wind, somebody cried out.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    4952
   ],
   "jp": "幼い少女が頭上を見上げている。^m",
-  "en": "",
+  "en": "A little girl was staring up overhead. Following her gaze, he saw some kind of whitish cloth caught on a tree branch.[wait]It looked like... a handkerchief. That gust just now must have blown it away. She looked at a loss, and halfway to tears.",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -224,7 +224,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    5824
   ],
   "jp": "……しょうがねえなあ^L",
-  "en": "",
+  "en": "......Oh, all right.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    6616
   ],
   "jp": "^N01は、少女に近づいた^L",
-  "en": "",
+  "en": "[name] walked over to the girl.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    7512
   ],
   "jp": "ちょっと、そこ退きな^L",
-  "en": "",
+  "en": "Hey, scoot over a sec.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,10 +317,10 @@
    7688
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
    7740
   ],
   "jp": "えっ？^L",
-  "en": "",
+  "en": "Huh?",
   "max": 8,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -353,10 +353,10 @@
    7868
   ],
   "jp": "退けっての、取ってやるから^L",
-  "en": "",
+  "en": "I said scoot over. I'll get it for you.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -377,10 +377,10 @@
    8908
   ],
   "jp": "小さな肩を押しやり、^m",
-  "en": "",
+  "en": "Nudging her small shoulders aside, [name] looked up at the handkerchief.[wait]If he jumped, it wasn't too high to reach.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -392,7 +392,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -404,7 +404,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -416,7 +416,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -449,10 +449,10 @@
    9960
   ],
   "jp": "…よっと！^L",
-  "en": "",
+  "en": "...Hup!",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -473,10 +473,10 @@
    11676
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -485,10 +485,10 @@
    11728
   ],
   "jp": "やった‼^L",
-  "en": "",
+  "en": "Yaaay!!",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -509,10 +509,10 @@
    11856
   ],
   "jp": "ほら、今度は気をつけるんだぞ^L",
-  "en": "",
+  "en": "Here. Be careful with it from now on, okay?",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -521,10 +521,10 @@
    12040
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -533,10 +533,10 @@
    12092
   ],
   "jp": "うん、ありがと^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": "Okay! Thank you♥",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -557,10 +557,10 @@
    12244
   ],
   "jp": "…それから、^m",
-  "en": "",
+  "en": "...Oh, and there's a lot of traffic around here, so it's dangerous for a grade-schooler to play all alone.[wait]If you wanna play, you oughta go to the park or something......",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -572,7 +572,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -584,7 +584,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -596,7 +596,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -617,10 +617,10 @@
    13456
   ],
   "jp": "^N01がそういった瞬間、^m",
-  "en": "",
+  "en": "The moment [name] said that, the little girl's face went stiff.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,7 +632,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -653,10 +653,10 @@
    14352
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -665,10 +665,10 @@
    14404
   ],
   "jp": "………………^L",
-  "en": "",
+  "en": "......",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -689,10 +689,10 @@
    14536
   ],
   "jp": "おい…？^L",
-  "en": "",
+  "en": "Hey...?",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -701,10 +701,10 @@
    14700
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -713,10 +713,10 @@
    14752
   ],
   "jp": "………だ^L",
-  "en": "",
+  "en": "......school.",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -737,10 +737,10 @@
    14880
   ],
   "jp": "えっ…？^m",
-  "en": "",
+  "en": "Huh...? What'd you say?",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -752,7 +752,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -761,10 +761,10 @@
    15236
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -773,10 +773,10 @@
    15288
   ],
   "jp": "^Bマコは高校生なのっ‼^b^L",
-  "en": "",
+  "en": "[dim]Mako's in HIGH school!![/dim]",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -797,10 +797,10 @@
    16916
   ],
   "jp": "そう怒鳴ると、^m",
-  "en": "",
+  "en": "With that shout, the girl ran off.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -812,7 +812,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -833,10 +833,10 @@
    17540
   ],
   "jp": "うわっ！^m",
-  "en": "",
+  "en": "Whoa! I totally thought she was a grade-schooler[gloom] I feel kinda bad about that...[sweat]",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -848,7 +848,7 @@
   "en": "",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -860,7 +860,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

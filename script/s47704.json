@@ -17,10 +17,10 @@
    792
   ],
   "jp": "固い音をたて、鍵が開いた^L",
-  "en": "",
+  "en": "With a hard click, the lock came open.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    2412
   ],
   "jp": "…これで屋上へ行けるわね。^m",
-  "en": "",
+  "en": "...Now we can get to the roof. But I wonder what's up there?",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    2616
   ],
   "jp": "さあ…それはわからないけど、^m",
-  "en": "",
+  "en": "Who knows... I've got no idea, but let's go see for ourselves.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    2880
   ],
   "jp": "ええ…！^L",
-  "en": "",
+  "en": "Okay...!",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

@@ -17,10 +17,10 @@
    1032
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29,10 +29,10 @@
    1084
   ],
   "jp": "……もしもし^L",
-  "en": "",
+  "en": "......Excuse me.",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1308
   ],
   "jp": "ひっ…！^L",
-  "en": "",
+  "en": "Eek...!",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    2188
   ],
   "jp": "ふいに肩を叩かれて、^m",
-  "en": "",
+  "en": "A sudden tap on the shoulder made [name] jump right out of his skin.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    3696
   ],
   "jp": "えっ…⁉^m",
-  "en": "",
+  "en": "Huh...!? Oh, it's you, Mr. Janitor...[gloom]",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    3888
   ],
   "jp": "こんなところで何をしているのかね？^m",
-  "en": "",
+  "en": "And what might you be doing in a place like this, eh? I do believe there's no school today...",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    4100
   ],
   "jp": "あの…オレ、生徒会室に用があって^C00ffff；^C808080^m",
-  "en": "",
+  "en": "Um... I've got some business in the student council room[gloom] So I was thinking, maybe I could borrow the key... or something[gloom]",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 54,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    4348
   ],
   "jp": "生徒会室に…？^m",
-  "en": "",
+  "en": "The student council room, eh...?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    4536
   ],
   "jp": "…とすると、あれもお前さんの仕業じゃな^L",
-  "en": "",
+  "en": "...Then that would be your handiwork as well, my boy.",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    4696
   ],
   "jp": "な、なんのことですか？^L",
-  "en": "",
+  "en": "Wh-What would?",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,10 +293,10 @@
    4840
   ],
   "jp": "困るんじゃよなあ…階段の踊り場に、^m",
-  "en": "",
+  "en": "It's a real nuisance, you know... folks leaving things like that on the stair landing without so much as a by-your-leave.",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -308,7 +308,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
    5588
   ],
   "jp": "マ、マズイ…^C00ffff；^C808080　もしかして、^m",
-  "en": "",
+  "en": "Oh, crap...[gloom] Does he think I'm the one who put up that barricade...!?",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -344,7 +344,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -356,7 +356,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -377,10 +377,10 @@
    6460
   ],
   "jp": "とりあえず謝っておく^m",
-  "en": "",
+  "en": "Apologize, just to be safe",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
    6692
   ],
   "jp": "とんだ濡れ衣だと訴える^m",
-  "en": "",
+  "en": "Protest that he's got the wrong guy",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

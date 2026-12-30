@@ -29,10 +29,10 @@
    1744
   ],
   "jp": "ちょっと…！^m",
-  "en": "",
+  "en": "Hey, you...! What are you going to do now!? I think you've made the student council seriously angry!",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    2000
   ],
   "jp": "どうするったって…、^m",
-  "en": "",
+  "en": "What am I gonna do...? It's kinda late to do anything about it.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    2280
   ],
   "jp": "そ、そりゃそうだけどっ^C00ffff；^C808080^L",
-  "en": "",
+  "en": "W-Well, that's true, but...![gloom]",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    2732
   ],
   "jp": "^Cffff00瀬戸^C808080…ひょっとして、^m",
-  "en": "",
+  "en": "[Cffff00]Seto[/]... Don't tell me you're worried about me?",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    3968
   ],
   "jp": "^Bそんなわけないでしょっ‼^b^m",
-  "en": "",
+  "en": "[dim]Of course I'm not!![/dim] Why on earth would I have to worry about the likes of YOU!?",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    4252
   ],
   "jp": "あんたなんか、あんたなんかねえ…っ！^L",
-  "en": "",
+  "en": "You can just... You can just go and...!",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    4408
   ],
   "jp": "『生徒会長にコテンパンにやられちゃえ』^m",
-  "en": "",
+  "en": "\"Go and get creamed by the council president\"...... Is that what you were gonna say?",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,7 +248,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    5252
   ],
   "jp": "………………！^L",
-  "en": "",
+  "en": "......!",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,10 +293,10 @@
    5388
   ],
   "jp": "あれっ？　おい、^Cffff00瀬戸^C808080…？^L",
-  "en": "",
+  "en": "Huh? Hey, [Cffff00]Seto[/]...?",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,10 +317,10 @@
    5636
   ],
   "jp": "…………カ^L",
-  "en": "",
+  "en": "............Id...",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -341,10 +341,10 @@
    5768
   ],
   "jp": "か？^L",
-  "en": "",
+  "en": "Id?",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -365,10 +365,10 @@
    6556
   ],
   "jp": "^Bバカッッッ‼^b^L",
-  "en": "",
+  "en": "[dim]IDIOOOOOT!![/dim]",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -389,10 +389,10 @@
    8176
   ],
   "jp": "大声で叫ぶと、^m",
-  "en": "",
+  "en": "With that parting shout, [Cffff00]Erika[/] ran off.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -404,7 +404,7 @@
   "en": "",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -437,10 +437,10 @@
    9128
   ],
   "jp": "？？？？？？^L",
-  "en": "",
+  "en": "??????",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

@@ -29,10 +29,10 @@
    1112
   ],
   "jp": "……あのね。^M",
-  "en": "",
+  "en": "......Um, listen.",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -41,10 +41,10 @@
    1272
   ],
   "jp": "もしよかったら…今日、^m",
-  "en": "",
+  "en": "If you'd like... would you walk home with me today?",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1484
   ],
   "jp": "あなたの用事が終るまで、^m",
-  "en": "",
+  "en": "I'll be... waiting right here until you're done with whatever you have to do.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    2392
   ],
   "jp": "いいよ、一緒に帰ろう^m",
-  "en": "",
+  "en": "Sure, let's walk home together",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    2624
   ],
   "jp": "遅くなるから、先に帰りなよ^m",
-  "en": "",
+  "en": "I'll be late, so go on ahead",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

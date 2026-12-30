@@ -1,0 +1,165 @@
+img	clear	text	box	style
+62903_02		Mansion of the Calling Dead Q&A	all	custom=banner off=0
+62903_03		Mansion of the Calling Dead Q&A	all	custom=banner off=80
+62903_04		Mansion of the Calling Dead Q&A	all	custom=banner off=160
+62944_00	all=none	Q1|How many endings are there?	0,7,248,0	custom=question
+62944_01	all=none	Q2|What changes when I convert|my data?	0,3,264,0	custom=question
+62944_02	all=none	Q2|What changes when I convert|my data?	160,3,264,0	custom=question
+62944_03	all=none	Q3|Please tell me where to find|the extra scenarios!	0,3,264,0	custom=question
+62944_04	all=none	Q3|Please tell me where to find|the extra scenarios!	80,3,264,0	custom=question
+62944_05	all=none	Q3|Please tell me where to find|the extra scenarios!	160,3,264,0	custom=question
+62944_06	all=none	Q4|The story moved on even though|I hadn't picked a choice?	0,2,264,0	custom=question
+62944_07	all=none	Q4|The story moved on even though|I hadn't picked a choice?	160,2,264,0	custom=question
+62944_08	all=none	Q5|Some choices never change color,|however often I play?	0,3,264,0	custom=question
+62944_09	all=none	Q5|Some choices never change color,|however often I play?	160,3,264,0	custom=question
+62944_10	all=none	Q6|What's different from the second|playthrough on?	0,2,264,0	custom=question
+62944_11	all=none	Q6|What's different from the second|playthrough on?	80,2,264,0	custom=question
+62944_12	all=none	Q6|What's different from the second|playthrough on?	160,2,264,0	custom=question
+62944_13	all=none	Q7|Branching choices increase up to|about which playthrough?	0,3,264,0	custom=question
+62944_14	all=none	Q7|Branching choices increase up to|about which playthrough?	160,3,264,0	custom=question
+62944_15	all=none	Q8|Is there an affinity rating with|each character?	0,2,264,0	custom=question
+62944_16	all=none	Q8|Is there an affinity rating with|each character?	160,2,264,0	custom=question
+62944_17	all=none	Q9|How many hidden stats are there?	0,2,264,0	custom=question
+62944_18	all=none	Q9|How many hidden stats are there?	160,2,264,0	custom=question
+62944_19	all=none	Q10|The story moved on before I saw|every room in the mansion?	0,3,264,0	custom=question
+62944_20	all=none	Q10|The story moved on before I saw|every room in the mansion?	160,3,264,0	custom=question
+62944_21	all=none	Q11|Where does the hero branch into|'Masatsune' or 'Ietaka'?	0,3,264,0	custom=question
+62944_22	all=none	Q11|Where does the hero branch into|'Masatsune' or 'Ietaka'?	80,3,264,0	custom=question
+62944_23	all=none	Q11|Where does the hero branch into|'Masatsune' or 'Ietaka'?	160,3,264,0	custom=question
+62944_24	all=none	Q12|I can't dodge the arrow in the|attack. Please tell me how!	0,3,264,0	custom=question
+62944_25	all=none	Q12|I can't dodge the arrow in the|attack. Please tell me how!	160,3,264,0	custom=question
+62980_00	all=none	Q13|There are two ways to report the|mummy to Aoi?	0,3,264,0	custom=question
+62980_01	all=none	Q13|There are two ways to report the|mummy to Aoi?	160,3,264,0	custom=question
+62980_02	all=none	Q14|Does reading a book in my room|before dinner lead anywhere?	0,3,264,0	custom=question
+62980_03	all=none	Q14|Does reading a book in my room|before dinner lead anywhere?	80,3,264,0	custom=question
+62980_04	all=none	Q14|Does reading a book in my room|before dinner lead anywhere?	160,3,264,0	custom=question
+62980_05	all=none	Q15|To storm the mansion's basement,|do I need all three items?	0,3,264,0	custom=question
+62980_06	all=none	Q15|To storm the mansion's basement,|do I need all three items?	160,3,264,0	custom=question
+62980_07	all=none	Q16|What is the meaning behind|Kana-chan's dolls?	0,3,264,0	custom=question
+62980_08	all=none	Q16|What is the meaning behind|Kana-chan's dolls?	160,3,264,0	custom=question
+62980_09	all=none	Q17|I can't find Kana-chan's|'Midori Doll'?	0,2,264,0	custom=question
+62980_10	all=none	Q17|I can't find Kana-chan's|'Midori Doll'?	80,2,264,0	custom=question
+62980_11	all=none	Q17|I can't find Kana-chan's|'Midori Doll'?	160,2,264,0	custom=question
+62980_12	all=none	Q18|What happened to Shogo Ichijo's|cigarettes and lighter?	0,3,264,0	custom=question
+62980_13	all=none	Q18|What happened to Shogo Ichijo's|cigarettes and lighter?	160,3,264,0	custom=question
+62980_14	all=none	Q19|I can't get the item|'Handkerchief'?	0,3,264,0	custom=question
+62980_15	all=none	Q19|I can't get the item|'Handkerchief'?	80,3,264,0	custom=question
+62980_16	all=none	Q19|I can't get the item|'Handkerchief'?	160,3,264,0	custom=question
+62980_17	all=none	Q20|Are there items that go unused|in the main story?	0,3,256,0	custom=question
+62980_18	all=none	Q20|Are there items that go unused|in the main story?	160,3,256,0	custom=question
+62980_19	all=none	Q21|How many items go unused in the|main story?	0,3,256,0	custom=question
+62980_20	all=none	Q21|How many items go unused in the|main story?	80,3,256,0	custom=question
+62980_21	all=none	Q21|How many items go unused in the|main story?	160,3,256,0	custom=question
+62980_22	all=none	Q22|Please tell me where to get the|'Walnut'!	0,2,264,0	custom=question
+62980_23	all=none	Q22|Please tell me where to get the|'Walnut'!	160,2,264,0	custom=question
+62980_24	all=none	Q23|Please tell me where to get the|'White Envelope'!	0,3,264,0	custom=question
+62980_25	all=none	Q23|Please tell me where to get the|'White Envelope'!	160,3,264,0	custom=question
+62980_26	all=none	Q24|Where can I get the 'Dragon|Knights Strategy Guide'?	0,3,264,0	custom=question
+62980_27	all=none	Q24|Where can I get the 'Dragon|Knights Strategy Guide'?	160,3,264,0	custom=question
+63018_00	all=none	Q25|Where can I get the 'Special|Service Coupon'?	0,3,264,0	custom=question
+63018_01	all=none	Q25|Where can I get the 'Special|Service Coupon'?	160,3,264,0	custom=question
+63018_02	all=none	Q26|My completion rate won't rise?	0,6,200,0	custom=question
+63018_03	all=none	Q27|What raises the completion rate?	0,2,240,0	custom=question
+63018_04	all=none	Q28|What's the difference between a|Good Ending and a Bad Ending?	0,3,264,0	custom=question
+63018_05	all=none	Q28|What's the difference between a|Good Ending and a Bad Ending?	160,3,264,0	custom=question
+63018_06	all=none	Q29|Is it a Good Ending as long as|the hero survives?	0,3,264,0	custom=question
+63018_07	all=none	Q29|Is it a Good Ending as long as|the hero survives?	80,3,264,0	custom=question
+63018_08	all=none	Q29|Is it a Good Ending as long as|the hero survives?	160,3,264,0	custom=question
+63018_09	all=none	Q30|Are there endings with difficult|routes (branches)?	0,3,256,0	custom=question
+63018_10	all=none	Q30|Are there endings with difficult|routes (branches)?	160,3,256,0	custom=question
+63018_11	all=none	Q31|Are there only 25 entries in the|'Dragon Knights Hint Corner'?	0,3,264,0	custom=question
+63018_12	all=none	Q31|Are there only 25 entries in the|'Dragon Knights Hint Corner'?	160,3,264,0	custom=question
+63018_13	all=none	Q32|Please tell me what's in the [?]|items in Extras mode!	0,3,248,0	custom=question
+63018_14	all=none	Q32|Please tell me what's in the [?]|items in Extras mode!	80,3,248,0	custom=question
+63018_15	all=none	Q32|Please tell me what's in the [?]|items in Extras mode!	160,3,248,0	custom=question
+63018_16	all=none	Q33|How can I see the extra|'Hundred Ghost Stories'?	0,3,264,0	custom=question
+63018_17	all=none	Q33|How can I see the extra|'Hundred Ghost Stories'?	160,3,264,0	custom=question
+63018_18	all=none	Q34|What happens if I see all of the|'Hundred Ghost Stories'?	0,3,256,0	custom=question
+63018_19	all=none	Q34|What happens if I see all of the|'Hundred Ghost Stories'?	160,3,256,0	custom=question
+63018_20	all=none	Q35|How can I see the extra|'Side Story 1'?	0,3,264,0	custom=question
+63018_21	all=none	Q35|How can I see the extra|'Side Story 1'?	80,3,264,0	custom=question
+63018_22	all=none	Q35|How can I see the extra|'Side Story 1'?	160,3,264,0	custom=question
+63018_23	all=none	Q36|I want to play the extra|'Minigames'. How?	0,3,264,0	custom=question
+63018_24	all=none	Q36|I want to play the extra|'Minigames'. How?	160,3,264,0	custom=question
+63053_00	all=none	Q37|Tell me what's in the [???] of the|extra 'Minigames'!	0,3,256,0	custom=question
+63053_01	all=none	Q37|Tell me what's in the [???] of the|extra 'Minigames'!	160,3,256,0	custom=question
+63053_02	all=none	Q38|Where can I play the minigame|'Concentration'?	0,3,256,0	custom=question
+63053_03	all=none	Q38|Where can I play the minigame|'Concentration'?	80,3,256,0	custom=question
+63053_04	all=none	Q38|Where can I play the minigame|'Concentration'?	160,3,256,0	custom=question
+63053_05	all=none	Q39|Please tell me how ranks work in|the minigame 'Concentration'!	0,3,264,0	custom=question
+63053_06	all=none	Q39|Please tell me how ranks work in|the minigame 'Concentration'!	160,3,264,0	custom=question
+63053_26	all=none	Q47|Where can I play the minigame|'The King's Wedding'?	0,8,272,0	custom=question
+63053_07	all=none	Q47|Where can I play the minigame|'The King's Wedding'?	80,8,272,0	custom=question
+63053_08	all=none	Q47|Where can I play the minigame|'The King's Wedding'?	160,8,272,0	custom=question
+63053_09	all=none	Q48|Please tell me tips for winning|the minigame 'Last One'!	0,7,264,0	custom=question
+63053_27	all=none	Q48|Please tell me tips for winning|the minigame 'Last One'!	160,7,264,0	custom=question
+63053_10	all=none	Q40|Where can I play the minigame|'15 Puzzle'?	0,3,264,0	custom=question
+63053_11	all=none	Q40|Where can I play the minigame|'15 Puzzle'?	160,3,264,0	custom=question
+63053_12	all=none	Q41|How many kinds of the minigame|'15 Puzzle' are there?	0,3,264,0	custom=question
+63053_13	all=none	Q41|How many kinds of the minigame|'15 Puzzle' are there?	80,3,264,0	custom=question
+63053_14	all=none	Q41|How many kinds of the minigame|'15 Puzzle' are there?	160,3,264,0	custom=question
+63053_15	all=none	Q42|Where can I play the minigame|'Last One'?	0,3,264,0	custom=question
+63053_16	all=none	Q42|Where can I play the minigame|'Last One'?	160,3,264,0	custom=question
+63053_17	all=none	Q43|What is the [??] in the minigame|'Last One'?	0,3,264,0	custom=question
+63053_18	all=none	Q43|What is the [??] in the minigame|'Last One'?	160,3,264,0	custom=question
+63053_19	all=none	Q44|In 'Last One: Special Edition',|how do [EASY] and [HARD] differ?	0,3,264,0	custom=question
+63053_20	all=none	Q44|In 'Last One: Special Edition',|how do [EASY] and [HARD] differ?	80,3,264,0	custom=question
+63053_21	all=none	Q44|In 'Last One: Special Edition',|how do [EASY] and [HARD] differ?	160,3,264,0	custom=question
+63053_22	all=none	Q45|Tell me about the endings of|'Last One: Special Edition'!	0,3,264,0	custom=question
+63053_23	all=none	Q45|Tell me about the endings of|'Last One: Special Edition'!	160,3,264,0	custom=question
+63053_24	all=none	Q46|Please tell me about Intruder|Matches.	0,3,264,0	custom=question
+63053_25	all=none	Q46|Please tell me about Intruder|Matches.	160,3,264,0	custom=question
+63092_00	all=none	There are 28, counting both Good and Bad endings.	8,5,230,0	custom=page from=0 end=2
+63092_01	all=none	New extra scenarios that play out differently from the main story are added, and characters from the Pandora MAX Series game 'Dragon Knights Glorious' make guest appearances to liven up the story.	8,6,230,0	custom=page from=0 end=6
+63092_02	all=none	There are 7 [extra scenarios] in all that differ from the main story.|- In the free time before the meet-up, take a nap in the park. Then pick 'Ignore it and sleep', which only appears from the 3rd playthrough on, to reach 4 extra scenarios.|- (Conversion required.) In the free time before the meet-up, do nothing for 5 seconds, then pick 'Try smiling', which appears from the 2nd playthrough on. That leads to 2 extra scenarios.|- (Conversion required.) From the 2nd playthrough on, pick 'Read a book', offered in the free time before the meet-up, to see an extra scenario.	8,7,238,0	custom=page from=0 end=19
+63092_03	all=none	There are 7 [extra scenarios] in all that differ from the main story.|- In the free time before the meet-up, take a nap in the park. Then pick 'Ignore it and sleep', which only appears from the 3rd playthrough on, to reach 4 extra scenarios.|- (Conversion required.) In the free time before the meet-up, do nothing for 5 seconds, then pick 'Try smiling', which appears from the 2nd playthrough on. That leads to 2 extra scenarios.|- (Conversion required.) From the 2nd playthrough on, pick 'Read a book', offered in the free time before the meet-up, to see an extra scenario.	8,1,238,0	custom=page from=9 end=19
+63092_04	all=none	There are 7 [extra scenarios] in all that differ from the main story.|- In the free time before the meet-up, take a nap in the park. Then pick 'Ignore it and sleep', which only appears from the 3rd playthrough on, to reach 4 extra scenarios.|- (Conversion required.) In the free time before the meet-up, do nothing for 5 seconds, then pick 'Try smiling', which appears from the 2nd playthrough on. That leads to 2 extra scenarios.|- (Conversion required.) From the 2nd playthrough on, pick 'Read a book', offered in the free time before the meet-up, to see an extra scenario.	8,1,238,0	custom=page from=18 end=19
+63092_05	all=none	Besides the choices shown, branches from 'choosing nothing for a few seconds' are hidden all over, so keep an eye out as you play.	8,7,238,0	custom=page from=0 end=4
+63092_06	all=none	'Choices repeated within the same playthrough' don't change color. Replaying a minigame is one example. ('Continue or Quit')	8,7,238,0	custom=page from=0 end=4
+63092_07	all=none	Some choices only appear after several playthroughs, and they lead to different scenarios.	8,7,238,0	custom=page from=0 end=3
+63132_00	all=none	No choice takes dozens of playthroughs to appear. All of them are there by your 6th. Those last ones are just shortcuts, though, so don't worry about them too much.	8,7,230,0	custom=page from=0 end=6
+63132_01	all=none	Yes, there is an affinity rating with each character, but you can't see the numbers. Some routes require it along the way.	8,6,230,0	custom=page from=0 end=5
+63132_02	all=none	There are 3 kinds: 'affinity with each character', 'luck', and 'guts'.	8,7,230,0	custom=page from=0 end=2
+63132_03	all=none	Some routes force the story on once you've gone in and out of rooms a set number of times. In those places, play a 2nd and 3rd time and aim for a 100% completion rate.	8,7,230,0	custom=page from=0 end=5
+63132_04	all=none	When attacked at the mansion's front door, dodge the arrow, then pick 'Chase the figure'. The choice in the forest afterward branches on [whether it's like the dream].||'Same as the dream'... the hero is [Ietaka]||'Not like in the dream'... the hero is [Masatsune]||This is only [where Ietaka and Masatsune branch], so later events can still lead to routes with different endings.	8,6,238,0	custom=page from=0 end=13
+63132_05	all=none	'Luck', one of the hidden stats, plays a part. It won't go up unless you try various detours and answer questions honestly.	8,6,230,0	custom=page from=0 end=4
+63169_00	all=none	If you play after converting, names of 'Dragon Knights Glorious' characters come up. Which character you pick then changes your hidden stats.	6,7,232,0	custom=page from=0 end=6
+63169_01	all=none	The scenario changes depending on whether you have 'just one', 'just two', or 'all three'.	8,7,230,0	custom=page from=0 end=3
+63169_02	all=none	Like the item 'Shogo's Lighter', there is an item called the 'Midori Doll'. It's about as important to the story as the lighter. You can get it outside the mansion from Day 3 on.	8,7,230,0	custom=page from=0 end=6
+63169_03	all=none	After the scene where the hero is attacked at the mansion's front door, try chasing the culprit (the attacker)!|That will bring many mysteries about the dolls to light.	8,7,230,0	custom=page from=0 end=6
+63169_04	all=none	The cigarettes never turn up, but you can get the lighter as an item.|You'll find it lying in old man Sakura's... room.	8,7,230,0	custom=page from=0 end=5
+63169_05	all=none	Before dinner on Day 1, pick 'Explore the mansion'.|Go into the [Toilet] then, and you'll get the item 'Handkerchief'.	0,7,238,0	custom=page from=0 end=4
+63169_06	all=none	They're items that convert over to future Pandora MAX Series games.|Which title they carry over to is...|...a secret!	0,7,238,0	custom=page from=0 end=4
+63169_07	all=none	There are two, 'Tell her about the mummy' and 'Tell her about Endo'. They branch on whether or not the hero thinks [the mummy = Endo].	8,7,230,0	custom=page from=0 end=5
+63209_00	all=none	You can get this item without converting.|Steps:|- You must be on your 3rd playthrough or later.|- In your room before dinner on Day 1, pick 'Take a walk outside'.|- When you hear a noise from the bushes, pick 'Stop'.| A squirrel comes out of the bushes, and you get the item [Walnut].	7,6,231,0	custom=page from=0 end=11
+63209_01	all=none	Normal play won't do; you need to convert.|Steps:|- You must be on your 2nd playthrough or later.|- Prologue: in the park, at the choice 'How will you pass the time until the meet-up?', leave it for 5 seconds to take the route where Kana Ogata appears.|- A new choice from the 2nd playthrough on, 'Try smiling', is added, so pick it.|- When Kana Ogata gives you a choice, pick 'Go and see'.|- There are two choices along the way, but nothing changes whichever you pick.| Just keep stubbornly refusing the invitation to the house.| With that, you GET the [White Envelope], an item that carries over to future Pandora MAX Series games!	7,7,230,0	custom=page from=0 end=21
+63209_02	all=none	Normal play won't do; you need to convert.|Steps:|- You must be on your 2nd playthrough or later.|- Prologue: in the park, at the choice 'How will you pass the time until the meet-up?', leave it for 5 seconds to take the route where Kana Ogata appears.|- A new choice from the 2nd playthrough on, 'Try smiling', is added, so pick it.|- When Kana Ogata gives you a choice, pick 'Go and see'.|- There are two choices along the way, but nothing changes whichever you pick.| Just keep stubbornly refusing the invitation to the house.| With that, you GET the [White Envelope], an item that carries over to future Pandora MAX Series games!	8,1,230,0	custom=page from=9 end=21
+63209_03	all=none	Normal play won't do; you need to convert.|Steps:|- You must be on your 2nd playthrough or later.|- Prologue: in the park, at the choice 'How will you pass the time until the meet-up?', leave it for 5 seconds to take the route where Kana Ogata appears.|- A new choice from the 2nd playthrough on, 'Try smiling', is added, so pick it.|- When Kana Ogata gives you a choice, pick 'Go and see'.|- There are two choices along the way, but nothing changes whichever you pick.| Just keep stubbornly refusing the invitation to the house.| With that, you GET the [White Envelope], an item that carries over to future Pandora MAX Series games!	8,2,230,0	custom=page from=18 end=21
+63209_04	all=none	'Walnut', 'White Envelope', 'Dragon Knights Strategy Guide', and 'Bar Donzoko Special Service Coupon': 4 in all.	7,7,231,0	custom=page from=0 end=3
+63243_00	all=none	Normal play won't do; you need to convert.|Steps:|- You must be on your 2nd playthrough or later.|- Prologue: in the park, at the choice 'How will you pass the time until the meet-up?', pick 'Read a book', new from the 2nd playthrough on.|- Characters from Dragon Knights (a trio) then appear.| The trio will quiz you, so answer every question correctly.| With that, you GET the item [Dragon Knights Strategy Guide], which unlocks the 'Hint Collection' in the Extras!	8,7,230,0	custom=page from=0 end=15
+63258_00	all=none	While you have the item 'Dragon Knights Strategy Guide', answer every quiz question correctly once more.|With that, you GET the [Special Service Coupon], an item that carries over to future Pandora MAX Series games!	8,7,230,0	custom=page from=0 end=8
+63258_01	all=none	Scenarios added by converting, and some that appear on certain playthroughs, are called 'extra scenarios' and don't count toward the completion rate.|Only the main story, the [tale at the mansion] of the title, raises it.	7,6,231,0	custom=page from=0 end=8
+63258_02	all=none	Picking one choice:|[0.125%]|Reaching one ending:|[about 3.57%]	8,7,230,0	custom=page from=0 end=5
+63258_03	all=none	They're told apart by whether the staff roll plays.|Good Ending... the staff roll plays|Bad Ending... no staff roll	8,7,230,0	custom=page from=0 end=6
+63284_00	all=none	It isn't as simple as Bad if he dies and Good if he lives.|There are also Good Endings where the hero dies.	8,7,230,0	custom=page from=0 end=5
+63284_01	all=none	Difficult branches include events that change with [items held], [hidden stats/affinity], and [playthrough count].|For example, Kana-chan has 3 endings, depending on [items held] and [affinity].|Endings where everyone survives, which also involve [playthrough count], may be hard.|You'll often reach the same ending, but hang in there and don't give up!	7,6,231,0	custom=page from=0 end=13
+63284_02	all=none	The 'Information' extra holds 25, but the number grows when you get a certain item.|To get it, you must answer every question in the 'Dragon Knights Quiz', one of the branches added by converting.|With that item, the 'Dragon Knights Hint Corner' goes up to 50 questions.	6,3,232,0	custom=page from=0 end=10
+63284_03	all=none	The [?] extras you can't see at first are|'Hundred Ghost Stories', 'Minigames',|'Side Story 1', and 'Side Story 2':|4 in all.	8,7,230,0	custom=page from=0 end=4
+63284_04	all=none	Once you've played even once, it's added to Extras mode.|To see it right away:|1: Pick 'New Game'| (converting doesn't matter)|2: SAVE once the main story starts|3: Reset, then load your data, and 'Hundred Ghost Stories' is added to Extras mode.	7,6,239,0	custom=page from=0 end=9
+63325_00	all=none	You'll be able to pick any story you like and read it freely.|Also, converting that save data in Pandora MAX Series Vol. 3 [Rubbish Blazon] might make something happen.	3,7,243,0	custom=page from=0 end=6
+63325_01	all=none	Good or Bad doesn't matter: reach any ending just once and it gets added.	8,5,230,0	custom=page from=0 end=4
+63325_02	all=none	The main story has several routes where you can play minigames.|Play one there even once, and the item is added to Extras.	8,7,230,0	custom=page from=0 end=4
+63340_00	all=none	From the top:|'Concentration', '15 Puzzle',|'Last One', and 'The King's Wedding':|4 in all.	8,7,230,0	custom=page from=0 end=4
+63340_01	all=none	On your 3rd playthrough or later, pick 'Take a walk outside' in the free time before dinner on Day 1.|Then, when something comes out of the bushes, pick 'Stop'.|Back in your room, pick 'Get up for now', and you can play Concentration.	8,6,230,0	custom=page from=0 end=8
+63340_02	all=none	In 'Concentration', your [clear time] and [misses] set your [score], which decides your [rank].|There are 18 ranks: [13th to 1st kyu, then 1st to 5th dan].|Aim for the top rank, 5th dan!	6,1,232,0	custom=page from=0 end=8
+63340_03	all=none	In the free time before dinner on Day 1, go to the room Koji and Kana are in.|Whether you pick 'Visit someone else's room' or 'Explore the mansion', you can get to Koji Ogata and Kana Ogata's room.|(A route you only pass through if you choose it)	5,1,233,0	custom=page from=0 end=8
+63367_00	all=none	There are 7 kinds in all.|Dragon Knights Glorious... 3 kinds|Mansion of the Calling Dead... 2 kinds|Rubbish Blazon... 1 kind|Gocha-Chiru... 1 kind	4,7,242,0	custom=page from=0 end=5
+63367_01	all=none	After dinner on Day 1 of the main story, you can play it with the cards Maiko brought (a route you always pass through).	8,7,230,0	custom=page from=0 end=5
+63367_02	all=none	You need your 'Dragon Knights Glorious' save data and its CD-ROM.|After converting, [???] turns into [Special Edition].|There, have it read the 'Dragon Knights Glorious' CD-ROM, and you can play Last One: Special Edition.	8,7,230,0	custom=page from=0 end=9
+63367_03	all=none	On 'EASY', your points go up when you continue.|On 'HARD', continuing adds no points.|The other difference is that the [ending] isn't the same.	8,7,230,0	custom=page from=0 end=6
+63367_04	all=none	There are 3 endings in all.|- Clear 'EASY'| Score doesn't matter|- Clear 'HARD'| Average before the captain match:| under 700 points|- Clear 'HARD'| Average before the captain match:| 700 points or more	8,7,230,0	custom=page from=0 end=10
+63402_00	all=none	Play is 3 rounds. (1 round is 4 stages, so 3 rounds x 4 stages = 12 matches.)|An [Intruder Match] may join in. (Then there are 4 rounds in all: 4 rounds x 4 stages = 16 matches.) Getting an intruder has a condition. In each match, [the stage number (1-4) and the last digit (0-9) of your score must be the same number]. (Your only chances are the 12 matches of 3 rounds x 4 stages!)|Example) Round 2, Stage 3|- Win that stage.|- The stage number is [3], so when you win, make the last digit of your score [3].|- You get an [Intruder Match] before the regular 3rd round.|The points added depend on how many cards your opponent holds. It's quite hard, but don't give up and give it a try!	8,8,230,0	custom=page from=0 end=24
+63402_01	all=none	Play is 3 rounds. (1 round is 4 stages, so 3 rounds x 4 stages = 12 matches.)|An [Intruder Match] may join in. (Then there are 4 rounds in all: 4 rounds x 4 stages = 16 matches.) Getting an intruder has a condition. In each match, [the stage number (1-4) and the last digit (0-9) of your score must be the same number]. (Your only chances are the 12 matches of 3 rounds x 4 stages!)|Example) Round 2, Stage 3|- Win that stage.|- The stage number is [3], so when you win, make the last digit of your score [3].|- You get an [Intruder Match] before the regular 3rd round.|The points added depend on how many cards your opponent holds. It's quite hard, but don't give up and give it a try!	8,1,230,0	custom=page from=9 end=24
+63402_02	all=none	Play is 3 rounds. (1 round is 4 stages, so 3 rounds x 4 stages = 12 matches.)|An [Intruder Match] may join in. (Then there are 4 rounds in all: 4 rounds x 4 stages = 16 matches.) Getting an intruder has a condition. In each match, [the stage number (1-4) and the last digit (0-9) of your score must be the same number]. (Your only chances are the 12 matches of 3 rounds x 4 stages!)|Example) Round 2, Stage 3|- Win that stage.|- The stage number is [3], so when you win, make the last digit of your score [3].|- You get an [Intruder Match] before the regular 3rd round.|The points added depend on how many cards your opponent holds. It's quite hard, but don't give up and give it a try!	8,1,230,0	custom=page from=18 end=24
+63402_03	all=none	In the free time before dinner on Day 1, go to the room Maiko and Misa are in.|Whether you pick 'Visit someone else's room' or 'Explore the mansion', you can get to Maiko Ueda and Misa Kanda's room.	4,7,234,0	custom=page from=0 end=6
+63402_04	all=none	Last One has 2 kinds: the 'Point System' and the 'Win System'.|In the Point System, the numbers on your cards count straight toward points, so play big numbers while using the special '2' and '3' cards to add to your opponent's hand.|In the Win System, it's a race to go out first, so try to hang on to your special '8' cards.|You need luck too, though.	6,7,232,0	custom=page from=0 end=12

@@ -29,10 +29,10 @@
    1520
   ],
   "jp": "ああ…お前、^m",
-  "en": "",
+  "en": "Ah... have you been to the student council room yet...?",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1724
   ],
   "jp": "いいえ、まだですけど…それが何か？^L",
-  "en": "",
+  "en": "No, not yet... Why do you ask?",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    2468
   ],
   "jp": "あ、ああ…うん。^m",
-  "en": "",
+  "en": "A-Ah... right. It's just been on my mind, that's all.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    2680
   ],
   "jp": "まあ…あまり遅くならないうちに、^m",
-  "en": "",
+  "en": "Well... I do think you'd better go before it gets too late...",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    2884
   ],
   "jp": "わかってますよ、先生。^m",
-  "en": "",
+  "en": "I know, sir. As soon as I've made up my mind, I'll go straight there.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    3176
   ],
   "jp": "ああ…その、あまり無理せんようにな^L",
-  "en": "",
+  "en": "Ah... just, you know, don't push yourself too hard.",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    3332
   ],
   "jp": "はい、ありがとうございます^L",
-  "en": "",
+  "en": "Right. Thank you, sir.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    3568
   ],
   "jp": "あ、ああ…いや^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "A-Ah... don't mention it[sweat]",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
    5016
   ],
   "jp": "^N01は、職員室を後にした^L",
-  "en": "",
+  "en": "[name] left the staff room behind him.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

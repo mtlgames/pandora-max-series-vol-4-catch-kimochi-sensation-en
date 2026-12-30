@@ -5,10 +5,10 @@
    10004
   ],
   "jp": "マコとの勝負前に、^mこんなトコに来て、^mどういうつもりだ",
-  "en": "",
+  "en": "You've got a match with Mako! What're you doing here!?",
   "max": 56,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,10 +17,10 @@
    10008
   ],
   "jp": "…えっ？^m特に理由なんて^mないけど……",
-  "en": "",
+  "en": "...Huh? No reason, really...",
   "max": 38,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29,10 +29,10 @@
    10012
   ],
   "jp": "そうだ！^mお前、今日は^m宿題あるのか？",
-  "en": "",
+  "en": "Mako knows! D'you have homework today?",
   "max": 38,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -41,10 +41,10 @@
    10016
   ],
   "jp": "う、うん。一応…",
-  "en": "",
+  "en": "Y-Yeah. Some...",
   "max": 16,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    10020
   ],
   "jp": "そうか。^mじゃあ決まりだ。",
-  "en": "",
+  "en": "Okay! Then it's settled!",
   "max": 26,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    10024
   ],
   "jp": "マコが、宿題を^m手伝ってやる",
-  "en": "",
+  "en": "Mako will help you do it!",
   "max": 28,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    10028
   ],
   "jp": "ええっ！？",
-  "en": "",
+  "en": "Whaaat!?",
   "max": 10,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    10032
   ],
   "jp": "夜中まで宿題やって^m明日の勝負で実力が^m出ないとソンだろ？^S^m…だから、^m手伝ってやる",
-  "en": "",
+  "en": "Stay up all night on it, and you'll be no good tomorrow![sync][n]...So Mako will help!",
   "max": 86,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    10036
   ],
   "jp": "うれしいな、助かるよ^mいいよ、別に…",
-  "en": "",
+  "en": "That'd be a lifesaver![n]No, that's okay...",
   "max": 36,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    10040
   ],
   "jp": "そうか？^mお前、頭固いな。^mそれとも、マコが^m信用できないか？",
-  "en": "",
+  "en": "Yeah? You're so stubborn. Or don't you trust Mako?",
   "max": 62,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    10044
   ],
   "jp": "べ、別に^C00ffff；^C808080^mそんなわけじゃ…",
-  "en": "",
+  "en": "N-No[gloom] It's not that...",
   "max": 44,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    10048
   ],
   "jp": "もういいよ。^S^m明日の勝負で、^mマコが天才だって^mことが、お前にも^S^mわかるはずだから。",
-  "en": "",
+  "en": "Fine, forget it![sync][n]Tomorrow's match will show you, too...[sync][n]...that Mako's a genius!",
   "max": 88,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    10052
   ],
   "jp": "じゃあな…！",
-  "en": "",
+  "en": "See ya...!",
   "max": 12,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    10056
   ],
   "jp": "…あらあら。^S^mウォリッシュったら^mまことちゃんを^m怒らせちゃったの？",
-  "en": "",
+  "en": "...My, my.[sync][n]Did you make Makoto-chan angry, Wallish?",
   "max": 70,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    10060
   ],
   "jp": "ええ…彼女が、^mオレの宿題を手伝う^mなんていうんで…",
-  "en": "",
+  "en": "Yeah... She said she'd help me with my homework, so...",
   "max": 52,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    10064
   ],
   "jp": "まあ…^Cff70ff♥^C808080^mあなた、^mそれを断わったの？",
-  "en": "",
+  "en": "My...♥ And you turned her down?",
   "max": 54,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    10068
   ],
   "jp": "まことちゃんに^m手伝ってもらえば、^S^m宿題なんて、あっと^mいうまに終わった^mでしょうに…",
-  "en": "",
+  "en": "If you'd let Makoto-chan help you,[sync][n]your homework would've been done in the blink of an eye...",
   "max": 88,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    10072
   ],
   "jp": "ええ～っ！？^mで、でも……",
-  "en": "",
+  "en": "Whaaat!? B-But...",
   "max": 26,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    10076
   ],
   "jp": "うふふ…^Cff70ff♥^C808080^mいいわ。わたしが^m手伝ってあげる。^S^mまことちゃんほど、^m早くはないかも^mしれないけど…^Cff70ff♥^C808080",
-  "en": "",
+  "en": "Hee hee...♥ Very well. I shall help you instead.[sync][n]I may not be as quick as Makoto-chan, though...♥",
   "max": 134,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    10080
   ],
   "jp": "…あ、ありがとう^mございます。^mしおりセンパイ…",
-  "en": "",
+  "en": "...Th-Thank you, Shiori-senpai...",
   "max": 48,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    10084
   ],
   "jp": "やったー！^m宿題が終わった！！",
-  "en": "",
+  "en": "Yesss! My homework's done!!",
   "max": 30,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
    10088
   ],
   "jp": "うふふ…^Cff70ff♥^C808080^S^mウォリッシュに、^m喜んでもらえて^mうれしいわ",
-  "en": "",
+  "en": "Hee hee...♥[sync][n]I'm glad to see you so happy, Wallish.",
   "max": 74,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    10092
   ],
   "jp": "マジに感謝します、^mしおりセンパイ！^S^m本当にありがとう^mございました！！^mそれじゃあ…！",
-  "en": "",
+  "en": "I seriously owe you, Shiori-senpai![sync][n]Thank you so much!! Well, see you...!",
   "max": 90,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,10 +281,10 @@
    10096
   ],
   "jp": "そうこなくっちゃ！^m…安心しろよ。^mマコは天才だから",
-  "en": "",
+  "en": "Now you're talking! ...Relax. Mako's a genius!",
   "max": 52,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,10 +293,10 @@
    10100
   ],
   "jp": "やったー！^m宿題が終わった！！",
-  "en": "",
+  "en": "Yesss! My homework's done!!",
   "max": 30,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    10104
   ],
   "jp": "よかったな",
-  "en": "",
+  "en": "Isn't that great!",
   "max": 10,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,10 +317,10 @@
    10108
   ],
   "jp": "ああ、ありがとう。^mまことちゃん！",
-  "en": "",
+  "en": "Yeah, thanks, Makoto-chan!",
   "max": 34,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
    10112
   ],
   "jp": "まあ…！",
-  "en": "",
+  "en": "My...!",
   "max": 8,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -341,10 +341,10 @@
    10116
   ],
   "jp": "ウォリッシュったら^mまことちゃんと^m一緒にお勉強…？^S^mめずらしい^m組み合わせね",
-  "en": "",
+  "en": "Wallish, studying together with Makoto-chan...?[sync][n]What an unusual pair.",
   "max": 80,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -353,10 +353,10 @@
    10120
   ],
   "jp": "…別に、^mめずらしくないよ。^S^m宿題を手伝ってた^mだけだもん",
-  "en": "",
+  "en": "...It's not unusual.[sync][n]Mako was just helping with homework!",
   "max": 60,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -365,10 +365,10 @@
    10124
   ],
   "jp": "まあ、宿題だったら^mわたしが手伝って^mあげたのに……",
-  "en": "",
+  "en": "My, if it was homework, I would have helped him...",
   "max": 52,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -377,10 +377,10 @@
    10128
   ],
   "jp": "いいんだよ。^m天才のマコが^m手伝ったんだから",
-  "en": "",
+  "en": "No need! He had Mako, and Mako's a genius!",
   "max": 44,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -389,10 +389,10 @@
    10132
   ],
   "jp": "天才ねえ……",
-  "en": "",
+  "en": "A genius, hmm...",
   "max": 12,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -401,10 +401,10 @@
    10136
   ],
   "jp": "ハ、ハハハハハ…",
-  "en": "",
+  "en": "Ha, hahahaha...",
   "max": 16,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
    10140
   ],
   "jp": "おーい、^m誰か止めてくれよ、^mこのふたり……^C00ffff◇^C808080",
-  "en": "",
+  "en": "Heyyy, somebody stop these two...[sweat]",
   "max": 62,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -425,10 +425,10 @@
    10144
   ],
   "jp": "うふふ…^Cff70ff♥^C808080^S^m今日のところは^mそういうことに^mしておくわ。",
-  "en": "",
+  "en": "Hee hee...♥[sync][n]For today, we'll leave it at that.",
   "max": 74,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,10 +437,10 @@
    10148
   ],
   "jp": "……じゃあね、^mウォリッシュ^Cff70ff♥^C808080^S^m浮気なんてしては、^m^W0015だ・め・よ^W0080^Cff70ff♥^C808080",
-  "en": "",
+  "en": "...Farewell, Wallish♥[sync][n]And no cheating on me. That's a [W0015]no-no-no[W0080]♥",
   "max": 110,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -449,10 +449,10 @@
    10152
   ],
   "jp": "ウォリッシュ、^m…ってなんだ？",
-  "en": "",
+  "en": "What's a 'Wallish'?",
   "max": 30,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -461,10 +461,10 @@
    10156
   ],
   "jp": "さ、さあ…^C00ffff；^C808080^mなんだろうね？",
-  "en": "",
+  "en": "W-Who knows...[gloom] Beats me.",
   "max": 44,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -473,10 +473,10 @@
    10160
   ],
   "jp": "何慌ててんだよ、^mおかしな奴だな。",
-  "en": "",
+  "en": "What're you so jumpy for? Weirdo.",
   "max": 34,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -485,10 +485,10 @@
    10164
   ],
   "jp": "……ま、いいや。^mとりあえず、^m宿題は終わったし",
-  "en": "",
+  "en": "...Eh, okay. At least your homework's done.",
   "max": 48,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -497,10 +497,10 @@
    10168
   ],
   "jp": "まことちゃん、^mマジにありがとな。^mホント助かったよ",
-  "en": "",
+  "en": "Seriously, thanks, Makoto-chan. You really saved me.",
   "max": 52,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -509,10 +509,10 @@
    10172
   ],
   "jp": "気にするなよ。^mこれで明日の勝負に^m打ち込めるだろ？^S^mマコは、楽しみに^mしてんだからな！",
-  "en": "",
+  "en": "Don't mention it! Now you can focus on tomorrow, right?[sync][n]Mako's looking forward to it, y'know!",
   "max": 90,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -521,10 +521,10 @@
    10176
   ],
   "jp": "ああ、わかってる。^mそれじゃあ、^m明日、美術室で！",
-  "en": "",
+  "en": "Yeah, I know. Well, see you in the art room tomorrow!",
   "max": 50,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -533,10 +533,10 @@
    10180
   ],
   "jp": "約束だぞ！",
-  "en": "",
+  "en": "It's a promise!",
   "max": 10,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -545,10 +545,10 @@
    10184
   ],
   "jp": "…あら、^mまた会ったわね^Cff70ff♥^C808080",
-  "en": "",
+  "en": "...Oh my, we meet again♥",
   "max": 42,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -557,10 +557,10 @@
    10188
   ],
   "jp": "しおりセンパイ！^S^mさっきは、^m本当にありがとう^mございました！！",
-  "en": "",
+  "en": "Shiori-senpai![sync][n]Thank you so much for before!!",
   "max": 66,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -569,10 +569,10 @@
    10192
   ],
   "jp": "あら、いいのよ。^S^mウォリッシュの^mお手伝いができて^mうれしいわ^Cff70ff♥^C808080",
-  "en": "",
+  "en": "Oh, it was nothing.[sync][n]I'm happy I could be of help to you, Wallish♥",
   "max": 82,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -581,10 +581,10 @@
    10196
   ],
   "jp": "それじゃあ！",
-  "en": "",
+  "en": "Well, see you!",
   "max": 12,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,10 +593,10 @@
    10200
   ],
   "jp": "明日の勝負、^mマコは、楽しみに^mしてんだからな！",
-  "en": "",
+  "en": "Mako can't wait for tomorrow's match, y'know!",
   "max": 48,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -605,10 +605,10 @@
    10204
   ],
   "jp": "ああ、わかってる。^mそれじゃあ、^m明日、美術室で！",
-  "en": "",
+  "en": "Yeah, I know. Well, see you in the art room tomorrow!",
   "max": 50,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -617,10 +617,10 @@
    10208
   ],
   "jp": "約束だぞ！",
-  "en": "",
+  "en": "It's a promise!",
   "max": 10,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

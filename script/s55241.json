@@ -5,10 +5,10 @@
    4796
   ],
   "jp": "あれ？^m何か落ちてるぞ。^mなんだこれ…",
-  "en": "",
+  "en": "Huh? Somebody dropped something. What's this...?",
   "max": 38,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,10 +17,10 @@
    4800
   ],
   "jp": "これは匂い袋だ。^m……う～ん、^mいい匂いがする…",
-  "en": "",
+  "en": "It's a scented sachet. ...Mmm, it smells so nice...",
   "max": 48,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29,10 +29,10 @@
    4804
   ],
   "jp": "あ……",
-  "en": "",
+  "en": "Ah...",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -41,10 +41,10 @@
    4808
   ],
   "jp": "もしかして…これ、^mあなたのですか？",
-  "en": "",
+  "en": "Excuse me... is this yours, by any chance?",
   "max": 36,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    4812
   ],
   "jp": "ええ、そうですわ。^m拾っていただいて、^m助かりました。^M本当にありがとう^mございます",
-  "en": "",
+  "en": "Yes, it is. You have been a great help in finding it.[wait]Thank you very much.",
   "max": 84,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    4816
   ],
   "jp": "あ、そんな…^C00ffff；^Cffffff^mお礼をいわれる程の^mことじゃ……",
-  "en": "",
+  "en": "Oh, no...[C00ffff]；[Cffffff] It's nothing you need to thank me for...",
   "max": 64,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    4820
   ],
   "jp": "ちづるさん、^m見つかったの？",
-  "en": "",
+  "en": "Chizuru-san, did you find it?",
   "max": 28,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    4824
   ],
   "jp": "ええ、この方が^m拾って下さって…",
-  "en": "",
+  "en": "Yes, this gentleman picked it up for me...",
   "max": 32,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    4828
   ],
   "jp": "そうなんだ。^mよかったね",
-  "en": "",
+  "en": "Did he? Oh, good.",
   "max": 24,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    4832
   ],
   "jp": "ええ。^m本当にありがとう^mございました",
-  "en": "",
+  "en": "Indeed. Thank you very much.",
   "max": 38,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    4836
   ],
   "jp": "い、いえ^C00ffff；^Cffffff^S^mこれくらい、^mどうってこと^mないですから…",
-  "en": "",
+  "en": "N-No[C00ffff]；[Cffffff][sync][n]It was nothing, really...",
   "max": 72,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    4840
   ],
   "jp": "…それでは、^mごきげんよう…",
-  "en": "",
+  "en": "...Then I bid you good day...",
   "max": 28,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    4844
   ],
   "jp": "…さてと、^mオレも行くか…",
-  "en": "",
+  "en": "...Well, guess I'd better get going too...",
   "max": 26,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    4848
   ],
   "jp": "あ、さっきの！",
-  "en": "",
+  "en": "Oh, you're the one from before!",
   "max": 14,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    4852
   ],
   "jp": "…まあ、^mよく会いますわね",
-  "en": "",
+  "en": "...My. We do seem to meet often.",
   "max": 26,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    4856
   ],
   "jp": "そ、そうですね",
-  "en": "",
+  "en": "Y-Yeah, we do.",
   "max": 14,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    4860
   ],
   "jp": "先程は、^m本当にありがとう^mございました",
-  "en": "",
+  "en": "Thank you very much for your help earlier.",
   "max": 40,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    4864
   ],
   "jp": "あ、いえ…",
-  "en": "",
+  "en": "Oh, no problem...",
   "max": 10,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    4868
   ],
   "jp": "…では、これで",
-  "en": "",
+  "en": "...Now, if you will excuse me.",
   "max": 14,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    4872
   ],
   "jp": "じゃあね…！",
-  "en": "",
+  "en": "Bye now...!",
   "max": 12,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    4876
   ],
   "jp": "は、はい…^Cff70ff♥^Cffffff",
-  "en": "",
+  "en": "Y-Yeah...[Cff70ff][heart][Cffffff]",
   "max": 28,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
    4880
   ],
   "jp": "…さてと、^mオレも行くか…",
-  "en": "",
+  "en": "...Well, guess I'd better get going too...",
   "max": 26,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

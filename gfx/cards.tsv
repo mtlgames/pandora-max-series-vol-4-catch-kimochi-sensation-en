@@ -1,0 +1,37 @@
+img	clear	text	box	style
+34892_00	all=none	One February	0,0,80,32	font=round fill=#ffffff stroke=1,#414141 size=13
+34897_00	all=none	Next|morning	0,0,64,32	font=round fill=#ffffff stroke=1,#414141 size=14
+34946_00	all=none	...That night	0,0,120,24	font=round fill=#ffffff stroke=1,#414141 size=17
+34947_00	all=none	Next day, after school	0,0,128,24	font=round fill=#ffffff stroke=1,#414141 size=14 xscale=0.82
+34966_00	all=none	And then... after school	0,0,192,24	font=round fill=#ffffff stroke=1,#414141 size=17
+34968_00	all=none	And then... a while later	0,0,216,24	font=round fill=#ffffff stroke=1,#414141 size=17
+34975_00	all=none	Meanwhile, in the council room...	0,0,256,32	font=round fill=#ffffff stroke=1,#414141 size=17
+34978_00	all=none	The next day, it happened.	0,0,216,24	font=round fill=#ffffff stroke=1,#414141 size=17
+35023_00	all=none	And then... one Sunday	0,0,232,32	font=round fill=#ffffff stroke=1,#414141 size=17
+61185_50	all=none	A while later	0,0,88,24	font=round fill=#ffffff stroke=1,#414141 size=14
+35089_00	all=none	Episode One	0,0,200,34	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=15
+35089_00		Labyrinth of Lament	0,40,200,38	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=17
+35093_00	all=none	Episode Two	0,0,200,34	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=15
+35093_00		Flower Blooming in the Abyss	0,40,200,38	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=13
+35097_00	all=none	Episode Three	0,0,200,34	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=15
+35097_00		Sleep in the Deep Forest	0,40,200,38	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=15
+35101_00	all=none	Episode Four	0,0,200,34	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=15
+35101_00		The Girl Doll	0,40,200,38	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=19
+35105_00	all=none	Episode Five	0,0,200,34	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=15
+35105_00		Daughter of the Silver Wheel	0,40,200,38	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=13
+35109_00	all=none	Episode Six	0,0,200,34	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=15
+35109_00		Insects Crawling in the Dark	0,40,200,38	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=13
+35113_00	all=none	Episode Seven	0,0,200,34	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=15
+35113_00		Prey of the Snare	0,40,200,38	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=18
+35032_00	all=none	A Day in the Life of|an Exam Student	0,1,144,34	font=sans-cond-b fill=#ffac20 stroke=1,#201000 shadow=1,1,#201000 size=14 spacing=1
+35032_00		~The End~	0,39,144,22	font=sans-cond-b fill=#ffac20 stroke=1,#201000 shadow=1,1,#201000 size=17
+35035_00	all=none	An Exam Student's|Morning	0,1,136,34	font=sans-cond-b fill=#20a4ff stroke=1,#001018 shadow=1,1,#001018 size=14 spacing=1
+35035_00		~The End~	0,39,136,22	font=sans-cond-b fill=#20a4ff stroke=1,#001018 shadow=1,1,#001018 size=17
+35038_00	all=none	It Began with a Fairy Tale	0,1,200,34	font=sans-cond-b fill=#ee7383 stroke=1,#180808 shadow=1,1,#180808 size=14 spacing=1
+35038_00		~The End~	0,39,200,22	font=sans-cond-b fill=#ee7383 stroke=1,#180808 shadow=1,1,#180808 size=17
+35042_00	all=none	Legend of Oracle	0,1,200,34	font=sans-cond-b fill=#8be69c stroke=1,#101810 shadow=1,1,#101810 size=14 spacing=1
+35042_00		~The End~	0,39,200,22	font=sans-cond-b fill=#8be69c stroke=1,#101810 shadow=1,1,#101810 size=17
+35117_02	0,33,256,47=none	This is as far as the trial version goes.|Look forward to the full game!	0,35,256,44	font=sans-cond-b size=14 fill=#de0808 stroke=2,#ffffff spacing=7
+19385_00	10,50,300,72=#ffffff	“....”	40,60,240,56	font=sans-b size=72 fill=#000000 tracking=4
+20913_00		Please wait|a moment.	90,80,140,56	custom=overprint area=146,20,28,204 ink=#080808 dark=200 rim=2 font=serif-b size=20 fill=#080808 spacing=8
+33835_00		Legend of Oracle	6,75,244,24	custom=overprint area=4,74,250,26 ink=#ffffff,#625229,#deded5 skip=#41624a font=serif-b size=22 fill=#625229 stroke=2,#ffffff tracking=1

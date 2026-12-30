@@ -17,10 +17,10 @@
    792
   ],
   "jp": "それに、今の^N01には、^m",
-  "en": "",
+  "en": "Besides, there was one person in particular whom [name] did not want to find out right now.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1428
   ],
   "jp": "^Cffff00あゆり^C808080ちゃん…^L",
-  "en": "",
+  "en": "[Cffff00]Ayuri[/]-chan...",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    3056
   ],
   "jp": "……やあ。^m",
-  "en": "",
+  "en": "......Well, well. So you have come too, [Cffff00]Ayuri[/]-kun.",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    3268
   ],
   "jp": "クラスメイトである、^m",
-  "en": "",
+  "en": "I take it, then, that you are siding with him, as he is your classmate...",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    4628
   ],
   "jp": "は、はい…^Cffff00聖悟^C808080さん^L",
-  "en": "",
+  "en": "Y-Yes... [Cffff00]Seigo[/]-san.",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    5536
   ],
   "jp": "^Cffff00あゆり^C808080も同じ気持ちのようだ。^m",
-  "en": "",
+  "en": "[Cffff00]Ayuri[/] seemed to feel the same way. She looked anxiously from [name] to [Cffff00]Seigo[/] and back.[wait]If he explained, she would surely understand. But it might hurt her.[wait]He was finally working up the courage to tell her how he felt. He couldn't have that happen now.",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -224,7 +224,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -236,7 +236,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -248,7 +248,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -260,7 +260,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -293,10 +293,10 @@
    6824
   ],
   "jp": "……何が望みなんだよ^L",
-  "en": "",
+  "en": "......What is it you want?",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

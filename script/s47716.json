@@ -17,10 +17,10 @@
    1268
   ],
   "jp": "^N01は、バリケードの鍵穴に、^m",
-  "en": "",
+  "en": "[name] tried the key he'd picked up in the barricade's keyhole.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

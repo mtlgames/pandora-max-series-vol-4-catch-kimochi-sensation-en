@@ -17,10 +17,10 @@
    608
   ],
   "jp": "…あれ？　入口のところに誰かいる。^m",
-  "en": "",
+  "en": "...Huh? Somebody's at the entrance. From behind, it looks like......",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    2740
   ],
   "jp": "見～つけた！^L",
-  "en": "",
+  "en": "Fouuund you!",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    2872
   ],
   "jp": "^Cffff00まこと^C808080ちゃんじゃないか！^m",
-  "en": "",
+  "en": "Hey, [Cffff00]Makoto[/]-chan! What a coincidence, running into you in a place like this.",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    3392
   ],
   "jp": "偶然…？^m",
-  "en": "",
+  "en": "Coincidence...? What're you talking about? [Cffff00]Mako[/] came all this way just to see you!",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 54,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    3640
   ],
   "jp": "ええっ⁉　な、なんでまた…？^L",
-  "en": "",
+  "en": "Whaaat!? B-But why...?",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    4092
   ],
   "jp": "…バカだなあ、そんなこともわかんない^m",
-  "en": "",
+  "en": "...You're such a dummy. You can't even figure that out? 'Cause Mako wanted to see you, duh!",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -224,7 +224,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    4344
   ],
   "jp": "え、ええっ…⁉^m",
-  "en": "",
+  "en": "H-Huh...!? You came all this way just for that...?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -260,7 +260,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -281,10 +281,10 @@
    5044
   ],
   "jp": "…そ^Cff70ff♥^C808080　じゃあな！^L",
-  "en": "",
+  "en": "...Yup♥ See ya!",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    6216
   ],
   "jp": "…な、なんだったんだ？^L",
-  "en": "",
+  "en": "...Wh-What was that all about?",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
    7576
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -341,10 +341,10 @@
    7628
   ],
   "jp": "見～つけた！^L",
-  "en": "",
+  "en": "Fouuund you!",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -365,10 +365,10 @@
    7760
   ],
   "jp": "……え？^m",
-  "en": "",
+  "en": "......Huh? Uhh, who are you again?",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,7 +380,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -389,10 +389,10 @@
    8416
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -401,10 +401,10 @@
    8468
   ],
   "jp": "…えへへ、わかんない？^L",
-  "en": "",
+  "en": "...Eheheh, can't you tell?",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -425,10 +425,10 @@
    8612
   ],
   "jp": "…ご、ごめん^C00ffff；^C808080　どこかで会ったような^m",
-  "en": "",
+  "en": "...S-Sorry[gloom] I feel like we've met somewhere, but I can't quite remember.........",
   "max": 54,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -440,7 +440,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -452,7 +452,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -473,10 +473,10 @@
    9396
   ],
   "jp": "^Cffff00日比野まこと^C808080、覚えといて^L",
-  "en": "",
+  "en": "[Cffff00]Makoto Hibino[/]. Don't you forget it!",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -497,10 +497,10 @@
    9564
   ],
   "jp": "あ、オレは^Cffff00^N00^N01^C808080^L",
-  "en": "",
+  "en": "Oh, I'm [Cffff00][name] [family][/].",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -521,10 +521,10 @@
    10024
   ],
   "jp": "うん、知ってる^L",
-  "en": "",
+  "en": "Yeah, I know.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -545,10 +545,10 @@
    10160
   ],
   "jp": "えっ？　なんで…？^L",
-  "en": "",
+  "en": "Huh? How come...?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -569,10 +569,10 @@
    10604
   ],
   "jp": "ダ～メ！^m",
-  "en": "",
+  "en": "Nuh-uh! That's a trade secret, so I'm not telling!",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -584,7 +584,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -605,10 +605,10 @@
    10784
   ],
   "jp": "は、はあ……？^L",
-  "en": "",
+  "en": "Uh, huh......?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -629,10 +629,10 @@
    11224
   ],
   "jp": "…さてと、それじゃあバイバイ！^L",
-  "en": "",
+  "en": "...Welp, bye-bye!",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -653,10 +653,10 @@
    11376
   ],
   "jp": "えっ⁉　もう行っちゃうの？^L",
-  "en": "",
+  "en": "Huh!? You're leaving already?",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -677,10 +677,10 @@
    11828
   ],
   "jp": "こう見えても、^Cffff00マコ^C808080は忙しいんだ。^m",
-  "en": "",
+  "en": "[Cffff00]Mako[/] might not look it, but Mako's a busy girl. So quit holding me up!",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -692,7 +692,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -713,10 +713,10 @@
    12044
   ],
   "jp": "…あ、ゴメン^L",
-  "en": "",
+  "en": "...Oh, sorry.",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -737,10 +737,10 @@
    12688
   ],
   "jp": "じゃあな！^L",
-  "en": "",
+  "en": "See ya!",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -761,10 +761,10 @@
    13836
   ],
   "jp": "…な、なんだったんだ？^L",
-  "en": "",
+  "en": "...Wh-What was that all about?",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -785,10 +785,10 @@
    14504
   ],
   "jp": "^Cffff00日比野まこと^C808080、覚えといて^L",
-  "en": "",
+  "en": "[Cffff00]Makoto Hibino[/]. Don't you forget it!",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

@@ -29,10 +29,10 @@
    1244
   ],
   "jp": "……まあ。^m",
-  "en": "",
+  "en": "......My. What an amusing new student you are. I am [Cffff00]Chizuru Ichimatsu[/].",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    1496
   ],
   "jp": "あ、どーも…。^m",
-  "en": "",
+  "en": "Oh, hey there... I'm...... I mean, my name is [name] [family][gloom]",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    1824
   ],
   "jp": "では、学園生活を楽しんでくださいね^L",
-  "en": "",
+  "en": "Well then, please do enjoy your life at the academy.",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    2120
   ],
   "jp": "は、はい…！^L",
-  "en": "",
+  "en": "Y-Yes...!",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    3780
   ],
   "jp": "^Cffff00ちづる^C808080の微笑みに見送られながら、^m",
-  "en": "",
+  "en": "Seen off by [Cffff00]Chizuru[/]'s smile, [name] left the Class 3-B room.",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

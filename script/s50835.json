@@ -29,10 +29,10 @@
    1596
   ],
   "jp": "…ふふっ、^m",
-  "en": "",
+  "en": "...Hee hee, you're wandering around the school again, aren't you?♥",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1800
   ],
   "jp": "…え、そうだけど、^m",
-  "en": "",
+  "en": "...Huh? Well, yeah, I am. What are you up to, [Cffff00]Ayuri[/]-chan?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    2096
   ],
   "jp": "今日は、日直なの。^m",
-  "en": "",
+  "en": "I'm on class duty today. I'll be going home soon, though. How about you?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    2288
   ],
   "jp": "オ、オレ？^L",
-  "en": "",
+  "en": "M-Me?",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    2960
   ],
   "jp": "これから、^Cffff00まこと^C808080って子と勝負する。^m",
-  "en": "",
+  "en": "I'm about to go duel that [Cffff00]Makoto[/] kid... If I told her that, [Cffff00]Ayuri[/]-chan would worry, wouldn't she?",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    3996
   ],
   "jp": "…じ、実はちょっと用事があってさ。^m",
-  "en": "",
+  "en": "...A-Actually, there's something I've gotta do. So I have to stay late.",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,7 +236,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
    4288
   ],
   "jp": "…そうなんだ。^m",
-  "en": "",
+  "en": "...I see. So you can't go home yet.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -272,7 +272,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -293,10 +293,10 @@
    4472
   ],
   "jp": "うん……^L",
-  "en": "",
+  "en": "Yeah......",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,10 +317,10 @@
    4688
   ],
   "jp": "それじゃ、わたし帰るから。^m",
-  "en": "",
+  "en": "Well then, I'm heading home. ...Bye-bye.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -332,7 +332,7 @@
   "en": "",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -353,10 +353,10 @@
    4872
   ],
   "jp": "ああ、また明日^L",
-  "en": "",
+  "en": "Yeah, see you tomorrow.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

@@ -1,0 +1,69 @@
+# minigames
+img	clear	text	box	style
+39077_29			40,0,200,48	custom=scrub ink=quiz
+39077_29		Quiz	40,0,192,48	font=round size=38 fill=#c58bee shadow=3,3,#080808 tracking=8
+3959_01			0,0,136,48	custom=scrub ink=rainbow
+3959_01		Rainbow	2,4,132,40	font=round size=30 fill=#ff0000 shadow=2,2,#080808 align=r
+3959_07			0,0,136,48	custom=scrub ink=rainbow
+3959_07		Peak	10,4,124,40	font=round size=30 fill=#ff0000 shadow=2,2,#080808 align=l
+60532_21			0,0,240,48	custom=scrub ink=foresight
+60532_21		Foresight	20,4,200,40	font=round size=32 fill=#291818 tracking=3
+3488_09			30,0,210,48	custom=scrub ink=race
+3488_09		Obstacle Race	30,3,206,42	font=round size=27 fill=#ff0000 shadow=2,2,#080808
+39077_15	23,0,73,24=none	Normal	23,0,73,24	font=round size=15 fill=#ff7b7b stroke=1,#733939 shadow=1,1,#080808 align=l
+39077_16	14,0,82,24=none	Time Attack	14,0,82,24	font=round size=15 fill=#ff7b7b stroke=1,#733939 shadow=1,1,#080808 align=l
+60532_17	23,0,73,24=none	Normal	23,0,73,24	font=round size=15 fill=#ff7b7b stroke=1,#733939 shadow=1,1,#080808 align=l
+60532_18	21,0,75,24=none	Trans	21,0,75,24	font=round size=15 fill=#ff7b7b stroke=1,#733939 shadow=1,1,#080808 align=l
+60532_19	17,0,79,24=none	Remains	17,0,79,24	font=round size=15 fill=#ff7b7b stroke=1,#733939 shadow=1,1,#080808 align=l
+39077_19	all=none	Timer	0,0,112,16	font=sans-cond-b size=13 fill=#ff9400 stroke=1,#080800
+39077_20	all=none	Genre Select	0,0,112,16	font=sans-cond-b size=13 fill=#ff9400 stroke=1,#080800
+39077_21	all=none	Choices	0,0,112,16	font=sans-cond-b size=13 fill=#ff9400 stroke=1,#080800
+39077_23	all=none	Hearts	0,0,112,16	font=sans-cond-b size=13 fill=#ff9400 stroke=1,#080800
+39077_22	all=none	2-way	0,0,32,16	font=sans-cond-b size=13 fill=#f683bd stroke=1,#080808 xscale=0.86
+39077_22		3-way	32,0,32,16	font=sans-cond-b size=13 fill=#f683bd stroke=1,#080808 xscale=0.86
+39077_22		4-way	64,0,32,16	font=sans-cond-b size=13 fill=#f683bd stroke=1,#080808 xscale=0.86
+3959_02	all=none	Matches	0,0,112,16	font=sans-cond-b size=13 fill=#e68300 stroke=1,#080000
+3959_03	all=none	Lanes	0,0,112,16	font=sans-cond-b size=13 fill=#e68300 stroke=1,#080000
+3959_05	all=none	5	0,0,32,16	font=sans-b size=13 fill=#f66a6a stroke=1,#100800
+3959_05		6	32,0,32,16	font=sans-b size=13 fill=#f66a6a stroke=1,#100800
+3959_05		7	64,0,32,16	font=sans-b size=13 fill=#f66a6a stroke=1,#100800
+39077_17			17,0,31,16	custom=scrub ink=button grow=0
+39077_17			65,0,31,16	custom=scrub ink=button grow=0
+39077_17		OK	16,0,32,16	font=sans-cond-b size=13 fill=#4aace6 stroke=1,#292929
+39077_17		Back	64,0,32,16	font=sans-cond-b size=13 fill=#4aace6 stroke=1,#292929
+39077_27	10,5,20,18=inpaint 47,5,20,18=inpaint	Q.	8,6,20,16	font=sans-b size=14 fill=#297b6a stroke=1,#f6f6de align=r
+39077_45	47,15,26,18=inpaint	total	46,16,29,16	font=sans-cond-b size=13 fill=#008bd5 stroke=1,#ffffff
+39077_45	47,44,26,18=inpaint	total	46,45,29,16	font=sans-cond-b size=13 fill=#008bd5 stroke=1,#ffffff
+39077_39	all=none	Not	0,4,48,44	font=round size=24 stroke=1,#ffffee stroke2=1,#6a6a52 fill=#20ff7b align=r
+39077_39		correct	0,50,96,44	font=round size=28 stroke=1,#ffffee stroke2=1,#6a6a52 fill=#20ff7b
+39077_40	0,0,96,49=none	Correct	0,4,96,44	font=round size=28 stroke=1,#ffffee stroke2=1,#6a6a52 fill=#ff6a4a
+39077_41	all=none	You Win!	0,0,120,48	font=round size=24 fill=#c50062 stroke=3,#ffffff
+39077_42	all=none	You Lose...	0,0,176,48	font=round size=29 fill=#0062a4 stroke=3,#ffffff
+39077_44	0,0,164,40=none	Your Turn	0,0,164,40	font=round size=27 fill=#008bd5 stroke=2,#ffffff stroke2=2,#ffcd5a
+39077_47	all=none	Games|Hobbies	0,0,40,32	font=sans-cond-b size=11 fill=#00007b stroke=1,#ffffff shadow=1,1,#00298b spacing=1 xscale=0.90
+39077_48	all=none	Manga|Anime	0,0,40,32	font=sans-cond-b size=11 fill=#00007b stroke=1,#ffffff shadow=1,1,#00298b spacing=1 xscale=1.00
+39077_49	all=none	Books	0,0,32,24	font=sans-cond-b size=11 fill=#00007b stroke=1,#ffffff shadow=1,1,#00298b spacing=1 xscale=0.90
+39077_50	all=none	Biology	0,0,32,24	font=sans-cond-b size=11 fill=#00007b stroke=1,#ffffff shadow=1,1,#00298b spacing=1 xscale=0.73
+39077_51	all=none	History	0,0,32,24	font=sans-cond-b size=11 fill=#00007b stroke=1,#ffffff shadow=1,1,#00298b spacing=1 xscale=0.79
+39077_52	all=none	Showbiz|Movies	0,0,40,32	font=sans-cond-b size=11 fill=#00007b stroke=1,#ffffff shadow=1,1,#00298b spacing=1 xscale=0.88
+39077_53	all=none	Sports	0,0,48,16	font=sans-cond-b size=11 fill=#00007b stroke=1,#ffffff shadow=1,1,#00298b spacing=1 xscale=1.00
+39077_54	all=none	Food	0,0,32,24	font=sans-cond-b size=11 fill=#00007b stroke=1,#ffffff shadow=1,1,#00298b spacing=1 xscale=1.00
+39077_55	all=none	Math|Science	0,0,40,32	font=sans-cond-b size=11 fill=#00007b stroke=1,#ffffff shadow=1,1,#00298b spacing=1 xscale=0.97
+39077_56	all=none	Medicine|Psychology	0,0,48,32	font=sans-cond-b size=11 fill=#00007b stroke=1,#ffffff shadow=1,1,#00298b spacing=1 xscale=0.80
+39077_57	all=none	Occult	0,0,40,16	font=sans-cond-b size=11 fill=#00007b stroke=1,#ffffff shadow=1,1,#00298b spacing=1 xscale=1.00
+39077_58	all=none	Sci-Fi	0,0,32,24	font=sans-cond-b size=11 fill=#00007b stroke=1,#ffffff shadow=1,1,#00298b spacing=1 xscale=1.00
+39077_59	all=none	Cars	0,0,48,24	font=sans-cond-b size=11 fill=#00007b stroke=1,#ffffff shadow=1,1,#00298b spacing=1 xscale=1.00
+39077_60	all=none	Words	0,0,32,24	font=sans-cond-b size=11 fill=#00007b stroke=1,#ffffff shadow=1,1,#00298b spacing=1 xscale=0.87
+39077_61	all=none	Culture	0,0,32,24	font=sans-cond-b size=11 fill=#00007b stroke=1,#ffffff shadow=1,1,#00298b spacing=1 xscale=0.77
+39077_62	all=none	Computers	0,0,48,16	font=sans-cond-b size=11 fill=#00007b stroke=1,#ffffff shadow=1,1,#00298b spacing=1 xscale=0.84
+39077_63	all=none	Trivia	0,0,48,16	font=sans-cond-b size=11 fill=#00007b stroke=1,#ffffff shadow=1,1,#00298b spacing=1 xscale=1.00
+39077_65	all=none	Anything	0,0,48,16	font=sans-cond-b size=11 fill=#00007b stroke=1,#ffffff shadow=1,1,#00298b spacing=1 xscale=1.00
+39077_66	all=none	Random	0,0,48,16	font=sans-cond-b size=11 fill=#00007b stroke=1,#ffffff shadow=1,1,#00298b spacing=1 xscale=1.00
+3670_04	all=none	On your marks~	0,0,160,32	fill=#de6a94 stroke=3,#ffffc5 font=round size=19
+3670_05	all=none	Get se~~~t...	0,0,160,32	fill=#de6a94 stroke=3,#ffffc5 font=round size=20
+3670_06	all=none	Go!!	0,0,160,40	fill=#de6a94 stroke=3,#ffffc5 font=round size=29
+3705_12	all=none	Goooal!	0,0,160,40	fill=#00a4de stroke=3,#ffffc5 font=round size=28
+29862_07	21,6,20,20=#fff6bd	sec	22,8,21,18	font=sans-cond-b size=13 fill=#c50062 stroke=1,#eebdde
+29862_15	all=none	Game Sta~rt!	0,0,232,32	font=round size=24 fill=#ee3110 stroke=2,#ffffff
+29862_16	all=none	Correct placement.	0,0,208,32	font=round size=21 fill=#00ac00 stroke=1,#004a00 stroke2=2,#ffffff
+36341_07	all=none	Picture|Diary	0,0,200,88	font=round size=33 fill=#ff4a52 stroke=3,#62ee6a stroke2=4,#ffffcd spacing=4

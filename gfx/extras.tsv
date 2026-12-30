@@ -1,0 +1,129 @@
+img	clear	text	box	style
+25740_01	0,0,80,43=none 0,51,80,29=none		0,0,1,1	custom=wipe area=0,43,80,8 ink=#ff5a00,#ff7b10,#e63900,#ffffff,#ffd5d5 tol=40 how=tex
+25740_01		Gocha-|Chiru!	0,17,80,38	font=round size=16 spacing=-1 fill=#ff5a00 stroke=2,#ffffff stroke2=1,#a01830
+25740_01		Chiru-chan|Goes Fishing	0,55,80,23	font=sans-cond-b size=11 spacing=0 fill=#ffffff stroke=1,#20308c
+25740_02	0,0,80,43=none 0,51,80,29=none		0,0,1,1	custom=wipe area=0,43,80,8 ink=#b48341,#cd9c5a,#946a29,#fff6e6,#eedec5 tol=40 how=tex
+25740_02		Gocha-|Chiru!	0,17,80,38	font=round size=16 spacing=-1 fill=#b48341 stroke=2,#fff6e6 stroke2=1,#6a4418
+25740_02		Chiru-chan|Goes Fishing	0,55,80,23	font=sans-cond-b size=11 spacing=0 fill=#fff6e6 stroke=1,#6a4418
+25740_09			0,0,1,1	custom=wipe area=8,29,66,25 light=150 dark=8 grow=2
+25740_09		Side|Stories	0,20,80,44	font=serif-b size=18 spacing=0 fill=#ffffff stroke=2,#181010
+25740_10			0,0,1,1	custom=wipe area=8,29,66,25 light=150 dark=8 grow=2
+25740_10		Side|Stories	0,20,80,44	font=serif-b size=18 spacing=0 fill=#fff6de stroke=2,#3a2008
+25740_11		Graphic|Gallery	7,20,65,36	custom=wipe area=7,23,66,35 ink=#b44a41 tol=52 grow=1 font=round size=16 spacing=1 fill=#b44a41 stroke=1,#ffffff
+25740_12		Graphic|Gallery	7,20,65,36	custom=wipe area=7,23,66,35 ink=#a4733a tol=52 grow=1 font=round size=16 spacing=1 fill=#a4733a stroke=1,#ffffff
+25740_13			0,0,1,1	custom=wipe area=4,58,70,22 ink=#cd5220,#ffffff,#eeeeee,#c5c5c5 tol=48 grow=1 how=none
+25740_13		Photo Studio	0,58,80,22	font=round size=14 fill=#cd5220 stroke=2,#ffffff
+25740_14			0,0,1,1	custom=wipe area=4,58,70,22 ink=#b49c41,#fff6d5,#eeeeee,#c5c5c5 tol=48 grow=1 how=none
+25740_14		Photo Studio	0,58,80,22	font=round size=14 fill=#b49c41 stroke=2,#fff6d5
+25740_15		The Girls' Room	0,0,1,1	custom=arc path=6,53,40,61,74,52 band=11,#ffeebd font=sans-b size=10 fill=#624118
+25740_16		The Girls' Room	0,0,1,1	custom=arc path=6,53,40,61,74,52 band=11,#f6e6cd font=sans-b size=10 fill=#7b5229
+25740_18			0,0,1,1	custom=wipe area=9,3,60,74 light=150 grow=2
+25740_18		Trailers	0,0,80,80	font=bangers size=22 tracking=1 rotate=-55 fill=#ffffff stroke=2,#000000
+25740_19			0,0,1,1	custom=wipe area=9,3,60,74 light=150 grow=2
+25740_19		Trailers	0,0,80,80	font=bangers size=22 tracking=1 rotate=-55 fill=#fff6e6 stroke=2,#201000
+25700_00		Convert save data|from 'Dragon Knights|Glorious' to unlock.	4,3,96,42	custom=wipe area=5,4,94,40 dark=185 grow=1 how=tex font=sans-cond-b size=11 spacing=1 xscale=0.87 fill=#31415a
+25700_01		You need your|Rubbish Blazon save|data and DISC.	4,3,96,42	custom=wipe area=5,4,94,40 dark=185 grow=1 how=tex font=sans-cond-b size=11 spacing=1 xscale=0.87 fill=#31415a
+25700_02		Convert save data|from 'Mansion of the|Calling Dead' to unlock.	4,3,96,42	custom=wipe area=5,4,94,40 dark=185 grow=1 how=tex font=sans-cond-b size=11 spacing=1 xscale=0.87 fill=#31415a
+25700_03		Play the main story|at least once to|unlock this option.	4,3,96,42	custom=wipe area=5,4,94,40 dark=185 grow=1 how=tex font=sans-cond-b size=11 spacing=1 xscale=0.87 fill=#31415a
+25700_04		Clear the main story|at least once to|unlock this option.	4,3,96,42	custom=wipe area=5,4,94,40 dark=185 grow=1 how=tex font=sans-cond-b size=11 spacing=1 xscale=0.87 fill=#31415a
+25614_02			0,0,1,1	custom=wipe area=2,19,76,32 ink=#628bde tol=45 grow=1
+25614_02		It Starts with	5,19,74,14	font=sans-b size=11 fill=#628bde stroke=1,#ffffff align=l
+25614_02		a Fairy Tale	3,37,74,14	font=sans-b size=11 fill=#628bde stroke=1,#ffffff align=r
+25614_03			0,0,1,1	custom=wipe area=2,19,76,32 ink=#a4731f tol=45 grow=1
+25614_03		It Starts with	5,19,74,14	font=sans-b size=11 fill=#a4731f stroke=1,#fff6de align=l
+25614_03		a Fairy Tale	3,37,74,14	font=sans-b size=11 fill=#a4731f stroke=1,#fff6de align=r
+25614_04			0,0,1,1	custom=wipe area=2,36,66,44 ink=#6a7341 halo=#ffffff tol=34 grow=1
+25614_04		Legend|of|Oracle	4,34,72,45	font=serif-b size=14 spacing=0 align=l fill=#6a7341 stroke=1,#ffffff
+25614_05			0,0,1,1	custom=wipe area=2,36,66,44 ink=#7b6a39 halo=#fff6de tol=34 grow=1
+25614_05		Legend|of|Oracle	4,34,72,45	font=serif-b size=14 spacing=0 align=l fill=#7b6a39 stroke=1,#fff6de
+25614_06			0,0,1,1	custom=wipe area=5,26,71,26 ink=#a4399c,#f6d5ee tol=26 grow=1
+25614_06		A Day in the|Life of an|Exam Student	2,18,76,44	font=sans-cond-b size=13 spacing=1 fill=#a4399c stroke=1,#f6d5ee
+25614_07			0,0,1,1	custom=wipe area=5,26,71,26 ink=#8b6a31,#eee6c5 tol=26 grow=1
+25614_07		A Day in the|Life of an|Exam Student	2,18,76,44	font=sans-cond-b size=13 spacing=1 fill=#8b6a31 stroke=1,#eee6c5
+25614_08			0,0,1,1	custom=wipe area=8,31,64,19 ink=#5a1010,#6a1818,#7b4141,#836262 tol=34 grow=1
+25614_08		Seven|Mysteries	0,24,80,34	font=serif-b size=14 spacing=0 fill=#de8b83 stroke=1,#181010
+25614_09			0,0,1,1	custom=wipe area=8,31,64,19 ink=#f6e6b4,#eed59c,#624a18,#5a4110 tol=34 grow=1
+25614_09		Seven|Mysteries	0,24,80,34	font=serif-b size=14 spacing=0 fill=#f6e6b4 stroke=1,#4a3910
+38809_01	all=none	Illustrations	0,0,96,32	font=round fill=#7b83ff shadow=1,1,#000008 size=16
+38809_11	all=none	Chibi Characters	0,0,96,32	font=round fill=#7b83ff shadow=1,1,#000008 size=13
+38809_17	all=none	Design Art	0,0,96,32	font=round fill=#7b83ff shadow=1,1,#000008 size=17
+38809_20	all=none	Expressions	0,0,96,32	font=round fill=#7b83ff shadow=1,1,#000008 size=17
+38809_07		Graphic Gallery	0,6,272,60	custom=wipe area=20,12,236,46 keep=#0862e6,#0862ee,#0862de,#1062de,#086aee,#085ad5,#106af6,#086af6 tol=14 grow=1 how=tex font=round size=30 fill=#f68383 shadow=2,2,#100000
+38809_19		Completion	4,1,68,30	custom=wipe area=4,3,68,26 keep=#0862ee,#0862de,#086af6,#085acd,#0862e6,#086aee tol=14 grow=1 how=tex font=round size=14 fill=#ff7b7b shadow=1,1,#081020
+38809_21		Hide Icons	18,1,56,14	custom=wipe area=17,2,57,12 keep=#f6bd5a,#eeac5a,#ffcd5a,#de9c5a,#cd8b5a,#ffcd62,#cd8352,#f6b45a,#ffc55a,#ffd55a,#dea452,#d5945a tol=18 grow=0 how=tex font=sans-cond-b size=12 shadow=1,1,#292929 align=l fill=#4aace6
+38809_21		Back	92,1,26,14	custom=wipe area=91,2,27,12 keep=#f6bd5a,#eeac5a,#ffcd5a,#de9c5a,#cd8b5a,#ffcd62,#cd8352,#f6b45a,#ffc55a,#ffd55a,#dea452,#d5945a tol=18 grow=0 how=tex font=sans-cond-b size=12 shadow=1,1,#292929 align=l fill=#4aace6
+59953_13		Photo Studio	0,0,272,64	custom=wipe area=55,11,166,46 keep=#18bd7b,#18b473,#18c57b,#18bd73,#18ac73,#20cd83,#18a46a tol=20 grow=1 how=tex font=round size=34 tracking=2 fill=#f6ee18 shadow=3,3,#181000
+59953_25		Photo List	0,0,128,32	custom=wipe area=28,4,86,24 keep=#18bd7b,#18b473,#189c62,#18c57b tol=18 grow=1 how=tex font=round size=16 tracking=1 fill=#f6ee18 shadow=1,1,#082018
+59953_14		Delete it?	8,9,112,18	custom=wipe area=8,7,112,66 keep=#29ac31,#29b431,#29a431,#209c31,#209429 tol=16 grow=0 how=tex font=round fill=#ffffff shadow=1,1,#182018 size=16
+59953_14		Delete	38,37,80,15	font=round fill=#ffffff shadow=1,1,#182018 size=13 align=l
+59953_14		Keep it	38,53,80,15	font=round fill=#ffffff shadow=1,1,#182018 size=13 align=l
+59953_21		Is this OK?	6,11,116,18	custom=wipe area=4,8,120,96 keep=#29ac31,#29b431,#29a431,#209c31,#209429 tol=16 grow=0 how=tex font=round fill=#ffffff shadow=1,1,#182018 size=14
+59953_21		OK	20,37,100,16	font=round fill=#ffffff shadow=1,1,#182018 size=14 align=l
+59953_21		Change Background	18,58,108,16	font=round fill=#ffffff shadow=1,1,#182018 size=13 align=l xscale=0.9
+59953_21		Change Character	20,80,104,16	font=round fill=#ffffff shadow=1,1,#182018 size=13 align=l
+59953_20	all=none	Take a Photo	0,26,128,22	font=round size=15 fill=#18acc5 shadow=1,1,#000808
+59953_20		View Photos	0,51,128,22	font=round size=15 fill=#18acc5 shadow=1,1,#000808
+59953_20		Delete a Photo	0,76,128,22	font=round size=15 fill=#18acc5 shadow=1,1,#000808
+59953_20		Hear How It Works	0,101,128,22	font=round size=15 fill=#18acc5 shadow=1,1,#000808
+59953_20		Leave the Studio	0,126,128,22	font=round size=15 fill=#18acc5 shadow=1,1,#000808
+59953_15		OK	18,1,26,14	custom=wipe area=16,2,27,12 keep=#f6bd5a,#eeac5a,#ffcd5a,#de9c5a,#cd8b5a,#ffcd62,#cd8352,#f6b45a,#ffc55a,#ffd55a,#dea452,#d5945a tol=18 grow=0 how=tex font=sans-cond-b size=12 shadow=1,1,#292929 align=l fill=#4aace6
+59953_15		Back	63,1,30,14	custom=wipe area=62,2,32,12 keep=#f6bd5a,#eeac5a,#ffcd5a,#de9c5a,#cd8b5a,#ffcd62,#cd8352,#f6b45a,#ffc55a,#ffd55a,#dea452,#d5945a tol=18 grow=0 how=tex font=sans-cond-b size=12 shadow=1,1,#292929 align=l fill=#4aace6
+59953_16		Done	45,1,44,14	custom=wipe area=42,2,52,12 keep=#f6bd5a,#eeac5a,#ffcd5a,#de9c5a,#cd8b5a,#ffcd62,#cd8352,#f6b45a,#ffc55a,#ffd55a,#dea452,#d5945a tol=18 grow=0 how=tex font=sans-cond-b size=12 fill=#ffffff shadow=1,1,#080808
+59953_17		Pick Character	40,1,69,14	custom=wipe area=39,2,71,12 keep=#f6bd5a,#eeac5a,#ffcd5a,#de9c5a,#cd8b5a,#ffcd62,#cd8352,#f6b45a,#ffc55a,#ffd55a,#dea452,#d5945a tol=18 grow=0 how=tex font=sans-cond-b size=12 fill=#00cd5a shadow=1,1,#002918
+59953_19		Move Back	40,3,66,13	custom=wipe area=39,3,58,13 keep=#f6bd5a,#eeac5a,#ffcd5a,#de9c5a,#cd8b5a,#ffcd62,#cd8352,#f6b45a,#ffc55a,#ffd55a,#dea452,#d5945a tol=18 grow=0 how=tex font=sans-cond-b size=12 shadow=1,1,#311810 fill=#108bde
+59953_19		Move Character	40,17,70,13	custom=wipe area=41,17,70,13 keep=#f6bd5a,#eeac5a,#ffcd5a,#de9c5a,#cd8b5a,#ffcd62,#cd8352,#f6b45a,#ffc55a,#ffd55a,#dea452,#d5945a tol=18 grow=0 how=tex font=sans-cond-b size=12 shadow=1,1,#311810 fill=#20bd41 xscale=0.95
+59953_19		Move Forward	40,32,66,13	custom=wipe area=39,31,58,13 keep=#f6bd5a,#eeac5a,#ffcd5a,#de9c5a,#cd8b5a,#ffcd62,#cd8352,#f6b45a,#ffc55a,#ffd55a,#dea452,#d5945a tol=18 grow=0 how=tex font=sans-cond-b size=12 shadow=1,1,#311810 fill=#de5208
+28537_01		The Girls' Room	0,0,1,1	custom=arc path=7,52,64,65,122,50 band=13,#ffffbd font=sans-b size=12 fill=#5a2908
+28537_14	4,3,250,49=#ffffff	This is not the Catch!|~Kimochi Sensation~ CD.	4,3,250,49	font=sans-cond-b fill=#000000 pal=28537_14 spacing=4 size=18
+28537_16	4,4,252,80=#ffffff	GAL's ♥ ROOM ~The Girls' Room~|can't be played until you|clear the main story.	4,4,252,80	font=sans-cond-b fill=#000000 pal=28537_14 spacing=4 size=18
+28537_18	4,3,250,49=#ffffff	Checking the CD...	4,3,250,49	font=sans-cond-b fill=#000000 pal=28537_14 spacing=4 size=19
+28537_22	4,3,250,49=#ffffff	Please insert the Catch!|~Kimochi Sensation~ CD.	4,3,250,49	font=sans-cond-b fill=#000000 pal=28537_14 spacing=4 size=18
+28537_25			0,0,1,1	custom=wipe area=5,3,249,49 dark=238 grow=1 pal=28537_14
+28537_25	4,4,252,47=#ffffff	Please insert the|Rubbish Blazon CD.	4,3,250,49	font=sans-cond-b fill=#000000 pal=28537_14 spacing=4 size=19
+28537_26			0,0,1,1	custom=wipe area=5,3,249,49 dark=238 grow=1 pal=28537_14
+28537_26	4,4,252,47=#ffffff	This is not the|Rubbish Blazon CD.	4,3,250,49	font=sans-cond-b fill=#000000 pal=28537_14 spacing=4 size=19
+58423_01			0,0,1,1	custom=wipe area=14,29,54,22 ink=#ffffff,#94cd4a tol=26 grow=1
+58423_01		Quiz	8,28,64,24	font=round size=17 spacing=1 fill=#94bd4a stroke=2,#ffffff
+58423_02			0,0,1,1	custom=wipe area=6,29,71,22 ink=#ffffff,#d55239 tol=45 grow=1
+58423_02		Foresight	2,29,76,22	font=round size=16 spacing=1 fill=#d55239 stroke=2,#ffffff
+58423_04			0,0,1,1	custom=wipe area=10,25,64,35 ink=#ffffff,#d54a6a tol=45 grow=1
+58423_04		Rainbow|Peak	4,21,72,38	font=round size=15 spacing=1 fill=#d54a6a stroke=2,#ffffff
+58423_05			0,0,1,1	custom=wipe area=14,21,54,37 ink=#ffffff,#2062b4 tol=45 grow=1
+58423_05		Obstacle|Race	4,21,72,38	font=round size=15 spacing=1 fill=#2062b4 stroke=2,#ffffff
+58423_06			0,0,1,1	custom=wipe area=2,18,76,48 ink=#ffffff,#4a6a83 tol=45 grow=1
+58423_06		Minigame|Menu	2,18,76,46	font=round size=16 spacing=1 fill=#4a6a83 stroke=2,#ffffff
+5294_29			0,0,1,1	custom=wipe area=40,5,200,22 dark=105 grow=1 how=tex pal=5294_01
+5294_29		Catch! Information	20,0,300,32	custom=span wide=320,32 at=0,0 font=sans-b fill=#100800 pal=5294_01 size=19
+5294_01			0,0,1,1	custom=wipe area=0,5,66,22 dark=105 grow=1 how=tex pal=5294_01
+5294_01		Catch! Information	20,0,300,32	custom=span wide=320,32 at=240,0 font=sans-b fill=#100800 pal=5294_01 size=19
+5294_00			0,0,1,1	custom=wipe area=4,5,236,22 dark=105 grow=1 how=tex pal=5294_01
+5294_00		Pandora MAX Hint Corner	0,0,256,32	custom=span wide=256,32 at=0,0 font=sans-b fill=#100800 pal=5294_01 size=18
+5294_06			0,0,1,1	custom=wipe area=0,5,11,22 dark=105 grow=1 how=tex pal=5294_01
+5294_06		Pandora MAX Hint Corner	0,0,256,32	custom=span wide=256,32 at=240,0 font=sans-b fill=#100800 pal=5294_01 size=18
+5294_03			0,0,1,1	custom=wipe area=6,5,234,22 dark=105 grow=1 how=tex pal=5294_01
+5294_03		To Everyone Who Bought 'Mansion of the Calling Dead'	6,0,244,32	custom=span wide=256,32 at=0,0 font=sans-b fill=#100800 pal=5294_01 font=sans-cond-b xscale=0.86 size=12
+5294_18			0,0,1,1	custom=wipe area=60,5,130,22 dark=105 grow=1 how=tex pal=5294_01
+5294_18		Call for Entries	0,0,256,32	custom=span wide=256,32 at=0,0 font=sans-b fill=#100800 pal=5294_01 size=17
+5294_24			0,0,1,1	custom=wipe area=40,4,170,12 dark=105 grow=1 how=tex pal=5294_01
+5294_24		Reader Mail Corner	0,0,256,32	custom=span wide=256,32 at=0,0 font=sans-b fill=#100800 pal=5294_01 size=17
+5294_28			0,0,1,1	custom=wipe area=40,0,170,12 dark=105 grow=1 how=tex pal=5294_01
+5294_28		Reader Mail Corner	0,0,256,32	custom=span wide=256,32 at=0,16 font=sans-b fill=#100800 pal=5294_01 size=17
+5294_30			0,0,1,1	custom=wipe area=0,5,8,22 dark=105 grow=1 how=tex pal=5294_01
+5294_05	10,10,59,59=rows	Dragon|Knights|Glorious	8,9,64,61	font=sans-cond-b size=13 spacing=2 fill=#402820 shadow=1,1,#eed5cd
+5294_08	10,10,59,59=rows	Corners|We Want!	8,9,64,61	font=sans-cond-b size=13 spacing=2 fill=#10312c shadow=1,1,#d5fff0
+5294_09	10,10,59,59=rows	Rubbish|Blazon	8,9,64,61	font=sans-cond-b size=13 spacing=2 fill=#41311c shadow=1,1,#fff6c5
+5294_12	10,10,59,59=rows	Entry|Rules	8,9,64,61	font=sans-cond-b size=13 spacing=2 fill=#10312c shadow=1,1,#d5fff0
+5294_15	10,10,59,59=rows	Mansion|of the|Calling Dead	8,9,64,61	font=sans-cond-b size=12 spacing=2 fill=#20202c shadow=1,1,#e6e6f6
+5294_19	10,10,59,59=rows	Illustration|Gallery	8,9,64,61	font=sans-cond-b size=13 spacing=2 fill=#412c10 shadow=1,1,#ffe6bd xscale=0.9
+5294_20	10,10,59,59=rows	Odd Things|Around You	8,9,64,61	font=sans-cond-b size=13 spacing=2 fill=#183110 shadow=1,1,#deffcd xscale=0.9
+5294_21	10,10,59,59=rows	Messages|to the|Pandora|Editors	8,9,64,61	font=sans-cond-b size=13 spacing=0 fill=#10312c shadow=1,1,#d5fff0
+5294_22	10,10,59,59=rows	Brag About|Anything!	8,9,64,61	font=sans-cond-b size=13 spacing=2 fill=#101c31 shadow=1,1,#d5e6ff xscale=0.9
+5294_23	10,10,59,59=rows	Corners|We Want!	8,9,64,61	font=sans-cond-b size=13 spacing=2 fill=#41311c shadow=1,1,#fff6c5
+5294_04	2,2,76,76=at:1,1	Reader|Mail|Corner	2,2,76,76	font=sans-b size=15 spacing=2 fill=#ffffff shadow=2,2,#005262
+5294_07	2,2,76,76=at:1,1	Pandora|MAX|Hint Corner	2,2,76,76	font=sans-b size=13 spacing=2 fill=#fff6f6 shadow=2,2,#625252
+5294_16	2,2,76,76=at:1,1	Call for|Entries	2,2,76,76	font=sans-b size=15 spacing=2 fill=#f6f6f6 shadow=2,2,#5a626a
+5379_00			0,0,1,1	custom=wipe area=26,21,148,43;26,64,108,15 ink=#624a4a,#4a3131,#837373,#a49494,#c55a18,#8b3910,#bdeeff,#c5b4b4 tol=55 grow=1
+5379_00		You can't see this corner	24,23,152,14	font=sans-cond-b size=13 fill=#5a4141
+5379_00		without an item called	24,37,152,14	font=sans-cond-b size=13 fill=#5a4141
+5379_00		'PMS Guidebook',	24,51,152,14	font=sans-cond-b size=14 fill=#c55a18 stroke=1,#bdeeff
+5379_00		you know.	24,65,110,14	font=sans-cond-b size=13 fill=#5a4141

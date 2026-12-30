@@ -29,10 +29,10 @@
    1540
   ],
   "jp": "がんばれよ！^m",
-  "en": "",
+  "en": "Go get 'em! I don't wanna see ya lose, y'hear?",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    1792
   ],
   "jp": "わかってますって、^Cffff00ひなた^C808080センパイ！^L",
-  "en": "",
+  "en": "I know, [Cffff00]Hinata[/]-senpai!",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    2552
   ],
   "jp": "おう！　その言葉、信じてるぜ^L",
-  "en": "",
+  "en": "Yeah! I'm gonna take your word for it.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

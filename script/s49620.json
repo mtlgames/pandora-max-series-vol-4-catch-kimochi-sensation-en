@@ -29,10 +29,10 @@
    1520
   ],
   "jp": "ああ、おたくか。^m",
-  "en": "",
+  "en": "Oh. It's you. ...Judging by your appearance, you still haven't found anything you want to know.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    1760
   ],
   "jp": "あっ、はい^C00ffff；^C808080　まだ……です^L",
-  "en": "",
+  "en": "Oh, right.[gloom] Not... yet.",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    2012
   ],
   "jp": "じゃあ、何もしてあげられないな。^m",
-  "en": "",
+  "en": "Then there's nothing I can do for you. Coming to me without a query in mind is a waste of time, I think.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    2276
   ],
   "jp": "は、はい^C00ffff；^C808080^m",
-  "en": "",
+  "en": "R-Right.[gloom] Well, excuse me.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    4424
   ],
   "jp": "^N01は、^m",
-  "en": "",
+  "en": "[name] left the Class 2-A room.",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

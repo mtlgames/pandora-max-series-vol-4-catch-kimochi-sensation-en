@@ -29,10 +29,10 @@
    1260
   ],
   "jp": "おう、どうした？^m",
-  "en": "",
+  "en": "Hey, what's up? You need something from the nurse's office?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1440
   ],
   "jp": "あ、あの…^Cffff00雪白^C808080先生は？^L",
-  "en": "",
+  "en": "U-Um... Is [Cffff00]Yukishiro[/]-sensei here?",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    1604
   ],
   "jp": "先生ならいないぜ。^m",
-  "en": "",
+  "en": "Nope, she's not here. She's probably gone home already...",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    1796
   ],
   "jp": "あっ、そうですか^C00ffff；^C808080^m",
-  "en": "",
+  "en": "Oh, I see.[gloom] Uhh, and you are......?",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    2004
   ],
   "jp": "オレは、２－Ａの保健委員さ。^m",
-  "en": "",
+  "en": "I'm on the health committee for Class 2-A. You... know Kurata, right? [Cffff00]Kentaro Kurata[/] from our class.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    2272
   ],
   "jp": "倉田…けんたろう？^m",
-  "en": "",
+  "en": "Kurata... Kentaro? Wh-Whaaat!? Kurata-senpai's first name is Kentaro?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,7 +224,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -236,7 +236,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
    2528
   ],
   "jp": "なんだ、知らなかったのかよ。^m",
-  "en": "",
+  "en": "What, you didn't know? Well, I guess that's how it goes between upperclassmen and underclassmen.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -272,7 +272,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -281,10 +281,10 @@
    2636
   ],
   "jp": "ところで、話は変わるけどよ…お前、^m",
-  "en": "",
+  "en": "Hey, not to change the subject, but... you're up against [Cffff00]Chizuru Ichimatsu[/] next, right? Hang in there...!",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -296,7 +296,7 @@
   "en": "",
   "max": 54,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -308,7 +308,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
    2908
   ],
   "jp": "は、はい…！^L",
-  "en": "",
+  "en": "Y-Yes...!",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -353,10 +353,10 @@
    4992
   ],
   "jp": "^N01は、^m",
-  "en": "",
+  "en": "[name] gave a quick bow and left the nurse's office behind.",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -368,7 +368,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

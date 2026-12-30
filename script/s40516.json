@@ -17,10 +17,10 @@
    784
   ],
   "jp": "^N01の人差し指が、^m",
-  "en": "",
+  "en": "[name]'s index finger gave [Cffff00]Shizuku[/]'s forehead a little poke.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    2256
   ],
   "jp": "…っ⁉　ご主人さ…ま？^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "...!? Mas...ter?[sweat]",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    2416
   ],
   "jp": "バーカ、大げさなんだよ。^m",
-  "en": "",
+  "en": "Dummy, you're making way too much of it. If you're that grateful, then don't screw up the same way again.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    3636
   ],
   "jp": "…………はい^Cff70ff♥^C808080^m",
-  "en": "",
+  "en": "......Yes♥ I am so glad that you are the one I am keeping the promise for, Master.",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    3892
   ],
   "jp": "これから今まで以上に誠心誠意、^m",
-  "en": "",
+  "en": "From now on, more than ever, I shall live for you alone, Master, with all my heart and at the risk of my life.",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    4148
   ],
   "jp": "…お料理も練習しますね^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": "...I shall practice my cooking, too♥",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    4308
   ],
   "jp": "当然だ^L",
-  "en": "",
+  "en": "You'd better.",
   "max": 8,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
    5188
   ],
   "jp": "いかめしく答える^N01の顔も、^m",
-  "en": "",
+  "en": "[name]'s answer was stern, but his face was smiling too.[wait]The air between the two of them was warmer and closer than it had ever been before.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -272,7 +272,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -296,7 +296,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
    6816
   ],
   "jp": "お電話…ですね^L",
-  "en": "",
+  "en": "The telephone... is ringing.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -353,10 +353,10 @@
    7492
   ],
   "jp": "誰だ、こんな時間に⁉^L",
-  "en": "",
+  "en": "Who'd be calling at this hour!?",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

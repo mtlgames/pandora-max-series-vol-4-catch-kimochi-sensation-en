@@ -29,10 +29,10 @@
    1884
   ],
   "jp": "あ、あたし達の負け⁉^L",
-  "en": "",
+  "en": "W-We lost!?",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    2144
   ],
   "jp": "でも、あんたなんか、^m",
-  "en": "",
+  "en": "But you're still not even close to being a match for [Cffff00]Seigo[/]-sama!",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    3588
   ],
   "jp": "悔しまぎれに叫びながら、^m",
-  "en": "",
+  "en": "With that sore-loser parting shot, the girls ran off.[wait]Left behind, [name] spotted a metallic glint on the floor.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    4332
   ],
   "jp": "鍵じゃないか⁉^m",
-  "en": "",
+  "en": "Hey, a key!? So this must open the barricade on the stairs!",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    5368
   ],
   "jp": "^N01は^m",
-  "en": "",
+  "en": "[name] got the '[Cff00ff]1st Floor Key[/]'!",
   "max": 8,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

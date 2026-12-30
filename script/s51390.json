@@ -29,10 +29,10 @@
    1520
   ],
   "jp": "よお、どうした…？^L",
-  "en": "",
+  "en": "Yo. What's up...?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1660
   ],
   "jp": "^Cffff00滝沢^C808080……^C00ffff◇^C808080^m",
-  "en": "",
+  "en": "[Cffff00]Takizawa[/]...[sweat] The thing is, I'm about to have a duel with [Cffff00]Shiori[/]-senpai, the head of the culture clubs.",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    2340
   ],
   "jp": "お前の人生ってイベント目白押しだな^L",
-  "en": "",
+  "en": "Your life's just one big event after another.",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    2496
   ],
   "jp": "笑えないジョークだぜ、^Cffff00滝沢^C808080。^m",
-  "en": "",
+  "en": "That joke's not funny, [Cffff00]Takizawa[/]. I'm being serious here.",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    2792
   ],
   "jp": "深刻ぶったって、^m",
-  "en": "",
+  "en": "Acting all grave won't change a thing, will it?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    3004
   ],
   "jp": "お前こそ、そろそろ勝負の前に、^m",
-  "en": "",
+  "en": "How about you quit making that tragic face before every duel?",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    3204
   ],
   "jp": "で、でも…^L",
-  "en": "",
+  "en": "B-But...",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    3424
   ],
   "jp": "同情買おうとして、^m",
-  "en": "",
+  "en": "Playing pitiful to fish for sympathy ain't cool.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -260,7 +260,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    3644
   ],
   "jp": "オレはちゃんと、こうやって^m",
-  "en": "",
+  "en": "I'm standing here listening to you gripe, aren't I?",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -293,10 +293,10 @@
    3872
   ],
   "jp": "そんで倉田センパイに情報聞けば、^m",
-  "en": "",
+  "en": "Go get some info from Kurata-senpai, and you're all set.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -308,7 +308,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
    4060
   ],
   "jp": "………………^L",
-  "en": "",
+  "en": "......",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -353,10 +353,10 @@
    4944
   ],
   "jp": "^Cffff00滝沢^C808080がいうと、^m",
-  "en": "",
+  "en": "When [Cffff00]Takizawa[/] said it, the world somehow sounded perfectly simple.[wait]It was a peculiar sort of logic, but this was probably his way of cheering [name] up.",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -368,7 +368,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -380,7 +380,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -392,7 +392,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -404,7 +404,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -437,10 +437,10 @@
    6032
   ],
   "jp": "…わかったよ、サンキュ^L",
-  "en": "",
+  "en": "...Got it. Thanks, man.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -461,10 +461,10 @@
    6412
   ],
   "jp": "そうそう、それでいいんだ。^m",
-  "en": "",
+  "en": "There you go. That'll do. Well, I'm off.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,7 +476,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

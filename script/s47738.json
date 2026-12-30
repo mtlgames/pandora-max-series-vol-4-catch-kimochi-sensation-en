@@ -17,10 +17,10 @@
    888
   ],
   "jp": "ここにも、バリケードがあるぞ。^m",
-  "en": "",
+  "en": "There's a barricade here, too. ...Looks like it's locked, but what could there be on the roof?",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

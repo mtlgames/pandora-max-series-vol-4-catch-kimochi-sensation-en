@@ -29,10 +29,10 @@
    1824
   ],
   "jp": "よう、やっぱり来たな！^L",
-  "en": "",
+  "en": "Yo, I knew you'd come!",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    2108
   ],
   "jp": "ひ、^Cffff00ひなた^C808080センパイ⁉^L",
-  "en": "",
+  "en": "[Cffff00]H-Hinata[/]-senpai!?",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    2352
   ],
   "jp": "生徒会長の動きが、^m",
-  "en": "",
+  "en": "I got a feelin' the council president was up to somethin' fishy.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    2572
   ],
   "jp": "どうせお前絡みだろうから、^m",
-  "en": "",
+  "en": "Figured it had to do with you, so I waited here.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    3564
   ],
   "jp": "^N01は、^m",
-  "en": "",
+  "en": "[name] got '[Cff00ff]Seigo Info B[/]'!",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    4524
   ],
   "jp": "これを、オレに渡すためにわざわざ？^L",
-  "en": "",
+  "en": "You came all this way just to give this to me?",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    5236
   ],
   "jp": "いいから、よけいな心配すんなって。^m",
-  "en": "",
+  "en": "Quit worryin' over nothin'. It ain't like somebody asked me to. It's nothin' for you to fret about!",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,7 +224,7 @@
   "en": "",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -236,7 +236,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
    5512
   ],
   "jp": "…センパイ。^m",
-  "en": "",
+  "en": "...Senpai. Thank you so much! I'll put it to good use!!",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -272,7 +272,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    5832
   ],
   "jp": "よっしゃ、よくいった‼^L",
-  "en": "",
+  "en": "All right, that's what I wanna hear!!",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
    6280
   ],
   "jp": "いてぇっ^C00ffff；^C808080^m",
-  "en": "",
+  "en": "Owww![gloom] ...S-Senpai, go easy on me, please...[tear]",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -344,7 +344,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -356,7 +356,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -377,10 +377,10 @@
    7348
   ],
   "jp": "なんだ、大げさなヤツだなあ。^m",
-  "en": "",
+  "en": "What, you're such a drama queen. I didn't even hit ya that hard.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -392,7 +392,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
    7544
   ],
   "jp": "それでも…充分、痛いです^C00ffff▽^C808080^L",
-  "en": "",
+  "en": "It still... hurts plenty.[tear]",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,10 +437,10 @@
    7944
   ],
   "jp": "ちぇっ！^m",
-  "en": "",
+  "en": "Tch! ...Well, whatever, I'm headin' home. The rest is up to you. Go get 'em!",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -452,7 +452,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -464,7 +464,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -485,10 +485,10 @@
    8184
   ],
   "jp": "はい…‼^L",
-  "en": "",
+  "en": "Yes...!!",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

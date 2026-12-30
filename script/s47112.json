@@ -29,10 +29,10 @@
    2060
   ],
   "jp": "気をつけてください、ご主人様！^m",
-  "en": "",
+  "en": "Please be careful, Master! I sense a dreadful bloodlust coming from [Cffff00]Takizawa[/]-sama!",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    2744
   ],
   "jp": "…あ、^Cffff00しずく^C808080サン。^m",
-  "en": "",
+  "en": "...Oh, [Cffff00]Shizuku[/]-san. You might not wanna get too worked up.",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    3288
   ],
   "jp": "えっ……？^L",
-  "en": "",
+  "en": "What......?",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    3420
   ],
   "jp": "どういうことだ？^m",
-  "en": "",
+  "en": "What's that supposed to mean? ...Hey, [Cffff00]Takizawa[/]! What the heck did you......!?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

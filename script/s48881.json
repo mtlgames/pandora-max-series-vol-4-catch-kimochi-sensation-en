@@ -17,10 +17,10 @@
    792
   ],
   "jp": "^N01は、大きく息を吸った。^m",
-  "en": "",
+  "en": "[name] took a deep breath and looked around at the girls.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1736
   ],
   "jp": "悪いけど、ここは通してもらう。^m",
-  "en": "",
+  "en": "Sorry, but I'm coming through. ......I've gotta see the president, no matter what.",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    1992
   ],
   "jp": "させないって、いってるでしょ！^L",
-  "en": "",
+  "en": "We told you, we won't let you!",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    2148
   ],
   "jp": "通してほしかったら、^m",
-  "en": "",
+  "en": "If you want to get through, you'll have to duel us!",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

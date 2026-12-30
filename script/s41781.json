@@ -17,10 +17,10 @@
    1596
   ],
   "jp": "^N01と^Cffff00あゆり^C808080の目の前に、^m",
-  "en": "",
+  "en": "The person who suddenly appeared before [name] and [Cffff00]Ayuri[/] was [Cffff00]Hinata[/].",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    2580
   ],
   "jp": "^Cffff00岩清水^C808080センパイ…？^m",
-  "en": "",
+  "en": "[Cffff00]Iwashimizu[/]-senpai...? What in the world is going on?",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    3092
   ],
   "jp": "生徒会に反抗している不穏分子って、^m",
-  "en": "",
+  "en": "So YOU'RE the subversive who's been rebellin' against the student council?",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    3296
   ],
   "jp": "…ええっ？^m",
-  "en": "",
+  "en": "...Whaaat? What are you talking about...!?",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    3788
   ],
   "jp": "お前、昨日体育館で、^m",
-  "en": "",
+  "en": "Way I hear it, you did whatever the hell you wanted in the gym yesterday.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    4000
   ],
   "jp": "運動部すべてを仕切る、^m",
-  "en": "",
+  "en": "And without so much as a word to me, the head of all the sports clubs!",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    4916
   ],
   "jp": "ごまかす^m",
-  "en": "",
+  "en": "Dodge the question",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    5136
   ],
   "jp": "釈明する^m",
-  "en": "",
+  "en": "Explain yourself",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    5356
   ],
   "jp": "突っぱねる^m",
-  "en": "",
+  "en": "Stand your ground",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

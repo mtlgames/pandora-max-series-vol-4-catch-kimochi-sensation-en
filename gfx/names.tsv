@@ -1,0 +1,28 @@
+img	clear	text	box	style
+57273_00		KATA|KANA		custom=tab
+57273_01		HIRA|GANA		custom=tab
+57273_02		LATIN		custom=tab
+57273_03		KANJI		custom=tab
+57273_05		:Back	28,2,60,16	custom=panel tex=57273_05:64,12,64,16 bg=#94e641,#bdee73,#94de41,#94de39,#00a400,#ffa46a,#835239 area=24,0,50,20 font=sans-b size=12 fill=#fffff6 stroke=1,#202020 align=l
+57273_05		:Confirm	61,32,70,14	custom=panel tex=57273_05:64,12,64,16 bg=#94e641,#bdee73,#94de41,#94de39,#00a400,#ffa46a,#835239 area=0,29,6,16;57,29,40,16 font=sans-b size=12 fill=#fffff6 stroke=1,#202020 align=l
+57273_06		:Enter	30,1,46,16	custom=panel tex=57273_05:64,12,64,16 bg=#94e641,#bdee73,#94de41,#94de39,#00a400,#ffa46a,#835239 area=26,0,50,16 font=sans-b size=12 fill=#fffff6 stroke=1,#202020 align=l
+57273_06		:Delete	98,1,42,16	custom=panel tex=57273_05:64,12,64,16 bg=#94e641,#bdee73,#94de41,#94de39,#00a400,#ffa46a,#835239 area=95,0,40,18 font=sans-b size=12 fill=#fffff6 stroke=1,#202020 align=l
+57273_06		:Move Cursor	47,17,90,15	custom=panel tex=57273_05:64,12,64,16 bg=#94e641,#bdee73,#94de41,#94de39,#00a400,#ffa46a,#835239 area=45,16,95,17 font=sans-b size=12 fill=#fffff6 stroke=1,#202020 align=l
+57273_06		:Default	73,32,66,14	custom=panel tex=57273_05:64,12,64,16 bg=#94e641,#bdee73,#94de41,#94de39,#00a400,#ffa46a,#835239 area=68,31,76,14 font=sans-b size=12 fill=#fffff6 stroke=1,#202020 align=l
+57273_07		:Enter	30,1,46,16	custom=panel tex=57273_05:64,12,64,16 bg=#94e641,#bdee73,#94de41,#94de39,#00a400,#ffa46a,#835239 area=26,0,50,16 font=sans-b size=12 fill=#fffff6 stroke=1,#202020 align=l
+57273_07		:Delete	98,1,42,16	custom=panel tex=57273_05:64,12,64,16 bg=#94e641,#bdee73,#94de41,#94de39,#00a400,#ffa46a,#835239 area=95,0,40,18 font=sans-b size=12 fill=#fffff6 stroke=1,#202020 align=l
+57273_07		:Move Cursor	47,17,90,15	custom=panel tex=57273_05:64,12,64,16 bg=#94e641,#bdee73,#94de41,#94de39,#00a400,#ffa46a,#835239 area=45,16,95,17 font=sans-b size=12 fill=#fffff6 stroke=1,#202020 align=l
+57273_07		:Default	73,32,66,14	custom=panel tex=57273_05:64,12,64,16 bg=#94e641,#bdee73,#94de41,#94de39,#00a400,#ffa46a,#835239 area=68,31,76,14 font=sans-b size=12 fill=#fffff6 stroke=1,#202020 align=l
+57273_08		:Convert	28,2,70,16	custom=panel tex=57273_05:64,12,64,16 bg=#94e641,#bdee73,#94de41,#94de39,#00a400,#ffa46a,#835239 area=24,0,40,16 font=sans-b size=12 fill=#fffff6 stroke=1,#202020 align=l
+57273_08		:Confirm	61,32,70,14	custom=panel tex=57273_05:64,12,64,16 bg=#94e641,#bdee73,#94de41,#94de39,#00a400,#ffa46a,#835239 area=0,29,6,16;57,29,40,16 font=sans-b size=12 fill=#fffff6 stroke=1,#202020 align=l
+57273_08		:Character Type	46,18,92,15	custom=panel tex=57273_05:64,12,64,16 bg=#94e641,#bdee73,#94de41,#94de39,#00a400,#ffa46a,#835239 area=45,16,76,17 font=sans-b size=12 fill=#fffff6 stroke=1,#202020 align=l
+57273_19		Please enter the main|character's name.	10,24,180,52	custom=panel tex=57273_19:16,8,168,22 bg=#cdacf6,#debdf6,#c59cf6,#f6cdff,#bd8bf6,#bd8bee font=sans-b size=13 fill=#ffffff stroke=1,#080808 stroke2=1,#105294 spacing=10 area=8,22,188,60
+57273_20		That name is invalid.|Please enter a valid name.	10,24,180,52	custom=panel tex=57273_19:16,8,168,22 bg=#cdacf6,#debdf6,#c59cf6,#f6cdff,#bd8bf6,#bd8bee font=sans-b size=13 fill=#ffffff stroke=1,#080808 stroke2=1,#105294 spacing=10 area=8,22,188,60
+57321_01	all=none	Convert	0,0,64,24	pal=57321_06 font=sans-b size=14 fill=#c5204a stroke=2,#ffffff
+57321_06	all=none	Completion|Up	0,0,64,24	font=sans-cond-b size=11 fill=#c5204a stroke=1,#ffffff spacing=1
+57321_03	20,3,57,34=at:12,20	Yes	22,4,54,16	font=sans-b size=14 stroke=1,#101010 fill=#7b7b7b
+57321_03		No	22,20,54,16	font=sans-b size=14 stroke=1,#101010 fill=#ffffff
+57321_21	3,3,58,26=at:6,16	Slot 1	12,3,48,13	font=sans-b size=12 stroke=1,#000000 fill=#ffffff pal=57321_03
+57321_21		Slot 2	12,17,48,13	font=sans-b size=12 stroke=1,#000000 fill=#7b7b7b
+57321_22	3,3,58,26=at:6,16	Slot 1	12,3,48,13	font=sans-b size=12 stroke=1,#000000 fill=#7b7b7b pal=57321_03
+57321_22		Slot 2	12,17,48,13	font=sans-b size=12 stroke=1,#000000 fill=#ffffff

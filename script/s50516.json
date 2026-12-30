@@ -29,10 +29,10 @@
    832
   ],
   "jp": "あ、オレの弁当でよかったら…どうぞ^L",
-  "en": "",
+  "en": "Uh, if my lunch'll do... help yourselves.",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1140
   ],
   "jp": "へへっ！　そうか、そうか^L",
-  "en": "",
+  "en": "Heh heh! Now you're talkin'!",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    1288
   ],
   "jp": "いやぁ、悪いな。朝からずーっと、^m",
-  "en": "",
+  "en": "Aw, man, sorry about this. We've been waiting for you ever since this morning, so we're starving.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    1532
   ],
   "jp": "男と男の約束だ。^m",
-  "en": "",
+  "en": "A promise between men is a promise. We'll let you off this time. Be grateful to that sweet mom of yours!",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    2884
   ],
   "jp": "……やれやれ、なんか助かった^m",
-  "en": "",
+  "en": "......Phew. Looks like I'm saved, somehow. I've gotta thank Kasumi-chan for this one.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

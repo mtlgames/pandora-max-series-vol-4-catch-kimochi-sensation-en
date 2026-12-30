@@ -29,10 +29,10 @@
    1196
   ],
   "jp": "校舎の中で何が行われてんのかは、^m",
-  "en": "",
+  "en": "No telling what's going on inside the school building. But something about it feels off.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1452
   ],
   "jp": "無理はするなよ！^L",
-  "en": "",
+  "en": "Don't push your luck!",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    1588
   ],
   "jp": "サンキュ、^Cffff00滝沢^C808080。^m",
-  "en": "",
+  "en": "Thanks, [Cffff00]Takizawa[/]. I'll be plenty careful.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    2084
   ],
   "jp": "がんばってね！^L",
-  "en": "",
+  "en": "Good luck!",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

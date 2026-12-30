@@ -29,10 +29,10 @@
    1332
   ],
   "jp": "…おや、また来たのかね？　まさか…^m",
-  "en": "",
+  "en": "...Oh my, back again, are you? Don't tell me... the ghost of the late Sakura-sensei called you here, eh?",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    1600
   ],
   "jp": "や、やめてくださいよ^C00ffff；^C808080^m",
-  "en": "",
+  "en": "C-Cut it out, please![gloom] It's nothing like that...[gloom]",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    1832
   ],
   "jp": "ほっほっほっ…それなら、^m",
-  "en": "",
+  "en": "Ho ho ho... In that case, don't go lingering up on the roof, my boy. Run along home.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    2072
   ],
   "jp": "は、はい…！^L",
-  "en": "",
+  "en": "Y-Yes...!",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    3776
   ],
   "jp": "^N01は、慌てて屋上を後にした^L",
-  "en": "",
+  "en": "[name] beat a hasty retreat from the roof.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

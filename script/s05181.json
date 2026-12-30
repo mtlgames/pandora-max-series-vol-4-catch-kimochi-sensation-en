@@ -5,10 +5,10 @@
    460
   ],
   "jp": "募集告知^m　『応募の決まり』^m　^mはがきか封書でご応募ください。^mあなたの住所、氏名、年齢、電話番号^m（必要ならペンネーム８文字以内）を^m忘れずに！^m",
-  "en": "",
+  "en": "Call for Entries[n]  'How to Enter'[n] [n]Please enter by postcard or sealed letter. Don't forget your address, name, age and phone number (and a pen name of up to 8 characters, if you need one)!",
   "max": 150,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,10 +17,10 @@
    464
   ],
   "jp": "お便り１通につき、ネタは１個で！^m内容がはっきりわかるように記入して^mくださいね！^mご応募待ってま～す^L",
-  "en": "",
+  "en": "Just 1 item per letter, please! And write it so that we can clearly tell what it's about! We can't wait for your entries~!",
   "max": 104,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29,10 +29,10 @@
    468
   ],
   "jp": "『あて先』^m〒１６０－００２３^m東京都　新宿区　西新宿^m７－１８－１６^m東信西新宿ビル３階^m（株）パンドラボックス^m",
-  "en": "",
+  "en": "'Address'[n]Pandora Box Co., Ltd.[n]Toshin Nishi-Shinjuku Building 3F[n]7-18-16 Nishi-Shinjuku[n]Shinjuku-ku, Tokyo[n]160-0023",
   "max": 116,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -41,10 +41,10 @@
    472
   ],
   "jp": "ＭＡＸ「○○○」係（○○○には^mコーナー名を入れてくださいね！）^m掲載された作品に関する諸権利は^m（株）パンドラボックスに帰属します^m",
-  "en": "",
+  "en": "Attn: MAX \"○○○\" Desk (put the name of the corner in place of the ○○○!)[n]All rights to published works belong to Pandora Box Co., Ltd.",
   "max": 134,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

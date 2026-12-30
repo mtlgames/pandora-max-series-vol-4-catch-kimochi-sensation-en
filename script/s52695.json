@@ -29,10 +29,10 @@
    1976
   ],
   "jp": "どうだい…？^m",
-  "en": "",
+  "en": "Well...? Those are your current personal relationships.",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    2172
   ],
   "jp": "僕の情報は正確だよ。^m",
-  "en": "",
+  "en": "My information is accurate. Whether the results satisfy you is a separate matter.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    2372
   ],
   "jp": "は、はい^C00ffff；^C808080^m",
-  "en": "",
+  "en": "O-Okay[gloom] Thank you very much.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

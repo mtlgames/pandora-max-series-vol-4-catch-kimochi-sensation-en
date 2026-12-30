@@ -1,0 +1,196 @@
+img	clear	text	box	style
+# Vol. 1 guide: logo katakana and headings
+62430_02	104,39,24,7=at:103,42		0,0,128,80	pal=62430_02
+62430_07	0,39,35,7=at:55,43		0,0,120,80	pal=62430_02
+62430_03	all=none	Ending List	0,0,136,16	custom=strip font=serif-b size=14 aa=1 squeeze=0.75
+62430_04	all=none	Getting Rare Items	0,0,144,16	custom=strip font=serif-b size=14 aa=1 squeeze=0.75
+# Ending list introduction
+62454_02	all=none	There are 25 endings in all,	0,0,128,16	custom=strip total=248 off=0 squeeze=0.8
+62454_03	all=none	There are 25 endings in all,	0,0,120,16	custom=strip total=248 off=128 squeeze=0.8
+62454_04	all=none	each with its own conditions.	0,0,120,16	custom=strip total=192 off=0 squeeze=0.8
+62454_05	all=none	each with its own conditions.	0,0,72,16	custom=strip total=192 off=120 squeeze=0.8
+62454_06	all=none	Here they all are, so	0,0,168,16	custom=strip squeeze=0.8
+62454_07	all=none	if some are still unseen,	0,0,112,16	custom=strip total=216 off=0 squeeze=0.8
+62454_09	all=none	if some are still unseen,	0,0,104,16	custom=strip total=216 off=112 squeeze=0.8 pal=62454_02
+62454_10	all=none	give them a look!	0,0,112,16	custom=strip squeeze=0.8 pal=62454_02
+62454_11	all=none	*Many of your stats carry over to later runs,|so from your second time through, these|steps may not always bring up the ending.	0,0,120,40	custom=strip total=232 off=0 align=c squeeze=0.8 pal=62454_02
+62454_12	all=none	*Many of your stats carry over to later runs,|so from your second time through, these|steps may not always bring up the ending.	0,0,112,40	custom=strip total=232 off=120 align=c squeeze=0.8 pal=62454_02
+# Ending titles 01-25 (wording of the Vol. 1 patch)
+62479_03	all=none	My Son Will Dream Too	0,0,96,20	custom=strip size=13 aa=1 align=c squeeze=0.75
+62479_04	all=none	Hail the Monster King	0,0,112,20	custom=strip size=13 aa=1 align=c squeeze=0.75
+62479_05	all=none	No Child, No Spouse...	0,0,104,20	custom=strip size=13 aa=1 align=c squeeze=0.75
+62479_06	all=none	To Porche's Smile	0,0,128,20	custom=strip size=13 aa=1 align=c squeeze=0.75
+62479_07	all=none	The Famous Blue Grass	0,0,120,20	custom=strip size=13 aa=1 align=c squeeze=0.75
+62479_08	all=none	Young Slum King	0,0,120,20	custom=strip size=13 aa=1 align=c squeeze=0.75
+62479_09	all=none	Farewell, Patricia	0,0,104,20	custom=strip size=13 aa=1 align=c squeeze=0.75
+62479_10	all=none	After Many Letters	0,0,80,20	custom=strip size=13 aa=1 align=c squeeze=0.75
+62479_11	all=none	With My Friends	0,0,80,20	custom=strip size=13 aa=1 align=c squeeze=0.75
+62479_12	all=none	The Punks' Revenge	0,0,88,20	custom=strip size=13 aa=1 align=c squeeze=0.75
+62479_13	all=none	The Dragon Riders	0,0,104,20	custom=strip size=13 aa=1 align=c squeeze=0.75
+62479_14	all=none	A Home with Marian	0,0,112,20	custom=strip size=13 aa=1 align=c squeeze=0.75
+62479_15	all=none	World's Strongest Man	0,0,96,20	custom=strip size=13 aa=1 align=c squeeze=0.75
+62479_16	all=none	Setting Off with Porche	0,0,136,20	custom=strip size=13 aa=1 align=c squeeze=0.75
+62479_17	all=none	Farewell, Pvt. Ryan	0,0,144,20	custom=strip size=13 aa=1 align=c squeeze=0.75
+62479_18	all=none	Even Little Birds	0,0,72,20	custom=strip size=12 aa=1 align=c squeeze=0.72
+62479_19	all=none	The Worst...	0,0,64,20	custom=strip size=13 aa=1 align=c squeeze=0.75
+62479_20	all=none	Madigan Strikes Back	0,0,120,20	custom=strip size=13 aa=1 align=c squeeze=0.75
+62479_21	all=none	Days Waiting for Lilith	0,0,112,20	custom=strip size=13 aa=1 align=c squeeze=0.75
+62479_22	all=none	Lonely Eyes	0,0,80,20	custom=strip size=13 aa=1 align=c squeeze=0.75
+62479_23	all=none	Chrysalis of Darkness	0,0,88,20	custom=strip size=13 aa=1 align=c squeeze=0.75
+62479_24	all=none	A Loser's Place	0,0,112,20	custom=strip size=13 aa=1 align=c squeeze=0.75
+62479_25	all=none	Broken Bonds	0,0,80,20	custom=strip size=13 aa=1 align=c squeeze=0.75
+62479_26	all=none	Patricia's Hero	0,0,112,20	custom=strip size=13 aa=1 align=c squeeze=0.75
+62479_27	all=none	Tina's Passionate Courtship	0,0,120,20	custom=strip size=13 aa=1 align=c squeeze=0.75
+# Ending conditions
+62514_00	all=none	Move on to Chapter 2 with Gooriko still holding your things,	0,0,248,16	custom=strip total=296 off=0 squeeze=0.8 pal=62514_00
+62514_01	all=none	Move on to Chapter 2 with Gooriko still holding your things,	0,0,48,16	custom=strip total=296 off=248 squeeze=0.8 pal=62514_00
+62514_02	all=none	keep your compatibility with Porche low,	0,0,224,16	custom=strip squeeze=0.8
+62514_03	all=none	and miss Tartos's question.	0,0,176,16	custom=strip squeeze=0.8
+62514_04	all=none	In Chapter 1, Gooriko goes into Sahagin's Cave.	0,0,256,16	custom=strip squeeze=0.8
+62514_05	all=none	Don't save him, go on,	0,0,144,16	custom=strip squeeze=0.8
+62514_06	all=none	with Porche compatibility still low.	0,0,184,16	custom=strip squeeze=0.8
+62514_07	all=none	Make peace with Gooriko in Chapter 1	0,0,184,16	custom=strip squeeze=0.8
+62514_08	all=none	(save or defeat him), reach Chapter 2,	0,0,192,16	custom=strip squeeze=0.8
+62514_09	all=none	then at the choice in your talk with Kaiser Dragon,	0,0,248,16	custom=strip total=272 off=0 squeeze=0.8
+62514_10	all=none	then at the choice in your talk with Kaiser Dragon,	0,0,24,16	custom=strip total=272 off=248 squeeze=0.8
+62514_11	all=none	pick 'Only men...'	0,0,112,16	custom=strip squeeze=0.8
+62514_12	all=none	By this point, be close with Porche	0,0,216,16	custom=strip squeeze=0.8
+62514_13	all=none	and have dated her at least once.	0,0,192,16	custom=strip squeeze=0.8
+62514_14	all=none	With high Porche compatibility	0,0,184,16	custom=strip squeeze=0.8
+62514_15	all=none	(a part-time job will do),	0,0,160,16	custom=strip squeeze=0.8
+62514_16	all=none	miss Tartos's question,	0,0,160,16	custom=strip squeeze=0.8
+62514_17	all=none	then, with Porche,	0,0,120,16	custom=strip squeeze=0.8
+62514_18	all=none	choose 'Hoping I can work here.'	0,0,216,16	custom=strip squeeze=0.8
+62514_19	all=none	After beating Madigan in the slum district,	0,0,248,16	custom=strip total=264 off=0 squeeze=0.8
+62514_20	all=none	After beating Madigan in the slum district,	0,0,16,16	custom=strip total=264 off=248 squeeze=0.8
+62514_21	all=none	choose 'Become king of the slums.'	0,0,200,16	custom=strip squeeze=0.8
+62514_22	all=none	By now, at Lake Biltrane, you have,	0,0,216,16	custom=strip squeeze=0.8
+62514_23	all=none	when Pat proved to be the girl Patricia,	0,0,208,16	custom=strip squeeze=0.8
+62514_24	all=none	chosen to reject her.	0,0,152,16	custom=strip squeeze=0.8
+62514_25	all=none	Miss Tartos's question, then when talking with Porche	0,0,248,16	custom=strip total=280 off=0 squeeze=0.8
+62514_26	all=none	Miss Tartos's question, then when talking with Porche	0,0,32,16	custom=strip total=280 off=248 squeeze=0.8
+62514_27	all=none	pick 'Going back home now', then 'Of course not.'	0,0,152,16	custom=strip total=296 off=0 squeeze=0.8
+62514_28	all=none	pick 'Going back home now', then 'Of course not.'	0,0,144,16	custom=strip total=296 off=152 squeeze=0.8
+62514_29	all=none	pick 'Women should join too...'	0,0,192,16	custom=strip squeeze=0.8
+62514_30	all=none	After your triumph, don't go see Porche.	0,0,216,16	custom=strip squeeze=0.8
+62514_31	all=none	In your first street fight,	0,0,160,16	custom=strip squeeze=0.8
+62514_32	all=none	after beating Madigan,	0,0,160,16	custom=strip squeeze=0.8
+62514_33	all=none	go back to the slums	0,0,136,16	custom=strip squeeze=0.8
+62514_34	all=none	and lose to the three thugs.	0,0,176,16	custom=strip squeeze=0.8
+62514_35	all=none	pick 'Only men...'	0,0,112,16	custom=strip squeeze=0.8
+62514_36	all=none	By now,	0,0,64,16	custom=strip squeeze=0.8
+62514_37	all=none	with Pat, Lilith, Porche, Tina and Marian,	0,0,240,16	custom=strip squeeze=0.8
+62514_38	all=none	never gone on a single date.	0,0,160,16	custom=strip squeeze=0.8
+62514_39	all=none	By this point, be close with Marian	0,0,216,16	custom=strip squeeze=0.8
+62514_40	all=none	and have dated her at least once.	0,0,192,16	custom=strip squeeze=0.8
+62514_41	all=none	It depends on the choices you make in the training room.	0,0,248,16	custom=strip total=288 off=0 squeeze=0.8
+62514_42	all=none	It depends on the choices you make in the training room.	0,0,40,16	custom=strip total=288 off=248 squeeze=0.8
+62514_43	all=none	Win your battle against Lilith.	0,0,184,16	custom=strip squeeze=0.8
+62514_44	all=none	After your triumph, go see Porche.	0,0,184,16	custom=strip squeeze=0.8
+62514_45	all=none	Get wiped out in the Sahagin's Cave battle.	0,0,208,16	custom=strip squeeze=0.8
+62514_46	all=none	Be a bit close to Marian	0,0,136,16	custom=strip squeeze=0.8
+62514_47	all=none	(more compatible than with the other girls),	0,0,232,16	custom=strip squeeze=0.8
+62514_48	all=none	skip exams or field training twice or more,	0,0,216,16	custom=strip squeeze=0.8
+62514_49	all=none	and get on badly with allies.	0,0,144,16	custom=strip squeeze=0.8
+62514_50	all=none	Be a bit close to Porche	0,0,144,16	custom=strip squeeze=0.8
+62514_51	all=none	After beating Madigan the first time,	0,0,208,16	custom=strip squeeze=0.8
+62514_52	all=none	go back to the slums; after the three thugs	0,0,248,16	custom=strip squeeze=0.8
+62514_53	all=none	comes your second fight with Madigan, so lose it.	0,0,248,16	custom=strip total=288 off=0 squeeze=0.8
+62514_54	all=none	comes your second fight with Madigan, so lose it.	0,0,40,16	custom=strip total=288 off=248 squeeze=0.8
+62514_55	all=none	By this point, be close with Lilith,	0,0,192,16	custom=strip squeeze=0.8
+62514_56	all=none	Be a bit close to Tina	0,0,128,16	custom=strip squeeze=0.8
+62514_57	all=none	(above the others),	0,0,112,16	custom=strip squeeze=0.8
+62514_58	all=none	In your first street fight	0,0,144,16	custom=strip squeeze=0.8
+62514_59	all=none	(the 100-man gauntlet, Madigan), lose.	0,0,232,16	custom=strip squeeze=0.8
+62514_60	all=none	At Dragon Sanctuary,	0,0,112,16	custom=strip squeeze=0.8
+62514_61	all=none	fight Michael, Ramsey and Gabello	0,0,216,16	custom=strip squeeze=0.8
+62514_62	all=none	and lose without beating any.	0,0,152,16	custom=strip squeeze=0.8
+62514_63	all=none	Have no closeness at all with any girl,	0,0,232,16	custom=strip squeeze=0.8
+62514_64	all=none	skip exams or field training twice or more,	0,0,216,16	custom=strip squeeze=0.8
+62514_65	all=none	when Pat proved to be the girl Patricia,	0,0,208,16	custom=strip squeeze=0.8
+62514_66	all=none	chosen to accept her.	0,0,160,16	custom=strip squeeze=0.8
+62514_67	all=none	And be close with her, now living as a woman,	0,0,256,16	custom=strip squeeze=0.8
+62514_68	all=none	and have dated her at least once.	0,0,192,16	custom=strip squeeze=0.8
+62514_69	all=none	By this point, be close with Tina,	0,0,200,16	custom=strip squeeze=0.8
+62514_70	all=none	Final chapter.	0,0,96,16	custom=strip squeeze=0.8
+62514_71	all=none	In Chapter 1.	0,0,88,16	custom=strip squeeze=0.8
+62514_72	all=none	In Chapter 2.	0,0,88,16	custom=strip squeeze=0.8
+62514_73	all=none	In Chapter 3.	0,0,88,16	custom=strip squeeze=0.8
+# Rare item introduction
+62564_02	all=none	You can get key items	0,0,176,16	custom=strip squeeze=0.8
+62564_03	all=none	in all sorts of ways.	0,0,152,16	custom=strip squeeze=0.8
+62564_04	all=none	Here are their names	0,0,168,16	custom=strip squeeze=0.8
+62564_05	all=none	and how to get them.	0,0,136,16	custom=strip squeeze=0.8
+62564_06	all=none	If you haven't collected them all,	0,0,112,16	custom=strip total=224 off=0 squeeze=0.8
+62564_06		If you haven't collected them all,	0,16,112,16	custom=strip total=224 off=112 squeeze=0.8
+62564_07	all=none	look here!	0,0,88,16	custom=strip squeeze=0.8
+62564_08	all=none	*Key items you're sure to get at the hero's	0,0,112,16	custom=strip total=224 off=0 align=c squeeze=0.8
+62564_08		home or through events are left out.	0,16,112,16	custom=strip total=224 off=0 align=c squeeze=0.8
+62564_08		*Key items you're sure to get at the hero's	0,32,112,16	custom=strip total=224 off=112 align=c squeeze=0.8
+62564_08		home or through events are left out.	0,48,112,16	custom=strip total=224 off=112 align=c squeeze=0.8
+# Item names
+62564_11	all=none	Gooriko's Badge	0,0,112,16	custom=strip align=c squeeze=0.8
+62564_11		Cave Lake Brooch	0,16,112,16	custom=strip align=c squeeze=0.8
+62564_11		Mystery Ore	0,32,112,16	custom=strip align=c squeeze=0.8
+62564_11		Silver Skull	0,48,112,16	custom=strip align=c squeeze=0.8
+62564_11		Snow Rabbit	0,64,112,16	custom=strip align=c squeeze=0.8
+62564_11		Singing Butch Doll	0,80,112,16	custom=strip align=c squeeze=0.8
+62564_11		Hero's Staff	0,96,112,16	custom=strip align=c squeeze=0.8
+62564_11		Hand-Knit Scarf	0,112,112,16	custom=strip align=c squeeze=0.8
+62564_11		Handkerchief Scrap	0,128,112,16	custom=strip align=c squeeze=0.8
+62564_11		Seashell Ship	0,144,112,16	custom=strip align=c squeeze=0.8
+62564_11		Maze Speed Award	112,0,112,16	custom=strip align=c squeeze=0.8
+62564_11		Medal Hunter Award	112,16,112,16	custom=strip align=c squeeze=0.8
+62564_11		Maze Master Medal	112,32,112,16	custom=strip align=c squeeze=0.8
+62564_11		Locket	112,48,112,16	custom=strip align=c squeeze=0.8
+62564_11		Handkerchief	112,64,112,16	custom=strip align=c squeeze=0.8
+62564_11		Joseph's Poems	112,80,112,16	custom=strip align=c squeeze=0.8
+62564_11		Climbing Set	112,96,112,16	custom=strip align=c squeeze=0.8
+62564_11		Swim Ring	112,112,112,16	custom=strip align=c squeeze=0.8
+62564_11		Chiko's Marbles	112,128,112,16	custom=strip align=c squeeze=0.8
+62564_11		Shangri-La Peach	112,144,112,16	custom=strip align=c squeeze=0.8
+# How to get each item
+62597_00	all=none	In Chapter 1, win your fight	0,0,160,16	custom=strip squeeze=0.8
+62597_01	all=none	with Gooriko to get it.	0,0,104,16	custom=strip squeeze=0.8
+62597_02	all=none	In Sahagin's Cave,	0,0,112,16	custom=strip squeeze=0.8
+62597_03	all=none	enter the cave lake to get it.	0,0,152,16	custom=strip squeeze=0.8
+62597_04	all=none	Climb the cliff in Sahagin's Cave to get it.	0,0,224,16	custom=strip squeeze=0.8
+62597_05	all=none	You can't get it without a rope.	0,0,184,16	custom=strip squeeze=0.8
+62597_06	all=none	In a street fight,	0,0,112,16	custom=strip squeeze=0.8
+62597_07	all=none	beat Madigan to get it.	0,0,144,16	custom=strip squeeze=0.8
+62597_08	all=none	At Art Studio Poppo,	0,0,144,16	custom=strip squeeze=0.8
+62597_09	all=none	get drawn there often to get it.	0,0,176,16	custom=strip squeeze=0.8
+62597_10	all=none	At Blue Grass tavern,	0,0,136,16	custom=strip squeeze=0.8
+62597_11	all=none	a drunk woman who's a fan of Joseph asks a question.	0,0,248,16	custom=strip total=264 off=0 squeeze=0.8
+62597_12	all=none	a drunk woman who's a fan of Joseph asks a question.	0,0,16,16	custom=strip total=264 off=248 squeeze=0.8
+62597_13	all=none	Right answer wins it.	0,0,104,16	custom=strip squeeze=0.8
+62597_14	all=none	She says she's from Kareil.	0,0,176,16	custom=strip squeeze=0.8
+62597_15	all=none	Hear out the drunk woman to get it.	0,0,224,16	custom=strip squeeze=0.8
+62597_16	all=none	Work part-time at Blue Grass tavern;	0,0,208,16	custom=strip squeeze=0.8
+62597_17	all=none	get all right, and Porche gives it to you.	0,0,208,16	custom=strip squeeze=0.8
+62597_18	all=none	On day 2 or 3, stay in and	0,0,168,16	custom=strip squeeze=0.8
+62597_19	all=none	help Porche with prep work to get it.	0,0,240,16	custom=strip squeeze=0.8
+62597_20	all=none	In Chapter 3, go to Lovers' Lane with Marian, and	0,0,248,16	custom=strip total=264 off=0 squeeze=0.8
+62597_21	all=none	In Chapter 3, go to Lovers' Lane with Marian, and	0,0,16,16	custom=strip total=264 off=248 squeeze=0.8
+62597_22	all=none	she asks what she said the first time you met,	0,0,248,16	custom=strip total=288 off=0 squeeze=0.8
+62597_23	all=none	she asks what she said the first time you met,	0,0,40,16	custom=strip total=288 off=248 squeeze=0.8
+62597_24	all=none	so pick 'I stink, don't I?'	0,0,168,16	custom=strip squeeze=0.8
+62597_25	all=none	Comfort Marian over her lost love to get it.	0,0,256,16	custom=strip squeeze=0.8
+62597_26	all=none	Beat the advanced Time Attack	0,0,168,16	custom=strip squeeze=0.8
+62597_27	all=none	to get it.	0,0,104,16	custom=strip squeeze=0.8
+62597_28	all=none	Beat the advanced Coin Hunt	0,0,152,16	custom=strip squeeze=0.8
+62597_29	all=none	Beat both Time Attack and Coin Hunt	0,0,192,16	custom=strip squeeze=0.8
+62597_30	all=none	At Poetry Heart,	0,0,128,16	custom=strip squeeze=0.8
+62597_31	all=none	hear every Gonzales	0,0,128,16	custom=strip squeeze=0.8
+62597_32	all=none	poem, money and item ones, to get it.	0,0,200,16	custom=strip squeeze=0.8
+62597_33	all=none	hear every Cynthia	0,0,120,16	custom=strip squeeze=0.8
+62597_34	all=none	hear every Joseph	0,0,112,16	custom=strip squeeze=0.8
+62597_35	all=none	Hear all of Gonzales's item poems to get it.	0,0,256,16	custom=strip squeeze=0.8
+62597_36	all=none	Hear all of Joseph's item poems to get it.	0,0,240,16	custom=strip squeeze=0.8
+62597_37	all=none	Go to the slums with Chiko to start an event.	0,0,248,16	custom=strip total=264 off=0 squeeze=0.8
+62597_38	all=none	Go to the slums with Chiko to start an event.	0,0,16,16	custom=strip total=264 off=248 squeeze=0.8
+62597_39	all=none	At Red Shark, when the	0,0,136,16	custom=strip squeeze=0.8
+62597_40	all=none	'Man drinking quietly' asks his question,	0,0,232,16	custom=strip squeeze=0.8
+62597_41	all=none	choices come up, but	0,0,136,16	custom=strip squeeze=0.8
+62597_42	all=none	just wait silently to get it.	0,0,200,16	custom=strip squeeze=0.8
+62597_45	all=none	Then hear the old stories to get it.	0,0,176,16	custom=strip squeeze=0.8 pal=62597_00

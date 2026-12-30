@@ -29,10 +29,10 @@
    1832
   ],
   "jp": "あっ、見～つけた！^L",
-  "en": "",
+  "en": "Hey, fouuund you!",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    2136
   ],
   "jp": "オレに…何か用？^L",
-  "en": "",
+  "en": "Did you... need me for something?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    2576
   ],
   "jp": "実は、お前に内緒の話があるんだ。^m",
-  "en": "",
+  "en": "Actually, I've got something secret to tell you. You free right now?",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    2772
   ],
   "jp": "え、ああ…だいじょうぶだけど^L",
-  "en": "",
+  "en": "Uh, yeah... I'm free.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    3432
   ],
   "jp": "^Cffff00マコ^C808080、お前のこと応援してるからな。^m",
-  "en": "",
+  "en": "[Cffff00]Mako[/]'s rooting for you, got it? So you better try your hardest, or you'll be in big trouble!",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    3656
   ],
   "jp": "えっ⁉　そ、それって……^C00ffff；^C808080^L",
-  "en": "",
+  "en": "Huh!? Y-You mean......[gloom]",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    4124
   ],
   "jp": "いいな！　約束だからな！^L",
-  "en": "",
+  "en": "Okay!? It's a promise!",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    5284
   ],
   "jp": "^Cffff00まこと^C808080ちゃん…^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": "[Cffff00]Makoto[/]-chan...♥",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

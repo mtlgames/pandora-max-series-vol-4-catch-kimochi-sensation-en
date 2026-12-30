@@ -29,10 +29,10 @@
    840
   ],
   "jp": "まあ、^m",
-  "en": "",
+  "en": "Well, fate must have brought us together here. Allow me to introduce myself.[wait]My name is Phorkyas.[wait][CFFFF00]Phorkyas de Morlot[/].[wait]For certain reasons, I am on a journey...[wait]But this is perfect. There is something I wish to ask you.",
   "max": 8,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    1364
   ],
   "jp": "へっ？　オレに……？^M^l",
-  "en": "",
+  "en": "Huh? Ask me...?",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    1516
   ],
   "jp": "…そうだ。^m",
-  "en": "",
+  "en": "...Indeed. Tell me, do you know [Cffffff]this man?",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    3260
   ],
   "jp": "なんだ、このラクガキは…⁉^M",
-  "en": "",
+  "en": "What the heck is this doodle...!?",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    4172
   ],
   "jp": "この真ん中にいる男を探しているのだ。^m",
-  "en": "",
+  "en": "It is the man in the middle that I seek. ...Do you recall seeing him anywhere?",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,7 +248,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    4388
   ],
   "jp": "いいえ、知りません^M^l",
-  "en": "",
+  "en": "No, never seen him.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,10 +293,10 @@
    5512
   ],
   "jp": "……そうか。^m",
-  "en": "",
+  "en": "...I see. Forgive me for taking up your time.",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -308,7 +308,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
    5700
   ],
   "jp": "あ、あの…！^M^l",
-  "en": "",
+  "en": "U-Um...!",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -353,10 +353,10 @@
    5844
   ],
   "jp": "なんだ…？^M^l",
-  "en": "",
+  "en": "What is it...?",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -377,10 +377,10 @@
    6640
   ],
   "jp": "オレも手伝いましょうか？^m",
-  "en": "",
+  "en": "Want me to help you look?",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -389,10 +389,10 @@
    6768
   ],
   "jp": "…いえ、なんでもありません^m",
-  "en": "",
+  "en": "...No, never mind",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

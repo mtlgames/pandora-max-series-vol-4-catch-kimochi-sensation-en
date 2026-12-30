@@ -29,10 +29,10 @@
    2072
   ],
   "jp": "お帰りなさい、ご主人様^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": "Welcome home, Master♥",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    2948
   ],
   "jp": "今日のことを話して、特訓してもらう^m",
-  "en": "",
+  "en": "Tell her what happened and ask for special training",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    3196
   ],
   "jp": "黙っておく^m",
-  "en": "",
+  "en": "Keep quiet about it",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    4356
   ],
   "jp": "ただいま、^Cffff00しずく^C808080。^m",
-  "en": "",
+  "en": "I'm home, [Cffff00]Shizuku[/]. I'm going to bed early tonight. I'm kinda beat.",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    5112
   ],
   "jp": "えっ、お食事は？^L",
-  "en": "",
+  "en": "Oh? But what of your supper?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    5248
   ],
   "jp": "ああ、食事はいいよ。^m",
-  "en": "",
+  "en": "Nah, I don't need any. Just please don't wake me up till morning, okay?",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,7 +236,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
    5516
   ],
   "jp": "………はい^L",
-  "en": "",
+  "en": ".........Yes, Master.",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,10 +281,10 @@
    6400
   ],
   "jp": "^Cffff00しずく^C808080は、^m",
-  "en": "",
+  "en": "[Cffff00]Shizuku[/]'s shoulders slumped in dejection. But [name] couldn't afford to worry about that right now.[wait]He had to save up every bit of strength he could. Tomorrow, at long last, his direct showdown with the student council would begin.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -296,7 +296,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -308,7 +308,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -320,7 +320,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -332,7 +332,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -344,7 +344,7 @@
   "en": "",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -356,7 +356,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -368,7 +368,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -380,7 +380,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
    7680
   ],
   "jp": "^Cffff00しずく^C808080、頼みがあるんだ^L",
-  "en": "",
+  "en": "[Cffff00]Shizuku[/], I've got a favor to ask.",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,10 +437,10 @@
    8592
   ],
   "jp": "^N01は、^m",
-  "en": "",
+  "en": "[name] told [Cffff00]Shizuku[/] everything that had happened up to now.",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -452,7 +452,7 @@
   "en": "",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -485,10 +485,10 @@
    9848
   ],
   "jp": "リメインズでの勝負ですか。^m",
-  "en": "",
+  "en": "A duel of Remains, is it? I understand. All will be well. Please leave it to me.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -500,7 +500,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -512,7 +512,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -545,10 +545,10 @@
    13076
   ],
   "jp": "それでは、特訓を終わります。^M",
-  "en": "",
+  "en": "With that, our special training is complete.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -557,10 +557,10 @@
    13468
   ],
   "jp": "…ご主人様、^m",
-  "en": "",
+  "en": "...Master, please do your very best tomorrow♥ I am always cheering for you.",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -572,7 +572,7 @@
   "en": "",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -584,7 +584,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

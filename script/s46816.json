@@ -29,10 +29,10 @@
    2068
   ],
   "jp": "それじゃ、帰ろっか^L",
-  "en": "",
+  "en": "Okay, let's go home!",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    2208
   ],
   "jp": "…あ、ああ^L",
-  "en": "",
+  "en": "...Y-Yeah.",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    4784
   ],
   "jp": "…公園だ！　寄って行こう‼^L",
-  "en": "",
+  "en": "...A park! Let's go, let's go!!",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    6348
   ],
   "jp": "言うが早いか、^m",
-  "en": "",
+  "en": "The words were hardly out of [Cffff00]Makoto[/]'s mouth before she was off and running.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    7084
   ],
   "jp": "あ～あ、^m",
-  "en": "",
+  "en": "Man, look at her go... I feel like I'm out for a walk with a grade-schooler[sweat]",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    8428
   ],
   "jp": "ヤダ～！　来ないでよぉ～‼^L",
-  "en": "",
+  "en": "Nooooo! Stay awaaaay!!",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    9212
   ],
   "jp": "今の声は…^Cffff00まこと^C808080ちゃん⁉^L",
-  "en": "",
+  "en": "Was that... [Cffff00]Makoto[/]-chan!?",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    10124
   ],
   "jp": "待ってろ！^m",
-  "en": "",
+  "en": "Hang on! I'm coming to save you...!!",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    11680
   ],
   "jp": "ま、またこの犬か…！^L",
-  "en": "",
+  "en": "N-Not this dog again...!",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -341,10 +341,10 @@
    12572
   ],
   "jp": "シッ…！　シッ…！^m",
-  "en": "",
+  "en": "Shoo...! Shoo...! Hey! Get outta here!!",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -356,7 +356,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -377,10 +377,10 @@
    13612
   ],
   "jp": "^N01は、棒っ切れを拾うと、^m",
-  "en": "",
+  "en": "[name] picked up a stick and swung it around like a madman. And then...?",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -392,7 +392,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -404,7 +404,7 @@
   "en": "",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -425,10 +425,10 @@
    15120
   ],
   "jp": "ふう…どうにか追い払ったぞ^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "Phew... Finally chased it off[sweat]",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -461,10 +461,10 @@
    16036
   ],
   "jp": "もうだいじょうぶだよ、^m",
-  "en": "",
+  "en": "It's okay now, [Cffff00]Makoto[/]-chan.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,7 +476,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -497,10 +497,10 @@
    16304
   ],
   "jp": "…ほ…ほんとう？^m",
-  "en": "",
+  "en": "...R... Really? The doggy's gone now...?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -512,7 +512,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -533,10 +533,10 @@
    16484
   ],
   "jp": "ああ、いないよ。^m",
-  "en": "",
+  "en": "Yeah, it's gone. I chased it away, so you can relax...",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -548,7 +548,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -569,10 +569,10 @@
    17428
   ],
   "jp": "そういって、^m",
-  "en": "",
+  "en": "With that, [name] looked toward the sound of her voice.",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -584,7 +584,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -593,10 +593,10 @@
    17788
   ],
   "jp": "^Cffff00まこと^C808080は、^m",
-  "en": "",
+  "en": "[Cffff00]Makoto[/] was clinging to the jungle gym, trembling. She must have scrambled up in a panic, because her hair and uniform were a complete mess.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -608,7 +608,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -620,7 +620,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -632,7 +632,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -644,7 +644,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -665,10 +665,10 @@
    18568
   ],
   "jp": "うわぁ～っ！　ス、スカートがっ^C00ffff；^C808080^L",
-  "en": "",
+  "en": "Whoaaa! H-Her skirt![gloom]",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -701,10 +701,10 @@
    19560
   ],
   "jp": "本当だ！　もうどこにもいないや‼^m",
-  "en": "",
+  "en": "You're right! It's not anywhere anymore!! Wow, you're pretty amazing!",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -716,7 +716,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -737,10 +737,10 @@
    19756
   ],
   "jp": "そ、それはいいから^C00ffff；^C808080^m",
-  "en": "",
+  "en": "N-Never mind that[gloom] Just hurry up and come down[gloom][gloom][gloom]",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -752,7 +752,7 @@
   "en": "",
   "max": 74,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -773,10 +773,10 @@
    20080
   ],
   "jp": "うん…！^m",
-  "en": "",
+  "en": "Okay...! ......Upsy-daisy!",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -788,7 +788,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -809,10 +809,10 @@
    22336
   ],
   "jp": "ヒラリ…とスカートをひるがえして、^m",
-  "en": "",
+  "en": "With a flutter of her skirt, [Cffff00]Makoto[/] hopped down.",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -824,7 +824,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -845,10 +845,10 @@
    22992
   ],
   "jp": "……み、見えたような^C00ffff◇^C808080^m",
-  "en": "",
+  "en": "......M-Maybe I saw something[sweat] and maybe I didn't...[sweat]",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -860,7 +860,7 @@
   "en": "",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -893,10 +893,10 @@
    24156
   ],
   "jp": "…どうしたんだよ、顔が赤いぞ。^m",
-  "en": "",
+  "en": "...What's wrong? Your face is all red. Is your body temperature elevated...?",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -908,7 +908,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -929,10 +929,10 @@
    24348
   ],
   "jp": "い、いや^C00ffff；^C808080　だいじょうぶだよ^C00ffff；^C808080^C00ffff；^C808080^L",
-  "en": "",
+  "en": "N-No[gloom] I'm fine, really[gloom][gloom]",
   "max": 82,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -953,10 +953,10 @@
    24736
   ],
   "jp": "そっか、そんじゃ帰ろう。^m",
-  "en": "",
+  "en": "Oh, okay. Then let's go home. Mako doesn't wanna run into that dog again!",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -968,7 +968,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -980,7 +980,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1001,10 +1001,10 @@
    24972
   ],
   "jp": "…そうだね^L",
-  "en": "",
+  "en": "...Good idea.",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1037,10 +1037,10 @@
    27548
   ],
   "jp": "…ここで、バイバイだな^L",
-  "en": "",
+  "en": "...This is where we say bye-bye, huh?",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1061,10 +1061,10 @@
    27692
   ],
   "jp": "…うん、そうだね^L",
-  "en": "",
+  "en": "...Yeah, I guess it is.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1085,10 +1085,10 @@
    28016
   ],
   "jp": "こうやって一緒に帰るのも、たまには^m",
-  "en": "",
+  "en": "Going home together like this is pretty nice once in a while! There was a scary part too, but Mako had fun♥",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1100,7 +1100,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1112,7 +1112,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1133,10 +1133,10 @@
    28288
   ],
   "jp": "^Cffff00まこと^C808080ちゃん…^L",
-  "en": "",
+  "en": "[Cffff00]Makoto[/]-chan...",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1157,10 +1157,10 @@
    28512
   ],
   "jp": "…じゃあな！^L",
-  "en": "",
+  "en": "...See ya!",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1181,10 +1181,10 @@
    29660
   ],
   "jp": "…さてと、オレも行くか^L",
-  "en": "",
+  "en": "...Well, time for me to go too.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

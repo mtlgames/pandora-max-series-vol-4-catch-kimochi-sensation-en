@@ -17,10 +17,10 @@
    1016
   ],
   "jp": "明日の勝負にそなえて、^m",
-  "en": "",
+  "en": "Maybe I'd better get in some special training for tomorrow's duel.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1832
   ],
   "jp": "しずくと特訓する^m",
-  "en": "",
+  "en": "Do special training with Shizuku",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    2060
   ],
   "jp": "自分で何とかする^m",
-  "en": "",
+  "en": "Handle it on your own",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

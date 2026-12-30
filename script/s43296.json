@@ -29,10 +29,10 @@
    1204
   ],
   "jp": "なんだ、お前、^m",
-  "en": "",
+  "en": "What, do you wanna walk home with Mako?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1392
   ],
   "jp": "…あ、ああ^L",
-  "en": "",
+  "en": "...Y-Yeah.",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    1596
   ],
   "jp": "いいぞ、一緒に帰ろう^L",
-  "en": "",
+  "en": "Okay! Let's go home together.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    1736
   ],
   "jp": "ホント…⁉^m",
-  "en": "",
+  "en": "Really...!? ...Wow, that kinda makes me happy.",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    1988
   ],
   "jp": "そうか？　マコと同じだな^L",
-  "en": "",
+  "en": "Yeah? Then you're the same as Mako.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    2132
   ],
   "jp": "それじゃあ、オレ、^m",
-  "en": "",
+  "en": "Okay, I'll go grab my bag.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    2828
   ],
   "jp": "…そっか。^m",
-  "en": "",
+  "en": "...Oh, right. Then let's meet up at the school gate♥",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,7 +224,7 @@
   "en": "",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    3032
   ],
   "jp": "わかった！^L",
-  "en": "",
+  "en": "Got it!",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    3236
   ],
   "jp": "絶対、来いよ！^m",
-  "en": "",
+  "en": "You'd better come! If you break your promise, you have to swallow a thousand needles!!",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

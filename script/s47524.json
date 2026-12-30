@@ -17,10 +17,10 @@
    924
   ],
   "jp": "^N01は、生徒会室の前に立った。^m",
-  "en": "",
+  "en": "[name] stood before the student council room. He put his hand on the door and pulled.",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -41,10 +41,10 @@
    1244
   ],
   "jp": "何度試しても開かない。^m",
-  "en": "",
+  "en": "No matter how many times he tried, it wouldn't open. It seemed to be locked.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

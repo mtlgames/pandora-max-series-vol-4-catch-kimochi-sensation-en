@@ -29,10 +29,10 @@
    1668
   ],
   "jp": "そんなトコに、突っ立つな！^m",
-  "en": "",
+  "en": "Don't just stand there like a post! You're in Mako's way...!",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1860
   ],
   "jp": "えっ…？^L",
-  "en": "",
+  "en": "Huh...?",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    2740
   ],
   "jp": "ほとんど真上を見上げるようにして、^m",
-  "en": "",
+  "en": "There stood [Cffff00]Makoto[/], head tipped back so far that she was looking almost straight up. [Cffff00]Makoto[/] was glaring at [name].[wait]Apparently, he was blocking her way to the shoe lockers.",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 8,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    3912
   ],
   "jp": "あ、そうか…ごめん、ごめん^L",
-  "en": "",
+  "en": "Oh, right... Sorry, sorry.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    4148
   ],
   "jp": "気をつけろよな！^L",
-  "en": "",
+  "en": "Well, watch it!",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    5368
   ],
   "jp": "あいかわらず、偉そうな態度だ…^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "Still as high and mighty as ever...[sweat]",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

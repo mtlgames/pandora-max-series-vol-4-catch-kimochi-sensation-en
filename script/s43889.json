@@ -29,10 +29,10 @@
    1276
   ],
   "jp": "…ここか^L",
-  "en": "",
+  "en": "...So this is it.",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    2156
   ],
   "jp": "^C00ff00生徒会室^C808080の前に立った^N01は、^m",
-  "en": "",
+  "en": "Standing in front of the [C00ff00]student council room[/], [name] muttered in a slightly hoarse voice.[wait]Was he only now starting to get nervous? His throat was bone-dry.",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    3252
   ],
   "jp": "…よし！^L",
-  "en": "",
+  "en": "...All right!",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    4404
   ],
   "jp": "意を決して、^m",
-  "en": "",
+  "en": "He made up his mind and reached for the door. ...But a split second before he could touch it--",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    6160
   ],
   "jp": "うおっ、ビビッたっ^C00ffff；^C808080^L",
-  "en": "",
+  "en": "Whoa, that scared me![gloom]",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

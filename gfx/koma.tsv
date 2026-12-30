@@ -1,0 +1,23 @@
+img	clear	text	box	style
+# Illustration-gallery postcards (not four-panel strips). Coordinates are in the reassembled picture: tools/gfx_koma.py
+63478_03		Dragon|Knights|Glorious	36,47,52,28	custom=card area=38,48,86,48,84,60,80,73,38,73 size=10 fill=#101830 stroke=1,#f8f0b0 pitch=8
+63478_06		1,980|yen!?|RPG at|that|price?!|Wow!	6,8,33,48	custom=card area=5,7,40,7,40,28,39,50,38,56,33,62,33,75,34,79,28,84,28,112,23,117,23,130,27,140,30,150,31,156,5,156 paper=#fdfdf6 size=9 fill=#202830 pitch=8
+63478_06		Rubbish|Blazon|next!	3,58,33,25	custom=card size=9 fill=#202830 pitch=8
+63478_06		Can't|wait!	5,87,23,17	custom=card size=9 fill=#202830 pitch=8
+63478_06		Great|for my|thin|wallet!	5,106,24,32	custom=card size=9 fill=#202830 pitch=8
+63478_06		2000.|1.3	5,140,23,16	custom=card size=9 fill=#202830 pitch=8
+63541_03		So, that's that!	5,10,18,134	custom=card area=5,8,24,8,24,110,20,122,17,130,17,146,5,146 mask=dark:135 grow=1 size=15 fill=#302850 stroke=1,#fff0c8 rotate=-90
+63541_04		Mansion of|the Calling|Dead	4,136,39,23	custom=card area=6,150,34,150,34,154,32,159,6,159 mask=dark:150 grow=1 paper=#fbfbf2 size=8 fill=#181818 stroke=1,#fbfbf2 pitch=7
+63541_05		Mansion|of the|Calling|Dead	2,1,34,30	custom=card area=2,3,35,3,35,15,39,16,39,29,2,29 paper=#fefefe size=9 fill=#d83838 pitch=7
+63541_06		At 1,980 yen it's a really|fun game. Should it even be|this cheap? The bonus was|good too. Next I want to buy|Rubbish Blazon. I can't wait!	1,57,112,47	custom=card area=1,56,113,56,113,104,1,104 paper=#fefef4 size=9 fill=#404448 pitch=9
+63541_07		Pat|Duquesne	0,137,44,22	custom=card area=2,136,31,136,31,148,24,159,2,159 mask=blue:35 grow=1 size=10 fill=#104878 stroke=1,#f8fcff pitch=10
+63604_03		SAY CHEESE!	142,6,17,82	custom=card area=142,4,160,4,160,92,148,90,142,75,142,55,147,45,142,30,142,10 paper=#fefdf6 size=12 fill=#306090 rotate=-90
+63604_03		Chiru-chan Takes a Photo	18,99,108,12	custom=card area=23,99,113,99,113,112,23,112 mask=dark:165 grow=1 size=9 fill=#243818
+63604_04		'Mansion of the Calling Dead'	3,138,110,13	custom=card area=9,139,63,139,63,150,9,150 size=9 fill=#ffffff stroke=1,#a05050
+63604_05		Kana	1,12,46,44	custom=card area=0,0,41,0,41,36,39,50,35,57,35,64,30,70,0,70 paper=#020202 font=serif-b size=17 fill=#101010 stroke=2,#f4dcdc aa=1
+63604_07		Daik & Chiru-chan	2,0,154,20	custom=card area=2,0,156,0,156,18,2,18 mask=dark:150 grow=1 font=round size=17 fill=#600820 stroke=1,#f8e4e4 aa=1
+63604_07		PLAY Tribute Art	87,29,72,10	custom=card area=89,28,159,28,159,38,89,38 paper=#f6dede size=9 fill=#401868
+63604_07		What if that's|Chiru-chan, not|Prill? (lol)	90,38,70,25	custom=card area=99,44,160,44,160,59,99,59 paper=#f6dede size=9 fill=#285860 pitch=8
+63663_02		Hehe~	89,12,14,29	custom=card area=89,13,103,13,103,37,89,37 mask=warm:200 grow=1 paper=#fefefe size=10 fill=#181818 rotate=-90
+63663_02			0,0,1,1	custom=card area=9,126,11,126,11,146,9,146 paper=#70b0c8
+63663_02		Gocha-Chiru?!	11,124,94,24	custom=card area=12,119,104,119,104,148,12,148 mask=warm grow=1 paper=#fefefe font=round size=14 fill=#181010 stroke=2,#e05038 aa=1

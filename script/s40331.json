@@ -17,10 +17,10 @@
    656
   ],
   "jp": "いいか、^Cffff00しずく^C808080？^m",
-  "en": "",
+  "en": "Listen, [Cffff00]Shizuku[/]! You've gotta find some way to cover this up. You got that...?",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1764
   ],
   "jp": "^N01は、そう合図した。^m",
-  "en": "",
+  "en": "That was the signal [name] sent her. [Cffff00]Shizuku[/] tilted her head. ...And then, slowly, she opened her mouth to speak.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

@@ -17,10 +17,10 @@
    1044
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29,10 +29,10 @@
    1096
   ],
   "jp": "うふふ……それ、口説いてるの？^L",
-  "en": "",
+  "en": "Hee hee hee...... Is that a pickup line?",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1248
   ],
   "jp": "へっ⁉　いや、そのっ^C00ffff；^C808080^L",
-  "en": "",
+  "en": "Huh!? N-No, I mean[gloom]",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1444
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    1496
   ],
   "jp": "いいのよ、嬉しいわ^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": "It's all right, I'm flattered♥",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    1652
   ],
   "jp": "そっ、そうじゃなくて…^C00ffff；^C808080^m",
-  "en": "",
+  "en": "Th-That's not it...[gloom] H-Haven't we really met before?",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    1904
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    1956
   ],
   "jp": "慌てちゃって、かわいいわね^Cff70ff♥^C808080^m",
-  "en": "",
+  "en": "Look at you, all in a fluster. How cute♥ Yes, we've met.",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    2164
   ],
   "jp": "や、やっぱり…^L",
-  "en": "",
+  "en": "I-I knew it...",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    2388
   ],
   "jp": "顔なじみのよしみで、よろしくね^Cff70ff♥^C808080^m",
-  "en": "",
+  "en": "Since we're old acquaintances, be nice to me, hmm♥ I'm [Cffff00]Yayoi Yukishiro[/]. Let's be good friends.",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -224,7 +224,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    2664
   ],
   "jp": "は、はい……^L",
-  "en": "",
+  "en": "Y-Yes, ma'am......",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    2884
   ],
   "jp": "…さ、用がないのに、^m",
-  "en": "",
+  "en": "...Now, you mustn't hang around here forever when you've got no business here. Run along.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -296,7 +296,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -317,10 +317,10 @@
    3124
   ],
   "jp": "はい…^L",
-  "en": "",
+  "en": "Yes, ma'am...",
   "max": 8,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -341,10 +341,10 @@
    4920
   ],
   "jp": "^Cffff00やよい^C808080の微笑みに見送られながら、^m",
-  "en": "",
+  "en": "With [Cffff00]Yayoi[/]'s smile to see him off, [name] left the staff room behind.",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -356,7 +356,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

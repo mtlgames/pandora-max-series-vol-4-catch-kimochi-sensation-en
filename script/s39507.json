@@ -29,10 +29,10 @@
    1628
   ],
   "jp": "さ、^Cffff00澤^C808080センパイ！　なんでここへ…⁉^m",
-  "en": "",
+  "en": "S-[Cffff00]Sawa[/]-senpai! What are you doing here...!? Um... weren't we supposed to meet in the school library?",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 8,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    2192
   ],
   "jp": "ええ、その通りよ^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": "Yes, just as we promised♥",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    2348
   ],
   "jp": "それじゃあ、なんで？　まさか、^m",
-  "en": "",
+  "en": "Then why? Don't tell me you thought I'd bail on you...?",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    2856
   ],
   "jp": "まさか！　あなたが逃げるなんて、^m",
-  "en": "",
+  "en": "Perish the thought! It never once crossed my mind that you would run away.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    3508
   ],
   "jp": "ただ…勝負の前に、あなたの顔を^m",
-  "en": "",
+  "en": "I simply... wished to look upon your face before our duel.",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    3708
   ],
   "jp": "は、はあ……？^L",
-  "en": "",
+  "en": "Uh, huh......?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    4356
   ],
   "jp": "うふふ…無謀な勝負に挑む、^m",
-  "en": "",
+  "en": "Hee hee... The face of an untried warrior, setting out for a reckless battle... It does tickle one's motherly instincts♥",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,7 +236,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -248,7 +248,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
    5068
   ],
   "jp": "そう思わない…？^L",
-  "en": "",
+  "en": "Don't you think so...?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,10 +281,10 @@
    5204
   ],
   "jp": "さあ？　オレにはさっぱり……^L",
-  "en": "",
+  "en": "Search me. I don't really get it......",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    5656
   ],
   "jp": "そうなの？　それは少し残念ね。^M",
-  "en": "",
+  "en": "You don't? Now that is a bit of a pity.",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,10 +317,10 @@
    6260
   ],
   "jp": "…でも、まあいいでしょう。^m",
-  "en": "",
+  "en": "...Oh well, never mind. I'll be waiting for you in the school library. Don't keep me waiting too long, now♥",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -332,7 +332,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -344,7 +344,7 @@
   "en": "",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -365,10 +365,10 @@
    7552
   ],
   "jp": "…なんだったんだ、いったい？^L",
-  "en": "",
+  "en": "...What on earth was that about?",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

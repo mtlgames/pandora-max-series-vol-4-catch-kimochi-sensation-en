@@ -29,10 +29,10 @@
    948
   ],
   "jp": "なんだって…？^L",
-  "en": "",
+  "en": "What did you say...?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1156
   ],
   "jp": "君のいい分は聞かせてもらった。^m",
-  "en": "",
+  "en": "I have heard your side of the matter. To tell you the truth, I had hoped that we might settle this by talking it over.",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    1748
   ],
   "jp": "どうやら、僕達はわかり合えないようだ^L",
-  "en": "",
+  "en": "It would appear that you and I cannot understand one another.",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    1904
   ],
   "jp": "わかり合える…じゃねえだろ。^m",
-  "en": "",
+  "en": "Understand one another, my foot. This is just about whether I swallow what you people want or not.[wait]You don't call that talking it over.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    2300
   ],
   "jp": "…ほう、そうかい？^m",
-  "en": "",
+  "en": "...Oh? Is that so? I had thought I was giving you some useful advice, as your senior.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    2548
   ],
   "jp": "よけいなお世話だぜ、センパイ！^L",
-  "en": "",
+  "en": "Well, mind your own business, SENPAI!",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    3096
   ],
   "jp": "…ならば仕方ない。君は和解の^m",
-  "en": "",
+  "en": "...Then it cannot be helped. You have refused our offer of reconciliation. Let us resume the contest.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -260,7 +260,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -272,7 +272,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -293,10 +293,10 @@
    4400
   ],
   "jp": "やっと、マコの番だね。^m",
-  "en": "",
+  "en": "Finally, it's Mako's turn. Mako got tired of waiting!",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -308,7 +308,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
    4896
   ],
   "jp": "すまなかったね、^Cffff00まこと^C808080くん。^m",
-  "en": "",
+  "en": "My apologies, [Cffff00]Makoto[/]-kun. Well then, allow me to introduce you properly.",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -344,7 +344,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -365,10 +365,10 @@
    5180
   ],
   "jp": "彼女は、^Cffff00日比野まこと^C808080くんだ。^m",
-  "en": "",
+  "en": "This is [Cffff00]Makoto Hibino[/]-kun. She is a girl genius with an IQ of 170.",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,7 +380,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -389,10 +389,10 @@
    5408
   ],
   "jp": "…^Cffff00まこと^C808080くん。^m",
-  "en": "",
+  "en": "...[Cffff00]Makoto[/]-kun. It seems that he simply refuses to understand us.",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -404,7 +404,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -416,7 +416,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -425,10 +425,10 @@
    5668
   ],
   "jp": "非常に残念だが^m",
-  "en": "",
+  "en": "It is a great pity, but to protect the student council's right to self-government, we have no choice but to fight.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -440,7 +440,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -452,7 +452,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -473,10 +473,10 @@
    5904
   ],
   "jp": "ちょっ…！　待てよっ^C00ffff；^C808080^m",
-  "en": "",
+  "en": "H-Hey...! Hold on![gloom] You can't just make it sound like it's all my fault!",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -488,7 +488,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -509,10 +509,10 @@
    6544
   ],
   "jp": "そんなこと、別にどうでもいいよ。^m",
-  "en": "",
+  "en": "Who cares about that stuff? Mako's not like [Cffff00]Chizuru[/]-san. Mako doesn't need a reason for every little match.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -524,7 +524,7 @@
   "en": "",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -536,7 +536,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -545,10 +545,10 @@
    6836
   ],
   "jp": "マコが天才だってこと、^m",
-  "en": "",
+  "en": "Mako just wants to show you that Mako's a genius!",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -560,7 +560,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -581,10 +581,10 @@
    7332
   ],
   "jp": "^Cffff00まこと^C808080くんらしいな。^m",
-  "en": "",
+  "en": "How very like you, [Cffff00]Makoto[/]-kun. Now then, the next contest shall be...",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -596,7 +596,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -617,10 +617,10 @@
    7956
   ],
   "jp": "タイムアタックだよ、タイムアタック！^m",
-  "en": "",
+  "en": "Time Attack! Time Attack! Mako really wants to do it right now, but Mako could wait till tomorrow for you.",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,7 +632,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -644,7 +644,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -653,10 +653,10 @@
    8232
   ],
   "jp": "どうするの…？^L",
-  "en": "",
+  "en": "So what'll it be...?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -677,10 +677,10 @@
    9080
   ],
   "jp": "明日まで待ってくれ^m",
-  "en": "",
+  "en": "Wait until tomorrow, please",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -713,10 +713,10 @@
    9312
   ],
   "jp": "今日、これからやろう^m",
-  "en": "",
+  "en": "Today. Let's do it right now",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

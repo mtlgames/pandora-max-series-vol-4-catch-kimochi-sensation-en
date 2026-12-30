@@ -17,10 +17,10 @@
    1508
   ],
   "jp": "そういって、^Cffff00やよい^C808080は立ち去りかけた。^m",
-  "en": "",
+  "en": "With that, [Cffff00]Yayoi[/] turned to go. ...But then she looked back at [name], as if there were something she wanted to say.",
   "max": 54,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    2520
   ],
   "jp": "ど、どうしたんですか？^L",
-  "en": "",
+  "en": "Wh-What's the matter?",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    3564
   ],
   "jp": "…あたし、一緒に行こうかしら^L",
-  "en": "",
+  "en": "...Maybe I'll come along with you.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    3712
   ],
   "jp": "えっ？^L",
-  "en": "",
+  "en": "Huh?",
   "max": 8,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    4236
   ],
   "jp": "君のこと気に入ったわ。^m",
-  "en": "",
+  "en": "I've taken a liking to you, sweetie. Would you mind if I tagged along?",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    4432
   ],
   "jp": "でも…先生、^m",
-  "en": "",
+  "en": "But... Sensei, you just said you're the student council's adviser......",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    4688
   ],
   "jp": "…だから？^m",
-  "en": "",
+  "en": "...And? Don't you trust me?",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,7 +248,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    4876
   ],
   "jp": "や、別にそういう意味じゃ…^C00ffff；^C808080^L",
-  "en": "",
+  "en": "N-No, that's not what I meant...[gloom]",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,10 +293,10 @@
    5436
   ],
   "jp": "それなら、いいわよね^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": "Then it's all right, isn't it♥",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,10 +317,10 @@
    5596
   ],
   "jp": "うっ……^C00ffff◇^C808080^m",
-  "en": "",
+  "en": "Urk......[sweat] ...O-Okay, okay. I don't mind if you come along.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -332,7 +332,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -344,7 +344,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -365,10 +365,10 @@
    6232
   ],
   "jp": "ありがとう^Cff70ff♥^C808080^m",
-  "en": "",
+  "en": "Thank you♥ ...Well then, shall we?",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,7 +380,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

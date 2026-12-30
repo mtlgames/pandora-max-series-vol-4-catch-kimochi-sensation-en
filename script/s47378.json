@@ -17,10 +17,10 @@
    792
   ],
   "jp": "それに、今の^N01には、^m",
-  "en": "",
+  "en": "Besides, there was one person in particular whom [name] did not want to find out right now.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    2972
   ],
   "jp": "^Cffff00聖悟^C808080様…^L",
-  "en": "",
+  "en": "[Cffff00]Seigo[/]-sama...",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    3420
   ],
   "jp": "…残念だよ、^Cffff00ちづる^C808080くん。^m",
-  "en": "",
+  "en": "...How disappointing, [Cffff00]Chizuru[/]-kun. I had believed that you, if no one else, would never betray me.",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    3988
   ],
   "jp": "も…もうしわけございません。^M",
-  "en": "",
+  "en": "I... I am terribly sorry.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    4148
   ],
   "jp": "…わたくしは、^m",
-  "en": "",
+  "en": "...I have always worked for your sake, [Cffff00]Seigo[/]-sama. Devoting myself to you was also my joy.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    4660
   ],
   "jp": "けれど…ここにいる彼が現れました。^m",
-  "en": "",
+  "en": "However... then he appeared, this boy who stands here. He awakened a doubt that had lain dormant within me.",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    4936
   ],
   "jp": "わたくし達は本当に正しいことを^m",
-  "en": "",
+  "en": "The doubt as to whether what we are doing is truly right...",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,7 +236,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
    5688
   ],
   "jp": "ち、^Cffff00ちづる^C808080さん、^m",
-  "en": "",
+  "en": "[Cffff00]Chizuru[/]-san... So that's what she'd been thinking about...",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -272,7 +272,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    6944
   ],
   "jp": "わたくしは…もう、^Cffff00聖悟^C808080様に^m",
-  "en": "",
+  "en": "I can... no longer follow you, [Cffff00]Seigo[/]-sama.",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,7 +320,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
    7172
   ],
   "jp": "裏切り者といわれても、^m",
-  "en": "",
+  "en": "Even if I am called a traitor, there is nothing to be done.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -344,7 +344,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -365,10 +365,10 @@
    7668
   ],
   "jp": "……そうか。^m",
-  "en": "",
+  "en": "......I see. Then it cannot be helped.",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,7 +380,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -389,10 +389,10 @@
    8456
   ],
   "jp": "……ねえ、君。^m",
-  "en": "",
+  "en": "......Tell me. Do you understand what it is that I wish for, I wonder?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -404,7 +404,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -416,7 +416,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -437,10 +437,10 @@
    8676
   ],
   "jp": "な…なんだよ⁉^L",
-  "en": "",
+  "en": "Wh... What is it!?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

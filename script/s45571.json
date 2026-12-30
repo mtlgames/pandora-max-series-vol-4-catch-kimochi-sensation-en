@@ -29,10 +29,10 @@
    2096
   ],
   "jp": "見つけたわ！^m",
-  "en": "",
+  "en": "Found you! You're going to face us!",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    2276
   ],
   "jp": "さあ、お行きなさい！^m",
-  "en": "",
+  "en": "Now, go get him! Elisabeth...!!",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    3056
   ],
   "jp": "覚悟しなさい！^L",
-  "en": "",
+  "en": "Prepare yourself!",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

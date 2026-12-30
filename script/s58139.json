@@ -17,10 +17,10 @@
    856
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29,10 +29,10 @@
    908
   ],
   "jp": "…あ、気が付かれましたか？^M^l",
-  "en": "",
+  "en": "...Oh, are you awake?",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1592
   ],
   "jp": "あなたは……^M^l",
-  "en": "",
+  "en": "You're......",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -65,7 +65,7 @@
    1676
   ],
   "jp": "ステイン",
-  "en": "Stain",
+  "en": "Stein",
   "max": 8,
   "box": "append",
   "status": "done",
@@ -77,10 +77,10 @@
    1732
   ],
   "jp": "もう…お忘れですか？^M",
-  "en": "",
+  "en": "Have you... forgotten me already?[wait]We met this morning... I am Stein Endymion.[wait]Thank you for your kindness then.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    2024
   ],
   "jp": "……ええ。^m",
-  "en": "",
+  "en": "......Right. I know that much, but what's with the apron...?",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -173,7 +173,7 @@
    2316
   ],
   "jp": "ステイン",
-  "en": "Stain",
+  "en": "Stein",
   "max": 8,
   "box": "append",
   "status": "done",
@@ -185,10 +185,10 @@
    2372
   ],
   "jp": "えっ？　おかしいですか？^M",
-  "en": "",
+  "en": "Oh? Does it look odd?[wait]The lady who was here told me I should stay dressed like this...",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    2624
   ],
   "jp": "はあ……？^M^l",
-  "en": "",
+  "en": "Huh......?",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,7 +245,7 @@
    2820
   ],
   "jp": "ステイン",
-  "en": "Stain",
+  "en": "Stein",
   "max": 8,
   "box": "append",
   "status": "done",
@@ -257,10 +257,10 @@
    2876
   ],
   "jp": "でも、あなたが気が付かれたので、^m",
-  "en": "",
+  "en": "But now that you are awake, I shall change.[wait]Please wait a moment.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -272,7 +272,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -305,7 +305,7 @@
    5848
   ],
   "jp": "ステイン",
-  "en": "Stain",
+  "en": "Stein",
   "max": 8,
   "box": "append",
   "status": "done",
@@ -317,10 +317,10 @@
    5904
   ],
   "jp": "あの姿…動きやすい点では、^m",
-  "en": "",
+  "en": "That outfit... is easy to move in, and I am rather fond of it for that, but when I am on a journey, I really must wear a mage's formal attire...",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -332,7 +332,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -344,7 +344,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -365,10 +365,10 @@
    6172
   ],
   "jp": "……それで、^m",
-  "en": "",
+  "en": "......So, did you find the person you were looking for?",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,7 +380,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -389,7 +389,7 @@
    7440
   ],
   "jp": "ステイン",
-  "en": "Stain",
+  "en": "Stein",
   "max": 8,
   "box": "append",
   "status": "done",
@@ -401,10 +401,10 @@
    7496
   ],
   "jp": "え、ええ…おかげ様で……^M^l",
-  "en": "",
+  "en": "Y-Yes... thanks to you......",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -425,10 +425,10 @@
    8508
   ],
   "jp": "なーにが『おかげ様で…』だよっ！^M",
-  "en": "",
+  "en": "'Thanks to you...', my foot![wait]I finally got to have some quality time with the ladies♥ and you just HAD to go and ruin iiiit!!",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -440,7 +440,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -452,7 +452,7 @@
   "en": "",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -464,7 +464,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -473,7 +473,7 @@
    10032
   ],
   "jp": "ステイン",
-  "en": "Stain",
+  "en": "Stein",
   "max": 8,
   "box": "append",
   "status": "done",
@@ -485,10 +485,10 @@
    10088
   ],
   "jp": "お師匠様、落ち着いて下さい！^M",
-  "en": "",
+  "en": "Master, please calm down!",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -521,10 +521,10 @@
    12528
   ],
   "jp": "ゲホッ、ゲホッ！^m",
-  "en": "",
+  "en": "Koff, koff! Why, youuuuu! Don't just go firing off magic out of nowhere!!",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -536,7 +536,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -548,7 +548,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -557,7 +557,7 @@
    13604
   ],
   "jp": "ステイン",
-  "en": "Stain",
+  "en": "Stein",
   "max": 8,
   "box": "append",
   "status": "done",
@@ -569,10 +569,10 @@
    13660
   ],
   "jp": "すいません。つい…^M^l",
-  "en": "",
+  "en": "I'm sorry. It just slipped out...",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -581,10 +581,10 @@
    13748
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,10 +593,10 @@
    13800
   ],
   "jp": "ステイン、謝る必要はないぞ。^M",
-  "en": "",
+  "en": "Stein, you have no need to apologize.[wait]Alfred, no matter how many times you get burned, you never try to mend that bad habit of yours. You are the one at fault.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -608,7 +608,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -620,7 +620,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -632,7 +632,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -653,10 +653,10 @@
    15452
   ],
   "jp": "ゲゲッ！^m",
-  "en": "",
+  "en": "Urk! You're here too...!!",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -668,7 +668,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -689,10 +689,10 @@
    15624
   ],
   "jp": "あれ？　あなたは…^M^l",
-  "en": "",
+  "en": "Huh? You're...",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -713,10 +713,10 @@
    15772
   ],
   "jp": "また会ったな、少年^M^l",
-  "en": "",
+  "en": "So we meet again, young man.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -737,10 +737,10 @@
    15912
   ],
   "jp": "……あ、今朝はどうも^M^l",
-  "en": "",
+  "en": "......Oh, hi. About this morning...",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -761,10 +761,10 @@
    16928
   ],
   "jp": "おい、フォルキュアス！^m",
-  "en": "",
+  "en": "Hey, Phorkyas! What do you mean, bad habit!? I haven't done one thing wrong!!",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -776,7 +776,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -788,7 +788,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -809,10 +809,10 @@
    17188
   ],
   "jp": "イリーシャとはぐれた隙に、^m",
-  "en": "",
+  "en": "The moment you were separated from Irisha, you thought to make passes at other women. I cannot trust the word of such a man.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -824,7 +824,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -836,7 +836,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -857,10 +857,10 @@
    18672
   ],
   "jp": "いーじゃねーかよ、ちょっとくらい｜^M^l",
-  "en": "",
+  "en": "Aw, what's wrong with having a little fun!?[anger]",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -881,10 +881,10 @@
    19932
   ],
   "jp": "お前はっ！^m",
-  "en": "",
+  "en": "You! Are you not worried about Irisha!?",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -896,7 +896,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -917,10 +917,10 @@
    20248
   ],
   "jp": "あいつのことなら心配ないって！^m",
-  "en": "",
+  "en": "No need to worry about HER! When it comes down to it, she'll just go kaboom with her magic...",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -932,7 +932,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -953,10 +953,10 @@
    21564
   ],
   "jp": "…………あいかわらず、ノンキだな^C00ffff◇^Cffffff^M",
-  "en": "",
+  "en": "............As carefree as ever, I see[C00ffff]◇[Cffffff][wait]There's no use talking to you any further. We're leaving, Alfred!",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -968,7 +968,7 @@
   "en": "",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -980,7 +980,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -992,7 +992,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1013,10 +1013,10 @@
    23092
   ],
   "jp": "あっ、ちょっと待てよ‼^M^l",
-  "en": "",
+  "en": "Ah, hey, wait up!!",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1037,10 +1037,10 @@
    23400
   ],
   "jp": "では…さらばだ、少年よ^M^l",
-  "en": "",
+  "en": "Well then... farewell, young man.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1061,10 +1061,10 @@
    24176
   ],
   "jp": "…あ、お気を付けて……^M^l",
-  "en": "",
+  "en": "...Oh, take care......",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1085,10 +1085,10 @@
    25552
   ],
   "jp": "てめー、覚えてろよ！^m",
-  "en": "",
+  "en": "You'd better remember this, pal! I'll hold this grudge for the rest of my life!!",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1100,7 +1100,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1121,10 +1121,10 @@
    25752
   ],
   "jp": "……え、ええ⁉^M^l",
-  "en": "",
+  "en": "......Wh-Whaaat!?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1145,10 +1145,10 @@
    26168
   ],
   "jp": "…じゃーな！^M",
-  "en": "",
+  "en": "...See ya!",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1169,7 +1169,7 @@
    28200
   ],
   "jp": "ステイン",
-  "en": "Stain",
+  "en": "Stein",
   "max": 8,
   "box": "append",
   "status": "done",
@@ -1181,10 +1181,10 @@
    28256
   ],
   "jp": "…すみません、^m",
-  "en": "",
+  "en": "...I am sorry for all the commotion...",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1196,7 +1196,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1217,10 +1217,10 @@
    28444
   ],
   "jp": "あ、いいえ^C00FFFF；^C808080^m",
-  "en": "",
+  "en": "Oh, not at all[gloom] Um... I'm sure you've got a lot on your plate, but hang in there.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1232,7 +1232,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1244,7 +1244,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1253,7 +1253,7 @@
    29768
   ],
   "jp": "ステイン",
-  "en": "Stain",
+  "en": "Stein",
   "max": 8,
   "box": "append",
   "status": "done",
@@ -1265,10 +1265,10 @@
    29824
   ],
   "jp": "はい、お心遣いありがとうございます。^m",
-  "en": "",
+  "en": "I will. Thank you for your kind thoughts. ...Well then, goodbye......",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1280,7 +1280,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1301,10 +1301,10 @@
    31192
   ],
   "jp": "^W0010………^WFFFE行っちゃった。^M",
-  "en": "",
+  "en": ".........[WFFFE]They're gone.[wait]What was those people's deal, anyway? I sure am meeting a lot of people today.[wait]Well, some of them weren't exactly people[C00ffff]◇[Cffffff][wait][W0010].........[WFFFE]Wait, what time is it!? What about my exam......!?",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1316,7 +1316,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1328,7 +1328,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1340,7 +1340,7 @@
   "en": "",
   "max": 56,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1352,7 +1352,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1364,7 +1364,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1385,10 +1385,10 @@
    32452
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1397,10 +1397,10 @@
    32504
   ],
   "jp": "あら、気が付いたのね？^M",
-  "en": "",
+  "en": "Oh, are you awake?",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1433,10 +1433,10 @@
    34040
   ],
   "jp": "……あっ！　ここの先生ですね^C00FFFF；^C808080^m",
-  "en": "",
+  "en": "......Ah! You're a teacher here, right?[gloom] I just wanna ask you something. Do you know what time it is...!?",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1448,7 +1448,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1460,7 +1460,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1481,10 +1481,10 @@
    34316
   ],
   "jp": "今…？　３時過ぎだけど。^m",
-  "en": "",
+  "en": "Right now...? It's a little past three. ...Is something the matter?",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1496,7 +1496,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1517,10 +1517,10 @@
    34512
   ],
   "jp": "…し、試験は⁉^m",
-  "en": "",
+  "en": "...Wh-What about the exam!? I came here to take the entrance exam[gloom] Can I still make it...!?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1532,7 +1532,7 @@
   "en": "",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1544,7 +1544,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1565,10 +1565,10 @@
    34896
   ],
   "jp": "何、いってるの？^m",
-  "en": "",
+  "en": "What are you talking about? You already took the exam, didn't you?[wait]After all... the moment it was over, you collapsed in the classroom with blood gushing out of your nose.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1580,7 +1580,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1592,7 +1592,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1604,7 +1604,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1625,10 +1625,10 @@
    35200
   ],
   "jp": "ええっ…⁉^m",
-  "en": "",
+  "en": "Whaaat...!? Th-That can't be right......",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1640,7 +1640,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1661,10 +1661,10 @@
    35500
   ],
   "jp": "覚えてないの…？^m",
-  "en": "",
+  "en": "You don't remember...? Hee hee, somebody got a little too nervous.[wait]A boy who happened to be passing by carried you all the way here on his back.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1676,7 +1676,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1688,7 +1688,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1700,7 +1700,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1721,10 +1721,10 @@
    35804
   ],
   "jp": "ほっそりした、カッコイイ感じのコ^Cff70ff♥^C808080^M",
-  "en": "",
+  "en": "A slim, good-looking boy♥[wait]...Oh? Come to think of it, I don't see him anywhere. Did he leave already? What a shame.",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1736,7 +1736,7 @@
   "en": "",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1748,7 +1748,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1760,7 +1760,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1781,10 +1781,10 @@
    36120
   ],
   "jp": "は、はあ…^C00ffff◇^Cffffff^M",
-  "en": "",
+  "en": "O-Oh, okay...[C00ffff]◇[Cffffff]",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1805,10 +1805,10 @@
    36812
   ],
   "jp": "ステインさんのことだな…^C00ffff◇^Cffffff^M",
-  "en": "",
+  "en": "She must mean Stein-san...[C00ffff]◇[Cffffff]",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1841,10 +1841,10 @@
    37736
   ],
   "jp": "さぁ、いつまでもここにいないで！^m",
-  "en": "",
+  "en": "Now, don't just lie around here all day! Go on, off with you.[wait]The exam's over. Go home early today and get plenty of rest.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1856,7 +1856,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1868,7 +1868,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1880,7 +1880,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1892,7 +1892,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1913,10 +1913,10 @@
    38068
   ],
   "jp": "は、はい…^C00FFFF；^C808080^m",
-  "en": "",
+  "en": "O-Okay...[gloom] Thank you very much.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1928,7 +1928,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1949,10 +1949,10 @@
    40188
   ],
   "jp": "オレは保健の先生にお礼をいい、^m",
-  "en": "",
+  "en": "I thanked the school nurse and went out into the hall.[wait]I had no idea what was going on, but it sure had been one exhausting day...[C00ffff]◇[Cffffff][wait]On a day like this, the best thing to do is go home early and hit the sack. Still... I'm worried about how I did on the exam[C00ffff]◇[Cffffff]",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1964,7 +1964,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1976,7 +1976,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1988,7 +1988,7 @@
   "en": "",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2000,7 +2000,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2012,7 +2012,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2024,7 +2024,7 @@
   "en": "",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

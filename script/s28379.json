@@ -5,10 +5,10 @@
    2156
   ],
   "jp": "^Cffffff間違い探しをする",
-  "en": "",
+  "en": "[Cffffff]Spot the Difference",
   "max": 24,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,10 +17,10 @@
    2200
   ],
   "jp": "^Cffffffプロフィールを聞く",
-  "en": "",
+  "en": "[Cffffff]Ask for Her Profile",
   "max": 26,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29,10 +29,10 @@
    2244
   ],
   "jp": "^C404040プロフィールを聞く",
-  "en": "",
+  "en": "[C404040]Ask for Her Profile",
   "max": 26,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -66,40 +66,40 @@
    1776
   ],
   "jp": "雪白やよい^m１月１７日生まれのＡ型よ^Cff70ff♥^C808080",
-  "en": "",
+  "en": "Yayoi Yukishiro. Born on January 17th, blood type A♥",
   "max": 54,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "s28379_0af80",
   "ptr": [],
   "jp": "今日は何をして遊ぶのかしら？",
-  "en": "",
+  "en": "Well, now, what are we going to play today?",
   "max": 28,
   "box": "literal",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "s28379_0afa0",
   "ptr": [],
   "jp": "間違い探しの説明をするから、^mちゃんと聞いてね。^S^m最初に、元になる家具の配置が^m３秒間表示されるわ。^S^m",
-  "en": "",
+  "en": "I'm going to explain Spot the Difference, so listen nicely, sweetie.[sync][n]First, you'll see the original furniture arrangement for 3 seconds.",
   "max": 106,
   "box": "literal",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "s28379_0b00c",
   "ptr": [],
   "jp": "その後に、最初と家具の配置の違う^m部屋が表示されるから、^S^mカーソルを動かして間違っている所で^m○ボタンを押すの。^S^m間違いは３ヵ所、^m制限時間は３０秒よ。",
-  "en": "",
+  "en": "After that, you'll see the room with some of the furniture changed around.[sync][n]Just move the cursor to anything that's off and press the ○ button.[sync][n]There are 3 differences, and the time limit is 30 seconds.",
   "max": 156,
   "box": "literal",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,10 +108,10 @@
    3176
   ],
   "jp": "間違い探しに挑戦するのね。^mがんばって^Cff70ff♥^C808080",
-  "en": "",
+  "en": "So you're going to try Spot the Difference. Good luck, sweetie♥",
   "max": 56,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,10 +120,10 @@
    3628
   ],
   "jp": "正しい配置は覚えたかしら？^mそれじゃあ始めるわよ。",
-  "en": "",
+  "en": "Have you committed the right arrangement to memory? Then let us begin.",
   "max": 50,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,10 +132,10 @@
    5780
   ],
   "jp": "すごいわね。^m全部正解よ^Cff70ff♥^C808080",
-  "en": "",
+  "en": "My, my, impressive. You got every one♥",
   "max": 42,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -144,10 +144,10 @@
    6500
   ],
   "jp": "残念だったわね、^mまた挑戦してちょうだいね。",
-  "en": "",
+  "en": "Oh, what a shame. Come back and try me again, won't you?",
   "max": 44,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -156,10 +156,10 @@
    8004
   ],
   "jp": "これはね、あたしが初めて自分の^mお給料で買ったバッグなの。^m高級品じゃないけど、宝物よ。",
-  "en": "",
+  "en": "This is the first bag I ever bought with my own paycheck. It's nothing fancy, but it's a treasure to me.",
   "max": 88,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -168,10 +168,10 @@
    8384
   ],
   "jp": "ゆったりとしたソファでしょう？^m夜はベッドになるのよ。",
-  "en": "",
+  "en": "Isn't it a nice, roomy sofa? At night, it turns into a bed.",
   "max": 54,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -180,10 +180,10 @@
    8764
   ],
   "jp": "うふ^Cff70ff♥^C808080　この中には、あたしの大事な^m洋服がたくさんあるの。見たい…？^mまた、今度ね^Cff70ff♥^C808080",
-  "en": "",
+  "en": "Mm-hm♥ I've got lots of my precious clothes in here. Want to see...? Maybe next time♥",
   "max": 116,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -192,10 +192,10 @@
    9144
   ],
   "jp": "ここで毎朝お化粧してるの。^mえっ？　お化粧にかかる時間？^mそうねえ、１時間くらいかしら。",
-  "en": "",
+  "en": "This is where I do my makeup every morning. Hm? How long does it take me? Let's see... about an hour, I suppose.",
   "max": 88,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,10 +204,10 @@
    9524
   ],
   "jp": "あたしが読む本って雑誌が多いの。^mだから、本棚より、こっちのタイプの^m方が便利なのよ。",
-  "en": "",
+  "en": "Most of what I read is magazines. So this type is handier for me than a bookshelf.",
   "max": 86,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,10 +216,10 @@
    9904
   ],
   "jp": "これでスタイルのチェックをするの。^m全身見ることができる鏡って、^mやっぱり必需品よね。",
-  "en": "",
+  "en": "This is where I check my figure. A girl really does need a full-length mirror, doesn't she?",
   "max": 86,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -228,10 +228,10 @@
    10284
   ],
   "jp": "これは…誰かにもらったバッグなんだ^mけど、誰にもらったんだったかしら？^m……思い出せないわ。",
-  "en": "",
+  "en": "This is... a bag somebody gave me, but now who was it? ......I can't for the life of me remember.",
   "max": 92,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

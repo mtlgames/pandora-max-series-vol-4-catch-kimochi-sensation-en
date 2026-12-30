@@ -1,0 +1,86 @@
+# The 'Gocha-Chiru!' trailer and trailer-menu cards
+img	clear	text	box	style
+27043_01	all=none	Here at Last!!	0,0,312,86	custom=rings font=round size=48 fill=#f6de31 rings=3:#f61008,3:#ffffff rotate=3
+27043_02	all=none	Here at Last!!	-240,0,312,86	custom=rings font=round size=48 fill=#f6de31 rings=3:#f61008,3:#ffffff rotate=3
+27083_07	all=none	tup!	0,0,80,40	font=round size=28 fill=#00ff00 stroke=3,#f66210
+27083_09			all	custom=erase colors=#ffff6a,#d53152,#cd204a,#d54a5a,#ee8b73 tol=60 grow=2 with=#ffffff
+27083_09		Rush	14,14,142,100	custom=rings font=round fill=#ffff6a rings=3:#d53152 rotate=-13
+27083_10			all	custom=erase colors=#ffff6a,#d53152,#cd204a,#d54a5a,#ee8b73 tol=60 grow=2 with=#ffffff
+27083_10		Release	0,12,136,100	custom=rings font=round fill=#ffff6a rings=3:#d53152 rotate=-13
+27083_11	all=none	Fall	0,0,152,152	custom=rings font=round size=80 fill=#622900 rings=5:#ffffff,4:#f69c52 rotate=8
+27133_10	all=none	Pandora MAX mascot Chiru-chan finally has a game of her own!	0,0,1096,48	font=round size=33 fill=#f62908 stroke=4,#ffffff
+27133_11	all=none	Pandora MAX mascot Chiru-chan finally has a game of her own!	-240,0,1096,48	font=round size=33 fill=#f62908 stroke=4,#ffffff pal=27133_10
+27133_12	all=none	Pandora MAX mascot Chiru-chan finally has a game of her own!	-480,0,1096,48	font=round size=33 fill=#f62908 stroke=4,#ffffff pal=27133_10
+27133_13	all=none	Pandora MAX mascot Chiru-chan finally has a game of her own!	-720,0,1096,48	font=round size=33 fill=#f62908 stroke=4,#ffffff pal=27133_10
+27133_14	all=none	Pandora MAX mascot Chiru-chan finally has a game of her own!	-960,0,1096,48	font=round size=33 fill=#f62908 stroke=4,#ffffff pal=27133_10
+27171_02	all=none	And the story?	0,0,264,56	font=round fill=#83cd52 stroke=4,#ffffff size=34
+27171_03	all=none	And the story?	-240,0,264,56	font=round fill=#83cd52 stroke=4,#ffffff size=34
+27238_02	all=none	Extras too?	0,0,240,56	font=round fill=#83cd52 stroke=4,#ffffff size=34
+27238_06	all=none	Minigames?	0,0,248,56	font=round fill=#83cd52 stroke=4,#ffffff size=34
+27197_01	all=none	It's all	4,0,148,72	font=round fill=#83cd52 stroke=4,#ffffff size=40 align=r
+27197_01		Chiru!	158,0,138,72	font=round fill=#ee5aac stroke=4,#ffffff size=40 align=l
+27197_02	all=none	It's all	-236,0,148,72	font=round fill=#83cd52 stroke=4,#ffffff size=40 align=r
+27197_02		Chiru!	-82,0,138,72	font=round fill=#ee5aac stroke=4,#ffffff size=40 align=l
+27270_01	all=none	Everyone's	4,0,168,72	font=round fill=#83cd52 stroke=4,#ffffff size=40 xscale=0.82 align=r
+27270_01		Chiru!!	178,0,134,72	font=round fill=#ee5aac stroke=4,#ffffff size=40 xscale=0.82 align=l
+27270_02	all=none	Everyone's	-236,0,168,72	font=round fill=#83cd52 stroke=4,#ffffff size=40 xscale=0.82 align=r
+27270_02		Chiru!!	-62,0,134,72	font=round fill=#ee5aac stroke=4,#ffffff size=40 xscale=0.82 align=l
+27311_02	all=none	Tons of new graphics added!	0,0,472,48	custom=rings font=round fill=#fff6bd rings=3:#00416a,1:#ffffff size=30 pal=27311_01
+27458_02	all=none	Tons of new graphics added!	0,0,472,48	custom=rings font=round fill=#fff6bd rings=3:#00416a,1:#ffffff size=30
+27311_01	all=none	Tons of new graphics added!	-248,0,472,48	custom=rings font=round fill=#fff6bd rings=3:#00416a,1:#ffffff size=30
+27458_03	all=none	Tons of new graphics added!	-248,0,472,48	custom=rings font=round fill=#fff6bd rings=3:#00416a,1:#ffffff size=30 pal=27458_02
+27507_02	all=none	Tons of new graphics added!	-248,0,472,48	custom=rings font=round fill=#fff6bd rings=3:#00416a,1:#ffffff size=30 pal=27507_01
+27311_03	all=none	New characters!	0,0,240,48	custom=rings font=round fill=#fff6bd rings=3:#00416a,1:#ffffff size=30
+27311_04	all=none	All your favorites are here!	0,0,416,48	custom=rings font=round fill=#fff6bd rings=3:#00416a,1:#ffffff size=30
+27311_05	all=none	All your favorites are here!	-248,0,416,48	custom=rings font=round fill=#fff6bd rings=3:#00416a,1:#ffffff size=30 pal=27311_04
+27605_13	all=none	Wait and see|what happens!!	0,0,224,80	custom=rings font=round size=28 fill=#ffffff rings=3:#18085a,1:#5a83ff spacing=6
+27644_00	all=none	¥1,980	0,0,280,80	custom=rings font=round size=72 fill=#f6de31 rings=3:#f61008,3:#ffffff rotate=4
+27644_01	all=none	¥1,980	-240,0,280,80	custom=rings font=round size=72 fill=#f6de31 rings=3:#f61008,3:#ffffff rotate=4
+27644_05	all=none	Coming Soon	0,0,200,40	font=round size=27 fill=#f61000 stroke=4,#ffffff
+27644_06	all=none	Planned|Price	0,0,88,56	custom=rings font=round size=21 fill=#f6de31 rings=2:#f61008,2:#ffffff rotate=12 spacing=3
+27731_03	all=#000000	And then	0,0,96,40	font=hand size=26 fill=#ffffff
+27731_04	all=#000000	Get this!	0,0,232,72	font=hand size=58 fill=#ffffff
+27778_02	all=none	Dragon Knights Glorious	0,0,256,56	font=sans-cond-b fill=#ffffff stroke=3,#080808 size=25
+27778_03	all=none	Rubbish Blazon!?	0,0,232,56	font=sans-cond-b fill=#ffffff stroke=3,#080808 size=28 pal=27778_02
+27311_00			36,166,216,44	custom=erase colors=#000000,#101010,#202020 tol=48 grow=2
+27311_00			182,186,22,18	custom=erase colors=#808080 tol=255 grow=0
+27311_00		Butch	46,168,80,16	font=game fill=#ffffff stroke=1,#101010 align=l
+27311_00		"...What do you think this is?"	40,185,220,16	font=game fill=#ffffff stroke=1,#101010 align=l
+27409_00			34,166,262,52	custom=erase colors=#000000,#101010,#202020 tol=48 grow=2
+27409_00			272,200,22,18	custom=erase colors=#808080 tol=255 grow=0
+27409_00		Chiru	46,168,80,16	font=game fill=#ffffff stroke=1,#101010 align=l
+27409_00		"...I could've sworn I just saw	40,185,256,16	font=game fill=#ffffff stroke=1,#101010 align=l
+27409_00		something really nasty in there..."	40,201,256,16	font=game fill=#ffffff stroke=1,#101010 align=l
+27507_00			34,166,240,58	custom=erase colors=#000000,#101010,#202020 tol=48 grow=2
+27507_00			256,204,22,20	custom=erase colors=#808080 tol=255 grow=0
+27507_00		Butch	46,168,80,16	font=game fill=#ffffff stroke=1,#101010 align=l
+27507_00		"Hey, hey, hey, it's Chiru-chan,	40,185,256,16	font=game fill=#ffffff stroke=1,#101010 align=l
+27507_00		it's Chiru-chan, it's Chiru-chan."	40,201,256,16	font=game fill=#ffffff stroke=1,#101010 align=l
+27507_00			167,90,40,16	custom=erase colors=#ffffff,#cdeeff tol=50 grow=1 with=#628baa
+27507_00		Disco	167,90,40,16	font=sans-b size=12 fill=#ffffff
+27197_00			0,32,320,165	custom=erase colors=#00734a tol=55 grow=4
+27197_00		B	24,40,70,76	custom=rings font=bangers fill=#00734a rings=3:#ffffff rotate=10 size=66
+27197_00		A	92,138,64,54	custom=rings font=bangers fill=#00734a rings=3:#ffffff rotate=10 size=54
+27197_00		M	252,160,56,32	custom=rings font=bangers fill=#00734a rings=3:#ffffff rotate=10 size=36
+27197_00	0,197,320,27=#000000			
+27270_00			210,16,90,166	custom=erase colors=#313a5a,#ffffff,#202a4a tol=40 grow=3
+27270_00		FWIP	214,24,84,152	custom=rings font=bangers size=62 fill=#313a5a rings=3:#ffffff rotate=-80
+27360_00			108,20,172,106	custom=erase colors=#c5204a,#de416a,#a4183a tol=48 grow=4
+27360_00		SMACK!	108,26,170,92	custom=rings font=bangers size=54 fill=#fff6d5 rings=3:#cd204a,1:#ffffff rotate=-24
+27556_00			18,100,272,86	custom=erase colors=#620000,#410000,#830808 tol=40 grow=5
+27556_00		WAAAFT~	20,104,268,80	custom=rings font=round size=58 fill=#620000 rings=2:#ffffff rotate=4
+58987_12			4,9,52,13	custom=erase colors=#000000,#101029,#202041,#181818 tol=60 grow=1
+58987_12		Rubbish|Blazon	3,3,54,24	font=sans-cond-b size=11 fill=#101010 stroke=1,#ffffff
+58987_13			1,18,58,20	custom=erase colors=#ffffff,#e6e6e6,#d5d5d5 tol=28 grow=1
+58987_13		Morning of|the Layoff	1,14,58,28	font=sans-cond-b size=11 fill=#ffffff stroke=1,#313141
+58987_14	4,20,52,66=#080808	Pupa of|Darkness	2,28,56,40	font=serif-b size=11 fill=#ffffff spacing=4
+58987_15			2,50,56,30	custom=erase colors=#cd0010,#ac0010,#202020,#8b0008,#520008 tol=50 grow=2
+58987_15		Mansion of|the Calling|Dead	2,48,56,36	font=sans-cond-b size=11 fill=#cd0010 stroke=1,#101010 spacing=1
+58987_16			12,42,24,20	custom=erase colors=#ffffff,#d5d5d5,#acacac tol=40 grow=1
+58987_16	2,62,56,20=#000000	~Revival~	2,66,56,14	font=serif-b size=11 fill=#a40000
+58987_17			2,3,56,28	custom=erase colors=#202020,#ff5252,#cd4141 tol=60 grow=1
+58987_17		BIG|NEWS	2,3,56,28	font=round size=11 fill=#ff5252 stroke=2,#202020
+58987_17			17,35,27,9	custom=erase colors=#202020,#737373 tol=80 grow=1 with=#ffffff
+58987_17		Mmo	15,33,31,13	font=sans-cond-b size=11 fill=#202020
+58987_25	0,0,60,31=#8beeff		all	custom=minilogo
+58987_25	1,72,24,13=#c50020	News	0,71,28,15	font=sans-cond-b size=11 fill=#ffffff

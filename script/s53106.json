@@ -17,10 +17,10 @@
    608
   ],
   "jp": "…あれ？　入口のところに誰かいる。^m",
-  "en": "",
+  "en": "...Huh? Somebody's at the entrance. From behind, it looks like......",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    2352
   ],
   "jp": "なんだ、^Cffff00瀬戸^C808080か^L",
-  "en": "",
+  "en": "Oh, it's just you, [Cffff00]Seto[/].",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    2808
   ],
   "jp": "あいかわらず、失礼なヤツね！^m",
-  "en": "",
+  "en": "You're as rude as ever! Well...? Do you want something from me?",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    3008
   ],
   "jp": "えっ…？^m",
-  "en": "",
+  "en": "Huh...? No, not really...",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    3256
   ],
   "jp": "だったら、話し掛けないでよ。^m",
-  "en": "",
+  "en": "Then don't talk to me. Talking to you is a waste of my time.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    4480
   ],
   "jp": "…か、かっわいくねえヤツ^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "...Sh-She is SO not cute[sweat]",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

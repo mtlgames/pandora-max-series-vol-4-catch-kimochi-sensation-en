@@ -29,10 +29,10 @@
    1192
   ],
   "jp": "……それで、^m",
-  "en": "",
+  "en": "......So, uh, what happened to your wife and that guy?",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1388
   ],
   "jp": "さあ…どうなっているでしょうねえ。^M",
-  "en": "",
+  "en": "Well, now... What has become of them, I wonder?[wait]This is just the season when butterflies begin to emerge, so the whole room may well be overflowing with them...[wait]With beautiful butterflies, raised on the flesh of my wife and her lover.........",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    1808
   ],
   "jp": "確かめたわけじゃないんですね？^m",
-  "en": "",
+  "en": "So you haven't actually checked, right? There's still a chance they're both alive...",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    2024
   ],
   "jp": "ああ、それはありません。^m",
-  "en": "",
+  "en": "Ah, no, there is not. They could not possibly still be alive.[wait]After all, they have gone more than three months without food or drink...",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -224,7 +224,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -236,7 +236,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
    2360
   ],
   "jp": "そ、そんな…！^L",
-  "en": "",
+  "en": "Th-That's...!",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,10 +281,10 @@
    2500
   ],
   "jp": "気になるようでしたら、^m",
-  "en": "",
+  "en": "If it troubles you, why not go and see for yourself?[wait]I shall show you to my wife's room.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -296,7 +296,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -308,7 +308,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -320,7 +320,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -341,10 +341,10 @@
    2780
   ],
   "jp": "………………え、ええ^C00ffff◇^Cffffff^L",
-  "en": "",
+  "en": ".........S-Sure[C00ffff]◇[Cffffff]",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -365,10 +365,10 @@
    3688
   ],
   "jp": "面白そうだな。^m",
-  "en": "",
+  "en": "Sounds interesting. I'll tag along.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,7 +380,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -401,10 +401,10 @@
    4620
   ],
   "jp": "そういって滝沢は、^m",
-  "en": "",
+  "en": "With that, Takizawa tossed me a wink, and he actually pulled it off. He must've seen right through me and known I was getting cold feet.[wait]The guy's instincts were downright scary.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -416,7 +416,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -428,7 +428,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -440,7 +440,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -452,7 +452,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -485,10 +485,10 @@
    5748
   ],
   "jp": "…かしこまりました。^M",
-  "en": "",
+  "en": "...Very well.[wait]Then, with my apologies, I must ask the rest of you to wait here.[wait]Our last guest may yet arrive, after all...",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -500,7 +500,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -512,7 +512,7 @@
   "en": "",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -524,7 +524,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -536,7 +536,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -557,10 +557,10 @@
    7596
   ],
   "jp": "わかりました。^m",
-  "en": "",
+  "en": "Understood. Please, do be careful......",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -572,7 +572,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -593,10 +593,10 @@
    8896
   ],
   "jp": "…では、参りましょうか^L",
-  "en": "",
+  "en": "...Then shall we be on our way?",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -617,10 +617,10 @@
    10428
   ],
   "jp": "佐倉老人の奥さんの部屋は、^m",
-  "en": "",
+  "en": "Old Man Sakura's wife's room was at the far end of a connecting corridor on the second floor.[wait]The entrance was shut tight behind a solid-looking door.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,7 +632,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -644,7 +644,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -656,7 +656,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -689,10 +689,10 @@
    12032
   ],
   "jp": "さあ、ここが妻の部屋ですよ。^m",
-  "en": "",
+  "en": "Here we are. This is my wife's room. I have just unlocked it, so the door should open easily.[wait]Now... please, open the door yourself and see the truth with your own eyes.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -704,7 +704,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -716,7 +716,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -728,7 +728,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -740,7 +740,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -761,10 +761,10 @@
    13728
   ],
   "jp": "…佐倉老人に促されて、^m",
-  "en": "",
+  "en": "...At Old Man Sakura's urging, I stepped up to the door.[wait]When I listened closely, I could hear a faint noise from the other side... or at least, I thought I could.[wait]Was that... the beating of butterfly wings?",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -776,7 +776,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -788,7 +788,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -800,7 +800,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -812,7 +812,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -824,7 +824,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -833,10 +833,10 @@
    14020
   ],
   "jp": "そう思うと、この扉の向こうで^m",
-  "en": "",
+  "en": "Once that thought hit me, I couldn't shake the feeling that countless butterflies were fluttering around behind that door.[wait]Had those caterpillars really grown up by eating Old Man Sakura's wife and that guy...?",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -848,7 +848,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -860,7 +860,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -872,7 +872,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -884,7 +884,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -896,7 +896,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -929,10 +929,10 @@
    15744
   ],
   "jp": "おい、どうしたんだ？^m",
-  "en": "",
+  "en": "Hey, what's the holdup? If you're not gonna open it, I will.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -944,7 +944,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -956,7 +956,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -977,10 +977,10 @@
    15972
   ],
   "jp": "あ、ああ…いや、自分で開けるよ^L",
-  "en": "",
+  "en": "Y-Yeah... I mean, no, I'll open it myself.",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1001,10 +1001,10 @@
    16124
   ],
   "jp": "そっか…じゃ、任せたぞ^L",
-  "en": "",
+  "en": "Yeah...? Okay, it's all yours.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1025,10 +1025,10 @@
    17616
   ],
   "jp": "オレは、意を決して扉に手をかけた^L",
-  "en": "",
+  "en": "I steeled myself and put my hand on the door.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1037,10 +1037,10 @@
    17832
   ],
   "jp": "微かな音を立てて、扉が開く。^m",
-  "en": "",
+  "en": "With a faint sound, the door opened. ...And there, on the other side...",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1052,7 +1052,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1061,10 +1061,10 @@
    18416
   ],
   "jp": "ごく普通の部屋があるだけだった。^M",
-  "en": "",
+  "en": "...was just a perfectly ordinary room.[wait]Forget butterflies, there wasn't so much as an ant in sight. And of course, no sign of Old Man Sakura's wife, either.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1076,7 +1076,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1088,7 +1088,7 @@
   "en": "",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1100,7 +1100,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1133,10 +1133,10 @@
    19468
   ],
   "jp": "これは…いったい……？^L",
-  "en": "",
+  "en": "What's... going on here......?",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1169,10 +1169,10 @@
    20892
   ],
   "jp": "ほっほっほっ…。^m",
-  "en": "",
+  "en": "Ho ho ho... That story about the butterflies was a lie from start to finish.[wait]It is true... that my wife died not long after we came here.[wait]But that was an accident. She lost her footing and fell from the balcony. Butterflies had nothing to do with it.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1184,7 +1184,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1196,7 +1196,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1208,7 +1208,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1220,7 +1220,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1232,7 +1232,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1244,7 +1244,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1265,10 +1265,10 @@
    21348
   ],
   "jp": "そ、そんな～^C00ffff；^Cffffff^L",
-  "en": "",
+  "en": "Aw, c-come ooon[C00ffff]；[Cffffff]",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1289,10 +1289,10 @@
    21504
   ],
   "jp": "……いや、^m",
-  "en": "",
+  "en": "......Well, I never expected you to believe me so readily, and so I simply could not resist......[wait]I do apologize for deceiving you.",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1304,7 +1304,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1316,7 +1316,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1328,7 +1328,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1361,10 +1361,10 @@
    23412
   ],
   "jp": "…ったく、とんだ無駄足だったな^L",
-  "en": "",
+  "en": "...Sheesh. What a waste of a walk.",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1385,10 +1385,10 @@
    25444
   ],
   "jp": "そういって滝沢は部屋を出ていった。^m",
-  "en": "",
+  "en": "With that, Takizawa walked out. Old Man Sakura had left the room long before. I guessed that meant there was nothing left to do here...[wait]And just as I was about to leave the room myself......",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1400,7 +1400,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1412,7 +1412,7 @@
   "en": "",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1424,7 +1424,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1436,7 +1436,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1445,10 +1445,10 @@
    25880
   ],
   "jp": "背後で微かな羽音が聞こえた^L",
-  "en": "",
+  "en": "I heard a faint flutter of wings behind me.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1481,10 +1481,10 @@
    26784
   ],
   "jp": "…………？^L",
-  "en": "",
+  "en": "......?",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1505,10 +1505,10 @@
    26920
   ],
   "jp": "おい！　みんな、待ってんだ。^m",
-  "en": "",
+  "en": "Hey! Everybody's waitin'. Let's get back already.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1520,7 +1520,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1541,10 +1541,10 @@
    27864
   ],
   "jp": "羽音は、滝沢の声にかき消されて、^m",
-  "en": "",
+  "en": "Takizawa's voice drowned out the sound of the wings, and after that, I didn't hear it again.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1556,7 +1556,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1577,10 +1577,10 @@
    28932
   ],
   "jp": "気のせい…か。^m",
-  "en": "",
+  "en": "Just my imagination... huh? Feeling just a little reluctant to go, I left the room behind.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1592,7 +1592,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1604,7 +1604,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1637,10 +1637,10 @@
    30112
   ],
   "jp": "あれ…？^L",
-  "en": "",
+  "en": "Huh...?",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1661,10 +1661,10 @@
    30996
   ],
   "jp": "階段を下りる途中で、^m",
-  "en": "",
+  "en": "Partway down the stairs, I saw a man pacing restlessly around the first-floor hall.[wait]Was he our last guest...?",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1676,7 +1676,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1688,7 +1688,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1700,7 +1700,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1709,10 +1709,10 @@
    31196
   ],
   "jp": "男は、オレ達に気づくと、^m",
-  "en": "",
+  "en": "When the man noticed us, he gave a slight bow and came trotting over.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1724,7 +1724,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1736,7 +1736,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1769,10 +1769,10 @@
    32728
   ],
   "jp": "ああ…あの、すみません。^m",
-  "en": "",
+  "en": "Ah... um, excuse me. Th-Thank you for your kind invitation to... no, wait, that's not it.[wait]I'm terribly sorry for being so late...",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1784,7 +1784,7 @@
   "en": "",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1796,7 +1796,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1808,7 +1808,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1820,7 +1820,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1853,10 +1853,10 @@
    34668
   ],
   "jp": "あなたが、^Cffff00中辻^Cffffffさんですな。^m",
-  "en": "",
+  "en": "You must be [Cffff00]Nakatsuji[Cffffff]-san. Welcome. We have been expecting you.",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1868,7 +1868,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1889,10 +1889,10 @@
    34888
   ],
   "jp": "はあ…その、遅くなりまして……^L",
-  "en": "",
+  "en": "Right... Um, sorry to have kept you......",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1913,10 +1913,10 @@
    35044
   ],
   "jp": "なあに、かまいませんよ。^m",
-  "en": "",
+  "en": "Oh, not at all. Now our seven mysteries will be complete...",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1928,7 +1928,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1949,10 +1949,10 @@
    35244
   ],
   "jp": "はあ…^L",
-  "en": "",
+  "en": "Right...",
   "max": 8,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1973,10 +1973,10 @@
    35376
   ],
   "jp": "では、ダイニングへ参りましょう。^m",
-  "en": "",
+  "en": "Then let us go to the dining room. The others are all waiting for you.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1988,7 +1988,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2021,10 +2021,10 @@
    37344
   ],
   "jp": "さて…皆さん、^m",
-  "en": "",
+  "en": "Now then... everyone, the last guest we have all been waiting for has arrived at long last.[wait]I daresay there is no one better suited to bring our Gathering of the Seven Mysteries to a close.[wait]Now, Nakatsuji-san... if you please.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2036,7 +2036,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2048,7 +2048,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2060,7 +2060,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2072,7 +2072,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2084,7 +2084,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2117,10 +2117,10 @@
    39468
   ],
   "jp": "あ、ああ…その、^m",
-  "en": "",
+  "en": "Ah, yes... Um, where should I start...?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2132,7 +2132,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2153,10 +2153,10 @@
    39656
   ],
   "jp": "いえいえ…あなたは、^m",
-  "en": "",
+  "en": "No, no... There is no need for you to tell a story.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2168,7 +2168,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2189,10 +2189,10 @@
    39848
   ],
   "jp": "え…？　ああ、あのう……。^m",
-  "en": "",
+  "en": "Huh...? Oh, uh, well...... Then what am I supposed to do...?",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2204,7 +2204,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2225,10 +2225,10 @@
    40052
   ],
   "jp": "そう焦らずに…。^m",
-  "en": "",
+  "en": "Now, now, no need to rush... First, please listen to my story.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2240,7 +2240,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2261,10 +2261,10 @@
    40248
   ],
   "jp": "は、はあ…^L",
-  "en": "",
+  "en": "R-Right...",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

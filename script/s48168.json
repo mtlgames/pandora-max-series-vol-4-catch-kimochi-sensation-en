@@ -29,10 +29,10 @@
    2116
   ],
   "jp": "笑えねえぞ、^Cffff00イクッチ^C808080！^m",
-  "en": "",
+  "en": "That ain't funny, [Cffff00]Ikucchi[/]. What kinda joke is this?[gloom]",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    2964
   ],
   "jp": "最近、コイツが調子くれてんのが、^m",
-  "en": "",
+  "en": "This dude's been getting too full of himself lately, and it ticks me off. Acting like some hero of justice.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    3208
   ],
   "jp": "なんだって…⁉^m",
-  "en": "",
+  "en": "What...!? [Cffff00]Ikucchi[/], are you serious!?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    3488
   ],
   "jp": "だったら、どうだってんだ！^m",
-  "en": "",
+  "en": "What if I am, dude!? You just wanted to hog the spotlight and get all the girls, didn't you!?",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    3744
   ],
   "jp": "………あ～あ、^m",
-  "en": "",
+  "en": ".........Maaan, I wish I'd thought of it first.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    3936
   ],
   "jp": "………………^L",
-  "en": "",
+  "en": "......",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    4820
   ],
   "jp": "…何となく読めてきた。^m",
-  "en": "",
+  "en": "...It was starting to make sense. It was a pretty shallow kind of anger, but he seemed to mean it.[wait][name] was getting popular with the other students, the girls in particular, and Ikuina must have gotten jealous.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -260,7 +260,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -272,7 +272,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -296,7 +296,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -308,7 +308,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -341,10 +341,10 @@
    5948
   ],
   "jp": "…だから裏切って、^m",
-  "en": "",
+  "en": "...So that's why you betrayed us and joined up with the president?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -356,7 +356,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -377,10 +377,10 @@
    6208
   ],
   "jp": "ああ、お前に痛い目、^m",
-  "en": "",
+  "en": "You got it, dude. Figured I'd teach you a painful lesson.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -392,7 +392,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
    6816
   ],
   "jp": "…そこまではわかった。^m",
-  "en": "",
+  "en": "...Got it so far. Dumb enough to be just like you, I'll give you that.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -428,7 +428,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -440,7 +440,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -449,10 +449,10 @@
    7180
   ],
   "jp": "…ンなことより、ひとつ確かめさせろ。^m",
-  "en": "",
+  "en": "...Never mind that, lemme check one thing. You're not the one who snatched [Cffff00]Shizuku[/]-san, are you?",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -464,7 +464,7 @@
   "en": "",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -476,7 +476,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -497,10 +497,10 @@
    8076
   ],
   "jp": "そーそー、よくわかったじゃん。^m",
-  "en": "",
+  "en": "Yep, yep, you got it, dude. I'm the one who brought her here! Bet that freaked you out, huh? Heh heh heh!",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -512,7 +512,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -524,7 +524,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -545,10 +545,10 @@
    8340
   ],
   "jp": "なんだとぉっ⁉^L",
-  "en": "",
+  "en": "WHAT!?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -569,10 +569,10 @@
    9228
   ],
   "jp": "頭を殴られた気がした。^M",
-  "en": "",
+  "en": "[name] felt as if he'd been hit over the head.[wait]...But now it added up. [Cffff00]Ikuina[/] had been over to the house before, so [Cffff00]Shizuku[/] would have opened the door without a worry.[wait]He had taken [Cffff00]Shizuku[/]'s trust and used it against her.[wait][name] felt angrier than he had ever been.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -584,7 +584,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -596,7 +596,7 @@
   "en": "",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -608,7 +608,7 @@
   "en": "",
   "max": 54,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -620,7 +620,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -632,7 +632,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -644,7 +644,7 @@
   "en": "",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -656,7 +656,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -689,10 +689,10 @@
    10516
   ],
   "jp": "てめえ、絶対に許さねえからなッ‼^L",
-  "en": "",
+  "en": "You jerk, I'll never, ever forgive you!!",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -713,10 +713,10 @@
    10740
   ],
   "jp": "リメインズか。^m",
-  "en": "",
+  "en": "Remains, huh? Heh, I'll send you home cryin', duuude!!",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -728,7 +728,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -749,10 +749,10 @@
    11044
   ],
   "jp": "………………^L",
-  "en": "",
+  "en": "......",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -773,10 +773,10 @@
    11176
   ],
   "jp": "た、^Cffff00滝沢^C808080…^L",
-  "en": "",
+  "en": "T-[Cffff00]Takizawa[/]...",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -797,10 +797,10 @@
    11952
   ],
   "jp": "な…なんだよ、説得したって無駄だぜ^C00ffff；^C808080^m",
-  "en": "",
+  "en": "Wh... What, dude? You can't talk me out of it.[gloom] I'm just making sure this guy doesn't get the wrong idea and let it go to his head...[sweat]",
   "max": 54,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -812,7 +812,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -824,7 +824,7 @@
   "en": "",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -845,10 +845,10 @@
    12536
   ],
   "jp": "勘違いしてんのはお前だ、底抜けバカ。^M",
-  "en": "",
+  "en": "You're the one with the wrong idea, you bottomless dumbass.",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -857,10 +857,10 @@
    12704
   ],
   "jp": "オレら急いでんだよ。^m",
-  "en": "",
+  "en": "We're in a hurry. Quit yapping and get out of the way.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -872,7 +872,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -884,7 +884,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -905,10 +905,10 @@
    13356
   ],
   "jp": "そ…そうは行くかよ！^m",
-  "en": "",
+  "en": "N... No can do, dude! You wanna get past, you're gonna have to beat me first!",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -920,7 +920,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -932,7 +932,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -953,10 +953,10 @@
    13888
   ],
   "jp": "うるせーよ！^L",
-  "en": "",
+  "en": "Shut up already.",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -977,10 +977,10 @@
    14724
   ],
   "jp": "いってぇぇぇっっ‼^L",
-  "en": "",
+  "en": "OWWWWWW!!",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -989,10 +989,10 @@
    14876
   ],
   "jp": "お～っ、いてえ！^m",
-  "en": "",
+  "en": "Owww, that hurts! Damn it, dude, that's just mean!",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1004,7 +1004,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1025,10 +1025,10 @@
    15368
   ],
   "jp": "こんな茶番に、つき合う義理はねえよ。^m",
-  "en": "",
+  "en": "I've got no reason to sit through this farce. Two of us, one of you. We could just beat you to a pulp, y'know.",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1040,7 +1040,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1052,7 +1052,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1073,10 +1073,10 @@
    16256
   ],
   "jp": "冗談じゃねえっ！^m",
-  "en": "",
+  "en": "No way, dude! Two against one is playing dirty!",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1088,7 +1088,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1109,10 +1109,10 @@
    16868
   ],
   "jp": "^Cffff00しずく^C808080サン連れ去るのは、^m",
-  "en": "",
+  "en": "And carrying off [Cffff00]Shizuku[/]-san ain't dirty?",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1124,7 +1124,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1133,10 +1133,10 @@
    17084
   ],
   "jp": "マジでシャレにならねえことも、^m",
-  "en": "",
+  "en": "Can't you even tell when something's seriously not funny? Just how dumb are you?",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1148,7 +1148,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1160,7 +1160,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1169,10 +1169,10 @@
    17340
   ],
   "jp": "誘拐ってのは犯罪なんだよ！^L",
-  "en": "",
+  "en": "Kidnapping's a crime, you idiot.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1193,10 +1193,10 @@
    17792
   ],
   "jp": "だ…だってよぉ^C00ffff◇^C808080^m",
-  "en": "",
+  "en": "B... But, dude...[sweat] It's not fair! He's the only one who ever gets the girls.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1208,7 +1208,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1220,7 +1220,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1229,10 +1229,10 @@
    18044
   ],
   "jp": "だったらオレだって生徒会長について、^m",
-  "en": "",
+  "en": "So I figured I'd side with the president and get cozy with the girls in his fan club, y'know?",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1244,7 +1244,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1256,7 +1256,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1277,10 +1277,10 @@
    18292
   ],
   "jp": "そんな理由で裏切んなよ！^m",
-  "en": "",
+  "en": "Don't betray people over something like that! You were there from the very start! You saw how I got dragged into this!",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1292,7 +1292,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1304,7 +1304,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1325,10 +1325,10 @@
    18972
   ],
   "jp": "お前も殴っとくか？^L",
-  "en": "",
+  "en": "Wanna slug him too, while you're at it?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1349,10 +1349,10 @@
    19856
   ],
   "jp": "カ、カンベンしてくれよぉ！^m",
-  "en": "",
+  "en": "G-Gimme a break, dude! Look, I'm moving, I'm moving!",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1364,7 +1364,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1385,10 +1385,10 @@
    20044
   ],
   "jp": "……もういいよ。^m",
-  "en": "",
+  "en": "......Forget it. I've gotta go get [Cffff00]Shizuku[/] back...",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1400,7 +1400,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1412,7 +1412,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1433,10 +1433,10 @@
    20592
   ],
   "jp": "サ、サンキュー！^m",
-  "en": "",
+  "en": "Th-Thanks, dude! You're a real good guy. See, you're a way better human being than [Cffff00]Takizawa[/]!",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1448,7 +1448,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1460,7 +1460,7 @@
   "en": "",
   "max": 54,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

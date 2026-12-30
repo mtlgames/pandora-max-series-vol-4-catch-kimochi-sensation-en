@@ -29,10 +29,10 @@
    1952
   ],
   "jp": "それじゃ、帰りましょう^L",
-  "en": "",
+  "en": "Well then, shall we head home?",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    2096
   ],
   "jp": "…は、はい^L",
-  "en": "",
+  "en": "...Y-Yes, ma'am.",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    4556
   ],
   "jp": "天気もいいし。^m",
-  "en": "",
+  "en": "It's such nice weather. Why don't we stop here for a bit?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    4748
   ],
   "jp": "え、ええ…^L",
-  "en": "",
+  "en": "S-Sure...",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    5184
   ],
   "jp": "『なんか、意外だぞ』^m",
-  "en": "",
+  "en": "That face of yours says, 'Huh, didn't see that coming.' Don't I look at home in a park?",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    5420
   ],
   "jp": "えっ…⁉^m",
-  "en": "",
+  "en": "Huh...!? N-No, that's not it at all![gloom]",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    5920
   ],
   "jp": "ウ・ソ！^m",
-  "en": "",
+  "en": "Li-ar! It's written all over your face.",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,7 +248,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    6100
   ],
   "jp": "か、からかわないでください^C00ffff；^C808080^L",
-  "en": "",
+  "en": "P-Please don't tease me[gloom]",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,10 +293,10 @@
    6660
   ],
   "jp": "うふふ…^Cff70ff♥^C808080^m",
-  "en": "",
+  "en": "Hee hee...♥ It's all right, sweetie, I don't mind......",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -308,7 +308,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -317,10 +317,10 @@
    7588
   ],
   "jp": "あら……？^L",
-  "en": "",
+  "en": "My, my......?",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -341,10 +341,10 @@
    7720
   ],
   "jp": "サッカーボール…ですね。^m",
-  "en": "",
+  "en": "It's... a soccer ball. Where'd it come from...?",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -356,7 +356,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -377,10 +377,10 @@
    8388
   ],
   "jp": "すみませーん！^m",
-  "en": "",
+  "en": "Excuse meee! Could you get our ball, pleeease!?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -392,7 +392,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
    9324
   ],
   "jp": "…見ると、^m",
-  "en": "",
+  "en": "...They looked over to see a child waving in the distance. Apparently, that was the ball's owner.",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -428,7 +428,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -440,7 +440,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -452,7 +452,7 @@
   "en": "",
   "max": 8,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -485,10 +485,10 @@
    10352
   ],
   "jp": "よおし…！^L",
-  "en": "",
+  "en": "All riiight...!",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -509,10 +509,10 @@
    11208
   ],
   "jp": "待って。^L",
-  "en": "",
+  "en": "Wait.",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -533,10 +533,10 @@
    11336
   ],
   "jp": "ええっ⁉　せ、先生…？^L",
-  "en": "",
+  "en": "Whaaat!? S-Sensei...?",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -557,10 +557,10 @@
    12960
   ],
   "jp": "す、すげえキック…^C00ffff◇^C808080^m",
-  "en": "",
+  "en": "Wh-What a kick...[sweat] That was so coooool!",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -572,7 +572,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -605,10 +605,10 @@
    14288
   ],
   "jp": "かっこいいお姉さん、ありがとー‼^L",
-  "en": "",
+  "en": "Thanks, cool laaaady!!",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -629,10 +629,10 @@
    15240
   ],
   "jp": "どういたしまして～っ！^m",
-  "en": "",
+  "en": "You're welcoooome! Hee hee...♥ Did I get a little carried away?",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -644,7 +644,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -656,7 +656,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -677,10 +677,10 @@
    15492
   ],
   "jp": "すごいキックでしたね。^m",
-  "en": "",
+  "en": "That was some kick. Did you use to play soccer, Sensei?",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -692,7 +692,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -713,10 +713,10 @@
    15764
   ],
   "jp": "いいえ、^m",
-  "en": "",
+  "en": "No, I've just always been good at sports.",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -728,7 +728,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -737,10 +737,10 @@
    15956
   ],
   "jp": "美しいプロポーションを保つには、^m",
-  "en": "",
+  "en": "You can't keep up a beautiful figure without a nice, balanced exercise routine, you know♥",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -752,7 +752,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -764,7 +764,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -785,10 +785,10 @@
    16212
   ],
   "jp": "は、はあ…^L",
-  "en": "",
+  "en": "Y-Yeah...",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -809,10 +809,10 @@
    16740
   ],
   "jp": "この豊満な胸だって、^m",
-  "en": "",
+  "en": "This ample bosom, this slender waist... They're all the fruits of hard work.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -824,7 +824,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -836,7 +836,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -845,10 +845,10 @@
    16992
   ],
   "jp": "もっとも…あたしの場合は、^m",
-  "en": "",
+  "en": "Although... in my case, I was also blessed with excellent raw materials...♥",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -860,7 +860,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -872,7 +872,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -893,10 +893,10 @@
    17240
   ],
   "jp": "女の人も大変なんですね^L",
-  "en": "",
+  "en": "I guess women have it tough too, huh?",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -917,10 +917,10 @@
    17572
   ],
   "jp": "そうよ。今頃気づいたの？^L",
-  "en": "",
+  "en": "We certainly do. You're only noticing now?",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -941,10 +941,10 @@
    17716
   ],
   "jp": "あ…！　す、すみません^C00ffff；^C808080^L",
-  "en": "",
+  "en": "Oh...! S-Sorry[gloom]",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -965,10 +965,10 @@
    18064
   ],
   "jp": "うふふ…^Cff70ff♥^C808080　素直でよろしい。^m",
-  "en": "",
+  "en": "Hee hee...♥ I like an honest boy. Well, shall we be getting home?",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -980,7 +980,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1001,10 +1001,10 @@
    18284
   ],
   "jp": "…そうですね^L",
-  "en": "",
+  "en": "...Yeah, let's.",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1037,10 +1037,10 @@
    20744
   ],
   "jp": "…それじゃ、ここでお別れね。^m",
-  "en": "",
+  "en": "...Well, this is where we part ways. I take the train from here.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1052,7 +1052,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1073,10 +1073,10 @@
    20944
   ],
   "jp": "あ、そうなんですか^L",
-  "en": "",
+  "en": "Oh, you do?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1097,10 +1097,10 @@
    21272
   ],
   "jp": "こうやって一緒に帰るのも、^m",
-  "en": "",
+  "en": "Going home together like this is nice once in a while. I had quite a good time♥",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1112,7 +1112,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1124,7 +1124,7 @@
   "en": "",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1145,10 +1145,10 @@
    21528
   ],
   "jp": "^Cffff00雪白^C808080先生…^L",
-  "en": "",
+  "en": "[Cffff00]Yukishiro[/]-sensei...",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1169,10 +1169,10 @@
    21748
   ],
   "jp": "うふふ…じゃあね^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": "Hee hee... Bye now♥",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1193,10 +1193,10 @@
    22920
   ],
   "jp": "…さてと、オレも行くか^L",
-  "en": "",
+  "en": "...Well, time for me to go too.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

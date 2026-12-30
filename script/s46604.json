@@ -29,10 +29,10 @@
    1684
   ],
   "jp": "あら、あなたは…^L",
-  "en": "",
+  "en": "Oh, you are...",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1820
   ],
   "jp": "…あ、^Cffff00市松^C808080センパイ！^L",
-  "en": "",
+  "en": "...Ah, [Cffff00]Ichimatsu[/]-senpai!",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    2212
   ],
   "jp": "……誰かにご用ですの？^L",
-  "en": "",
+  "en": "......Are you here to see someone?",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    2356
   ],
   "jp": "いや、ちょっと時間つぶしです。^m",
-  "en": "",
+  "en": "No, just killing a little time. I've got something to do after this......",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    2796
   ],
   "jp": "用事が……。^m",
-  "en": "",
+  "en": "Something to do...... Yes, I suppose you would.",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    2972
   ],
   "jp": "あの…どうかしましたか？^m",
-  "en": "",
+  "en": "Um... is something wrong? You don't seem like yourself.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    3400
   ],
   "jp": "…いいえ。^m",
-  "en": "",
+  "en": "...Not at all. I have just remembered a matter I must attend to, so if you will excuse me.",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,7 +224,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -236,7 +236,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
    4180
   ],
   "jp": "…オレも行くか^L",
-  "en": "",
+  "en": "...Guess I'll get going too.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

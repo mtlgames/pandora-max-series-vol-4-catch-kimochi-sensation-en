@@ -5,10 +5,10 @@
    12460
   ],
   "jp": "^WFFFF？？？",
-  "en": "",
+  "en": "???",
   "max": 12,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -113,10 +113,10 @@
    12628
   ],
   "jp": "「おう、なんだ新入生だな？^m部活の申し込みか？^m男なら運動部だろ、運動部」^L",
-  "en": "",
+  "en": "\"Yo! You're a new kid, huh? Here to sign up for a club? If you're a guy, it's gotta be sports, right?\"",
   "max": 76,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -125,10 +125,10 @@
    12632
   ],
   "jp": "１、まだ、決めてません^m２、オレ、身体が弱いので…^m３、前にも、ここで会いましたよね？^L",
-  "en": "",
+  "en": "1. I haven't decided yet[n]2. I'm not very strong, so...[n]3. Haven't we met here before?",
   "max": 88,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -137,10 +137,10 @@
    12636
   ],
   "jp": "「そうか、まあ大切なことだからな。^mまあ、とにかく^m部活は何かやっとけよ。^w10^L",
-  "en": "",
+  "en": "\"Yeah? Well, it's a big decision. But hey, make sure you join some kinda club.",
   "max": 80,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -149,10 +149,10 @@
    12640
   ],
   "jp": "せっかくの機会だし、^m自分の才能を^m発見できるかもしれねえしよ」^L",
-  "en": "",
+  "en": "You've got the chance, so use it. You might find out you're good at somethin'.\"",
   "max": 66,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -161,10 +161,10 @@
    12644
   ],
   "jp": "「は、はあ…」^L",
-  "en": "",
+  "en": "\"O-Oh, okay...\"",
   "max": 16,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -173,10 +173,10 @@
    12648
   ],
   "jp": "「迷ったら相談に乗ってやるぜ。^mオレは、^Cffff00岩清水ひなた^Cffffffってんだ」^L",
-  "en": "",
+  "en": "\"If you can't make up your mind, come talk to me. The name's [Cffff00]Hinata Iwashimizu[Cffffff].\"",
   "max": 80,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -185,10 +185,10 @@
    12652
   ],
   "jp": "「あっ、オレは主人公です」^L",
-  "en": "",
+  "en": "\"Oh, I'm [name].\"",
   "max": 28,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -197,10 +197,10 @@
    12656
   ],
   "jp": "「おう、じゃあな…」^L",
-  "en": "",
+  "en": "\"Right! See ya...\"",
   "max": 22,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -209,10 +209,10 @@
    12660
   ],
   "jp": "「なんだよ、^mそういうことは早くいえよ。^m……悪かったな」^L",
-  "en": "",
+  "en": "\"Aw, man, you shoulda said so sooner. ...Sorry about that.\"",
   "max": 60,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -221,10 +221,10 @@
    12664
   ],
   "jp": "「い、いえ…別に気にしてませんから」^L",
-  "en": "",
+  "en": "\"N-No... it doesn't bother me or anything.\"",
   "max": 38,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -233,10 +233,10 @@
    12668
   ],
   "jp": "「まあ、とにかく^m部活は何かやっとけよ。^w20^mせっかくの機会だし、^w20^m自分の才能を^m発見できるかもしれねえしよ」^L",
-  "en": "",
+  "en": "\"Well, anyway, make sure you join some kinda club.[w20] You've got the chance, so use it.[w20] You might find out you're good at somethin'.\"",
   "max": 116,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -245,10 +245,10 @@
    12672
   ],
   "jp": "「は、はあ…」^L",
-  "en": "",
+  "en": "\"O-Oh, okay...\"",
   "max": 16,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -257,10 +257,10 @@
    12676
   ],
   "jp": "「迷ったら相談に乗ってやるぜ。^mオレは、^Cffff00岩清水ひなた^Cffffffってんだ」^L",
-  "en": "",
+  "en": "\"If you can't make up your mind, come talk to me. The name's [Cffff00]Hinata Iwashimizu[Cffffff].\"",
   "max": 80,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -269,10 +269,10 @@
    12680
   ],
   "jp": "「あっ、オレは主人公です」^L",
-  "en": "",
+  "en": "\"Oh, I'm [name].\"",
   "max": 28,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -281,10 +281,10 @@
    12684
   ],
   "jp": "「おう！じゃあな…」^L",
-  "en": "",
+  "en": "\"Right! See ya...\"",
   "max": 22,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -293,10 +293,10 @@
    12688
   ],
   "jp": "「そうだったか？^m……う～ん。^m悪いな、思い出せねえや」^L",
-  "en": "",
+  "en": "\"Have we? ...Hmmm. Sorry, I'm drawin' a blank.\"",
   "max": 58,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -305,10 +305,10 @@
    12692
   ],
   "jp": "「い、いえ…気にしないでください」^L",
-  "en": "",
+  "en": "\"N-No... please don't worry about it.\"",
   "max": 36,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -317,10 +317,10 @@
    12696
   ],
   "jp": "「まあ、とにかく^m部活は何かやっとけよ。^mせっかくの機会だし、^w20^m自分の才能を発見できる^mかもしれねえしよ」^L",
-  "en": "",
+  "en": "\"Well, anyway, make sure you join some kinda club. You've got the chance, so use it.[w20] You might find out you're good at somethin'.\"",
   "max": 112,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -329,10 +329,10 @@
    12700
   ],
   "jp": "「は、はあ…」^L",
-  "en": "",
+  "en": "\"O-Oh, okay...\"",
   "max": 16,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -341,10 +341,10 @@
    12704
   ],
   "jp": "「迷ったら相談に乗ってやるぜ。^mオレは、^Cffff00岩清水ひなた^Cffffffってんだ」^L",
-  "en": "",
+  "en": "\"If you can't make up your mind, come talk to me. The name's [Cffff00]Hinata Iwashimizu[Cffffff].\"",
   "max": 80,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -353,10 +353,10 @@
    12708
   ],
   "jp": "「あっ、オレは主人公です」^L",
-  "en": "",
+  "en": "\"Oh, I'm [name].\"",
   "max": 28,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -365,10 +365,10 @@
    12712
   ],
   "jp": "「おう！じゃあな…」^L",
-  "en": "",
+  "en": "\"Right! See ya...\"",
   "max": 22,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -377,10 +377,10 @@
    12716
   ],
   "jp": "「おう、また来たな！^m見学か…？」^L",
-  "en": "",
+  "en": "\"Yo, you're back! Here to watch...?\"",
   "max": 36,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -389,10 +389,10 @@
    12720
   ],
   "jp": "「まあ、そんなトコです」^L",
-  "en": "",
+  "en": "\"Yeah, something like that.\"",
   "max": 26,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -401,10 +401,10 @@
    12724
   ],
   "jp": "「いいぜ！好きなだけ見学しろよ！^mスポーツっていうのは、^w20^m興味を持つことから^m始まるんだからな！」^L",
-  "en": "",
+  "en": "\"Sure! Watch as much as you want! With sports,[w20] it all starts with gettin' interested!\"",
   "max": 104,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -413,10 +413,10 @@
    12728
   ],
   "jp": "「はい！」^L",
-  "en": "",
+  "en": "\"Yes, ma'am!\"",
   "max": 12,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -425,10 +425,10 @@
    12732
   ],
   "jp": "「おう、いい返事じゃねえか！^mお前…なかなか見込みあるぞ！^mじゃあな…」^L",
-  "en": "",
+  "en": "\"Hah, now that's a good answer! You know... you might just have what it takes! See ya...\"",
   "max": 74,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -437,10 +437,10 @@
    12736
   ],
   "jp": "「…ああ、お前か」^L",
-  "en": "",
+  "en": "\"...Oh, it's you.\"",
   "max": 20,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -449,10 +449,10 @@
    12740
   ],
   "jp": "「先生、^mこんな所で何してるんですか？」^L",
-  "en": "",
+  "en": "\"Sir, what are you doing in a place like this?\"",
   "max": 42,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -461,10 +461,10 @@
    12744
   ],
   "jp": "「ああ…いや、別に…」^L",
-  "en": "",
+  "en": "\"Oh... uh, nothing really...\"",
   "max": 24,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -473,10 +473,10 @@
    12748
   ],
   "jp": "「先生…？」^L",
-  "en": "",
+  "en": "\"Sir...?\"",
   "max": 14,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -485,10 +485,10 @@
    12752
   ],
   "jp": "「ああ…その、用事が……」^L",
-  "en": "",
+  "en": "\"Ah... well, I've got something to do...\"",
   "max": 28,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -497,10 +497,10 @@
    12756
   ],
   "jp": "中辻は行ってしまった。^L結局、主人公の質問は、^mはぐらかされてしまった^mことになる。^L",
-  "en": "",
+  "en": "Nakatsuji walked off.[page]In the end, he had dodged [name]'s question entirely.",
   "max": 86,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -509,10 +509,10 @@
    12760
   ],
   "jp": "（誰もいない…か。^w40^m……そういえば、^L",
-  "en": "",
+  "en": "(Nobody here... huh.[w40] ...Come to think of it,",
   "max": 42,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -521,10 +521,10 @@
    12764
   ],
   "jp": "さっき、^mここで会った時の中辻先生は、^mなんか様子が変だったな。^w40^L",
-  "en": "",
+  "en": "Nakatsuji-sensei was acting kinda weird when I ran into him here earlier.",
   "max": 70,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -533,10 +533,10 @@
    12768
   ],
   "jp": "いったい、^mどうしたっていうんだろう…？^w40^m……ま、オレには関係ないことだけど）^L",
-  "en": "",
+  "en": "What the heck was that all about...?[w40] ...Eh, not like it's any of my business.)",
   "max": 84,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -545,10 +545,10 @@
    12772
   ],
   "jp": "（…誰もいないな、他へ行こう……）^L",
-  "en": "",
+  "en": "(...Nobody here. Guess I'll try somewhere else...)",
   "max": 36,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -557,10 +557,10 @@
    12776
   ],
   "jp": "（…誰もいないな、他へ行こう……）^L",
-  "en": "",
+  "en": "(...Nobody here. Guess I'll try somewhere else...)",
   "max": 36,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -569,10 +569,10 @@
    12780
   ],
   "jp": "（…誰もいないな、他へ行こう……）^L",
-  "en": "",
+  "en": "(...Nobody here. Guess I'll try somewhere else...)",
   "max": 36,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -581,10 +581,10 @@
    12784
   ],
   "jp": "「あら、新入生ね。^m何か本を借りに来たのかしら？」^L",
-  "en": "",
+  "en": "\"Oh my, a new student. Have you come to borrow a book?\"",
   "max": 52,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -593,10 +593,10 @@
    12788
   ],
   "jp": "１、ここに置いてある本なら、^mもう読んでしまいました^m２、オレ、本は読まない主義ですから^m３、どこかで、会いませんでした？^L",
-  "en": "",
+  "en": "1. I've already read every book in here[n]2. I don't read books, on principle[n]3. Haven't we met somewhere before?",
   "max": 124,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -605,10 +605,10 @@
    12792
   ],
   "jp": "「まあ、すばらしいわ！^mあなたって、すごいのねえ」^L",
-  "en": "",
+  "en": "\"My, how marvelous! You're quite amazing, aren't you?\"",
   "max": 52,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -617,10 +617,10 @@
    12796
   ],
   "jp": "「は、はあ…」^L",
-  "en": "",
+  "en": "\"O-Oh, okay...\"",
   "max": 16,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -629,10 +629,10 @@
    12800
   ],
   "jp": "驚いたことに少女は、^m主人公のハッタリを、^mすんなり信じてしまったようだった。^L",
-  "en": "",
+  "en": "To [name]'s surprise, the girl seemed to swallow his bluff without a second thought.",
   "max": 80,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -641,10 +641,10 @@
    12804
   ],
   "jp": "「うふふ…わたしも頑張って追いつくわ。^m^Cffff00澤しおり^Cffffffよ、よろしくね^Cff0000♥^Cffffff」^L",
-  "en": "",
+  "en": "\"Hee hee... I'll have to work hard to catch up. I'm [Cffff00]Shiori Sawa[Cffffff]. A pleasure[Cff0000][heart][Cffffff]\"",
   "max": 100,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -653,10 +653,10 @@
    12808
   ],
   "jp": "少女は不適な笑みを浮かべ、^m主人公の前から去っていった。^L",
-  "en": "",
+  "en": "With a fearless smile, the girl left [name] standing there.",
   "max": 58,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -665,10 +665,10 @@
    12812
   ],
   "jp": "「あなたって、変わった人ねえ」^L",
-  "en": "",
+  "en": "\"You're a strange one, aren't you?\"",
   "max": 32,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -677,10 +677,10 @@
    12816
   ],
   "jp": "「そうですか？」^L",
-  "en": "",
+  "en": "\"You think so?\"",
   "max": 18,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -689,10 +689,10 @@
    12820
   ],
   "jp": "「うふふ…わたし、^m変わった人って好きだわ。^m^Cffff00澤しおり^Cffffffよ、よろしくね^Cff0000♥^Cffffff」^L",
-  "en": "",
+  "en": "\"Hee hee... I'm rather fond of strange people. I'm [Cffff00]Shiori Sawa[Cffffff]. A pleasure[Cff0000][heart][Cffffff]\"",
   "max": 106,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -701,10 +701,10 @@
    12824
   ],
   "jp": "少女はそういって微笑むと、^m主人公の前から去っていった。^L",
-  "en": "",
+  "en": "With those words and a smile, the girl left [name] standing there.",
   "max": 58,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -713,10 +713,10 @@
    12828
   ],
   "jp": "「ええ、そうよ^mわたし達は、どこかで会っているわ」^L",
-  "en": "",
+  "en": "\"Yes, that's right. You and I have met somewhere before.\"",
   "max": 52,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -725,10 +725,10 @@
    12832
   ],
   "jp": "「やっぱり…」^L",
-  "en": "",
+  "en": "\"I knew it...\"",
   "max": 16,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -737,10 +737,10 @@
    12836
   ],
   "jp": "「現世とは、限らないけれどね」^L",
-  "en": "",
+  "en": "\"Though not necessarily in this life.\"",
   "max": 32,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -749,10 +749,10 @@
    12840
   ],
   "jp": "「は…？」^L",
-  "en": "",
+  "en": "\"Huh...?\"",
   "max": 12,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -761,10 +761,10 @@
    12844
   ],
   "jp": "「前世で会っているかもしれないって、^mいっているのよ。^w10^L",
-  "en": "",
+  "en": "\"I'm saying that we may have met in a past life.",
   "max": 60,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -773,10 +773,10 @@
    12848
   ],
   "jp": "その時、^mわたし達は敵同士だったのかしら？^L恋人同士だったのかも^mしれないわねえ^Cff0000♥^Cffffff」^L",
-  "en": "",
+  "en": "I wonder, were we enemies back then?[page]Or perhaps we were lovers[Cff0000][heart][Cffffff]\"",
   "max": 102,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -785,10 +785,10 @@
    12852
   ],
   "jp": "（……なんだ、この人は^mとにかく、^mここを離れた方がよさそうだ）^L主人公は、^mそっと後ずさりを始めた。^mすると…？^L",
-  "en": "",
+  "en": "(...What's with this lady? Whatever it is, I'd better get away from here.)[page][name] quietly began to back away. But then...?",
   "max": 116,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -797,10 +797,10 @@
    12856
   ],
   "jp": "「あら、もう行ってしまうのね。^mそれじゃ、またお話しましょう。^m^Cffff00澤しおり^Cffffffよ、よろしくね^Cff0000♥^Cffffff」^L",
-  "en": "",
+  "en": "\"Oh my, leaving already? Then let's talk again sometime. I'm [Cffff00]Shiori Sawa[Cffffff]. A pleasure[Cff0000][heart][Cffffff]\"",
   "max": 124,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -809,10 +809,10 @@
    12860
   ],
   "jp": "少女はそういって微笑むと、^m主人公の前から去っていった。^L",
-  "en": "",
+  "en": "With those words and a smile, the girl left [name] standing there.",
   "max": 58,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -821,10 +821,10 @@
    12864
   ],
   "jp": "（…誰もいないな、他へ行こう……）^L",
-  "en": "",
+  "en": "(...Nobody here. Guess I'll try somewhere else...)",
   "max": 36,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -833,10 +833,10 @@
    12868
   ],
   "jp": "（…誰もいないな、他へ行こう……）^L",
-  "en": "",
+  "en": "(...Nobody here. Guess I'll try somewhere else...)",
   "max": 36,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -845,10 +845,10 @@
    12872
   ],
   "jp": "「おう！こっちだ、こっち」^L",
-  "en": "",
+  "en": "\"Yo! Over here.\"",
   "max": 28,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -857,10 +857,10 @@
    12876
   ],
   "jp": "滝沢が手招きをしている。^m彼の隣りには、ひとりの男子生徒がいた。^w10^m無表情な眼鏡が、主人公を見返している。^L",
-  "en": "",
+  "en": "Takizawa was beckoning. Beside him was a boy,[w10] staring blankly at [name] through his glasses.",
   "max": 110,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -869,10 +869,10 @@
    12880
   ],
   "jp": "「二年の^Cffff00倉田^Cffffffサン。^mオレの貴重な情報源さ」^L",
-  "en": "",
+  "en": "\"This is [Cffff00]Kurata[Cffffff]-san, second-year. He's my prized source.\"",
   "max": 60,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -881,10 +881,10 @@
    12884
   ],
   "jp": "「ど、どうも…」^L",
-  "en": "",
+  "en": "\"H-Hi there...\"",
   "max": 18,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -893,10 +893,10 @@
    12888
   ],
   "jp": "「この人、^m中学からの先輩なんだけどさ、^mなんていうか、データオタクなんだ。^L",
-  "en": "",
+  "en": "\"He was my senpai back in junior high, too. He's, how do I put this... a data geek.",
   "max": 78,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -905,10 +905,10 @@
    12892
   ],
   "jp": "政府が発表する統計なんかから、^m今年の新入生の個人データまで、^w20^m手に入るものは、^mすべて手に入れるんだと。^L",
-  "en": "",
+  "en": "From official government statistics to the personal data on this year's new kids,[w20] if it can be had, he's got it.",
   "max": 112,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -917,10 +917,10 @@
    12896
   ],
   "jp": "だから、知りたいことがある時は、^mとりあえず^m声をかけるようにしてるのさ」^L",
-  "en": "",
+  "en": "So whenever there's something I wanna know, he's the first guy I go to.\"",
   "max": 76,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -929,10 +929,10 @@
    12900
   ],
   "jp": "（なんか、ヤバそうな感じだぞ。^m個人データまで収集しているなんて、^m犯罪スレスレなんじゃないか？^L",
-  "en": "",
+  "en": "(Something about this feels shady. Collecting personal data? Isn't that borderline criminal?",
   "max": 98,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -941,10 +941,10 @@
    12904
   ],
   "jp": "…いや、^mもうすでに犯罪なのかもしれない。^Lその証拠に、滝沢は声を潜めている。^m公にできない話には違いないな。^m……それにしても）^L",
-  "en": "",
+  "en": "...No, it might already be a crime.[page]Takizawa's even keeping his voice down. It's gotta be something hush-hush. ...Still, though...)",
   "max": 132,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -953,10 +953,10 @@
    12908
   ],
   "jp": "「お前って…顔広いんだな」^L",
-  "en": "",
+  "en": "\"Man... you sure know a lot of people.\"",
   "max": 28,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -965,10 +965,10 @@
    12912
   ],
   "jp": "「情報は財産だからな。^m…って、コレは^m倉田サンの受け売りだけど」^L",
-  "en": "",
+  "en": "\"Information is wealth. ...Well, that's just me quoting Kurata-san.\"",
   "max": 68,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -977,10 +977,10 @@
    12916
   ],
   "jp": "「現代社会において、^m情報は充分に財産たり得る。^L",
-  "en": "",
+  "en": "\"In modern society, information is a perfectly valid form of wealth.",
   "max": 50,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -989,10 +989,10 @@
    12920
   ],
   "jp": "すべての富を宝石に変え、^m身につけて運んだ^m流浪の民を見ればわかるように、^w20^m財産はかさばらないモノが^m一番なのだ」^L",
-  "en": "",
+  "en": "Consider the wandering peoples who turned all their riches into jewels and wore them on their backs.[w20] The best wealth is the kind that takes up no space.\"",
   "max": 120,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1001,10 +1001,10 @@
    12924
   ],
   "jp": "「…ま、そういうこと。^m倉田サンなら、瀬戸サンの情報も^m持ってると踏んだワケよ」^L",
-  "en": "",
+  "en": "\"...Yeah, that. I figured Kurata-san would have something on Seto-san, too.\"",
   "max": 82,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1013,10 +1013,10 @@
    12928
   ],
   "jp": "「あ…そういうことかあ」^L",
-  "en": "",
+  "en": "\"Oh... so that's what this is about.\"",
   "max": 26,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1025,10 +1025,10 @@
    12932
   ],
   "jp": "主人公は、思わず声をあげる。^w10^m倉田は無表情のまま、^m手元のラップトップパソコンのキーを、^mいくつか叩いた。^L",
-  "en": "",
+  "en": "The words slipped right out of [name]'s mouth.[w10] Kurata, still expressionless, tapped a few keys on the laptop in front of him.",
   "max": 112,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1037,10 +1037,10 @@
    12936
   ],
   "jp": "「１－Ｃ出席番号１０番、瀬戸えりか。^m入学試験をトップの成績で通り、^mクラス委員に任命される。^L",
-  "en": "",
+  "en": "\"Class 1-C, seat number 10, Erika Seto. Passed the entrance exam with the top score. Appointed class rep.",
   "max": 96,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1049,10 +1049,10 @@
    12940
   ],
   "jp": "生徒会長である香林聖悟にあこがれて、^mこの学園を志望……^w40^mもっと知りたい？」^L",
-  "en": "",
+  "en": "Applied here out of admiration for the student council president, Seigo Kobayashi...[w40] Query further?\"",
   "max": 82,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1061,10 +1061,10 @@
    12944
   ],
   "jp": "「は…はい！」^L",
-  "en": "",
+  "en": "\"Y-Yes, please!\"",
   "max": 16,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1073,10 +1073,10 @@
    12948
   ],
   "jp": "主人公は、^m『えりかの情報』を手に入れた！^L入学したばかりの、^mえりかの情報まで持っているとは、^m侮れない男だ。^w10^mだが、とりあえず今は感謝しておこう。^L",
-  "en": "",
+  "en": "[name] got 'Erika Info'![page]She'd only just enrolled, and he already had a file on Erika. Not a man to be taken lightly.[w10] For now, though, best to just be grateful.",
   "max": 156,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1085,10 +1085,10 @@
    12952
   ],
   "jp": "「じゃあな、がんばれよ！^mなんかあったら、^mまた倉田サンに聞くといいぜ」^L",
-  "en": "",
+  "en": "\"Later. Good luck. If anything comes up, just ask Kurata-san again.\"",
   "max": 74,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1097,10 +1097,10 @@
    12956
   ],
   "jp": "「うん…サンキュ」^L",
-  "en": "",
+  "en": "\"Yeah... thanks.\"",
   "max": 20,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1109,10 +1109,10 @@
    12960
   ],
   "jp": "主人公は、２－Ａの教室を後にした。^L",
-  "en": "",
+  "en": "[name] left the Class 2-A room behind.",
   "max": 36,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1121,10 +1121,10 @@
    12964
   ],
   "jp": "「あら、ここは３年生の教室ですわ。^m何かご用かしら？」^L",
-  "en": "",
+  "en": "\"Oh? This is a third-year classroom. May I help you with something?\"",
   "max": 56,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1133,10 +1133,10 @@
    12968
   ],
   "jp": "１、自分の教室と間違えました^m２、校内探検です！^m３、…どこかで、^m会ったことありませんか…？^L",
-  "en": "",
+  "en": "1. I mistook this for my own classroom[n]2. I'm exploring the school![n]3. ...Haven't we met somewhere before...?",
   "max": 96,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1145,10 +1145,10 @@
    12972
   ],
   "jp": "「……まあ。^mおもしろい新入生ですこと。^mわたくしは、^Cffff00市松ちづる^Cffffffですわ」^L",
-  "en": "",
+  "en": "\"...My. What an amusing new student you are. I am [Cffff00]Chizuru Ichimatsu[Cffffff].\"",
   "max": 90,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1157,10 +1157,10 @@
    12976
   ],
   "jp": "「あ、どーも…。^mオレ……いや、^m僕は主人公といいます」^L",
-  "en": "",
+  "en": "\"Oh, uh, hi... I'm... I mean, my name is [name].\"",
   "max": 58,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1169,10 +1169,10 @@
    12980
   ],
   "jp": "「では、学園生活を楽しんでくださいね」^L",
-  "en": "",
+  "en": "\"Then do enjoy your life at the academy.\"",
   "max": 40,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1181,10 +1181,10 @@
    12984
   ],
   "jp": "「は、はい…！」^L",
-  "en": "",
+  "en": "\"Y-Yes, ma'am...!\"",
   "max": 18,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1193,10 +1193,10 @@
    12988
   ],
   "jp": "^Cffff00ちづる^Cffffffの微笑みに見送られながら、^mは３－Ｂの教室を後にした。^L",
-  "en": "",
+  "en": "Seen off by [Cffff00]Chizuru[Cffffff]'s smile, he left the Class 3-B room behind.",
   "max": 78,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1205,10 +1205,10 @@
    12992
   ],
   "jp": "「…ヒマを持て余しているようですね。^m積極的に自分の生活を充実させなければ^mいけませんわよ」^L",
-  "en": "",
+  "en": "\"...You appear to have too much time on your hands. One must take the initiative in leading a full life.\"",
   "max": 94,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1217,10 +1217,10 @@
    12996
   ],
   "jp": "「は、はい、えーと…」^L",
-  "en": "",
+  "en": "\"Y-Yes, um...\"",
   "max": 24,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1229,10 +1229,10 @@
    13000
   ],
   "jp": "「わたくしは^Cffff00市松ちづる^Cffffff、^m３年生ですわ」^L",
-  "en": "",
+  "en": "\"I am [Cffff00]Chizuru Ichimatsu[Cffffff], a third-year.\"",
   "max": 58,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1241,10 +1241,10 @@
    13004
   ],
   "jp": "「あ、どーも…。^mオレ……いや、^m僕は主人公といいます」^L",
-  "en": "",
+  "en": "\"Oh, uh, hi... I'm... I mean, my name is [name].\"",
   "max": 58,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1253,10 +1253,10 @@
    13008
   ],
   "jp": "「では…学園生活を、^m積極的に楽しんでくださいね」^L",
-  "en": "",
+  "en": "\"Then... do take the initiative in enjoying your life at the academy.\"",
   "max": 52,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1265,10 +1265,10 @@
    13012
   ],
   "jp": "「は、はい…！」^L",
-  "en": "",
+  "en": "\"Y-Yes, ma'am...!\"",
   "max": 18,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1277,10 +1277,10 @@
    13016
   ],
   "jp": "^Cffff00ちづる^Cffffffの微笑みに見送られながら、^mは３－Ｂの教室を後にした。^L",
-  "en": "",
+  "en": "Seen off by [Cffff00]Chizuru[Cffffff]'s smile, he left the Class 3-B room behind.",
   "max": 78,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1289,10 +1289,10 @@
    13020
   ],
   "jp": "「まあ…噂には聞いたことがありますわ。^m軽薄な男性の中には、^mそういって女性を誘う方もおられるとか」^L",
-  "en": "",
+  "en": "\"My... I have heard rumors of this. That there are frivolous men who approach women with that very line.\"",
   "max": 102,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1301,10 +1301,10 @@
    13024
   ],
   "jp": "「ち、違いますよっ！^mオレは、そんなんじゃっ」^L",
-  "en": "",
+  "en": "\"N-No, you've got it wrong! I'm not like that at all!\"",
   "max": 48,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1313,10 +1313,10 @@
    13028
   ],
   "jp": "「そうですか、安心しました。^L",
-  "en": "",
+  "en": "\"Is that so? I am relieved.",
   "max": 30,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1325,10 +1325,10 @@
    13032
   ],
   "jp": "学生の本分は勉学ですものね。^m新入生のあなたが、^m良き生徒で嬉しいですわ」^L",
-  "en": "",
+  "en": "A student's first duty is to study, after all. I am glad that our new student is such a good one.\"",
   "max": 76,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1337,10 +1337,10 @@
    13036
   ],
   "jp": "「……はあ^mあの、センパイは…？」^L",
-  "en": "",
+  "en": "\"...Right. Um, so, Senpai, are you...?\"",
   "max": 36,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1349,10 +1349,10 @@
    13040
   ],
   "jp": "「わたくしは^Cffff00市松ちづる^Cffffff、^m３年生ですわ」^L",
-  "en": "",
+  "en": "\"I am [Cffff00]Chizuru Ichimatsu[Cffffff], a third-year.\"",
   "max": 58,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1361,10 +1361,10 @@
    13044
   ],
   "jp": "「あ、どーも…。^mオレ……いや、^m僕は主人公といいます」^L",
-  "en": "",
+  "en": "\"Oh, uh, hi... I'm... I mean, my name is [name].\"",
   "max": 58,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1373,10 +1373,10 @@
    13048
   ],
   "jp": "「では、学園生活を楽しんでくださいね」^L",
-  "en": "",
+  "en": "\"Then do enjoy your life at the academy.\"",
   "max": 40,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1385,10 +1385,10 @@
    13052
   ],
   "jp": "「は、はい…！」^L",
-  "en": "",
+  "en": "\"Y-Yes, ma'am...!\"",
   "max": 18,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1397,10 +1397,10 @@
    13056
   ],
   "jp": "^Cffff00ちづる^Cffffffの微笑みに見送られながら、^mは３－Ｂの教室を後にした。^L",
-  "en": "",
+  "en": "Seen off by [Cffff00]Chizuru[Cffffff]'s smile, he left the Class 3-B room behind.",
   "max": 78,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1409,10 +1409,10 @@
    13060
   ],
   "jp": "「…あら？^m君、下級生ね。^m誰かに用があるのかしら？」^L",
-  "en": "",
+  "en": "\"...Oh? You're one of the younger students. Are you here to see someone?\"",
   "max": 56,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1421,10 +1421,10 @@
    13064
   ],
   "jp": "「えっ？^mえ～と、あのう…その、^mい、市松センパイは……？」^L",
-  "en": "",
+  "en": "\"Huh? Uh, um... well, is, uh, Ichimatsu-senpai here...?\"",
   "max": 62,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1433,10 +1433,10 @@
    13068
   ],
   "jp": "「ちづるさん？^m彼女なら、もういないわよ。^mこの時間なら、たぶん……」^L",
-  "en": "",
+  "en": "\"Chizuru-san? She's already gone. At this time of day, she's probably...\"",
   "max": 72,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1445,10 +1445,10 @@
    13072
   ],
   "jp": "「あっ、いいんです^mたいした用じゃありませんから^mそれじゃあ失礼します！」^L",
-  "en": "",
+  "en": "\"Oh, that's okay! It wasn't anything important! Sorry to bother you!\"",
   "max": 76,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1457,10 +1457,10 @@
    13076
   ],
   "jp": "主人公は、^m慌てて３－Ｂの教室を後にした。^L",
-  "en": "",
+  "en": "[name] left the Class 3-B room in a hurry.",
   "max": 44,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1469,10 +1469,10 @@
    13080
   ],
   "jp": "（…誰もいないな、他へ行こう……）^L",
-  "en": "",
+  "en": "(...Nobody here. Guess I'll try somewhere else...)",
   "max": 36,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1481,10 +1481,10 @@
    13084
   ],
   "jp": "まだ、決めてません^L",
-  "en": "",
+  "en": "I haven't decided yet",
   "max": 20,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1493,10 +1493,10 @@
    13088
   ],
   "jp": "ここに置いてある本なら、^mもう読んでしまいました^L",
-  "en": "",
+  "en": "I've already read every book in here",
   "max": 50,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -1505,10 +1505,10 @@
    13092
   ],
   "jp": "自分の教室と間違えました^L",
-  "en": "",
+  "en": "I mistook this for my own classroom",
   "max": 26,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  }
 ]

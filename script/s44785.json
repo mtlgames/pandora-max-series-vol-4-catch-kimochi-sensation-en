@@ -29,10 +29,10 @@
    1156
   ],
   "jp": "…先生、からかってるんですか？^L",
-  "en": "",
+  "en": "...Sensei, are you teasing me?",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1396
   ],
   "jp": "あら…そう思う？^L",
-  "en": "",
+  "en": "My... do you think so?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    2284
   ],
   "jp": "はぐらかすような返事に、^m",
-  "en": "",
+  "en": "That evasive answer got on [name]'s nerves.[wait]Maybe it was partly because she was older, but [Cffff00]Yayoi[/] never stopped throwing him off his stride.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    3352
   ],
   "jp": "…失礼します！^L",
-  "en": "",
+  "en": "...Excuse me!",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    5296
   ],
   "jp": "^N01は乱暴に足を踏みならし、^m",
-  "en": "",
+  "en": "[name] stomped his feet",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    5424
   ],
   "jp": "保健室を出ていった^L",
-  "en": "",
+  "en": "all the way out of the nurse's office.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

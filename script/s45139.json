@@ -29,10 +29,10 @@
    1520
   ],
   "jp": "ああ…お前、^m",
-  "en": "",
+  "en": "Ah... you've been summoned by the student council, haven't you...",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1708
   ],
   "jp": "はい、でも何とかなりますよ。^m",
-  "en": "",
+  "en": "Yeah, but I'll manage somehow. I mean, I've managed to get by so far...",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    2040
   ],
   "jp": "ああ…生徒会には、あと書記と会長^m",
-  "en": "",
+  "en": "Ah... I believe the secretary and the president are the only ones left on the council...[sync] But don't you underestimate their power.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    2316
   ],
   "jp": "どういう意味ですか？^L",
-  "en": "",
+  "en": "What do you mean by that?",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    3044
   ],
   "jp": "ああ…それはいえないんだ。^m",
-  "en": "",
+  "en": "Ah... that, I can't tell you. Sorry......",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    4524
   ],
   "jp": "中辻は周囲を見回し、^m",
-  "en": "",
+  "en": "Nakatsuji glanced all around him and hurried away.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,7 +236,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    5464
   ],
   "jp": "オレ達の知らない、^m",
-  "en": "",
+  "en": "Is there some member of the student council we don't know about...?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

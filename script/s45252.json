@@ -17,10 +17,10 @@
    520
   ],
   "jp": "……職員室か。^m",
-  "en": "",
+  "en": "......The staff room, huh. There oughta be tons of keys here... but I guess none for a barricade.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

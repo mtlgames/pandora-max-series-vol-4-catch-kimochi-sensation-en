@@ -29,10 +29,10 @@
    1432
   ],
   "jp": "…^Cffff00イクッチ^C808080？^m",
-  "en": "",
+  "en": "...[Cffff00]Ikucchi[/]? Didn't you just say you had something to do...?",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1724
   ],
   "jp": "いやあ、それが忘れ物しちまってさ。^m",
-  "en": "",
+  "en": "Man oh man, turns out I forgot something. I had to come runnin' back for it!",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    1952
   ],
   "jp": "忘れ物か…お前らしいな^L",
-  "en": "",
+  "en": "Forgot something, huh... That's so you.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    2184
   ],
   "jp": "……まあな。^m",
-  "en": "",
+  "en": "...Yeah, well. What about you, dude? What're you doin' here? Did you settle things with Miss Snide yet?",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    2428
   ],
   "jp": "いいや、まだこれからさ^L",
-  "en": "",
+  "en": "Nope, that's still to come.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    3160
   ],
   "jp": "しっかり頼むぜ！　あのイヤミ女を^m",
-  "en": "",
+  "en": "I'm countin' on you, dude! You gotta cream that snide witch for me! Welp, I'm outta here...!",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -224,7 +224,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    4892
   ],
   "jp": "^Cffff00生稲^C808080は、^m",
-  "en": "",
+  "en": "[Cffff00]Ikuina[/] dashed out of the classroom.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -260,7 +260,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

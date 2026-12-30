@@ -17,10 +17,10 @@
    916
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29,10 +29,10 @@
    968
   ],
   "jp": "……おいおい、^m",
-  "en": "",
+  "en": "......Hey, hey. You ain't plannin' on goin' home, are ya?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1836
   ],
   "jp": "^Cffff00滝沢^C808080…いくら何でもそりゃないだろ^L",
-  "en": "",
+  "en": "[Cffff00]Takizawa[/]... Come on, even I wouldn't do that.",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    2240
   ],
   "jp": "フッ……。^m",
-  "en": "",
+  "en": "Heh...... Never mind that. Did you get to see [Cffff00]Ayuri[/]-san?",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    2508
   ],
   "jp": "人の忠告ブッちぎってまで^m",
-  "en": "",
+  "en": "You blew off my advice just to go see her. So make sure you hang on to her.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    2748
   ],
   "jp": "あ…ああ、うん^L",
-  "en": "",
+  "en": "Y... Yeah, okay.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    3120
   ],
   "jp": "……それから、やっと生徒会役員が^m",
-  "en": "",
+  "en": "......Anyway, we've finally got the council officers comin' out. Little more and we'll see the president himself.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -224,7 +224,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    3400
   ],
   "jp": "フ抜けて台無しにしてくれるなよ^L",
-  "en": "",
+  "en": "So don't go soft and blow it.",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
    3552
   ],
   "jp": "だいじょうぶだよ、^Cffff00滝沢^C808080。^m",
-  "en": "",
+  "en": "Don't worry, [Cffff00]Takizawa[/]. I'd never do anything to cause trouble for you or the others.",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -272,7 +272,7 @@
   "en": "",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    4048
   ],
   "jp": "でかく出やがったな。^m",
-  "en": "",
+  "en": "Big talk. All right, if you're goin' that far, let's see what you've got.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,7 +320,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -332,7 +332,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -353,10 +353,10 @@
    4272
   ],
   "jp": "おう、任せてくれ！^L",
-  "en": "",
+  "en": "Yeah, just leave it to me!",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -377,10 +377,10 @@
    4500
   ],
   "jp": "フッ……^L",
-  "en": "",
+  "en": "Heh......",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

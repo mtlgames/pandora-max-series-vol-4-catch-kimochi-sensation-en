@@ -29,10 +29,10 @@
    1536
   ],
   "jp": "おう！　こっちだ、こっち^L",
-  "en": "",
+  "en": "Yo. Over here.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    2432
   ],
   "jp": "^Cffff00滝沢^C808080が手招きをしている。^m",
-  "en": "",
+  "en": "[Cffff00]Takizawa[/] was beckoning to him. Beside him was another boy.",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    3068
   ],
   "jp": "無表情な眼鏡が、^m",
-  "en": "",
+  "en": "A pair of expressionless glasses looked back at [name].",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    4088
   ],
   "jp": "二年の倉田サン。^m",
-  "en": "",
+  "en": "This is Kurata-san, second-year. My prized source of information.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    4268
   ],
   "jp": "ど、どうも…^L",
-  "en": "",
+  "en": "N-Nice to meet you...",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    4488
   ],
   "jp": "この人、中学からの先輩なんだけどさ、^m",
-  "en": "",
+  "en": "He was ahead of me back in junior high, too. How do I put it... He's a data nerd.",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    4732
   ],
   "jp": "政府が発表する統計なんかから、今年",
-  "en": "",
+  "en": "Government statistics, personal data on this year's freshmen, you name it. If it can be gotten, he gets it.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,7 +236,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -248,7 +248,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
    5024
   ],
   "jp": "だから、^m",
-  "en": "",
+  "en": "So whenever there's something I wanna know, I start by giving him a shout.",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -272,7 +272,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    5804
   ],
   "jp": "なんか、ヤバそうな感じだぞ。^m",
-  "en": "",
+  "en": "This feels kinda sketchy. Collecting even personal data? Isn't that borderline illegal?[wait]...No, maybe it's already a crime. I mean, [Cffff00]Takizawa[/]'s keeping his voice down. This definitely isn't something you talk about in public.[wait]......Still, though.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,7 +320,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -332,7 +332,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -344,7 +344,7 @@
   "en": "",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -356,7 +356,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -368,7 +368,7 @@
   "en": "",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -380,7 +380,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -392,7 +392,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -425,10 +425,10 @@
    7076
   ],
   "jp": "お前って…顔広いんだな^L",
-  "en": "",
+  "en": "Man, you... sure know a lot of people.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -449,10 +449,10 @@
    7308
   ],
   "jp": "情報は財産だからな。^m",
-  "en": "",
+  "en": "Information is wealth, after all. ...I got that line from Kurata-san, though.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -464,7 +464,7 @@
   "en": "",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -476,7 +476,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -497,10 +497,10 @@
    7976
   ],
   "jp": "現代社会において、^m",
-  "en": "",
+  "en": "In modern society, information fully qualifies as wealth.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -512,7 +512,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -521,10 +521,10 @@
    8196
   ],
   "jp": "すべての富を宝石に変え、身につけて^m",
-  "en": "",
+  "en": "Consider the wandering peoples who converted all their riches into jewels and wore them as they traveled. The best wealth is the kind that takes up no space.",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -536,7 +536,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -548,7 +548,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -569,10 +569,10 @@
    8912
   ],
   "jp": "…ま、そういうこと。^m",
-  "en": "",
+  "en": "...So there you go. I figured if anybody had info on [Cffff00]Seto[/]-san, it'd be Kurata-san.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -584,7 +584,7 @@
   "en": "",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -596,7 +596,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -617,10 +617,10 @@
    9172
   ],
   "jp": "あ…そういうことかあ^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "Ohhh... So that's what this is about.[sweat]",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -641,10 +641,10 @@
    10224
   ],
   "jp": "^N01は、思わず声をあげる。^M",
-  "en": "",
+  "en": "The words slipped out of [name] before he knew it.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -653,10 +653,10 @@
    10352
   ],
   "jp": "倉田は無表情のまま、^m",
-  "en": "",
+  "en": "Still expressionless, Kurata tapped a few keys on the laptop in front of him.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -668,7 +668,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -680,7 +680,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -713,10 +713,10 @@
    11780
   ],
   "jp": "１－Ｃ出席番号１０番、^Cffff00瀬戸えりか^C808080。^m",
-  "en": "",
+  "en": "Class 1-C, attendance number 10, [Cffff00]Erika Seto[/]. Top score on the entrance exam. Appointed class representative.",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -728,7 +728,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -740,7 +740,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -749,10 +749,10 @@
    12088
   ],
   "jp": "生徒会長である^Cffff00香林聖悟^C808080にあこがれて、^m",
-  "en": "",
+  "en": "Applied to this academy out of admiration for the student council president, [Cffff00]Seigo Kobayashi[/]......",
   "max": 54,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -764,7 +764,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -773,10 +773,10 @@
    12332
   ],
   "jp": "もっと知りたい？^L",
-  "en": "",
+  "en": "Want to know more?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -797,10 +797,10 @@
    12608
   ],
   "jp": "は…はい！^L",
-  "en": "",
+  "en": "Y... Yes, please!",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -821,10 +821,10 @@
    13540
   ],
   "jp": "^N01は、^m",
-  "en": "",
+  "en": "[name] got '[Cff00ff]Erika Info[/]'!",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -836,7 +836,7 @@
   "en": "",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -845,10 +845,10 @@
    13960
   ],
   "jp": "入学したばかりの、^m",
-  "en": "",
+  "en": "[Cffff00]Erika[/] had only just started here, and he already had information on her. This was not a man to be taken lightly.[wait]But for now, [name] decided to be grateful.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -860,7 +860,7 @@
   "en": "",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -872,7 +872,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -884,7 +884,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -917,10 +917,10 @@
    16512
   ],
   "jp": "じゃあな、がんばれよ！^m",
-  "en": "",
+  "en": "Later. Good luck. If anything comes up, just ask Kurata-san again.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -932,7 +932,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -944,7 +944,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -965,10 +965,10 @@
    16748
   ],
   "jp": "うん…サンキュ^L",
-  "en": "",
+  "en": "Yeah... thanks.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -989,10 +989,10 @@
    19140
   ],
   "jp": "^N01は、２－Ａの教室を後にした^L",
-  "en": "",
+  "en": "[name] left the Class 2-A room.",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

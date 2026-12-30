@@ -29,10 +29,10 @@
    1316
   ],
   "jp": "ああ、おたくか。^M",
-  "en": "",
+  "en": "Oh. It's you.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -41,10 +41,10 @@
    1464
   ],
   "jp": "ちょうど今、おたくのデータを^m",
-  "en": "",
+  "en": "I was just in the middle of updating your data. Perhaps this is some form of fate.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    1716
   ],
   "jp": "オレのデータを…？^L",
-  "en": "",
+  "en": "My data...?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    1928
   ],
   "jp": "そう、おたくの交友関係のデータをね。^m",
-  "en": "",
+  "en": "Correct. The data on your personal relationships. If you're curious, I can share it with you. What's your answer...?",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

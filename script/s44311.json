@@ -29,10 +29,10 @@
    1792
   ],
   "jp": "ここは、一般生徒の立ち入りを^m",
-  "en": "",
+  "en": "Ordinary students are not permitted to enter this room. For what purpose have you come?",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    2028
   ],
   "jp": "……い、^Cffff00市松^C808080センパイ^C00ffff；^C808080^L",
-  "en": "",
+  "en": "......I-[Cffff00]Ichimatsu[/]-senpai.[gloom]",
   "max": 56,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    2292
   ],
   "jp": "はい、何でしょうか？^L",
-  "en": "",
+  "en": "Yes, what is it?",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    2432
   ],
   "jp": "い、いや^C00ffff；^C808080^m",
-  "en": "",
+  "en": "N-No[gloom] Um... I, the thing is......[gloom]",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    2880
   ],
   "jp": "その慌てようから考慮すると、^m",
-  "en": "",
+  "en": "Judging by how flustered you are, it would seem you have finally realized that I am a member of the student council.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    3140
   ],
   "jp": "…あ、ああ。^m",
-  "en": "",
+  "en": "...O-Oh, yeah. Uh... I heard the rumors......",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,7 +224,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    3404
   ],
   "jp": "噂…？^L",
-  "en": "",
+  "en": "Rumors...?",
   "max": 8,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    3532
   ],
   "jp": "えっ⁉　あ、いや…^C00ffff；^C808080^L",
-  "en": "",
+  "en": "Huh!? Oh, no...[gloom]",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,10 +293,10 @@
    3924
   ],
   "jp": "あまり…よい噂ではないようですね^L",
-  "en": "",
+  "en": "They would not appear to be... very flattering rumors.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,10 +317,10 @@
    4076
   ],
   "jp": "い、いや^C00ffff；^C808080^m",
-  "en": "",
+  "en": "N-No[gloom] It's not like that...!!",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -332,7 +332,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -353,10 +353,10 @@
    4356
   ],
   "jp": "いいわけは見苦しいですよ。^S^m",
-  "en": "",
+  "en": "Excuses are unbecoming.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -365,10 +365,10 @@
    4680
   ],
   "jp": "…よいのです。^m",
-  "en": "",
+  "en": "...It is quite all right. I do not concern myself with the gossip of ordinary students.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,7 +380,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -392,7 +392,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
    4916
   ],
   "jp": "あ…そうですか^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "Oh... is that so.[sweat]",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,10 +437,10 @@
    5304
   ],
   "jp": "…そんなことより、ここは、一般生徒^m",
-  "en": "",
+  "en": "...More importantly, I believe I told you that ordinary students are not permitted here... Please leave at once.",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -452,7 +452,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -464,7 +464,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -485,10 +485,10 @@
    5564
   ],
   "jp": "あっ！　す、すみません^C00ffff；^C808080^L",
-  "en": "",
+  "en": "Oh! S-Sorry![gloom]",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -509,10 +509,10 @@
    7676
   ],
   "jp": "^N01は慌てて生徒指導室を^m",
-  "en": "",
+  "en": "[name] hurriedly left the guidance room behind.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -524,7 +524,7 @@
   "en": "",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

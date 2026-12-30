@@ -29,10 +29,10 @@
    1040
   ],
   "jp": "……っと、^m",
-  "en": "",
+  "en": "......Oh, right. Could this be the key?",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    2112
   ],
   "jp": "^N01は、^m",
-  "en": "",
+  "en": "[name] took out the key he had gotten in the nurse's office.",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    2520
   ],
   "jp": "固い音をたて、鍵が開いた^L",
-  "en": "",
+  "en": "With a hard click, the lock came open.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    4140
   ],
   "jp": "…さすがね^Cff70ff♥^C808080^m",
-  "en": "",
+  "en": "...Impressive, sweetie♥ Now, shall we go?",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    5848
   ],
   "jp": "せ、先生！　待ってください…^C00ffff；^C808080^L",
-  "en": "",
+  "en": "S-Sensei! Wait for me...![gloom]",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

@@ -29,10 +29,10 @@
    1884
   ],
   "jp": "あ、あたし達の負け⁉^L",
-  "en": "",
+  "en": "W-We lost!?",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    2144
   ],
   "jp": "でも、あんたなんか、^m",
-  "en": "",
+  "en": "But you're still not even close to being a match for [Cffff00]Seigo[/]-sama!",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    3588
   ],
   "jp": "悔しまぎれに叫びながら、^m",
-  "en": "",
+  "en": "With that sore-loser parting shot, the girls ran off.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    4536
   ],
   "jp": "クソッ…！^m",
-  "en": "",
+  "en": "Damn it...! They all say the same thing...[sweat]",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    5280
   ],
   "jp": "おっ、鍵みっけ^Cff70ff♥^C808080^m",
-  "en": "",
+  "en": "Hey, found a key♥ This has gotta be... the one that opens the barricade on the stairs...!",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    6364
   ],
   "jp": "^N01は^m",
-  "en": "",
+  "en": "[name] got the '[Cff00ff]2nd Floor Key[/]'!",
   "max": 8,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,7 +236,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

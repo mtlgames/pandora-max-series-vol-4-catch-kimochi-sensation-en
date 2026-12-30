@@ -29,10 +29,10 @@
    1760
   ],
   "jp": "…ああ、お前か^L",
-  "en": "",
+  "en": "...Ah, it's you.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1896
   ],
   "jp": "先生、こんな所で何してるんですか？^L",
-  "en": "",
+  "en": "Sir, what are you doing in a place like this?",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    2640
   ],
   "jp": "ああ…いや、別に…^L",
-  "en": "",
+  "en": "Ah... no, nothing really...",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    2780
   ],
   "jp": "先生…？^L",
-  "en": "",
+  "en": "Sir...?",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    2996
   ],
   "jp": "ああ…その、用事が……^L",
-  "en": "",
+  "en": "Ah... it's, um, I have something to take care of......",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    4436
   ],
   "jp": "中辻は行ってしまった。^m",
-  "en": "",
+  "en": "Nakatsuji went on his way. In the end, he had managed to dodge [name]'s question.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

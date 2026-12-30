@@ -29,10 +29,10 @@
    1020
   ],
   "jp": "変なヤツ^L",
-  "en": "",
+  "en": "You're weird.",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1148
   ],
   "jp": "…わ、悪かったな^C00ffff；^C808080^L",
-  "en": "",
+  "en": "...W-Well, excuse me.[gloom]",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    1376
   ],
   "jp": "まあ、いいや。^m",
-  "en": "",
+  "en": "Oh, who cares. Mako feels kinda better after talking to you, anyway.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    1572
   ],
   "jp": "そ、そう……？^L",
-  "en": "",
+  "en": "Y-You do...?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    1780
   ],
   "jp": "うん^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": "Uh-huh♥",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    1924
   ],
   "jp": "…じゃ、じゃあ！^m",
-  "en": "",
+  "en": "...W-Well, see ya! I'm gonna head home now...",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    2292
   ],
   "jp": "バイバ～イ^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": "Bye-byeee♥",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

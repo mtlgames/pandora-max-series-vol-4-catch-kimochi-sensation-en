@@ -29,10 +29,10 @@
    1520
   ],
   "jp": "ああ、まだいたのか……。^m",
-  "en": "",
+  "en": "Ah, you're still here...... Look... the staff room's no place to hang around when you've got no real business here.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    1768
   ],
   "jp": "あ、すみません。^m",
-  "en": "",
+  "en": "Oh, sorry. I'll leave right now...[gloom]",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    2052
   ],
   "jp": "あ、ああ…^L",
-  "en": "",
+  "en": "U-Uh... right.",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    3480
   ],
   "jp": "中辻に注意され、^N01は、^m",
-  "en": "",
+  "en": "Scolded by Nakatsuji, [name] beat a hasty retreat from the staff room.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

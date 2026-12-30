@@ -17,10 +17,10 @@
    792
   ],
   "jp": "^N01は、^m",
-  "en": "",
+  "en": "[name] looked down through the fence at the schoolyard.[wait]The entire academy lay silent, as if all the commotion had never happened.",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    1520
   ],
   "jp": "ちぇっ！　気味悪いぜ…^L",
-  "en": "",
+  "en": "Sheesh! This is creepy...",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

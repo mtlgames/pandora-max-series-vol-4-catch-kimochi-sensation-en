@@ -29,10 +29,10 @@
    1528
   ],
   "jp": "ご主人様！　後ろに…‼^L",
-  "en": "",
+  "en": "Master! Behind you...!!",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1672
   ],
   "jp": "……えっ⁉^L",
-  "en": "",
+  "en": "......Huh!?",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    2932
   ],
   "jp": "…^Cffff00滝沢^C808080？　お前、^m",
-  "en": "",
+  "en": "...[Cffff00]Takizawa[/]? I thought you said you'd wait at the front gate......",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    3212
   ],
   "jp": "……そろそろ、生徒会との^m",
-  "en": "",
+  "en": "......Figured you'd be about done settlin' things with the council...",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    3412
   ],
   "jp": "…そっか。^m",
-  "en": "",
+  "en": "...Oh. You really do have perfect timing, you know that......?",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    4016
   ],
   "jp": "当然だろ？^m",
-  "en": "",
+  "en": "'Course I do. This is the moment I've been waitin' for.",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    4208
   ],
   "jp": "えっ…⁉^L",
-  "en": "",
+  "en": "Huh...!?",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
    4408
   ],
   "jp": "……とりあえず、^m",
-  "en": "",
+  "en": "......Anyway, guess I oughta say 'congratulations.'",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -272,7 +272,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -281,10 +281,10 @@
    4608
   ],
   "jp": "お前は、ウザッタイ試練を^m",
-  "en": "",
+  "en": "You got through all those pain-in-the-ass trials, and now you're 'the man who beat the student council president.'",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -296,7 +296,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -308,7 +308,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -317,10 +317,10 @@
    5092
   ],
   "jp": "…そのお前に、オレは勝負を挑む！^L",
-  "en": "",
+  "en": "...And that's the guy I'm challengin' to a duel.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -341,10 +341,10 @@
    5244
   ],
   "jp": "勝負…⁉^L",
-  "en": "",
+  "en": "A duel...!?",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -365,10 +365,10 @@
    5444
   ],
   "jp": "…いっとくが、これは、^m",
-  "en": "",
+  "en": "...Just so you know, this ain't like what you've been doin' up to now. No more playin' at duels.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,7 +380,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -392,7 +392,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -401,10 +401,10 @@
    5700
   ],
   "jp": "オレは本気でお前を倒すからな^L",
-  "en": "",
+  "en": "I'm takin' you down for real.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

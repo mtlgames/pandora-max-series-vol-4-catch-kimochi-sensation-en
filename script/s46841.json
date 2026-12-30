@@ -29,10 +29,10 @@
    2048
   ],
   "jp": "それでは、帰りましょうか。^m",
-  "en": "",
+  "en": "Shall we return home, then? There is a place at which I must stop on the way, if you do not object...?",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    2308
   ],
   "jp": "…は、はい^L",
-  "en": "",
+  "en": "...Y-Yes, ma'am.",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    4884
   ],
   "jp": "…ここです^L",
-  "en": "",
+  "en": "...This is the place.",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    5016
   ],
   "jp": "^Cffff00市松^C808080センパイの寄りたい場所って、^m",
-  "en": "",
+  "en": "So the place you wanted to stop by was the library, [Cffff00]Ichimatsu[/]-senpai?",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    5420
   ],
   "jp": "ええ、ここの入口にある花器に、^m",
-  "en": "",
+  "en": "Yes. I have been asked to arrange the flowers in the kaki here at the entrance...",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    5660
   ],
   "jp": "カキ…？^L",
-  "en": "",
+  "en": "Khaki...?",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    5860
   ],
   "jp": "生け花で使う器のことですわ。^m",
-  "en": "",
+  "en": "Kaki. It is a vessel used in ikebana. I imagine a good many people are unfamiliar with the word...",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -260,7 +260,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -281,10 +281,10 @@
    6064
   ],
   "jp": "生け花…ですか^L",
-  "en": "",
+  "en": "Ikebana... Like, flower arranging?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    6272
   ],
   "jp": "では、中へ参りましょうか…^L",
-  "en": "",
+  "en": "Now then, let us go inside...",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
    6420
   ],
   "jp": "は、はい…！^L",
-  "en": "",
+  "en": "Y-Yes...!",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -353,10 +353,10 @@
    7920
   ],
   "jp": "………うわぁ！^m",
-  "en": "",
+  "en": "......Whoa! I don't really get what she's doing, but [Cffff00]Ichimatsu[/]-senpai looks so cool...[wait]I guess this is what they mean by a perfect Japanese lady...",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -368,7 +368,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -380,7 +380,7 @@
   "en": "",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -392,7 +392,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -404,7 +404,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -437,10 +437,10 @@
    9104
   ],
   "jp": "………さ、これでいいでしょう^L",
-  "en": "",
+  "en": "......There, that should do nicely.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -473,10 +473,10 @@
    11220
   ],
   "jp": "すっかり待たせてしまいましたわね。^m",
-  "en": "",
+  "en": "I have kept you waiting for quite some time. Were you not terribly bored...?",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -488,7 +488,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -509,10 +509,10 @@
    11432
   ],
   "jp": "…………………^L",
-  "en": "",
+  "en": "......",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -533,10 +533,10 @@
    11756
   ],
   "jp": "…あ、あの？^m",
-  "en": "",
+  "en": "...I-I beg your pardon? Is something the matter?",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -548,7 +548,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -569,10 +569,10 @@
    11936
   ],
   "jp": "…あ、すみません^C00ffff；^C808080^m",
-  "en": "",
+  "en": "...Oh, sorry[gloom] I just couldn't take my eyes off you...[gloom][gloom][gloom]",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -584,7 +584,7 @@
   "en": "",
   "max": 78,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -605,10 +605,10 @@
    12380
   ],
   "jp": "………まあ^L",
-  "en": "",
+  "en": "......My.",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -629,10 +629,10 @@
    12512
   ],
   "jp": "オレ…生け花してる人って、^m",
-  "en": "",
+  "en": "I've... never seen anybody do ikebana before. It's really cool.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -644,7 +644,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -656,7 +656,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -677,10 +677,10 @@
    13148
   ],
   "jp": "……あ、あの^C00ffff；^C808080　誉めていただくのに^m",
-  "en": "",
+  "en": "......I-I am afraid[gloom] that I am unaccustomed to receiving praise, and I do not know how I ought to reply...",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -692,7 +692,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -704,7 +704,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -725,10 +725,10 @@
    13428
   ],
   "jp": "そんな照れないでください。^m",
-  "en": "",
+  "en": "There's no need to be shy. You really did look cool. I mean it, [Cffff00]Ichimatsu[/]-senpai.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -740,7 +740,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -752,7 +752,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -773,10 +773,10 @@
    13872
   ],
   "jp": "あの…ありがとうございます。^m",
-  "en": "",
+  "en": "I... Thank you very much. Well then, shall we be on our way home?",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -788,7 +788,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -809,10 +809,10 @@
    14076
   ],
   "jp": "ええ、そうですね^L",
-  "en": "",
+  "en": "Yeah, let's go.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -845,10 +845,10 @@
    16540
   ],
   "jp": "…では、ここでお別れですね^L",
-  "en": "",
+  "en": "...Here is where we part, then.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -869,10 +869,10 @@
    16688
   ],
   "jp": "…あ、はい^L",
-  "en": "",
+  "en": "...Oh, right.",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -893,10 +893,10 @@
    17008
   ],
   "jp": "こうやって一緒に帰るのも、^m",
-  "en": "",
+  "en": "It is rather pleasant to go home together like this once in a while.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -908,7 +908,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -929,10 +929,10 @@
    17204
   ],
   "jp": "^Cffff00市松^C808080センパイ…^L",
-  "en": "",
+  "en": "[Cffff00]Ichimatsu[/]-senpai...",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -953,10 +953,10 @@
    17428
   ],
   "jp": "…では、さようなら^L",
-  "en": "",
+  "en": "...Farewell, then.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -977,10 +977,10 @@
    18584
   ],
   "jp": "…さてと、オレも行くか^L",
-  "en": "",
+  "en": "...Well, time for me to go too.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

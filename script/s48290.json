@@ -29,10 +29,10 @@
    2000
   ],
   "jp": "む、無念だぁっ！^L",
-  "en": "",
+  "en": "Th-The shame of it all!",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    2140
   ],
   "jp": "同志よ、後は頼んだぞお…^L",
-  "en": "",
+  "en": "Comrades, the rest is up to youuu...",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    3512
   ],
   "jp": "男子生徒達が駆け去ったあとに、^m",
-  "en": "",
+  "en": "After the boys had run off, a single key was left lying on the floor.",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    4148
   ],
   "jp": "おっ、鍵みっけ^Cff70ff♥^C808080^m",
-  "en": "",
+  "en": "Hey, found a key♥ Now I can get up to the 4th floor.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    5188
   ],
   "jp": "^N01は^m",
-  "en": "",
+  "en": "[name] got the '[Cff00ff]3rd Floor Key[/]'!",
   "max": 8,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

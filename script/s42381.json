@@ -17,10 +17,10 @@
    620
   ],
   "jp": "^Cffff00あゆり^C808080ちゃん、どこにもいないな。^m",
-  "en": "",
+  "en": "No sign of [Cffff00]Ayuri[/]-chan anywhere. Did she go home already?",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1600
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1652
   ],
   "jp": "見～つけた^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": "Fooound you♥",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

@@ -29,10 +29,10 @@
    1688
   ],
   "jp": "どうかなさいましたか…？^L",
-  "en": "",
+  "en": "Is something the matter...?",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1832
   ],
   "jp": "…す、すみません^C00ffff；^C808080^L",
-  "en": "",
+  "en": "...S-Sorry.[gloom]",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    2076
   ],
   "jp": "…いいえ、謝る必要はありません。^m",
-  "en": "",
+  "en": "...No, there is no need to apologize. Farewell, then...",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

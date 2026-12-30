@@ -17,10 +17,10 @@
    792
   ],
   "jp": "それに、今の^N01には、^m",
-  "en": "",
+  "en": "Besides, there was one person in particular whom [name] did not want to find out right now.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -41,10 +41,10 @@
    1572
   ],
   "jp": "^Cffff00えりか^C808080は、きょとんとしている。^m",
-  "en": "",
+  "en": "[Cffff00]Erika[/] looked blank. But she had more hang-ups than most, and she was easily hurt.[wait]If she found out he was living with [Cffff00]Shizuku[/], there would be hell to pay.",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    3908
   ],
   "jp": "どうしたんだい…？^m",
-  "en": "",
+  "en": "Is something the matter...? You are looking rather pale.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    4092
   ],
   "jp": "……何が望みなんだよ^L",
-  "en": "",
+  "en": "......What is it you want?",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

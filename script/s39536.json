@@ -29,10 +29,10 @@
    880
   ],
   "jp": "^Cffff00市松^C808080センパイ？　なんでここへ…⁉^m",
-  "en": "",
+  "en": "[Cffff00]Ichimatsu[/]-senpai? What are you doing here...!? Our duel was supposed to be on the [C00ff00]sports field[/], right?",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 8,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    1224
   ],
   "jp": "ええ、その通りですわ^L",
-  "en": "",
+  "en": "Yes, that is correct.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    1364
   ],
   "jp": "それじゃあ、なんで？^m",
-  "en": "",
+  "en": "Then why? Don't tell me you thought I'd bail on you...?",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    1868
   ],
   "jp": "そ、そのようなことは……^L",
-  "en": "",
+  "en": "N-No, it was nothing of the sort......",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    2012
   ],
   "jp": "それじゃあ、なんで…？^L",
-  "en": "",
+  "en": "Then why...?",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    2668
   ],
   "jp": "…確認したかっただけです。^m",
-  "en": "",
+  "en": "...I merely wished to make certain that you are my enemy... I shall be waiting on the [C00ff00]sports field[/].",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    4408
   ],
   "jp": "^Cffff00市松^C808080センパイ……^L",
-  "en": "",
+  "en": "[Cffff00]Ichimatsu[/]-senpai......",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    5528
   ],
   "jp": "あなたは、もしかして^Cffff00市松^C808080センパイ？^m",
-  "en": "",
+  "en": "Are you, by any chance, [Cffff00]Ichimatsu[/]-senpai? The one I'm supposed to face in a duel today...",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -296,7 +296,7 @@
   "en": "",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -317,10 +317,10 @@
    5856
   ],
   "jp": "ええ、その通りですわ^L",
-  "en": "",
+  "en": "Yes, that is correct.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -341,10 +341,10 @@
    5996
   ],
   "jp": "勝負する場所は、^C00ff00グラウンド^C808080でしたよね？^m",
-  "en": "",
+  "en": "Our duel's supposed to be on the [C00ff00]sports field[/], right? Why come all the way to a first-year classroom...?[wait]Don't tell me you thought I'd bail on you...?",
   "max": 56,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -356,7 +356,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -368,7 +368,7 @@
   "en": "",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -380,7 +380,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -401,10 +401,10 @@
    6616
   ],
   "jp": "そ、そのようなことは……^L",
-  "en": "",
+  "en": "N-No, it was nothing of the sort......",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -425,10 +425,10 @@
    6760
   ],
   "jp": "それじゃあ、なんで…？^L",
-  "en": "",
+  "en": "Then why...?",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -449,10 +449,10 @@
    7208
   ],
   "jp": "…確認したかっただけです。^m",
-  "en": "",
+  "en": "...I merely wished to make certain of my enemy's face... I shall be waiting on the [C00ff00]sports field[/].",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -464,7 +464,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -476,7 +476,7 @@
   "en": "",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -497,10 +497,10 @@
    8612
   ],
   "jp": "^Cffff00市松^C808080センパイ……^L",
-  "en": "",
+  "en": "[Cffff00]Ichimatsu[/]-senpai......",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

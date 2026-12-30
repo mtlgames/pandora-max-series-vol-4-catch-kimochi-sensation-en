@@ -29,10 +29,10 @@
    1520
   ],
   "jp": "ああ、おたくか。^m",
-  "en": "",
+  "en": "Oh. It's you. You require information on [Cffff00]Hinata Iwashimizu[/]. Correct?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    2672
   ],
   "jp": "^N01が口を開く間もなく、^m",
-  "en": "",
+  "en": "Before [name] could even open his mouth, Kurata was tapping at the keys of his laptop.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    3712
   ],
   "jp": "２－Ｄ出席番号２番、^Cffff00岩清水ひなた^C808080^m",
-  "en": "",
+  "en": "Class 2-D, attendance number 2, [Cffff00]Hinata Iwashimizu[/]. Our school has no sports admissions. She was let in as a special exception. Active in many fields since.",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    4020
   ],
   "jp": "陸上、空手、バスケットボール、^m",
-  "en": "",
+  "en": "Prefectural meets in track, karate, basketball and swimming. In swimming, she went as far as the national high school championships.",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    4316
   ],
   "jp": "……もっと知りたい？^L",
-  "en": "",
+  "en": "......Want to know more?",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    4596
   ],
   "jp": "は…はい！^L",
-  "en": "",
+  "en": "Y... Yes, please!",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    5528
   ],
   "jp": "^N01は、^m",
-  "en": "",
+  "en": "[name] got '[Cff00ff]Hinata Info[/]'!",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,7 +248,7 @@
   "en": "",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -281,10 +281,10 @@
    6488
   ],
   "jp": "ありがとうございます、倉田センパイ^M",
-  "en": "",
+  "en": "Thank you very much, Kurata-senpai.",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    8596
   ],
   "jp": "倉田に礼をいうと、^N01は、^m",
-  "en": "",
+  "en": "[name] thanked Kurata and left the Class 2-A room.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,7 +320,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

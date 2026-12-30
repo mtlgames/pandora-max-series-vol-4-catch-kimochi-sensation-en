@@ -29,10 +29,10 @@
    1832
   ],
   "jp": "あの…^L",
-  "en": "",
+  "en": "Um...",
   "max": 8,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    2580
   ],
   "jp": "どうしたんですか、^Cffff00市松^C808080センパイ？^L",
-  "en": "",
+  "en": "What's up, [Cffff00]Ichimatsu[/]-senpai?",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    3052
   ],
   "jp": "あ、あの…なんでもありません。^m",
-  "en": "",
+  "en": "I, um... It is nothing. Forgive me...",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    4596
   ],
   "jp": "あっ！　^Cffff00市松^C808080センパイ…⁉^L",
-  "en": "",
+  "en": "Hey! [Cffff00]Ichimatsu[/]-senpai...!?",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    5296
   ],
   "jp": "……いったい、どうしたんだろう？^L",
-  "en": "",
+  "en": "......What on earth was that about?",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    6272
   ],
   "jp": "ちづるを引き止める^m",
-  "en": "",
+  "en": "Stop Chizuru from leaving",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    6504
   ],
   "jp": "そのまま見送る^m",
-  "en": "",
+  "en": "Just watch her go",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    7700
   ],
   "jp": "い、^Cffff00市松^C808080センパイ！^m",
-  "en": "",
+  "en": "I-[Cffff00]Ichimatsu[/]-senpai! Please, wait a second...!!",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    8748
   ],
   "jp": "……な、何か？^L",
-  "en": "",
+  "en": "......Wh-What is it?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
    9600
   ],
   "jp": "今日、一緒に帰りませんか？^m",
-  "en": "",
+  "en": "Want to walk home together today?",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -365,10 +365,10 @@
    9840
   ],
   "jp": "…な、なんでもありません^m",
-  "en": "",
+  "en": "...N-Never mind",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -425,10 +425,10 @@
    11588
   ],
   "jp": "えっ…⁉^L",
-  "en": "",
+  "en": "What...!?",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -449,10 +449,10 @@
    11716
   ],
   "jp": "…あ、あの^C00ffff；^C808080^m",
-  "en": "",
+  "en": "...U-Um[gloom] It's fine if you can't. I'm not trying to force you or anything...[gloom]",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -464,7 +464,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -476,7 +476,7 @@
   "en": "",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -497,10 +497,10 @@
    12284
   ],
   "jp": "………………わかりました^L",
-  "en": "",
+  "en": "......Very well.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -521,10 +521,10 @@
    12428
   ],
   "jp": "えっ…⁉^L",
-  "en": "",
+  "en": "Huh...!?",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -545,10 +545,10 @@
    12628
   ],
   "jp": "勝負に敗れたわたくしには、^m",
-  "en": "",
+  "en": "Having lost our duel, I have no grounds on which to decline your invitation. I shall accompany you.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -560,7 +560,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -572,7 +572,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -593,10 +593,10 @@
    12892
   ],
   "jp": "ホントですかっ⁉^M",
-  "en": "",
+  "en": "You mean it!?[wait]...Oh, but I might be a little late......[sweat] If I am, you can go on home without me, okay?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -608,7 +608,7 @@
   "en": "",
   "max": 60,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -620,7 +620,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -641,10 +641,10 @@
    13476
   ],
   "jp": "心配なさらないでください。^m",
-  "en": "",
+  "en": "Please do not worry. I will wait for you until your business is concluded...",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -656,7 +656,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -668,7 +668,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -689,10 +689,10 @@
    13720
   ],
   "jp": "ホントですか⁉^m",
-  "en": "",
+  "en": "You mean it!? Then I'll go get my business over with, lickety-split!",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -704,7 +704,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -716,7 +716,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -737,10 +737,10 @@
    14032
   ],
   "jp": "では…わたくしは、^m",
-  "en": "",
+  "en": "Then... I shall be waiting in the Class 3-B room...",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -752,7 +752,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -773,10 +773,10 @@
    14232
   ],
   "jp": "わかりました！^L",
-  "en": "",
+  "en": "Got it!",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -809,10 +809,10 @@
    16428
   ],
   "jp": "どうかなさいましたか…？^L",
-  "en": "",
+  "en": "Is something the matter...?",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -833,10 +833,10 @@
    16572
   ],
   "jp": "…す、すみません^C00ffff；^C808080^L",
-  "en": "",
+  "en": "...S-Sorry.[gloom]",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -857,10 +857,10 @@
    17032
   ],
   "jp": "…いいえ、謝る必要はありません。^m",
-  "en": "",
+  "en": "...No, there is no need to apologize. Farewell, then...",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -872,7 +872,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

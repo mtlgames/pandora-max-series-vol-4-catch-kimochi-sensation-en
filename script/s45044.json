@@ -29,10 +29,10 @@
    1380
   ],
   "jp": "ああ…お前か。^m",
-  "en": "",
+  "en": "Ah... it's you. You haven't seen [Cffff00]Yukishiro[/]-sensei, the school nurse, have you...?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

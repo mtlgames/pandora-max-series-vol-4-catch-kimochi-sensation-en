@@ -29,10 +29,10 @@
    1596
   ],
   "jp": "あんた、こんなところで何してるの？^L",
-  "en": "",
+  "en": "What are you doing in a place like this?",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1752
   ],
   "jp": "おう^Cffff00瀬戸^C808080、^m",
-  "en": "",
+  "en": "Hey, [Cffff00]Seto[/]. Listen, it's about [Cffff00]Ayuri[/]-chan...",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    2208
   ],
   "jp": "あたしは、^Cffff00あゆり^C808080さんの^m",
-  "en": "",
+  "en": "Excuse me, I'm not [Cffff00]Ayuri[/]-san's keeper, you know. If you want to ask where she is, you're wasting your time.",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    2472
   ],
   "jp": "そうじゃないって。^m",
-  "en": "",
+  "en": "That's not it. Did you know [Cffff00]Ayuri[/]-chan's been put[sync] in a really awkward spot?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    3044
   ],
   "jp": "…妙な立場って、一部のバカが、^m",
-  "en": "",
+  "en": "...By an awkward spot, do you mean how certain idiots are taking out their gripes about the student council on [Cffff00]Ayuri[/]-san?",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    3316
   ],
   "jp": "知ってたのか？^L",
-  "en": "",
+  "en": "So you knew?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
    3688
   ],
   "jp": "当たり前でしょ、^m",
-  "en": "",
+  "en": "Of course I did! I'm the class rep!",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -272,7 +272,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -281,10 +281,10 @@
    3900
   ],
   "jp": "そういうの大ッ嫌いだから、^m",
-  "en": "",
+  "en": "I can't STAND that sort of thing, so I'd never allow it in Class 1-C, but...",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -296,7 +296,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    4132
   ],
   "jp": "さすがに他のクラスまでは、^m",
-  "en": "",
+  "en": "Even I can't keep an eye on all the other classes, too.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,7 +320,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
    4352
   ],
   "jp": "^Cffff00あゆり^C808080さん……辛いと思うわ。^m",
-  "en": "",
+  "en": "It must be hard on [Cffff00]Ayuri[/]-san...... Not that she'd ever let it show...",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -344,7 +344,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -353,10 +353,10 @@
    4612
   ],
   "jp": "な…何よっ^C00ffff；^C808080^L",
-  "en": "",
+  "en": "Wh... What!?[gloom]",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -377,10 +377,10 @@
    5052
   ],
   "jp": "いや…^Cffff00瀬戸^C808080って、^m",
-  "en": "",
+  "en": "Nothing... It's just, you're actually a pretty nice person, [Cffff00]Seto[/].",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -392,7 +392,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
    6168
   ],
   "jp": "なっ…^C00ffff；^C808080　何よそれっ⁉^m",
-  "en": "",
+  "en": "Wha...[gloom] What's THAT supposed to mean!? Well, excuse me for \"actually\" being nice! You are SUCH an infuriating boy![gloom]",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -428,7 +428,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -440,7 +440,7 @@
   "en": "",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -461,10 +461,10 @@
    6444
   ],
   "jp": "なんだよ、ほめてるんだぜ…^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "Hey, come on, that was a compliment...[sweat]",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -485,10 +485,10 @@
    6696
   ],
   "jp": "うるっさいわね！^m",
-  "en": "",
+  "en": "Oh, shut up! I'm a busy person! I don't have time to stand around talking to the likes of you!!",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -500,7 +500,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -512,7 +512,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -533,10 +533,10 @@
    8232
   ],
   "jp": "ひとりで怒りながら、^m",
-  "en": "",
+  "en": "Fuming all by herself, [Cffff00]Erika[/] stalked off.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -548,7 +548,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -569,10 +569,10 @@
    8880
   ],
   "jp": "な…なんでアイツ、^m",
-  "en": "",
+  "en": "Wh... Why is she always so mad about something...?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -584,7 +584,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

@@ -5,10 +5,10 @@
    2156
   ],
   "jp": "^Cffffff間違い探しをする",
-  "en": "",
+  "en": "[Cffffff]Spot the Difference",
   "max": 24,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,10 +17,10 @@
    2200
   ],
   "jp": "^Cffffffプロフィールを聞く",
-  "en": "",
+  "en": "[Cffffff]Ask for Her Profile",
   "max": 26,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29,10 +29,10 @@
    2244
   ],
   "jp": "^C404040プロフィールを聞く",
-  "en": "",
+  "en": "[C404040]Ask for Her Profile",
   "max": 26,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -66,40 +66,40 @@
    1776
   ],
   "jp": "香林あゆり、１５歳^m９月３日生まれのＡ型です。",
-  "en": "",
+  "en": "I'm Ayuri Kobayashi, and I'm 15. My birthday's September 3rd, and my blood type is A.",
   "max": 46,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "s28216_0b004",
   "ptr": [],
   "jp": "ゲームでもして遊ばない？",
-  "en": "",
+  "en": "Want to play a game or something?",
   "max": 24,
   "box": "literal",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "s28216_0b020",
   "ptr": [],
   "jp": "間違い探しの説明よ。^mちゃんと聞いてね。^S^m最初に、元になる家具の配置が^m３秒間表示されるわ。^S^m",
-  "en": "",
+  "en": "Let me explain Spot the Difference. Listen closely, okay?[sync][n]First, you'll see how the furniture is supposed to be arranged, for 3 seconds.",
   "max": 98,
   "box": "literal",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "s28216_0b084",
   "ptr": [],
   "jp": "その後に、最初と家具の配置の違う^m部屋が表示されるから、^S^mカーソルを動かして間違っている所で^m○ボタンを押してね。^S^m間違いは３ヵ所、^m制限時間は３０秒よ。",
-  "en": "",
+  "en": "After that, you'll see the room with some of the furniture changed.[sync][n]Move the cursor to anything that's different and press the ○ button.[sync][n]There are 3 differences, and the time limit is 30 seconds.",
   "max": 158,
   "box": "literal",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,10 +108,10 @@
    3176
   ],
   "jp": "間違い探しに挑戦するのね。^mがんばって！",
-  "en": "",
+  "en": "So you're going to try Spot the Difference. Good luck!",
   "max": 40,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,10 +120,10 @@
    3628
   ],
   "jp": "正しい配置は覚えた？^mそれじゃあ始めるわよ。",
-  "en": "",
+  "en": "Did you memorize the right arrangement? Okay, let's get started.",
   "max": 44,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,10 +132,10 @@
    5780
   ],
   "jp": "すごいじゃない。^m全部正解よ。",
-  "en": "",
+  "en": "Wow, that's amazing. You found them all.",
   "max": 30,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -144,10 +144,10 @@
    6500
   ],
   "jp": "残念だったわね、^mまた挑戦してね。",
-  "en": "",
+  "en": "Aw, that's too bad. Come try again, okay?",
   "max": 34,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -156,10 +156,10 @@
    8004
   ],
   "jp": "お誕生日にお母さんに買ってもらった^mうさぎのヌイグルミよ。^mかわいいでしょう？",
-  "en": "",
+  "en": "That's the stuffed bunny my mom bought me for my birthday. Isn't it cute?",
   "max": 78,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -168,10 +168,10 @@
    8384
   ],
   "jp": "アクアブルーが好きだから、シーツと^m枕カバーはブルー系でまとめてるの。",
-  "en": "",
+  "en": "I love aqua blue, so I went with shades of blue for my sheets and pillowcase.",
   "max": 70,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -180,10 +180,10 @@
    8764
   ],
   "jp": "アンティーク調の家具の落ち着いた感^mじが好きなの。",
-  "en": "",
+  "en": "I like how calm and cozy antique-style furniture feels.",
   "max": 50,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -192,10 +192,10 @@
    9144
   ],
   "jp": "この鏡台、シンプルなデザインだけど^mとっても使いやすいの。^mわたしのお気に入りよ。",
-  "en": "",
+  "en": "This vanity's a simple design, but it's really easy to use. It's my favorite.",
   "max": 82,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,10 +204,10 @@
    9524
   ],
   "jp": "お料理の本がたくさん置いてあるわ。^m得意料理は、ポトフ。^mお菓子も作れるのよ。",
-  "en": "",
+  "en": "I've got lots of cookbooks here. My specialty is pot-au-feu. I can bake sweets, too, you know.",
   "max": 78,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,10 +216,10 @@
    9904
   ],
   "jp": "ゴールデンレトリバーのポスターよ。^mわたし、大きな犬が大好きなの。",
-  "en": "",
+  "en": "It's a poster of a golden retriever. I just love big dogs.",
   "max": 66,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -228,10 +228,10 @@
    10284
   ],
   "jp": "きれいなお花でしょ。^m中学生の頃から大切に育てているの。",
-  "en": "",
+  "en": "Aren't these flowers pretty? I've been taking good care of them ever since junior high.",
   "max": 56,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -29,10 +29,10 @@
    1520
   ],
   "jp": "ああ、おたくか。^m",
-  "en": "",
+  "en": "Oh. It's you. Whose information do you want?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1704
   ],
   "jp": "あ、え～と…文化部長の、^m",
-  "en": "",
+  "en": "Oh, uhhh... The head of the culture clubs. Her name's [Cffff00]Shiori Sawa[/].",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    2188
   ],
   "jp": "３－Ａ出席番号６番、^Cffff00澤しおり^C808080。^m",
-  "en": "",
+  "en": "Class 3-A, attendance number 6, [Cffff00]Shiori Sawa[/]. President of the literature club and, concurrently, the manga society. Active in both.",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    2480
   ],
   "jp": "多少の空想癖を持ち、^m",
-  "en": "",
+  "en": "Somewhat prone to flights of fancy. Frequently treated as an eccentric...",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    2700
   ],
   "jp": "……もっと知りたい？^L",
-  "en": "",
+  "en": "......Want to know more?",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    2980
   ],
   "jp": "は…はい！^L",
-  "en": "",
+  "en": "Y... Yes, please!",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    3912
   ],
   "jp": "^N01は、^m",
-  "en": "",
+  "en": "[name] got '[Cff00ff]Shiori Info[/]'!",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,7 +224,7 @@
   "en": "",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
    4872
   ],
   "jp": "ありがとうございます、倉田センパイ^L",
-  "en": "",
+  "en": "Thank you very much, Kurata-senpai.",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,10 +281,10 @@
    6980
   ],
   "jp": "倉田に礼をいうと、^N01は、^m",
-  "en": "",
+  "en": "[name] thanked Kurata and left the Class 2-A room.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -296,7 +296,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

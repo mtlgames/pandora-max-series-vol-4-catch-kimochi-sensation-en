@@ -29,10 +29,10 @@
    1276
   ],
   "jp": "ピンポーン、正解デス。^m",
-  "en": "",
+  "en": "Ding-dong, is correct! Now, next question.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1404
   ],
   "jp": "第２問、^m",
-  "en": "",
+  "en": "Question 2.",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1604
   ],
   "jp": "アルフレッドの兄の名前は？",
-  "en": "",
+  "en": "What is name of Alfred's elder brother?",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    9476
   ],
   "jp": "テリーヌ^m",
-  "en": "",
+  "en": "Terrine",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    9588
   ],
   "jp": "イリーシャ^m",
-  "en": "",
+  "en": "Irisha",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    9704
   ],
   "jp": "テリュース^m",
-  "en": "",
+  "en": "Terrius",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    9820
   ],
   "jp": "太郎^m",
-  "en": "",
+  "en": "Taro",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

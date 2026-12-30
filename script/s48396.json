@@ -29,10 +29,10 @@
    1692
   ],
   "jp": "次は３階か…。^m",
-  "en": "",
+  "en": "3rd floor's next, huh... Catch your breath before we head up.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1876
   ],
   "jp": "でも、早く^Cffff00しずく^C808080を助けないと…^L",
-  "en": "",
+  "en": "But I've gotta hurry and save [Cffff00]Shizuku[/]...",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    2232
   ],
   "jp": "慌てんな、あと半分残ってんだぜ。^m",
-  "en": "",
+  "en": "Slow down. We've still got half to go. The way things are looking, they'll be lying in wait up there, too.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    2484
   ],
   "jp": "……そうだな^L",
-  "en": "",
+  "en": "......Yeah, guess so.",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    2688
   ],
   "jp": "…にしても、生徒会長がまだ、^m",
-  "en": "",
+  "en": "...Still. Didn't figure the president had that many pawns left.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    2904
   ],
   "jp": "雑魚ばっかりだが、^m",
-  "en": "",
+  "en": "They're all small fry, but that just makes 'em more annoying.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    3088
   ],
   "jp": "何いってんだ、お前は^C00ffff；^C808080^m",
-  "en": "",
+  "en": "What're YOU complaining about?[gloom] I'm the only one who has to fight them all.[wait]You're just standing behind me watching![sweat]",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,7 +236,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -248,7 +248,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -260,7 +260,7 @@
   "en": "",
   "max": 54,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -281,10 +281,10 @@
    3600
   ],
   "jp": "トーゼン、オレ後見役だもん^L",
-  "en": "",
+  "en": "Sure. I'm your second.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    3748
   ],
   "jp": "なんだよ、そりゃ⁉^m",
-  "en": "",
+  "en": "What the heck is that!? So what are you gonna do for me, [Cffff00]Takizawa[/]?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,7 +320,7 @@
   "en": "",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -341,10 +341,10 @@
    4148
   ],
   "jp": "…ま、お前が倒れたら、^m",
-  "en": "",
+  "en": "...Well, if you drop dead, I'll gather up your bones. Stuff like that.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -356,7 +356,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -377,10 +377,10 @@
    4348
   ],
   "jp": "ホネって……^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "My bones......?[sweat]",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -401,10 +401,10 @@
    5252
   ],
   "jp": "^N01は絶句した。^m",
-  "en": "",
+  "en": "[name] was speechless. That was the same as doing nothing at all.[wait]Still, there was no doubt that having [Cffff00]Takizawa[/] around put his mind at ease.[wait]He'd made an enemy of the student council without ending up alone at school, all thanks to the guy's scheming.[wait]Though Takizawa might say he'd only been using [name]...",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -416,7 +416,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -428,7 +428,7 @@
   "en": "",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -440,7 +440,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -452,7 +452,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -464,7 +464,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -476,7 +476,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -488,7 +488,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -500,7 +500,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -512,7 +512,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -545,10 +545,10 @@
    6688
   ],
   "jp": "…よーし、それじゃ行くか^L",
-  "en": "",
+  "en": "...All right. Let's go.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -569,10 +569,10 @@
    6832
   ],
   "jp": "おう、やってやらあ！^L",
-  "en": "",
+  "en": "Yeah, let's do this!",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

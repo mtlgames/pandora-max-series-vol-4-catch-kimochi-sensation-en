@@ -29,10 +29,10 @@
    1520
   ],
   "jp": "ああ、おたくか。^m",
-  "en": "",
+  "en": "Oh. It's you. Who is it this time?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1836
   ],
   "jp": "あ…いや、まだ誰とは…^L",
-  "en": "",
+  "en": "Uh... well, nobody in particular yet...",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    2068
   ],
   "jp": "……そうか。^m",
-  "en": "",
+  "en": "......I see. Then I'll give you some top secret information.",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    3056
   ],
   "jp": "^N01は、^m",
-  "en": "",
+  "en": "[name] got the '[Cff00ff]Top Secret Memo[/]'!",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    3704
   ],
   "jp": "こ、この情報は^Cffff00滝沢^C808080の…⁉^M",
-  "en": "",
+  "en": "Th-This info is about [Cffff00]Takizawa[/]...!?[wait]...I guess to Kurata-senpai, even [Cffff00]Takizawa[/]'s info is just one more piece of data in the pile...",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    4872
   ],
   "jp": "この情報をどう役立てるかは、^m",
-  "en": "",
+  "en": "How you make use of this information is entirely up to you. Do whatever you like with it.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,7 +248,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -260,7 +260,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -281,10 +281,10 @@
    5120
   ],
   "jp": "は、はい…ありがとうございます^L",
-  "en": "",
+  "en": "O-Okay... Thank you very much.",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    7224
   ],
   "jp": "少々複雑な思いを抱きながら、^m",
-  "en": "",
+  "en": "With somewhat mixed feelings, [name] left the Class 2-A room.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,7 +320,7 @@
   "en": "",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -332,7 +332,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

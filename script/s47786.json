@@ -17,10 +17,10 @@
    964
   ],
   "jp": "クソッ！　ジャマなヤツらだなっ‼^L",
-  "en": "",
+  "en": "Damn it! These guys are in my way!!",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1872
   ],
   "jp": "おっ…⁉^m",
-  "en": "",
+  "en": "Whoa...!? Something smells good. You got food on you, don't you?",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    2648
   ],
   "jp": "食べ物…？^m",
-  "en": "",
+  "en": "Food...? Oh, right! The lunch I got from Mo... I mean,[gloom] from Kasumi-chan!!",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    3668
   ],
   "jp": "ソイツをよこせば、^m",
-  "en": "",
+  "en": "Hand it over, and maybe we'll let you off this time. So, what'll it be...?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    4612
   ],
   "jp": "お弁当を渡す^m",
-  "en": "",
+  "en": "Hand over the lunch",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    4836
   ],
   "jp": "絶対に渡すもんか！^m",
-  "en": "",
+  "en": "No way am I giving it up!",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

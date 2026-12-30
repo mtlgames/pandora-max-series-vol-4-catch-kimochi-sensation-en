@@ -5,10 +5,10 @@
    2156
   ],
   "jp": "^Cffffff間違い探しをする",
-  "en": "",
+  "en": "[Cffffff]Spot the Difference",
   "max": 24,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,10 +17,10 @@
    2200
   ],
   "jp": "^Cffffffプロフィールを聞く",
-  "en": "",
+  "en": "[Cffffff]Ask for Her Profile",
   "max": 26,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29,10 +29,10 @@
    2244
   ],
   "jp": "^C404040プロフィールを聞く",
-  "en": "",
+  "en": "[C404040]Ask for Her Profile",
   "max": 26,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -66,40 +66,40 @@
    1776
   ],
   "jp": "岩清水ひなた、１６歳^m８月１３日生まれのＢ型だぜ。",
-  "en": "",
+  "en": "Hinata Iwashimizu, 16! Born August 13th, blood type B.",
   "max": 50,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "s28286_0af40",
   "ptr": [],
   "jp": "おう！　今日は何をして遊ぶんだ？",
-  "en": "",
+  "en": "Yo! What're we playin' today?",
   "max": 32,
   "box": "literal",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "s28286_0af64",
   "ptr": [],
   "jp": "間違い探しの説明をするから、^mちゃんと聞いとけよ。^S^m最初に、元になる家具の配置が^m３秒間表示される。^S^m",
-  "en": "",
+  "en": "I'm gonna explain Spot the Difference, so listen up, got it?[sync][n]First off, you'll see how the furniture's supposed to be set up, for 3 seconds.",
   "max": 106,
   "box": "literal",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "s28286_0afd0",
   "ptr": [],
   "jp": "その後に、最初と家具の配置の違う^m部屋が表示されるから、^S^mカーソルを動かして間違っている所で^m○ボタンを押すんだ。^S^m間違いは３ヵ所、^m制限時間は３０秒だぜ。",
-  "en": "",
+  "en": "After that, you'll see the room with some of the furniture messed with.[sync][n]Move the cursor to whatever's off and hit the ○ button.[sync][n]There's 3 differences, and you've got 30 seconds.",
   "max": 160,
   "box": "literal",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,10 +108,10 @@
    3176
   ],
   "jp": "間違い探しに挑戦するのか？^mがんばれよ！",
-  "en": "",
+  "en": "Takin' on Spot the Difference, huh? Go get 'em!",
   "max": 40,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,10 +120,10 @@
    3628
   ],
   "jp": "正しい配置は覚えたか？^mそれじゃあ始めるぜ。",
-  "en": "",
+  "en": "Got the right setup in your head? All right, let's get goin'.",
   "max": 44,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,10 +132,10 @@
    5780
   ],
   "jp": "すごいじゃねえか！^m全部正解だぜ‼",
-  "en": "",
+  "en": "Damn, you're good! You got every last one!!",
   "max": 34,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -144,10 +144,10 @@
    6500
   ],
   "jp": "残念だったな、^mまた挑戦してくれや。",
-  "en": "",
+  "en": "Tough luck. C'mon back and take another shot at it.",
   "max": 36,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -156,10 +156,10 @@
    8004
   ],
   "jp": "こいつはオレの必須アイテムだ。^m毎日、この鉄アレイで筋トレしてるん^mだぜ。",
-  "en": "",
+  "en": "I can't live without this thing. I pump iron with this dumbbell every single day.",
   "max": 74,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -168,10 +168,10 @@
    8384
   ],
   "jp": "このベッドさ、オレにはちょっと窮屈^mなんだよな。やっぱり買い替えねえと^m駄目かなあ…。",
-  "en": "",
+  "en": "This bed's kinda cramped for me, y'know? Guess I'm really gonna have to buy a new one...",
   "max": 86,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -180,10 +180,10 @@
    8764
   ],
   "jp": "中を見たって、トレーニングウェア^mしか入ってねえぜ。オレ、スカートは^mはかないのがポリシーなんだ。",
-  "en": "",
+  "en": "Look all you want, there's nothin' in there but workout clothes. Not wearin' skirts is a matter of principle with me.",
   "max": 98,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -192,10 +192,10 @@
    9144
   ],
   "jp": "部屋に冷蔵庫があるって便利だぜ。^m…といっても、オレ特製のスポーツ^mドリンクしか入ってないけどな。",
-  "en": "",
+  "en": "Havin' a fridge in your room's real handy. ...'Course, all I've got in it is my own special sports drink.",
   "max": 98,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,10 +204,10 @@
    9524
   ],
   "jp": "いつもは、これでプロレスとかボクシ^mングの試合を見てるんだ。^mビデオも持ってるぜ。",
-  "en": "",
+  "en": "This is what I watch pro wrestlin' and boxin' matches on. I've got 'em on video, too.",
   "max": 82,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,10 +216,10 @@
    9904
   ],
   "jp": "こいつは、オレの憧れの格闘家の^mポスターなんだ。^mへへっ、サイン入りなんだぜ。",
-  "en": "",
+  "en": "That's a poster of a fighter I look up to. Heheh, it's even autographed.",
   "max": 78,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -228,10 +228,10 @@
    10284
   ],
   "jp": "これは、ファンの子にもらったんだ。^mオレ、いっつも運動してるだろ？^mだから、タオルって必需品なんだ。",
-  "en": "",
+  "en": "One of my fans gave me this. I'm always workin' out, right? So I can't get by without a towel.",
   "max": 100,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -5,10 +5,10 @@
    2156
   ],
   "jp": "^Cffffff間違い探しをする",
-  "en": "",
+  "en": "[Cffffff]Spot the Difference",
   "max": 24,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,10 +17,10 @@
    2200
   ],
   "jp": "^Cffffffプロフィールを聞く",
-  "en": "",
+  "en": "[Cffffff]Ask for Her Profile",
   "max": 26,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29,10 +29,10 @@
    2244
   ],
   "jp": "^C404040プロフィールを聞く",
-  "en": "",
+  "en": "[C404040]Ask for Her Profile",
   "max": 26,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -66,40 +66,40 @@
    1776
   ],
   "jp": "市松ちづる、１７歳^m３月１８日生まれのＡ型です。",
-  "en": "",
+  "en": "I am Chizuru Ichimatsu, 17 years of age. I was born on March 18th, and my blood type is A.",
   "max": 48,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "s28332_0b5dc",
   "ptr": [],
   "jp": "今日は何をして遊びましょうか。",
-  "en": "",
+  "en": "What shall we play today, I wonder?",
   "max": 30,
   "box": "literal",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "s28332_0b5fc",
   "ptr": [],
   "jp": "間違い探しの説明をしますので、^mちゃんと聞いてください。^S^m最初に、元になる家具の配置が^m３秒間表示されます。^S^m",
-  "en": "",
+  "en": "I shall now explain Spot the Difference. Kindly pay attention.[sync][n]First, the original arrangement of the furniture will be displayed for 3 seconds.",
   "max": 114,
   "box": "literal",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "s28332_0b670",
   "ptr": [],
   "jp": "その後に、最初と家具の配置の違う^m部屋が表示されますので、^S^mカーソルを動かして間違っている所で^m○ボタンを押してください。^S^m間違いは３ヵ所、^m制限時間は３０秒ですわ。",
-  "en": "",
+  "en": "After that, you will be shown the room with some of the furniture altered.[sync][n]Kindly move the cursor to anything that is different and press the ○ button.[sync][n]There are 3 differences, and the time limit is 30 seconds.",
   "max": 170,
   "box": "literal",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,10 +108,10 @@
    3176
   ],
   "jp": "間違い探しに挑戦されるのですね。^mでは、がんばってください。",
-  "en": "",
+  "en": "So you intend to attempt Spot the Difference. Do your best, then.",
   "max": 60,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,10 +120,10 @@
    3628
   ],
   "jp": "正しい配置は覚えましたか？^mそれでは始めますわよ。",
-  "en": "",
+  "en": "Have you memorized the correct arrangement? Then we shall begin.",
   "max": 50,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,10 +132,10 @@
    5780
   ],
   "jp": "全部正解、お見事ですわ。",
-  "en": "",
+  "en": "All of them correct. Splendidly done.",
   "max": 24,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -144,10 +144,10 @@
    6500
   ],
   "jp": "残念でしたわね、^mまた挑戦してくださいな。",
-  "en": "",
+  "en": "How unfortunate. Do try again.",
   "max": 42,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -156,10 +156,10 @@
    8004
   ],
   "jp": "祖父に頂いた古九谷の茶碗です。",
-  "en": "",
+  "en": "This is an Old Kutani tea bowl, a gift from my grandfather.",
   "max": 30,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -168,10 +168,10 @@
    8384
   ],
   "jp": "これは、座布団ですわ。^mカバーは、わたくしが作った物です。",
-  "en": "",
+  "en": "This is a floor cushion. I made the cover myself.",
   "max": 58,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -180,10 +180,10 @@
    8764
   ],
   "jp": "藤で編んだ屏風です。^m父の海外土産ですわ。",
-  "en": "",
+  "en": "This is a folding screen of woven rattan. My father brought it back from abroad.",
   "max": 42,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -192,10 +192,10 @@
    9144
   ],
   "jp": "心の乱れは姿に現れると聞きますので^mどのような場合でも、身だしなみには^m気を使うよう心がけておりますわ。",
-  "en": "",
+  "en": "They say that a disordered heart shows in one's appearance. I therefore take care to be well groomed under any circumstances.",
   "max": 104,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,10 +204,10 @@
    9524
   ],
   "jp": "ここには、わたくしが読む本などを^m置いてあります。",
-  "en": "",
+  "en": "This is where I keep the books I read, among other things.",
   "max": 50,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,10 +216,10 @@
    9904
   ],
   "jp": "立派な時計でしょう。^mわたくしが生まれる以前から、^m我が家にある時計なんですよ。",
-  "en": "",
+  "en": "Is it not a magnificent clock? It has been in our family since before I was born.",
   "max": 80,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -228,10 +228,10 @@
    10284
   ],
   "jp": "生け花を習っております。この花も、^mわたくしが生けたものですわ。",
-  "en": "",
+  "en": "I am studying flower arrangement. These flowers, too, are my own work.",
   "max": 64,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

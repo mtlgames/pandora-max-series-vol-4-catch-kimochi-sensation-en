@@ -29,10 +29,10 @@
    1684
   ],
   "jp": "あれっ、^Cffff00滝沢^C808080？^L",
-  "en": "",
+  "en": "Huh? [Cffff00]Takizawa[/]?",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1924
   ],
   "jp": "お前…生徒会に呼ばれてんじゃ^m",
-  "en": "",
+  "en": "Hey... Didn't the student council send for you? You sure you should be loafing around in here?",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    2168
   ],
   "jp": "ああ、もう行くって^L",
-  "en": "",
+  "en": "Yeah, yeah, I'm going.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    2308
   ],
   "jp": "………………^L",
-  "en": "",
+  "en": "......",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    2440
   ],
   "jp": "な…なんだよ？^L",
-  "en": "",
+  "en": "Wh... What?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    2664
   ],
   "jp": "……お前、ビビッてんだろ^L",
-  "en": "",
+  "en": "......You're scared, aren't you?",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    3772
   ],
   "jp": "一番触れられたくない部分を、^m",
-  "en": "",
+  "en": "He had put his finger right on the spot [name] least wanted touched.[wait]It was just how [Cffff00]Takizawa[/] always did things, and for a moment it took his breath away. Slowly, [name] let it back out.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -224,7 +224,7 @@
   "en": "",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -236,7 +236,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -248,7 +248,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -281,10 +281,10 @@
    4876
   ],
   "jp": "……^Cffff00滝沢^C808080ってさあ、^m",
-  "en": "",
+  "en": "......Hey, [Cffff00]Takizawa[/]. Anybody ever jumped you in a dark alley?",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -296,7 +296,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -317,10 +317,10 @@
    5320
   ],
   "jp": "俺、ちゃんと人選んでモノいうからな。^m",
-  "en": "",
+  "en": "Nah. I pick who I say things to. ......Anyway, don't go wandering the halls just 'cause you can't face the student council room.",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -332,7 +332,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -344,7 +344,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -365,10 +365,10 @@
    5580
   ],
   "jp": "だ、誰がっ‼^M",
-  "en": "",
+  "en": "Wh-Who's wandering!?[wait]I'd go even if you didn't tell me to! I'm trying to brace myself here, so quit yapping at me from the sidelines!",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,7 +380,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -392,7 +392,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -404,7 +404,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -425,10 +425,10 @@
    6108
   ],
   "jp": "へえ、成長してんじゃん。^m",
-  "en": "",
+  "en": "Huh. Look who's growing up. Here I figured I'd have to light more of a fire under you.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -440,7 +440,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -452,7 +452,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -473,10 +473,10 @@
    7104
   ],
   "jp": "ほめているのか、^m",
-  "en": "",
+  "en": "It was impossible to tell if that was praise or mockery. This was the tone that always reeled him in.[wait][name]'s shoulders slumped.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -488,7 +488,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -500,7 +500,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -512,7 +512,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -545,10 +545,10 @@
    8152
   ],
   "jp": "^Cffff00滝沢^C808080…いつかオレ、お前殴るかも^L",
-  "en": "",
+  "en": "[Cffff00]Takizawa[/]... I just might slug you someday.",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -569,10 +569,10 @@
    8556
   ],
   "jp": "そいつは心外だ^M",
-  "en": "",
+  "en": "That hurts.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -581,10 +581,10 @@
    8720
   ],
   "jp": "その時が来たら、^m",
-  "en": "",
+  "en": "When the time comes, at least gimme three seconds' warning. I'm pretty good at running away.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -596,7 +596,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -608,7 +608,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -629,10 +629,10 @@
    8972
   ],
   "jp": "……はあ、お前らしいな^L",
-  "en": "",
+  "en": "......Sheesh. That's just like you.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -653,10 +653,10 @@
    11068
   ],
   "jp": "少々複雑な思いを抱きながら、^m",
-  "en": "",
+  "en": "With somewhat mixed feelings, [name] left the A/V room.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -668,7 +668,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

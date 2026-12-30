@@ -17,10 +17,10 @@
    1556
   ],
   "jp": "^N01の前に、^m",
-  "en": "",
+  "en": "A girl appeared in front of [name].[wait]Behind her big glasses, her eyes gazed at him as if they were old friends.",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    2588
   ],
   "jp": "は、はい……？^L",
-  "en": "",
+  "en": "Y-Yes......?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    2744
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    2796
   ],
   "jp": "よかったぁ、あなたを探してたの^Cff70ff♥^C808080^m",
-  "en": "",
+  "en": "Oh, good, I was looking for you♥ I'm so happy I found you, hee hee♥",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    3048
   ],
   "jp": "少しお話したいんだけど、^m",
-  "en": "",
+  "en": "I'd like to have a little talk with you. Would that be all right...?",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    3232
   ],
   "jp": "はあ…いいですけど^L",
-  "en": "",
+  "en": "Uh... sure, I guess.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    4976
   ],
   "jp": "ここは…図書室？^L",
-  "en": "",
+  "en": "Is this... the school library?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    5900
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    5952
   ],
   "jp": "ええ、そうよ。^m",
-  "en": "",
+  "en": "Why, yes. ...Hardly anyone ever comes here once school is out, you know...",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,7 +248,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -260,7 +260,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -281,10 +281,10 @@
    6192
   ],
   "jp": "あの…何の用ですか？^L",
-  "en": "",
+  "en": "Um... what did you want with me?",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,10 +293,10 @@
    6352
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    6404
   ],
   "jp": "……あなた、^m",
-  "en": "",
+  "en": "......You've been defying the student council president, haven't you?",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,7 +320,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
    6604
   ],
   "jp": "そんなことしたら、^m",
-  "en": "",
+  "en": "No one who does such a thing can survive at this academy, you know. Why would you do it?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -344,7 +344,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -356,7 +356,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -377,10 +377,10 @@
    7600
   ],
   "jp": "彼のやり方は間違ってると思うから^m",
-  "en": "",
+  "en": "Because I think his way of doing things is wrong",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
    7844
   ],
   "jp": "彼が気に入らないから^m",
-  "en": "",
+  "en": "Because I don't like him",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -449,10 +449,10 @@
    8076
   ],
   "jp": "そんなことを話す義理はない^m",
-  "en": "",
+  "en": "I don't owe you an explanation",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -497,10 +497,10 @@
    9144
   ],
   "jp": "彼のやり方は間違ってると思うから^m",
-  "en": "",
+  "en": "Because I think his way of doing things is wrong",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -533,10 +533,10 @@
    9388
   ],
   "jp": "彼が気に入らないから^m",
-  "en": "",
+  "en": "Because I don't like him",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -569,10 +569,10 @@
    9620
   ],
   "jp": "そんなことを話す義理はない^m",
-  "en": "",
+  "en": "I don't owe you an explanation",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -605,10 +605,10 @@
    9860
   ],
   "jp": "どこかで、会いませんでした？^m",
-  "en": "",
+  "en": "Have we met somewhere before?",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -665,10 +665,10 @@
    11212
   ],
   "jp": "あの生徒会長のやり方は、^m",
-  "en": "",
+  "en": "I think the way that president does things is too extreme. So I'm protesting, that's all.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -680,7 +680,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -692,7 +692,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -701,10 +701,10 @@
    11472
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -713,10 +713,10 @@
    11524
   ],
   "jp": "己の信じるもののために^m",
-  "en": "",
+  "en": "You would fight for what you believe in? I see... You're a lone resistance fighter.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -728,7 +728,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -740,7 +740,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -749,10 +749,10 @@
    12288
   ],
   "jp": "ぬるま湯のような安定を捨て、^m",
-  "en": "",
+  "en": "Casting off a stability as cozy as a lukewarm bath, leaving behind even the one you love, you set out into the wasteland of battle.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -764,7 +764,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -776,7 +776,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -785,10 +785,10 @@
    12544
   ],
   "jp": "…なぜなら、^m",
-  "en": "",
+  "en": "...For you are a warrior born!",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -800,7 +800,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -821,10 +821,10 @@
    12736
   ],
   "jp": "はい…⁉^L",
-  "en": "",
+  "en": "Excuse me...!?",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -833,10 +833,10 @@
    13392
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -845,10 +845,10 @@
    13444
   ],
   "jp": "時には疲れ果て、ひと時の安らぎを^m",
-  "en": "",
+  "en": "There must be times when, utterly weary, you long for a moment's peace.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -860,7 +860,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -869,10 +869,10 @@
    13660
   ],
   "jp": "けれど、あなたの心にはいつも、^m",
-  "en": "",
+  "en": "Yet in your heart there lingers, always, the face of the lover you left behind.",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -884,7 +884,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -893,10 +893,10 @@
    13876
   ],
   "jp": "たとえ美しい姫君が、^m",
-  "en": "",
+  "en": "Though a beautiful princess may yearn for you, nothing will ever heal your loneliness...",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -908,7 +908,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -920,7 +920,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -941,10 +941,10 @@
    14664
   ],
   "jp": "姫君……って、誰のことだ？^L",
-  "en": "",
+  "en": "Princess...? Who's she talking about?",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -965,10 +965,10 @@
    15584
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -977,10 +977,10 @@
    15636
   ],
   "jp": "そして戦士は、^m",
-  "en": "",
+  "en": "And so the warrior challenges the beautiful sovereign to battle.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -992,7 +992,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1001,10 +1001,10 @@
    15836
   ],
   "jp": "自分より強大な敵とわかっていても、^m",
-  "en": "",
+  "en": "He knows the foe is mightier than he, yet he stakes his life on the justice he believes in.",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1016,7 +1016,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1025,10 +1025,10 @@
    16060
   ],
   "jp": "もちろん、君主側にも正義がある。^m",
-  "en": "",
+  "en": "But of course, the sovereign has a justice of his own. Neither can yield, and so the two of them must clash!",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1040,7 +1040,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1052,7 +1052,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1073,10 +1073,10 @@
    16308
   ],
   "jp": "…あ、あのう、^m",
-  "en": "",
+  "en": "...U-Um, this \"beautiful sovereign\" wouldn't happen to be...?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1088,7 +1088,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1100,7 +1100,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1109,10 +1109,10 @@
    17276
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1121,10 +1121,10 @@
    17328
   ],
   "jp": "うちの生徒会長に決まってるじゃない。^M",
-  "en": "",
+  "en": "Our student council president, of course. Who else?",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1133,10 +1133,10 @@
    17496
   ],
   "jp": "王子様みたいでしょう、あの人^Cff70ff♥^C808080^m",
-  "en": "",
+  "en": "He's just like a prince, isn't he♥ But I do think he could pull off a young sovereign, too.",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1148,7 +1148,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1160,7 +1160,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1181,10 +1181,10 @@
    17756
   ],
   "jp": "お…王子様……って^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "A... A prince...?[sweat]",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1205,10 +1205,10 @@
    18664
   ],
   "jp": "^N01は、グッタリと疲れていた。^m",
-  "en": "",
+  "en": "[name] was completely drained. This girl, it seemed, had a peculiar little 'world of her own.'[wait]And without either of them knowing it, both he and the council president had been written into it.",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1220,7 +1220,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1232,7 +1232,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1244,7 +1244,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1256,7 +1256,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1268,7 +1268,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1301,10 +1301,10 @@
    19832
   ],
   "jp": "別に理由はありません。^m",
-  "en": "",
+  "en": "There's no real reason. I just don't like the guy, that's all...",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1316,7 +1316,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1337,10 +1337,10 @@
    20788
   ],
   "jp": "^Cffff00あゆり^C808080を巡る恋敵だとは、^m",
-  "en": "",
+  "en": "Even he couldn't come out and say that they were rivals for [Cffff00]Ayuri[/]'s love.",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1352,7 +1352,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1361,10 +1361,10 @@
    20980
   ],
   "jp": "しかし、^N01の答えに、^m",
-  "en": "",
+  "en": "But at [name]'s answer, a suspicious gleam came into the girl's eyes.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1376,7 +1376,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1397,10 +1397,10 @@
    21964
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1409,10 +1409,10 @@
    22016
   ],
   "jp": "そう…そういうことだったの。^m",
-  "en": "",
+  "en": "I see... So that's how it is. Fierce emotions do sometimes hide a heart that feels quite the opposite.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1424,7 +1424,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1436,7 +1436,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1445,10 +1445,10 @@
    22276
   ],
   "jp": "それが多感な少年期であれば、^m",
-  "en": "",
+  "en": "All the more so in the tender years of boyhood.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1460,7 +1460,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1481,10 +1481,10 @@
    22464
   ],
   "jp": "は、はあ……？^L",
-  "en": "",
+  "en": "Uh, huh......?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1493,10 +1493,10 @@
    23060
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1505,10 +1505,10 @@
    23112
   ],
   "jp": "少年は、自分の気持ちに気づかない。^M",
-  "en": "",
+  "en": "The boy does not notice his own feelings.",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1517,10 +1517,10 @@
    23280
   ],
   "jp": "彼の未熟さが、それを阻むのよ。^M",
-  "en": "",
+  "en": "His innocence keeps him from it.",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1529,10 +1529,10 @@
    23444
   ],
   "jp": "それでも、想いは加速してゆく。^m",
-  "en": "",
+  "en": "And still his passion races onward, until it threatens to wound both himself and the other.",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1544,7 +1544,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1553,10 +1553,10 @@
    24176
   ],
   "jp": "年上の美少年は、^m",
-  "en": "",
+  "en": "The beautiful older boy sees the truth before he does. And he enfolds him in a great embrace, and heals him.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1568,7 +1568,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1580,7 +1580,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1589,10 +1589,10 @@
    24432
   ],
   "jp": "その時初めて、^m",
-  "en": "",
+  "en": "Only then does the boy realize how he feels.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1604,7 +1604,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1613,10 +1613,10 @@
    24640
   ],
   "jp": "……自分は、^m",
-  "en": "",
+  "en": "......That he is in love with that beautiful older boy♥",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1628,7 +1628,7 @@
   "en": "",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1649,10 +1649,10 @@
    24848
   ],
   "jp": "……あ、あのう、^m",
-  "en": "",
+  "en": "......U-Um, what exactly are you talking about?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1664,7 +1664,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1673,10 +1673,10 @@
    25772
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1685,10 +1685,10 @@
    25824
   ],
   "jp": "あなたと、うちの生徒会長の物語よ。^m",
-  "en": "",
+  "en": "Why, the tale of you and our student council president. I do believe the ultimate love can only be between two boys♥",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1700,7 +1700,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1712,7 +1712,7 @@
   "en": "",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1733,10 +1733,10 @@
    26632
   ],
   "jp": "^B………………っ‼^b^L",
-  "en": "",
+  "en": "[dim]..................!![/dim]",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1757,10 +1757,10 @@
    27424
   ],
   "jp": "^N01は思わず絶句した。^m",
-  "en": "",
+  "en": "[name] was struck speechless. What on earth did you have to do to end up with a story like that?[wait]This girl, it seemed, had a peculiar little 'world of her own.'[wait]And without either of them knowing it, both he and the council president had been written into it.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1772,7 +1772,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1784,7 +1784,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1796,7 +1796,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1808,7 +1808,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1820,7 +1820,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1832,7 +1832,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1844,7 +1844,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1877,10 +1877,10 @@
    28676
   ],
   "jp": "………別に、他人に^m",
-  "en": "",
+  "en": ".........It's not really something I go around telling people about. It's personal...",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1892,7 +1892,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1904,7 +1904,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1925,10 +1925,10 @@
    30096
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1937,10 +1937,10 @@
    30148
   ],
   "jp": "わかるわ。でも、^m",
-  "en": "",
+  "en": "I understand. But there are times when \"it's personal\" just won't do, aren't there?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1952,7 +1952,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1964,7 +1964,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1973,10 +1973,10 @@
    30396
   ],
   "jp": "たったひとりが起こした^m",
-  "en": "",
+  "en": "A movement begun by one lone person may come to have a great influence in time.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1988,7 +1988,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2000,7 +2000,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2009,10 +2009,10 @@
    30660
   ],
   "jp": "クールな一匹狼を気取っても、^m",
-  "en": "",
+  "en": "You may play the cool lone wolf, but no one can live all alone.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2024,7 +2024,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2045,10 +2045,10 @@
    30860
   ],
   "jp": "な、なんですか…？^L",
-  "en": "",
+  "en": "Wh-What do you mean...?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2057,10 +2057,10 @@
    31460
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2069,10 +2069,10 @@
    31512
   ],
   "jp": "若さゆえの潔癖さが、^m",
-  "en": "",
+  "en": "Perhaps it is the purity of youth that keeps others at a distance. But if you go on that way, one day you will falter.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2084,7 +2084,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2096,7 +2096,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2105,10 +2105,10 @@
    32056
   ],
   "jp": "その時になって初めて気づくのよ。^m",
-  "en": "",
+  "en": "And only then will you realize just how many people have been helping you all along...",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2120,7 +2120,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2132,7 +2132,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2141,10 +2141,10 @@
    32336
   ],
   "jp": "そして、他人の手を借りなければ、^m",
-  "en": "",
+  "en": "And you will learn that without the aid of others, your great cause can never be fulfilled.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2156,7 +2156,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2177,10 +2177,10 @@
    33288
   ],
   "jp": "他人を寄せ付けなかった覚えはない。^m",
-  "en": "",
+  "en": "He didn't remember keeping anyone at a distance. If anything, [Cffff00]Shizuku[/] and [Cffff00]Takizawa[/] had helped him out in all sorts of ways.[wait]All he had done was not explain himself to someone he'd only just met. Why did he have to listen to all this?",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2192,7 +2192,7 @@
   "en": "",
   "max": 66,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2204,7 +2204,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2216,7 +2216,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2228,7 +2228,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2240,7 +2240,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2261,10 +2261,10 @@
    34508
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2273,10 +2273,10 @@
    34560
   ],
   "jp": "今のままでは、^m",
-  "en": "",
+  "en": "As you are now, you are no match for the final boss. You must learn what it is you lack.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2288,7 +2288,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2300,7 +2300,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2309,10 +2309,10 @@
    34820
   ],
   "jp": "仲間の温かさや、^m",
-  "en": "",
+  "en": "Open your eyes to the warmth of companions, and the beauty of friendship.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2324,7 +2324,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2345,10 +2345,10 @@
    35004
   ],
   "jp": "……あ、あのう、^m",
-  "en": "",
+  "en": "......U-Um, wh-what final boss...?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2360,7 +2360,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2381,10 +2381,10 @@
    36772
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2393,10 +2393,10 @@
    36824
   ],
   "jp": "あら…^Cff70ff♥^C808080^m",
-  "en": "",
+  "en": "Oh my...♥ Why, it has to be our student council president, of course.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2408,7 +2408,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2417,10 +2417,10 @@
    37036
   ],
   "jp": "美しき魔王との最終決戦っていうのも、^m",
-  "en": "",
+  "en": "A final showdown with a beautiful demon king would be rather lovely too, don't you think♥",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2432,7 +2432,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2453,10 +2453,10 @@
    37800
   ],
   "jp": "おいおい…なんでここに、^m",
-  "en": "",
+  "en": "Hold on... Since when is there a \"demon king\" in this? This isn't a game or a novel...[sweat]",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2468,7 +2468,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2480,7 +2480,7 @@
   "en": "",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2501,10 +2501,10 @@
    38732
   ],
   "jp": "^N01は、グッタリと疲れていた。^m",
-  "en": "",
+  "en": "[name] was completely drained. This girl, it seemed, had a peculiar little 'world of her own.'[wait]And without either of them knowing it, both he and the council president had been written into it.",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2516,7 +2516,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2528,7 +2528,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2540,7 +2540,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2552,7 +2552,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2564,7 +2564,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2597,10 +2597,10 @@
    39900
   ],
   "jp": "…そんなことより、^m",
-  "en": "",
+  "en": "...Never mind that. Haven't we met somewhere before?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2612,7 +2612,7 @@
   "en": "",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2621,10 +2621,10 @@
    40124
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2633,10 +2633,10 @@
    40176
   ],
   "jp": "そう、会っているかもしれないわね。^m",
-  "en": "",
+  "en": "Yes, perhaps we have. In ages long past, at the far ends of a distant land......",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2648,7 +2648,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2657,10 +2657,10 @@
    40916
   ],
   "jp": "美しき君主が統治する強大なる帝国に、^m",
-  "en": "",
+  "en": "Over the mighty empire ruled by the beautiful sovereign, the storm of war breaks without warning...!",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2672,7 +2672,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2681,10 +2681,10 @@
    41144
   ],
   "jp": "あなたは異界から招かれた勇者となり、^m",
-  "en": "",
+  "en": "Summoned from another world, you become the hero who races across a continent trembling in upheaval!!",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2696,7 +2696,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2708,7 +2708,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2729,10 +2729,10 @@
    41388
   ],
   "jp": "はい…⁉^L",
-  "en": "",
+  "en": "Excuse me...!?",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2741,10 +2741,10 @@
    42044
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2753,10 +2753,10 @@
    42096
   ],
   "jp": "やがて…戦乱は終局を迎える。^m",
-  "en": "",
+  "en": "In time... the war draws to its end. And only then do the people notice.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2768,7 +2768,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2780,7 +2780,7 @@
   "en": "",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2789,10 +2789,10 @@
    42344
   ],
   "jp": "勇者の姿が、どこにも^m",
-  "en": "",
+  "en": "The hero is nowhere to be seen...!",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2804,7 +2804,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2813,10 +2813,10 @@
    42540
   ],
   "jp": "激しい戦闘の中、^m",
-  "en": "",
+  "en": "Did he lay down his life in the fury of battle, shielding a companion?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2828,7 +2828,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2837,10 +2837,10 @@
    42744
   ],
   "jp": "…それとも、強大な敵を前に^m",
-  "en": "",
+  "en": "...Or did he flee in the face of a mighty foe?",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2852,7 +2852,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2861,10 +2861,10 @@
    42952
   ],
   "jp": "いったい勇者は、^m",
-  "en": "",
+  "en": "Where, oh where, has the hero vanished to...?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2876,7 +2876,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2897,10 +2897,10 @@
    43140
   ],
   "jp": "………あのう。^m",
-  "en": "",
+  "en": ".........Um. What's this hero story got to do with anything?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2912,7 +2912,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2921,10 +2921,10 @@
    43356
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2933,10 +2933,10 @@
    43408
   ],
   "jp": "わからない…？^m",
-  "en": "",
+  "en": "Don't you see...? This is the story of your past life.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2948,7 +2948,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2969,10 +2969,10 @@
    43596
   ],
   "jp": "ええっ…^C00ffff；^C808080　マジですかっ⁉^L",
-  "en": "",
+  "en": "Whaaat...?[gloom] Are you serious!?",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2981,10 +2981,10 @@
    44056
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2993,10 +2993,10 @@
    44108
   ],
   "jp": "ええ、そうよ。^m",
-  "en": "",
+  "en": "Why, yes. It's the \"past life of yours\" that I made up just now, looking at you♥",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3008,7 +3008,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3020,7 +3020,7 @@
   "en": "",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3029,10 +3029,10 @@
    44376
   ],
   "jp": "すてきなお話でしょう^Cff70ff♥^C808080^m",
-  "en": "",
+  "en": "Isn't it a lovely story♥ I do hope you liked it.",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3044,7 +3044,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3065,10 +3065,10 @@
    46592
   ],
   "jp": "………そ、それって^C00ffff◇^C808080^m",
-  "en": "",
+  "en": ".........S-So in other words[sweat] she made the whole thing up! Aw, man, and I was actually listening[sweat]",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3080,7 +3080,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3092,7 +3092,7 @@
   "en": "",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3113,10 +3113,10 @@
    47880
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3125,10 +3125,10 @@
    47932
   ],
   "jp": "うふふふふ…^Cff70ff♥^C808080^m",
-  "en": "",
+  "en": "Hee hee hee...♥ The \"beautiful sovereign,\" by the way, is our student council president.",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3140,7 +3140,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3152,7 +3152,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3161,10 +3161,10 @@
    48204
   ],
   "jp": "王子様みたいでしょう、あの人^Cff70ff♥^C808080^m",
-  "en": "",
+  "en": "He's just like a prince, isn't he♥ But I do think he could pull off a young sovereign, too.",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3176,7 +3176,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3188,7 +3188,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3209,10 +3209,10 @@
    48464
   ],
   "jp": "お…王子様……って^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "A... A prince...?[sweat]",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3233,10 +3233,10 @@
    49372
   ],
   "jp": "^N01は、グッタリと疲れていた。^m",
-  "en": "",
+  "en": "[name] was completely drained. This girl, it seemed, had a peculiar little 'world of her own.'[wait]And without either of them knowing it, both he and the council president had been written into it.",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3248,7 +3248,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3260,7 +3260,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3272,7 +3272,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3284,7 +3284,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3296,7 +3296,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

@@ -29,10 +29,10 @@
    1656
   ],
   "jp": "チ、チクショウ！^m",
-  "en": "",
+  "en": "D-Damn it! I lost!? Man, that is so lame!",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1860
   ],
   "jp": "ほら、退きゃあいいんだろ！^m",
-  "en": "",
+  "en": "Fine, I'll move, okay!? Hurry up and get outta here, dude.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    2048
   ],
   "jp": "^Cffff00イクッチ^C808080、いい加減にしないと、^m",
-  "en": "",
+  "en": "[Cffff00]Ikucchi[/], if you don't cut it out, I'm gonna deck you!",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    2556
   ],
   "jp": "ゲッ^C00ffff；^C808080　待て待て、おいっ！^M",
-  "en": "",
+  "en": "Eek![gloom] Whoa, whoa, dude, hold on!",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    2732
   ],
   "jp": "…わ、悪かったよ。^m",
-  "en": "",
+  "en": "...O-Okay, my bad. That thing with [Cffff00]Shizuku[/]-chan really was going too far. I know that.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    3000
   ],
   "jp": "だから、そんなに怒るなよ。^m",
-  "en": "",
+  "en": "So don't be so mad, dude. We're friends, right...!?",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    3184
   ],
   "jp": "誰が……^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "Who's your......[sweat]",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    4084
   ],
   "jp": "^N01は、あきれてしまった。^m",
-  "en": "",
+  "en": "[name] was dumbfounded. After all this, how did the guy have the nerve to use the word \"friends\"?[wait]It was so ridiculous that he didn't even feel like staying mad.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,7 +248,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -260,7 +260,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -272,7 +272,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -317,10 +317,10 @@
    5180
   ],
   "jp": "…もういいや、行けよ^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "...Whatever, just go.[sweat]",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -341,10 +341,10 @@
    5644
   ],
   "jp": "そうこなくっちゃ^Cff70ff♥^C808080^m",
-  "en": "",
+  "en": "Now that's what I'm talkin' about♥ I owe you one, best buddy!!",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -356,7 +356,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

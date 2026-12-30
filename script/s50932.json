@@ -29,10 +29,10 @@
    1596
   ],
   "jp": "あら、用事はもう済んだの？^L",
-  "en": "",
+  "en": "Oh, are you all done already?",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1744
   ],
   "jp": "う、ううん^C00ffff；^C808080^m",
-  "en": "",
+  "en": "N-No[gloom] Actually... not yet. Sorry for making you wait...",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    2224
   ],
   "jp": "ううん、いいのよ。^m",
-  "en": "",
+  "en": "No, it's all right. I'm the one who decided to wait, after all♥",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    2436
   ],
   "jp": "それじゃあ、オレ、^m",
-  "en": "",
+  "en": "Okay, I'll go get this thing over with in no time flat!",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    2724
   ],
   "jp": "ええ、がんばってね！^L",
-  "en": "",
+  "en": "Okay! Do your best!",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    4816
   ],
   "jp": "^Cffff00あゆり^C808080の微笑みに見送られ、^m",
-  "en": "",
+  "en": "Seen off by [Cffff00]Ayuri[/]'s smile, [name] left the Class 1-C room behind.",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

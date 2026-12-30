@@ -17,10 +17,10 @@
    940
   ],
   "jp": "そういって、^Cffff00ちづる^C808080は立ち去りかけた^L",
-  "en": "",
+  "en": "With that, [Cffff00]Chizuru[/] turned to go.",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1864
   ],
   "jp": "あ…ちょ、ちょっと！^L",
-  "en": "",
+  "en": "Ah... W-Wait a second!",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    2192
   ],
   "jp": "なんですの…？^L",
-  "en": "",
+  "en": "What is it...?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    2328
   ],
   "jp": "い、いや…その…^C00ffff；^C808080^L",
-  "en": "",
+  "en": "Uh, no... I mean...[gloom]",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    2556
   ],
   "jp": "……………？^L",
-  "en": "",
+  "en": "......?",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    2688
   ],
   "jp": "えーと…さあ^C00ffff；^C808080^L",
-  "en": "",
+  "en": "Ummm... you see...[gloom]",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    2912
   ],
   "jp": "はい？^L",
-  "en": "",
+  "en": "Yes?",
   "max": 8,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    3040
   ],
   "jp": "オレと、一緒に来てくれませんか？^L",
-  "en": "",
+  "en": "Would you come with me?",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    3380
   ],
   "jp": "えっ……？^L",
-  "en": "",
+  "en": "Pardon......?",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    4052
   ],
   "jp": "あれっ？^m",
-  "en": "",
+  "en": "Huh? Did I... just ask her to come along...?",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -260,7 +260,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -293,10 +293,10 @@
    5176
   ],
   "jp": "あなたは…わたくしに、^m",
-  "en": "",
+  "en": "You are... asking me to come with you. ......But why?",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -308,7 +308,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -320,7 +320,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -341,10 +341,10 @@
    5404
   ],
   "jp": "そ、それは…^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "Th-That's...[sweat]",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -365,10 +365,10 @@
    7848
   ],
   "jp": "…ええ～～～いっ！^m",
-  "en": "",
+  "en": "...Aaaaargh! Just go ahead and say it already![gloom]",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,7 +380,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
    8800
   ],
   "jp": "あんた、放っとけないんだよ！^m",
-  "en": "",
+  "en": "I can't just leave you alone! If I left you here by yourself, you'd go off and mope again like last time![wait]That's why I said I didn't wanna duel you anymore![gloom]",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -428,7 +428,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -440,7 +440,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -452,7 +452,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -464,7 +464,7 @@
   "en": "",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -485,10 +485,10 @@
    9356
   ],
   "jp": "あ……^L",
-  "en": "",
+  "en": "Ah......",
   "max": 8,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -509,10 +509,10 @@
    10024
   ],
   "jp": "お…おお？^m",
-  "en": "",
+  "en": "Whoa... Whoa? She's gone quiet. I figured she'd make fun of me again...",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -524,7 +524,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -536,7 +536,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -569,10 +569,10 @@
    11188
   ],
   "jp": "わ…わたくしを、^m",
-  "en": "",
+  "en": "Y... You are trying to protect me... yet again.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -584,7 +584,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -605,10 +605,10 @@
    11380
   ],
   "jp": "…ど、どうせ、^m",
-  "en": "",
+  "en": "...L-Let me guess, it's none of my business, right?[gloom]",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -620,7 +620,7 @@
   "en": "",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -641,10 +641,10 @@
    11984
   ],
   "jp": "……嬉しいです、とても^L",
-  "en": "",
+  "en": "......It makes me happy. Very happy.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -665,10 +665,10 @@
    12668
   ],
   "jp": "えっ、ウソ…だろ⁉^L",
-  "en": "",
+  "en": "What? No... No way!?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -701,10 +701,10 @@
    13632
   ],
   "jp": "あなたは、何度もわたくしを、^m",
-  "en": "",
+  "en": "Time and again, you have protected me.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -716,7 +716,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -725,10 +725,10 @@
    13836
   ],
   "jp": "…なのに、わたくしは敵方としてしか、^m",
-  "en": "",
+  "en": "...And yet I never treated you as anything but an enemy.",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -740,7 +740,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -749,10 +749,10 @@
    14060
   ],
   "jp": "信じてきた^Cffff00聖悟^C808080様、^m",
-  "en": "",
+  "en": "I felt I would be abandoning [Cffff00]Seigo[/]-sama... the president, in whom I believed. And so I could not be honest.",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -764,7 +764,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -776,7 +776,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -785,10 +785,10 @@
    14332
   ],
   "jp": "それでも…あなたが気になって、^m",
-  "en": "",
+  "en": "Even so... I could not put you out of my mind, try as I might.",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -800,7 +800,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -809,10 +809,10 @@
    14544
   ],
   "jp": "…こんなわたくしを、^m",
-  "en": "",
+  "en": "...Can you forgive me, such as I am...?",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -824,7 +824,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -857,10 +857,10 @@
    16336
   ],
   "jp": "あ…ったりまえだっ！^m",
-  "en": "",
+  "en": "Of... Of course I can! It's 'cause you're so awkward like that that I can't leave you alone![gloom]",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -872,7 +872,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -884,7 +884,7 @@
   "en": "",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -905,10 +905,10 @@
    16668
   ],
   "jp": "……………っ⁉^L",
-  "en": "",
+  "en": "...............!?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -929,10 +929,10 @@
    16804
   ],
   "jp": "オ、オレと来てください。^M",
-  "en": "",
+  "en": "C-Come with me. Please.[wait]...And when it's all over, let's forget we were ever enemies, and start over from the beginning...",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -944,7 +944,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -956,7 +956,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -968,7 +968,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -989,10 +989,10 @@
    17192
   ],
   "jp": "………………^w10はい^L",
-  "en": "",
+  "en": "..................[w10]Yes.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

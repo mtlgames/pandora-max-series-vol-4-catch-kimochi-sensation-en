@@ -29,10 +29,10 @@
    1508
   ],
   "jp": "あれっ、^Cffff00瀬戸^C808080だけか？^L",
-  "en": "",
+  "en": "Huh? Just you here, [Cffff00]Seto[/]?",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1752
   ],
   "jp": "悪かったわね。^m",
-  "en": "",
+  "en": "Well, EXCUSE me. I'm sure mine is the last face you wanted to see.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    2000
   ],
   "jp": "お前さあ……^C00ffff◇^C808080^m",
-  "en": "",
+  "en": "Look, you...[sweat] Why do you always have to pick a fight with me? Do you really hate me that much?",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    2500
   ],
   "jp": "……っ！^M",
-  "en": "",
+  "en": "......!",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    2656
   ],
   "jp": "そ、そんなの^C00ffff；^C808080^m",
-  "en": "",
+  "en": "Th-That's...[gloom] That's none of your business![gloom]",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    2876
   ],
   "jp": "なんでだよ⁉^m",
-  "en": "",
+  "en": "How is it not!? It's about me. I think I've got a right to know.",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -224,7 +224,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    3840
   ],
   "jp": "うっ……^C00ffff；^C808080^m",
-  "en": "",
+  "en": "Urk...[gloom] [dim]Oh, shut UUUUUP!![/dim] I said I'm not telling you, so I'm not telling you!",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -260,7 +260,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -272,7 +272,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -293,10 +293,10 @@
    4824
   ],
   "jp": "な…なんなんだ……^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "Wh... What was that all about...?[sweat]",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

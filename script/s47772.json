@@ -29,10 +29,10 @@
    1552
   ],
   "jp": "あ、オレの弁当でよかったら…どうぞ^L",
-  "en": "",
+  "en": "Uh, if my lunch'll do... help yourselves.",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1712
   ],
   "jp": "へへっ！　そうか、そうか^L",
-  "en": "",
+  "en": "Heh heh! Now you're talkin'!",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    1860
   ],
   "jp": "いやぁ、悪いな。^m",
-  "en": "",
+  "en": "Aw, man, sorry about this. We've been waiting for you ever since this morning, so we're starving.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    2104
   ],
   "jp": "男と男の約束だ。^m",
-  "en": "",
+  "en": "A promise between men is a promise. We'll let you off this time. Be grateful to that sweet mom of yours!",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    3760
   ],
   "jp": "男子生徒達が駆け去ったあとに、^m",
-  "en": "",
+  "en": "After the boys had run off, a single key was left lying on the floor.",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    4492
   ],
   "jp": "おっ、鍵だ！^m",
-  "en": "",
+  "en": "Hey, a key! Where the heck is it for?",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,7 +224,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    5516
   ],
   "jp": "^N01は^m",
-  "en": "",
+  "en": "[name] got the '[Cff00ff]4th Floor Key[/]'!",
   "max": 8,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -260,7 +260,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -293,10 +293,10 @@
    6560
   ],
   "jp": "……やれやれ、なんか^m",
-  "en": "",
+  "en": "......Phew. Looks like I'm saved, somehow. I've gotta thank Kasumi-chan for this one.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -308,7 +308,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -320,7 +320,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

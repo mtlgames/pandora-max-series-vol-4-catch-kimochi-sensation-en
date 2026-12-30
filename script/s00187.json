@@ -17,10 +17,10 @@
    912
   ],
   "jp": "^Cffff60ナレーション^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Narrator[Cffffff][n]\"This is Gocha Village, somewhere in the world, in a place that's not on any map.[wait]Gocha Village is peaceful and quiet.[wait]Chiru-chan and her good friend Keroppa are out playing, full of pep, today as always.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    1536
   ],
   "jp": "あっ、うわさをすれば、さっそく^m",
-  "en": "",
+  "en": "Oh, speak of the devil! Here come Chiru-chan and Keroppa now.\"",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    1980
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"You know, I've been thinking long and hard.[wait]There are lakes, and there are rivers.[wait]There are rivers, and there's the sea.[wait]And then there are the fish that live in them, right?[wait]Are you listening, Keroppa?\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -224,7 +224,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    2600
   ],
   "jp": "^Cffff60ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Keroppa[Cffffff][n]\"Nmomomomomo.\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -260,7 +260,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -281,10 +281,10 @@
    2988
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"So, the river crowd and the sea crowd each have their own whatchamacallit, their own territory.[wait]You know, their turf.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -296,7 +296,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -308,7 +308,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -320,7 +320,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -332,7 +332,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -353,10 +353,10 @@
    3548
   ],
   "jp": "^Cffff60ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Keroppa[Cffffff][n]\"Nmomomomomomomo.\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -368,7 +368,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -389,10 +389,10 @@
    3944
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"And that got me wondering. Why don't river fish ever go to the sea?[wait]I mean, rivers and the sea are connected, right? So a fish swimming down a river ought to just end up in the sea.[wait]So why don't crucian carp, or carp, or catfish, or loaches, or eels, or pond snails go to the sea? It's a mystery, I tell you.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -404,7 +404,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -416,7 +416,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -428,7 +428,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -440,7 +440,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -452,7 +452,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -464,7 +464,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -476,7 +476,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -488,7 +488,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -509,10 +509,10 @@
    4732
   ],
   "jp": "^Cffff60ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Keroppa[Cffffff][n]\"Nnnnmomomomomomo.\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -524,7 +524,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -545,10 +545,10 @@
    5132
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"Mmmmm-heh-heh-heh-heh.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -560,7 +560,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -581,10 +581,10 @@
    5528
   ],
   "jp": "そうね、海の水は塩っ辛いものね。^m",
-  "en": "",
+  "en": "Right, seawater's all salty. And river fish have a sweet tooth.[wait]So they can't stand salty stuff. That's what you're saying, isn't it?[wait]Mm-hm, mm-hm, I get it, I get it. I'm with you that far.[wait]So then, where's the line between the river and the sea?\"",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -596,7 +596,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -608,7 +608,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -620,7 +620,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -632,7 +632,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -644,7 +644,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -656,7 +656,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -677,10 +677,10 @@
    6200
   ],
   "jp": "^Cffff60ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Keroppa[Cffffff][n]\"Nmomo.\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -692,7 +692,7 @@
   "en": "",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -713,10 +713,10 @@
    6584
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"You can say that all you like, but there's no way to check it, is there?[wait]If the river and the sea are connected, does the water get salty little by little, or does it get salty all of a sudden? That's the question.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -728,7 +728,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -740,7 +740,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -752,7 +752,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -764,7 +764,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -776,7 +776,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -797,10 +797,10 @@
    7208
   ],
   "jp": "そして、その境目にいる魚も^m",
-  "en": "",
+  "en": "And what happens to the fish who are right on that line?\"",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -812,7 +812,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -833,10 +833,10 @@
    7608
   ],
   "jp": "^Cffff60ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Keroppa[Cffffff][n]\"Nmomomo, nmomo.\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -848,7 +848,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -869,10 +869,10 @@
    8000
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"I told you, never mind that. What I'm trying to say is...\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -884,7 +884,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -896,7 +896,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -917,10 +917,10 @@
    8444
   ],
   "jp": "^Cffff60ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Keroppa[Cffffff][n]\"Nmomomomo.\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -932,7 +932,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -953,10 +953,10 @@
    8832
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"All right, all right. I understand your position perfectly. But then what about the washing machine?\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -968,7 +968,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -980,7 +980,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -992,7 +992,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1013,10 +1013,10 @@
    9336
   ],
   "jp": "^Cffff60ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Keroppa[Cffffff][n]\"Nmomomomomomo.\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1028,7 +1028,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1049,10 +1049,10 @@
    9728
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"Now look here, that leaves the washing machine without a leg to stand on.[wait]I'm amazed to hear that's how rivers and the sea work, but still...\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1064,7 +1064,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1076,7 +1076,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1088,7 +1088,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1100,7 +1100,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1121,10 +1121,10 @@
    10288
   ],
   "jp": "^Cffff60ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Keroppa[Cffffff][n]\"Nmomomomomo!\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1136,7 +1136,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1157,10 +1157,10 @@
    10680
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"That's enough. There's no use talking about it any further. Negotiations have broken down.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1172,7 +1172,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1184,7 +1184,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1205,10 +1205,10 @@
    11132
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"...Nothing's biting.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1220,7 +1220,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1241,10 +1241,10 @@
    11520
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"Nothing's biting. It's weird. There must be a reason we're not catching anything at all.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1256,7 +1256,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1268,7 +1268,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1280,7 +1280,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1289,10 +1289,10 @@
    12092
   ],
   "jp": "ここに魚はいない^m餌がついていない^m釣りがヘタなだけ^m",
-  "en": "",
+  "en": "There are no fish here[n]There's no bait on the hook[n]I'm just bad at fishing",
   "max": 54,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1313,10 +1313,10 @@
    12420
   ],
   "jp": "^Cffff60ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Butch[Cffffff][n]\"Wow, wow, Chiru-chan! You're Chiru-chan, aren't you? It IS Chiru-chan![wait]Wow, wow, wow, I'm so happy, so happy! I went to the sea yesterday, see,[wait]and I counted all the pebbles, but there were so, so many that I couldn't finish, not even in a whole day. And so,[wait]today I went to the sea and counted pebbles again, but, see,[wait]I forgot how far I got yesterday, so I was counting all over again from one.[wait]And then, see, a whole bunch of ants came walking along the beach. It was amaaazing![wait]I mean, they were ants, and they were at the BEACH!",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1328,7 +1328,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1340,7 +1340,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1352,7 +1352,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1364,7 +1364,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1376,7 +1376,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1388,7 +1388,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1400,7 +1400,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1412,7 +1412,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1424,7 +1424,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1436,7 +1436,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1448,7 +1448,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1460,7 +1460,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1472,7 +1472,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1484,7 +1484,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1496,7 +1496,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1508,7 +1508,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1520,7 +1520,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1541,10 +1541,10 @@
    13656
   ],
   "jp": "そんで、あとをつけてたら^m",
-  "en": "",
+  "en": "So I followed them, and then I ran into you, Chiru-chan! Gosh, is this what they call destiny?\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1556,7 +1556,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1568,7 +1568,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1589,10 +1589,10 @@
    14108
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"............\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1604,7 +1604,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1625,10 +1625,10 @@
    14504
   ],
   "jp": "^Cffff60ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Butch[Cffffff][n]\"By the way, Chiru-chan, what are you doing at this [CF88828]puddle[Cffffff]?\"",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1640,7 +1640,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1652,7 +1652,7 @@
   "en": "",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1673,10 +1673,10 @@
    14964
   ],
   "jp": "^Cffff60ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Butch[Cffffff][n]\"Eeeeeeeeeeeek!!\"",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1688,7 +1688,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1709,10 +1709,10 @@
    15364
   ],
   "jp": "^Cffff60ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Butch[Cffffff][n]\"Eeeeeeeeeeeek!!\"",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1724,7 +1724,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1733,10 +1733,10 @@
    15792
   ],
   "jp": "釣りを続けよう^mもう少しこのままでいよう^m",
-  "en": "",
+  "en": "Go on fishing[n]Stay like this a little longer",
   "max": 42,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1757,10 +1757,10 @@
    16108
   ],
   "jp": "^Cffff60山猫先生^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Wildcat-sensei[Cffffff][n]\"Well now, Chiru-kun. Full of energy as always, I see. Good, good.[wait]But if you keep that up, Butch-kun is going to die, you know. It's about time you forgave him. All right?\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1772,7 +1772,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1784,7 +1784,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1796,7 +1796,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1808,7 +1808,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1820,7 +1820,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1841,10 +1841,10 @@
    16720
   ],
   "jp": "^Cffff60山猫先生^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Wildcat-sensei[Cffffff][n]\"He may be dead already, mind you.\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1856,7 +1856,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1865,10 +1865,10 @@
    17156
   ],
   "jp": "そろそろ放してあげる^mまだ噛み付いている^m",
-  "en": "",
+  "en": "Let him go already[n]Keep right on biting",
   "max": 42,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1889,10 +1889,10 @@
    17472
   ],
   "jp": "^Cffff60山猫先生^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Wildcat-sensei[Cffffff][n]\"Chiru-kun, you are a stubborn one.[wait]All right, all right. Your sensei will buy you some taiyaki. So come along with me.\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1904,7 +1904,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1916,7 +1916,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1928,7 +1928,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1940,7 +1940,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1961,10 +1961,10 @@
    18028
   ],
   "jp": "^Cffff60山猫先生^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Wildcat-sensei[Cffffff][n]\"Ha ha ha. What a playful girl you are, Chiru-kun.[wait]Goodness, if I don't buy that taiyaki soon, your sensei is going to be in terrible trouble, too.[wait]Ha ha ha. You come along too, Keroppa-kun. Let's all eat together.\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1976,7 +1976,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1988,7 +1988,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2000,7 +2000,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2012,7 +2012,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2024,7 +2024,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2045,10 +2045,10 @@
    18652
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"If you ask me, a proper taiyaki has got to be stuffed full of sweet bean paste.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2060,7 +2060,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2072,7 +2072,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2093,10 +2093,10 @@
    19112
   ],
   "jp": "^Cffff60ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Keroppa[Cffffff][n]\"Nmomomomomo.\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2108,7 +2108,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2129,10 +2129,10 @@
    19500
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"Oh my, there's a potato floating over there. Who put that in the water? How filthy.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2144,7 +2144,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2156,7 +2156,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2168,7 +2168,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2189,10 +2189,10 @@
    19996
   ],
   "jp": "^Cffff60ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Keroppa[Cffffff][n]\"Nmomo.\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2204,7 +2204,7 @@
   "en": "",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2225,10 +2225,10 @@
    20380
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"What, you're saying that potato is Butch? This is terrible! Go save him, Keroppa!\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2240,7 +2240,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2252,7 +2252,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2273,10 +2273,10 @@
    20844
   ],
   "jp": "^Cffff60ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Butch[Cffffff][n]\"Unh... Unnnngh......\"",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2288,7 +2288,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2309,10 +2309,10 @@
    21244
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"Butch! Butch, are you all right!?\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2324,7 +2324,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2345,10 +2345,10 @@
    21644
   ],
   "jp": "^Cffff60ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Butch[Cffffff][n]\"Wow, wow, wow, Chiru-chan. It's Chiru-chan! You're Chiru-chan, aren't you?[wait]I was so scared.[wait]I don't remember it very well, but I think something really, really scary happened to me. It was, like,[wait]so super-duper scary that I thought I was gonna die.\"",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2360,7 +2360,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2372,7 +2372,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2384,7 +2384,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2396,7 +2396,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2408,7 +2408,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2420,7 +2420,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2432,7 +2432,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2444,7 +2444,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2465,10 +2465,10 @@
    22412
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"You were drowning in the pond. If I hadn't found you, you'd have died for sure.[wait]You owe me your life, you know.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2480,7 +2480,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2492,7 +2492,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2504,7 +2504,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2516,7 +2516,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2537,10 +2537,10 @@
    22956
   ],
   "jp": "^Cffff60ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Butch[Cffffff][n]\"Wow, wow, really? So I was drowning. I'm so, so glad you were here, Chiru-chan.\"",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2552,7 +2552,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2564,7 +2564,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2576,7 +2576,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2588,7 +2588,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2609,10 +2609,10 @@
    23500
   ],
   "jp": "^Cffff60ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Keroppa[Cffffff][n]\"Nmomomomo.\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2624,7 +2624,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2645,10 +2645,10 @@
    23888
   ],
   "jp": "^Cffff60ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Butch[Cffffff][n]\"...Chiru-chan, what's Keroppa saying?\"",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2660,7 +2660,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2672,7 +2672,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2693,10 +2693,10 @@
    24332
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"He says you're a colossal idiot.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2708,7 +2708,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2729,10 +2729,10 @@
    24728
   ],
   "jp": "^Cffff60ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Butch[Cffffff][n]\"He's right. I'm sorry I was so much trouble, Chiru-chan.[wait]I've gotta go home now.[wait]It's really late.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2744,7 +2744,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2756,7 +2756,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2768,7 +2768,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2780,7 +2780,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2801,10 +2801,10 @@
    25284
   ],
   "jp": "さようなら、^m",
-  "en": "",
+  "en": "Bye-bye, and thank you so, so much for today.\"",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2816,7 +2816,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2837,10 +2837,10 @@
    25672
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"We did a good deed, didn't we?\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2852,7 +2852,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2873,10 +2873,10 @@
    26068
   ],
   "jp": "^Cffff60ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Keroppa[Cffffff][n]\"Nmomomomomo.\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2888,7 +2888,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2909,10 +2909,10 @@
    26456
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"Let's go home and drink some lingonberry juice.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2924,7 +2924,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2945,10 +2945,10 @@
    26868
   ],
   "jp": "^Cffff60ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Keroppa[Cffffff][n]\"Nmomomomomo.\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2960,7 +2960,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2981,10 +2981,10 @@
    27264
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"Do you think he's dead?\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2996,7 +2996,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3017,10 +3017,10 @@
    27656
   ],
   "jp": "^Cffff60山猫先生^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Wildcat-sensei[Cffffff][n]\"...Hmm, I wonder. I think it would be best[wait]if you gave him a little of it back.\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3032,7 +3032,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3044,7 +3044,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3056,7 +3056,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3077,10 +3077,10 @@
    28144
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"Okay.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3092,7 +3092,7 @@
   "en": "",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3113,10 +3113,10 @@
    28520
   ],
   "jp": "^Cffff60ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Butch[Cffffff][n]\"...Unh, unnnnnngh......\"",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3128,7 +3128,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3149,10 +3149,10 @@
    28924
   ],
   "jp": "^Cffff60ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Butch[Cffffff][n]\"Huh? Huh, huh, huh? What in the world happened to me?[wait]...Oh yeah, I was in the middle of following the ants.[wait]Bye-bye, Chiru-chan. Hello, Wildcat-sensei, and bye-bye. Bye-bye to you too, Keroppa.\"",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3164,7 +3164,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3176,7 +3176,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3188,7 +3188,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3200,7 +3200,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3212,7 +3212,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3224,7 +3224,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3236,7 +3236,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3257,10 +3257,10 @@
    29632
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"Hey, Sensei. You know everything, don't you?\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3272,7 +3272,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3284,7 +3284,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3305,10 +3305,10 @@
    30072
   ],
   "jp": "^Cffff60山猫先生^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Wildcat-sensei[Cffffff][n]\"Well, let me see. I do know that any shop where you can order the tempura soba without the soba is quite a shop.\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3320,7 +3320,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3332,7 +3332,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3344,7 +3344,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3365,10 +3365,10 @@
    30588
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"I can't catch any fish here.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3380,7 +3380,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3401,10 +3401,10 @@
    30984
   ],
   "jp": "^Cffff60山猫先生^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Wildcat-sensei[Cffffff][n]\"That's because this is a puddle.\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3416,7 +3416,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3437,10 +3437,10 @@
    31384
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"...A puddle?\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3452,7 +3452,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3473,10 +3473,10 @@
    31768
   ],
   "jp": "^Cffff60山猫先生^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Wildcat-sensei[Cffffff][n]\"That's right, a puddle.\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3488,7 +3488,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3509,10 +3509,10 @@
    32160
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"A puddle?\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3524,7 +3524,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3545,10 +3545,10 @@
    32544
   ],
   "jp": "^Cffff60山猫先生^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Wildcat-sensei[Cffffff][n]\"No, your sensei isn't a puddle.\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3560,7 +3560,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3581,10 +3581,10 @@
    32944
   ],
   "jp": "^Cffff60山猫先生^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Wildcat-sensei[Cffffff][n]\"Oh, what am I to do with you? No, no, you mustn't bite your sensei, either.[wait]Well, since we're all here, shall we go and eat some taiyaki together? Come along, Keroppa-kun, you too.\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3596,7 +3596,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3608,7 +3608,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3620,7 +3620,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3632,7 +3632,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3644,7 +3644,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3665,10 +3665,10 @@
    33552
   ],
   "jp": "^Cffff60ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Butch[Cffffff][n]\"Unh... Unnnngh......\"",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3680,7 +3680,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3701,10 +3701,10 @@
    33948
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"Look, look, look, Keroppa! We finally got a bite![wait]Yahoooo! No rushing, now, no rushing.[wait]Nice and slow does it...\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3716,7 +3716,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3728,7 +3728,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3740,7 +3740,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3752,7 +3752,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3764,7 +3764,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3785,10 +3785,10 @@
    34536
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"Keroppa, what a haul we made today![wait]And I solved the mystery, too. I went fishing in a pond, and I caught a hog.[wait]Ponds and rivers are pretty much the same thing, so what we've got here is a river hog. And a hog you catch on a hook is a hogfish.[wait]Now, a hogfish is a super high-class fish from the SEA.[wait]In other words, you can catch sea fish in a river or a pond. It's all in how you think about it.[wait]Come on, let's go home and eat us some hogfish right away.[wait]Keh keh keh keh keh.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3800,7 +3800,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3812,7 +3812,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3824,7 +3824,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3836,7 +3836,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3848,7 +3848,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3860,7 +3860,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3872,7 +3872,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3884,7 +3884,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3896,7 +3896,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3908,7 +3908,7 @@
   "en": "",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3920,7 +3920,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3932,7 +3932,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3944,7 +3944,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3965,10 +3965,10 @@
    35512
   ],
   "jp": "^Cffff60ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Keroppa[Cffffff][n]\"Nmomomomomomo.\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3980,7 +3980,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4001,10 +4001,10 @@
    35916
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"...Don't tell me there's no bait on the hook.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4016,7 +4016,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4028,7 +4028,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4049,10 +4049,10 @@
    36360
   ],
   "jp": "^Cffff60ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Keroppa[Cffffff][n]\"Nmomomomomo.\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4064,7 +4064,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4085,10 +4085,10 @@
    36748
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"Enough about that already. Let me concentrate on my fishing.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4100,7 +4100,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4112,7 +4112,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4133,10 +4133,10 @@
    37200
   ],
   "jp": "^Cffff60ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Keroppa[Cffffff][n]\"Nmomomomomomo.\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4148,7 +4148,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4169,10 +4169,10 @@
    37592
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"Hey, you, go and see if there's any bait on the hook.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4184,7 +4184,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4196,7 +4196,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4217,10 +4217,10 @@
    38032
   ],
   "jp": "^Cffff60ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Keroppa[Cffffff][n]\"Nmomo.\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4232,7 +4232,7 @@
   "en": "",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4253,10 +4253,10 @@
    38416
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"Get a move on and GO!\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4268,7 +4268,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4289,10 +4289,10 @@
    38816
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"And make sure you check whether the bait's on there properly.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4304,7 +4304,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4316,7 +4316,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4337,10 +4337,10 @@
    39260
   ],
   "jp": "^Cffff60ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Keroppa[Cffffff][n]\"Nmomomo.\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4352,7 +4352,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4373,10 +4373,10 @@
    39644
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"...Nothing's biting.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4388,7 +4388,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4409,10 +4409,10 @@
    40028
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"Keroppa. That's enough. Come on out.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4424,7 +4424,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4445,10 +4445,10 @@
    40432
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"Keroppa. Can't you hear me? Hurry up and get out here!\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4460,7 +4460,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4472,7 +4472,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4493,10 +4493,10 @@
    40884
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"...Forget about the bait. Just hurry up and come out.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4508,7 +4508,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4520,7 +4520,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4541,10 +4541,10 @@
    41320
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"...Hey, I'm getting lonely here. This isn't much fun anymore. Come out, Keroppa.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4556,7 +4556,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4568,7 +4568,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4580,7 +4580,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4601,10 +4601,10 @@
    41824
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"...Fine. You were right. Let's just forget all about the washing machine and its legs.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4616,7 +4616,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4628,7 +4628,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4640,7 +4640,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4661,10 +4661,10 @@
    42328
   ],
   "jp": "^Cffff60ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Keroppa[Cffffff][n]\"Nmo.\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4676,7 +4676,7 @@
   "en": "",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4697,10 +4697,10 @@
    42708
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"...So anyway, was there any bait on it?\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4712,7 +4712,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4733,10 +4733,10 @@
    43108
   ],
   "jp": "^Cffff60ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Keroppa[Cffffff][n]\"Nnmomo.\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4748,7 +4748,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4769,10 +4769,10 @@
    43492
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"I see. There wasn't any bait. Well, no wonder nothing was biting.[wait]We'll have to start by looking for some bait.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4784,7 +4784,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4796,7 +4796,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4808,7 +4808,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4820,7 +4820,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4841,10 +4841,10 @@
    44032
   ],
   "jp": "^Cffff60ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Butch[Cffffff][n]\"Wow, wow, wow, wooow! It's Chiru-chan! It's Chiru-chan![wait]You're Chiru-chan, aren't you! I'm so happy to see you, Chiru-chan.[wait]I'm really, really happy.\"",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4856,7 +4856,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4868,7 +4868,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4880,7 +4880,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4892,7 +4892,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4904,7 +4904,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4913,10 +4913,10 @@
    44732
   ],
   "jp": "無理やりに餌にしてしまおう^m餌になるように頼んでみよう^mだまして餌にしてしまおう^m",
-  "en": "",
+  "en": "Make him the bait by force[n]Ask him to be the bait[n]Trick him into being the bait",
   "max": 82,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4937,10 +4937,10 @@
    45088
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"Why, Butch. I'm happy to see you, too. Now, now, come right over here, put this in your mouth and jump in the pond.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4952,7 +4952,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4964,7 +4964,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4976,7 +4976,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4997,10 +4997,10 @@
    45600
   ],
   "jp": "^Cffff60ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Butch[Cffffff][n]\"Huh? What, what?\"",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5012,7 +5012,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5033,10 +5033,10 @@
    45992
   ],
   "jp": "^Cffff60ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Butch[Cffffff][n]\"Eeeeeeeeeek!!\"",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5048,7 +5048,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5069,10 +5069,10 @@
    46388
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"Why, Butch. What perfect timing you have.[wait]How would you like to be bait?\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5084,7 +5084,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5096,7 +5096,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5108,7 +5108,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5129,10 +5129,10 @@
    46888
   ],
   "jp": "^Cffff60ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Butch[Cffffff][n]\"Bait? Is that something really yummy? Or is it something really fun?\"",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5144,7 +5144,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5156,7 +5156,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5168,7 +5168,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5189,10 +5189,10 @@
    47392
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"Well, let's say it's something nobody but you can do.[wait]Pretty please. Be our bait.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5204,7 +5204,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5216,7 +5216,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5228,7 +5228,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5249,10 +5249,10 @@
    47884
   ],
   "jp": "^Cffff60ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Butch[Cffffff][n]\"Huh? Nobody but me? I'm so happy! I wanna be useful to you, Chiru-chan. I'll do my best!\"",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5264,7 +5264,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5276,7 +5276,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5288,7 +5288,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5309,10 +5309,10 @@
    48400
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"Good. Then it's all yours.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5324,7 +5324,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5345,10 +5345,10 @@
    48800
   ],
   "jp": "^Cffff60ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Butch[Cffffff][n]\"Eeeeeeeeeek!!\"",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5360,7 +5360,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5381,10 +5381,10 @@
    49196
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"Butch. There's something interesting inside this pond.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5396,7 +5396,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5408,7 +5408,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5429,10 +5429,10 @@
    49640
   ],
   "jp": "^Cffff60ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Butch[Cffffff][n]\"Wow, what, what? What's the interesting thing? I'm so excited!\"",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5444,7 +5444,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5456,7 +5456,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5468,7 +5468,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5489,10 +5489,10 @@
    50136
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"You can't see it from here. You'll have to go in. Oh, I know.[wait]We can't have you drowning, so I'll let you hold this fishhook in your mouth.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5504,7 +5504,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5516,7 +5516,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5528,7 +5528,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5540,7 +5540,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5561,10 +5561,10 @@
    50700
   ],
   "jp": "^Cffff60ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Butch[Cffffff][n]\"Huh, a fishhook? Ah, ow, ow, ow, ow!\"",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5576,7 +5576,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5597,10 +5597,10 @@
    51104
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"There, now you're all set.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5612,7 +5612,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5633,10 +5633,10 @@
    51492
   ],
   "jp": "^Cffff60ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Butch[Cffffff][n]\"It hurts, Chiru-chan. The inside of my mouth really, really hurts.\"",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5648,7 +5648,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5660,7 +5660,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5681,10 +5681,10 @@
    51944
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"Off you go, now!\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5696,7 +5696,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5717,10 +5717,10 @@
    52340
   ],
   "jp": "^Cffff60ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Butch[Cffffff][n]\"Eeeeeeeeeek!!\"",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5732,7 +5732,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5753,10 +5753,10 @@
    52736
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"Did we catch something?\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5768,7 +5768,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5789,10 +5789,10 @@
    53124
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"...Not yet.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5804,7 +5804,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5825,10 +5825,10 @@
    53508
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"Maybe we've got one by now.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5840,7 +5840,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5861,10 +5861,10 @@
    53900
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"...Not yet. Maybe it's bad bait.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5876,7 +5876,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5897,10 +5897,10 @@
    54300
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"If this doesn't work, let's go home.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5912,7 +5912,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5933,10 +5933,10 @@
    54700
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"We did it! We've got one, Keroppa!\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5948,7 +5948,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5969,10 +5969,10 @@
    55104
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"...Butch was born to be bait.[wait]Let's ask him to be our bait from now on, too.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5984,7 +5984,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5996,7 +5996,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -6008,7 +6008,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -6029,10 +6029,10 @@
    55592
   ],
   "jp": "^Cffff60ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Keroppa[Cffffff][n]\"Nmomomomomomo.\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6044,7 +6044,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -6065,10 +6065,10 @@
    55984
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"That aside, I want to thank Butch, but where did he go?[wait]Honestly, he's so shy. Well, let's go home.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6080,7 +6080,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -6092,7 +6092,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -6104,7 +6104,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -6116,7 +6116,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -6137,10 +6137,10 @@
    56548
   ],
   "jp": "^Cffff60ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Keroppa[Cffffff][n]\"Nmomomomomo.\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6152,7 +6152,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -6173,10 +6173,10 @@
    56944
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"Maybe I'm not cut out for fishing.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6188,7 +6188,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -6209,10 +6209,10 @@
    57348
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"Fishing sure is boring.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6224,7 +6224,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -6245,10 +6245,10 @@
    57744
   ],
   "jp": "^Cffff60イタチ男^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Weasel Man[Cffffff][n]\"Not catchin' anything, yep-yep?\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6260,7 +6260,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -6281,10 +6281,10 @@
    58136
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"Okay.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6296,7 +6296,7 @@
   "en": "",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -6317,10 +6317,10 @@
    58512
   ],
   "jp": "^Cffff60イタチ男^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Weasel Man[Cffffff][n]\"That's 'cause you're bad at it, yep-yep.\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6332,7 +6332,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -6353,10 +6353,10 @@
    58920
   ],
   "jp": "^Cffff60イタチ男^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Weasel Man[Cffffff][n]\"Ooh, got another one, yep-yep!\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6368,7 +6368,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -6389,10 +6389,10 @@
    59316
   ],
   "jp": "^Cffff60イタチ男^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Weasel Man[Cffffff][n]\"Could be that rod of yours is no good, yep-yep.\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6404,7 +6404,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -6416,7 +6416,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -6437,10 +6437,10 @@
    59752
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"My rod?\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6452,7 +6452,7 @@
   "en": "",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -6473,10 +6473,10 @@
    60128
   ],
   "jp": "^Cffff60イタチ男^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Weasel Man[Cffffff][n]\"Yep-yep. If you want, I could lend you this rod here, yep-yep.\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6488,7 +6488,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -6500,7 +6500,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -6521,10 +6521,10 @@
    60588
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"Huh? Really?\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6536,7 +6536,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -6557,10 +6557,10 @@
    60976
   ],
   "jp": "^Cffff60イタチ男^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Weasel Man[Cffffff][n]\"Not for free, though, yep-yep. Any fish you catch with my rod, you buy from me for 100 gold apiece, yep-yep.[wait]If that's okay with you, I'll lend it to you, yep-yep.\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6572,7 +6572,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -6584,7 +6584,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -6596,7 +6596,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -6608,7 +6608,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -6617,10 +6617,10 @@
    61576
   ],
   "jp": "それでも借りる^mそれなら借りない^m",
-  "en": "",
+  "en": "Borrow it anyway[n]Don't borrow it, then",
   "max": 34,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6641,10 +6641,10 @@
    61884
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"Who needs a rod like that?\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6656,7 +6656,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -6677,10 +6677,10 @@
    62276
   ],
   "jp": "^Cffff60イタチ男^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Weasel Man[Cffffff][n]\"That so, yep-yep? Then suit yourself, yep-yep.\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6692,7 +6692,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -6704,7 +6704,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -6725,10 +6725,10 @@
    62720
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"Maybe the bait's no good.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6740,7 +6740,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -6761,10 +6761,10 @@
    63120
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"All right. I accept your terms.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6776,7 +6776,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -6797,10 +6797,10 @@
    63524
   ],
   "jp": "^Cffff60イタチ男^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Weasel Man[Cffffff][n]\"Hee hyo hyo hyo. Now you're talkin', yep-yep.[wait]Okay, let's swap rods, yep-yep.\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6812,7 +6812,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -6824,7 +6824,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -6836,7 +6836,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -6857,10 +6857,10 @@
    64024
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"This rod's no good either!\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6872,7 +6872,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -6893,10 +6893,10 @@
    64416
   ],
   "jp": "^Cffff60イタチ男^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Weasel Man[Cffffff][n]\"No good rushin' it, yep-yep.\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6908,7 +6908,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -6929,10 +6929,10 @@
    64812
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"It IS no good, if I can't catch something right away.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6944,7 +6944,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -6965,10 +6965,10 @@
    65212
   ],
   "jp": "^Cffff60イタチ男^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Weasel Man[Cffffff][n]\"Ooh! Got one, yep-yep!\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6980,7 +6980,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -7001,10 +7001,10 @@
    65608
   ],
   "jp": "^Cffff60イタチ男^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Weasel Man[Cffffff][n]\"Hee hyo hyo hyo, maybe it's not the rod after all, yep-yep. Maybe I'm just that good, yep-yep.\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7016,7 +7016,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -7028,7 +7028,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -7040,7 +7040,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -7061,10 +7061,10 @@
    66104
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"If I recall, you're supposed to buy any fish caught with my rod for 500 gold, aren't you?\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7076,7 +7076,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -7088,7 +7088,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -7100,7 +7100,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -7121,10 +7121,10 @@
    66596
   ],
   "jp": "^Cffff60イタチ男^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Weasel Man[Cffffff][n]\"......\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7136,7 +7136,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -7157,10 +7157,10 @@
    66980
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"Hm? That was the deal, if I recall, wasn't it?\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7172,7 +7172,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -7193,10 +7193,10 @@
    67384
   ],
   "jp": "^Cffff60イタチ男^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Weasel Man[Cffffff][n]\"Give the stupid talk a rest, yep-yep. You can't go blamin' the rod for...\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7208,7 +7208,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -7220,7 +7220,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -7241,10 +7241,10 @@
    67832
   ],
   "jp": "^Cffff60イタチ男^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Weasel Man[Cffffff][n]\"Yeeeeeeeeowch!!\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7256,7 +7256,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -7277,10 +7277,10 @@
    68236
   ],
   "jp": "^Cffff60イタチ男^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Weasel Man[Cffffff][n]\"O-Okay, okay, yep-yep. You can have this fish, yep-yep. S-So let go of me, yep-yep!\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7292,7 +7292,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -7304,7 +7304,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -7316,7 +7316,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -7337,10 +7337,10 @@
    68724
   ],
   "jp": "^Cffff60イタチ男^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Weasel Man[Cffffff][n]\"Huff, huff, huff... Never should've done business with that Chiru, yep-yep.[wait]Sheesh, it's just one kick in the teeth after another, yep-yep. Here!\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7352,7 +7352,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -7364,7 +7364,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -7376,7 +7376,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -7388,7 +7388,7 @@
   "en": "",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -7409,10 +7409,10 @@
    69280
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"All of them.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7424,7 +7424,7 @@
   "en": "",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -7445,10 +7445,10 @@
    69656
   ],
   "jp": "^Cffff60イタチ男^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Weasel Man[Cffffff][n]\"Quit foolin' around, yep-yep. That's the only one I caught with your rod, yep-yep!\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7460,7 +7460,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -7472,7 +7472,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -7493,10 +7493,10 @@
    70120
   ],
   "jp": "^Cffff60イタチ男^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Weasel Man[Cffffff][n]\"O-Okay, yep-yep. You can have 'em all, yep-yep. Just don't bite me, yep-yep!\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7508,7 +7508,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -7520,7 +7520,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -7541,10 +7541,10 @@
    70580
   ],
   "jp": "^Cffff60イタチ男^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Weasel Man[Cffffff][n]\"...Sheesh, honestly. I can't take this, yep-yep.\"",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7556,7 +7556,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -7577,10 +7577,10 @@
    70988
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"Weasel Man almost had us fooled there, Keroppa.[wait]We'll have to be more careful from now on.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7592,7 +7592,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -7604,7 +7604,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -7616,7 +7616,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -7637,10 +7637,10 @@
    71496
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"Oh my!? What's all this? When did all these fish get here...?\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7652,7 +7652,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -7664,7 +7664,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -7685,10 +7685,10 @@
    71948
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"How strange. There's nobody around, just the fish. It must have been God.[wait]I'm such a good girl that God gave them to me.[wait]Isn't that nice, Keroppa?\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7700,7 +7700,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -7712,7 +7712,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -7724,7 +7724,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -7736,7 +7736,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -7757,10 +7757,10 @@
    72516
   ],
   "jp": "^Cffff60チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff60]Chiru[Cffffff][n]\"Fishing sure is fun. Come on, Keroppa, let's go home.\"",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7772,7 +7772,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -7784,7 +7784,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

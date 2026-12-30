@@ -29,10 +29,10 @@
    1116
   ],
   "jp": "いや、別に用なんてないぜ。^m",
-  "en": "",
+  "en": "Nah, I don't need ya for anything. Just... had a feelin' that if I was here, I'd run into ya.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    1364
   ],
   "jp": "…あ、そうなんですか^L",
-  "en": "",
+  "en": "...Oh, I see.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    1592
   ],
   "jp": "……お前、今度は^Cffff00日比野まこと^C808080と勝負^m",
-  "en": "",
+  "en": "......You're up against [Cffff00]Makoto Hibino[/] next, right? Don't slack off on gettin' ready. She's a tough one.",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    1856
   ],
   "jp": "…は、はい！^L",
-  "en": "",
+  "en": "...Y-Yes!",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    2076
   ],
   "jp": "じゃあな…！^L",
-  "en": "",
+  "en": "See ya...!",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

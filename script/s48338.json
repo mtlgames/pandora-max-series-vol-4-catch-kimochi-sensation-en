@@ -29,10 +29,10 @@
    1816
   ],
   "jp": "ねえ…？^m",
-  "en": "",
+  "en": "Say...? Do you really mean to go to the student council room?",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    2000
   ],
   "jp": "……なんですか、いきなり？^L",
-  "en": "",
+  "en": "......Where's this coming from?",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    2336
   ],
   "jp": "そんなに怖い顔しないでちょうだい。^m",
-  "en": "",
+  "en": "Now, don't make such a scary face, sweetie. I only want to hear how determined you are.",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    2580
   ],
   "jp": "決意も何も、^m",
-  "en": "",
+  "en": "Determined or not, I'm going to settle things with the president. ......That's all there is to it.",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    3000
   ],
   "jp": "あらぁ、怖い。^m",
-  "en": "",
+  "en": "Ooh, scary. That's the face of someone who suspects I'll betray him at the last minute.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    3364
   ],
   "jp": "…侮辱だわ、^m",
-  "en": "",
+  "en": "...I'm insulted, being thought of like that.",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,7 +236,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    3560
   ],
   "jp": "それじゃまるでこのあたしが、^m",
-  "en": "",
+  "en": "Why, it makes me sound as if I were attached to this academy and its student council.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -260,7 +260,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -272,7 +272,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -281,10 +281,10 @@
    3816
   ],
   "jp": "冗談じゃないわ^L",
-  "en": "",
+  "en": "Perish the thought.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    3952
   ],
   "jp": "えっ？^L",
-  "en": "",
+  "en": "Huh?",
   "max": 8,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -341,10 +341,10 @@
    5756
   ],
   "jp": "あたしが興味を持っているのは、君よ。^m",
-  "en": "",
+  "en": "The one I'm interested in is you, sweetie. Your type is a rare find these days. I do love a boy with energy♥",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -356,7 +356,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -368,7 +368,7 @@
   "en": "",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -377,10 +377,10 @@
    6056
   ],
   "jp": "安心していいわよ。^m",
-  "en": "",
+  "en": "You can relax. I won't betray you. But I won't be helping you, either.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -392,7 +392,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -404,7 +404,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
    6316
   ],
   "jp": "君と行動をともにして、^m",
-  "en": "",
+  "en": "I just want to stay by your side and watch over you.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -428,7 +428,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -449,10 +449,10 @@
    6508
   ],
   "jp": "ゆ…きしろ…先生？^L",
-  "en": "",
+  "en": "Yu... Yukishiro... sensei?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -473,10 +473,10 @@
    6720
   ],
   "jp": "ねえ…？^m",
-  "en": "",
+  "en": "Hmm...? You do understand, don't you♥",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -488,7 +488,7 @@
   "en": "",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -509,10 +509,10 @@
    8028
   ],
   "jp": "…あら、固まっちゃった。^M",
-  "en": "",
+  "en": "...Oh my, he's gone all stiff.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -521,10 +521,10 @@
    8508
   ],
   "jp": "可愛いのねえ^Cff70ff♥^C808080^m",
-  "en": "",
+  "en": "Aren't you adorable♥ ......Could it be you've never gone out with a girl before?",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -536,7 +536,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -548,7 +548,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -569,10 +569,10 @@
    8760
   ],
   "jp": "せ…先生には関係ないでしょっ！^L",
-  "en": "",
+  "en": "Th... That's none of your business, Sensei!",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,10 +593,10 @@
    9308
   ],
   "jp": "もう…やあねえ、怒鳴ったりして。^m",
-  "en": "",
+  "en": "Honestly... No need to shout, sweetie. Why not save some of that energy for later? It's a long way to go, you know.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -608,7 +608,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -620,7 +620,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -641,10 +641,10 @@
    9556
   ],
   "jp": "だっ…誰がさせてるんですかっ！^L",
-  "en": "",
+  "en": "Wh... Whose fault do you think it is!?",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -665,10 +665,10 @@
    10104
   ],
   "jp": "うふふ、可愛い^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": "Hee hee, so cute♥",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -689,10 +689,10 @@
    10256
   ],
   "jp": "^B……………っ‼^b^L",
-  "en": "",
+  "en": "[dim]...............!![/dim]",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -713,10 +713,10 @@
    10468
   ],
   "jp": "あら、怒ったの？^L",
-  "en": "",
+  "en": "Oh my, are you angry?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -737,10 +737,10 @@
    10604
   ],
   "jp": "………………^L",
-  "en": "",
+  "en": "......",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -761,10 +761,10 @@
    11132
   ],
   "jp": "ちょっと…からかい過ぎたかしら…^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": "Maybe I teased him... just a bit too much...♥",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

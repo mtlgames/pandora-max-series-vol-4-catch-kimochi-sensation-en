@@ -5,10 +5,10 @@
    2156
   ],
   "jp": "^Cffffff間違い探しをする",
-  "en": "",
+  "en": "[Cffffff]Spot the Difference",
   "max": 24,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,10 +17,10 @@
    2200
   ],
   "jp": "^Cffffffプロフィールを聞く",
-  "en": "",
+  "en": "[Cffffff]Ask for Her Profile",
   "max": 26,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29,10 +29,10 @@
    2244
   ],
   "jp": "^C404040プロフィールを聞く",
-  "en": "",
+  "en": "[C404040]Ask for Her Profile",
   "max": 26,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -66,40 +66,40 @@
    1776
   ],
   "jp": "瀬戸えりか、１５歳^m１月７日生まれのＡ型よ。",
-  "en": "",
+  "en": "Erika Seto, age 15. Born January 7th, blood type A.",
   "max": 44,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "s28263_0b0a4",
   "ptr": [],
   "jp": "ゲームでもして遊ばない？",
-  "en": "",
+  "en": "Want to play a game or something?",
   "max": 24,
   "box": "literal",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "s28263_0b0c0",
   "ptr": [],
   "jp": "間違い探しの説明をするから、^mちゃんと聞いといてね。^S^m最初に、元になる家具の配置が^m３秒間表示されるわ。^S^m",
-  "en": "",
+  "en": "I'm going to explain Spot the Difference, so pay attention, got it?[sync][n]First, you'll see the original furniture arrangement for 3 seconds.",
   "max": 110,
   "box": "literal",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "s28263_0b130",
   "ptr": [],
   "jp": "その後に、最初と家具の配置の違う^m部屋が表示されるから、^S^mカーソルを動かして間違っている所で^m○ボタンを押してね。^S^m間違いは３ヵ所、^m制限時間は３０秒よ。",
-  "en": "",
+  "en": "After that, you'll see the room with some of the furniture changed.[sync][n]Move the cursor to anything that's different and press the ○ button.[sync][n]There are 3 differences, and the time limit is 30 seconds.",
   "max": 158,
   "box": "literal",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,10 +108,10 @@
    3176
   ],
   "jp": "間違い探しに挑戦するのね。^mがんばって！",
-  "en": "",
+  "en": "So you're going to try Spot the Difference. Good luck!",
   "max": 40,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,10 +120,10 @@
    3628
   ],
   "jp": "正しい配置は覚えた？^mそれじゃあ始めるわよ。",
-  "en": "",
+  "en": "Did you memorize the right arrangement? Okay, let's get started.",
   "max": 44,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,10 +132,10 @@
    5780
   ],
   "jp": "なかなかやるじゃない。^m全部正解よ。",
-  "en": "",
+  "en": "Hey, you're not half bad. You got them all.",
   "max": 36,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -144,10 +144,10 @@
    6500
   ],
   "jp": "残念だったわね、^mまた挑戦してよ。",
-  "en": "",
+  "en": "Well, that's a shame. You'd better try again.",
   "max": 34,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -156,10 +156,10 @@
    8004
   ],
   "jp": "わたしのお気に入りのテディベアよ。^m限定物で手に入れるのには、ずいぶん^m苦労したわ。",
-  "en": "",
+  "en": "That's my favorite teddy bear. It's a limited edition, and I went through a LOT of trouble to get it.",
   "max": 84,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -168,10 +168,10 @@
    8384
   ],
   "jp": "ベッド周りのファブリックは、^mミントグリーンで統一したの。^mさわやかな感じがするでしょう？",
-  "en": "",
+  "en": "I did all the bedding in mint green. It makes the place feel nice and fresh, don't you think?",
   "max": 90,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -180,10 +180,10 @@
    8764
   ],
   "jp": "アンティークな家具って、^m落ち着いた雰囲気でいいわよね。",
-  "en": "",
+  "en": "Antique furniture has such a relaxing feel to it. You can't beat it.",
   "max": 56,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -192,10 +192,10 @@
    9144
   ],
   "jp": "鏡台よ。お化粧とかしなくても、^mやっぱりこれくらい持ってないとね。",
-  "en": "",
+  "en": "It's a vanity. Even if I don't wear makeup, a girl's got to have at least this much.",
   "max": 66,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,10 +204,10 @@
    9524
   ],
   "jp": "ここにはね、テディベアの絵本なんか^mが置いてあるの。^mそれ以外の本もあるけどね。",
-  "en": "",
+  "en": "This is where I keep my teddy bear picture books and things. I DO have other books, too, you know.",
   "max": 80,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,10 +216,10 @@
    9904
   ],
   "jp": "テディベアのポスターよ。^mかわいいでしょ。",
-  "en": "",
+  "en": "It's a teddy bear poster. Cute, right?",
   "max": 42,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -228,10 +228,10 @@
    10284
   ],
   "jp": "テディベアよ。^mこれは、自分で買った物なの。",
-  "en": "",
+  "en": "It's a teddy bear. This one I bought for myself.",
   "max": 44,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -17,10 +17,10 @@
    2532
   ],
   "jp": "美術室には、^m",
-  "en": "",
+  "en": "In the art room, [Cffff00]Makoto[/] and [Cffff00]Seigo[/] were waiting for him.",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 66,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    3576
   ],
   "jp": "待ちくたびれたよ。^m",
-  "en": "",
+  "en": "Mako got tired of waiting! Okay, we're starting now.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

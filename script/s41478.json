@@ -17,10 +17,10 @@
    540
   ],
   "jp": "まだ時間はあるけど…。^m",
-  "en": "",
+  "en": "I've still got some time... Should I just head to the gym already?",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1348
   ],
   "jp": "まだ行かない^m",
-  "en": "",
+  "en": "Not yet",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    1572
   ],
   "jp": "行く^m",
-  "en": "",
+  "en": "Go",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    2528
   ],
   "jp": "…よし、体育館へ行こう^L",
-  "en": "",
+  "en": "...All right, off to the gym.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

@@ -17,10 +17,10 @@
    1404
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29,10 +29,10 @@
    1456
   ],
   "jp": "あら、新入生ね。^m",
-  "en": "",
+  "en": "Oh my, a new student. Have you come to borrow a book?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    2380
   ],
   "jp": "ここの本はもう読み終わりました^m",
-  "en": "",
+  "en": "I've already read every book in here",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    2624
   ],
   "jp": "オレ、本は読まない主義ですから^m",
-  "en": "",
+  "en": "I don't read books, on principle",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    3652
   ],
   "jp": "ここの本はもう読み終わりました^m",
-  "en": "",
+  "en": "I've already read every book in here",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    3896
   ],
   "jp": "オレ、本は読まない主義ですから^m",
-  "en": "",
+  "en": "I don't read books, on principle",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    4140
   ],
   "jp": "どこかで、会いませんでした？^m",
-  "en": "",
+  "en": "Haven't we met somewhere before?",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

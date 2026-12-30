@@ -29,10 +29,10 @@
    1808
   ],
   "jp": "よっしゃ、次は３階だ！^L",
-  "en": "",
+  "en": "All riiight, next up's the 3rd floor!",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1952
   ],
   "jp": "元気ですね、センパイ^L",
-  "en": "",
+  "en": "You sure are full of energy, Senpai.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    2164
   ],
   "jp": "おう、今までのところ、^m",
-  "en": "",
+  "en": "Yeah, 'cause you've been takin' on every single one of 'em so far. If you're tired, wanna tag me in?",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    2420
   ],
   "jp": "ははは…いいですよ^C00ffff；^C808080^m",
-  "en": "",
+  "en": "Ha ha ha... No, that's okay.[gloom] That's not why I brought you along, [Cffff00]Hinata[/]-senpai.",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    2892
   ],
   "jp": "ちぇーっ！　そうかぁ？^L",
-  "en": "",
+  "en": "Aw, maaan! For real?",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    3036
   ],
   "jp": "はい、そうです！^L",
-  "en": "",
+  "en": "Yes, for real!",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    3172
   ],
   "jp": "………………^L",
-  "en": "",
+  "en": "......",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    3304
   ],
   "jp": "まあまあ、オレに何かあったら、^m",
-  "en": "",
+  "en": "Now, now. If anything happens to me, you can take it from there.",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -260,7 +260,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -281,10 +281,10 @@
    3892
   ],
   "jp": "なんだ、そういうことか^Cff70ff♥^C808080^M",
-  "en": "",
+  "en": "Oh, so that's the deal♥",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,10 +293,10 @@
    4064
   ],
   "jp": "よっしゃ、任しときな。^m",
-  "en": "",
+  "en": "All riiight, leave it to me. Hell, feel free to go down any time now♥",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -308,7 +308,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -320,7 +320,7 @@
   "en": "",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -341,10 +341,10 @@
    4856
   ],
   "jp": "そ、そりゃねえよ…^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "N-Now that's just cold...[sweat]",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -377,10 +377,10 @@
    6160
   ],
   "jp": "…んんっ？^m",
-  "en": "",
+  "en": "...Hmm? You say somethin'...?",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -392,7 +392,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
    6336
   ],
   "jp": "……なんでもありません^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "......No, nothing.[sweat]",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

@@ -29,10 +29,10 @@
    2060
   ],
   "jp": "ちょっと…！^m",
-  "en": "",
+  "en": "Excuse me...! What do you mean, 'playing at duels'!?",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    2256
   ],
   "jp": "こいつが、どれだけ真剣に勝負^m",
-  "en": "",
+  "en": "You know perfectly well how seriously he's taken every single one of them!!",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    2916
   ],
   "jp": "ああ、よく知ってるさ。^m",
-  "en": "",
+  "en": "Yeah, I know. ...But this duel's a little different.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    3116
   ],
   "jp": "どう違うっていうんだ⁉^L",
-  "en": "",
+  "en": "Different how!?",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

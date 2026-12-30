@@ -17,10 +17,10 @@
    608
   ],
   "jp": "…あれ？　入口のところに誰かいる。^m",
-  "en": "",
+  "en": "...Huh? Somebody's at the entrance. From behind, it looks like......",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    3336
   ],
   "jp": "あ…………^L",
-  "en": "",
+  "en": "Ah.........",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    3468
   ],
   "jp": "^Cffff00市松^C808080センパイ…？^m",
-  "en": "",
+  "en": "[Cffff00]Ichimatsu[/]-senpai...? What a coincidence, running into you in a place like this.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    4008
   ],
   "jp": "…………ええ^L",
-  "en": "",
+  "en": ".........Indeed.",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    4140
   ],
   "jp": "どうかしたんですか？^L",
-  "en": "",
+  "en": "Is something wrong?",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    4584
   ],
   "jp": "…………何が、ですの？^L",
-  "en": "",
+  "en": ".........Is what wrong, may I ask?",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    4728
   ],
   "jp": "い、いや^C00ffff；^C808080　なんかオレに^m",
-  "en": "",
+  "en": "N-No, I mean[gloom] I just thought maybe you needed me for something...",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,7 +224,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    5008
   ],
   "jp": "…いいえ、何もありませんわ^L",
-  "en": "",
+  "en": "...No. I need nothing at all.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    5156
   ],
   "jp": "はあ……^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "Huh......[sweat]",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,10 +293,10 @@
    5608
   ],
   "jp": "………では、さようなら^L",
-  "en": "",
+  "en": ".........Then I bid you good day.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,10 +317,10 @@
    5752
   ],
   "jp": "あ、さよなら…^L",
-  "en": "",
+  "en": "Oh, goodbye...",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -341,10 +341,10 @@
    6904
   ],
   "jp": "…どうしたんだろう？^L",
-  "en": "",
+  "en": "...I wonder what's up with her?",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -365,10 +365,10 @@
    8912
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -377,10 +377,10 @@
    8964
   ],
   "jp": "あ…………^L",
-  "en": "",
+  "en": "Ah.........",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -401,10 +401,10 @@
    9096
   ],
   "jp": "……え？^m",
-  "en": "",
+  "en": "......Huh? Uhh, I'm sorry, who are you again?",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -416,7 +416,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -425,10 +425,10 @@
    9480
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,10 +437,10 @@
    9532
   ],
   "jp": "………………^L",
-  "en": "",
+  "en": "......",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -461,10 +461,10 @@
    9664
   ],
   "jp": "…すみません、どこかで会ったような^m",
-  "en": "",
+  "en": "...I'm sorry, I feel like we've met somewhere, but I just can't quite remember.........",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,7 +476,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -488,7 +488,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -509,10 +509,10 @@
    9992
   ],
   "jp": "わたくしは^Cffff00市松ちづる^C808080、^m",
-  "en": "",
+  "en": "I am [Cffff00]Chizuru Ichimatsu[/], a third-year student.",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -524,7 +524,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -545,10 +545,10 @@
    10196
   ],
   "jp": "あ、オレは^Cffff00^N00^N01^C808080です^L",
-  "en": "",
+  "en": "Oh, I'm [Cffff00][name] [family][/].",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -569,10 +569,10 @@
    10428
   ],
   "jp": "ええ…存じ上げておりますわ^L",
-  "en": "",
+  "en": "Yes... I am aware of who you are.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,10 +593,10 @@
    10576
   ],
   "jp": "えっ？　なんでですか？^L",
-  "en": "",
+  "en": "Huh? How come?",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -617,10 +617,10 @@
    11024
   ],
   "jp": "それは……………^L",
-  "en": "",
+  "en": "That is because............",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -641,10 +641,10 @@
    11160
   ],
   "jp": "あの…どうかしましたか？^m",
-  "en": "",
+  "en": "Um... is something wrong? You don't seem like yourself.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -656,7 +656,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -677,10 +677,10 @@
    11864
   ],
   "jp": "…いいえ。^m",
-  "en": "",
+  "en": "...Not at all. I have just remembered a matter I must attend to, so if you will excuse me.",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -692,7 +692,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -704,7 +704,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -737,10 +737,10 @@
    13428
   ],
   "jp": "…オレも行くか^L",
-  "en": "",
+  "en": "...Guess I'll get going too.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -761,10 +761,10 @@
    14188
   ],
   "jp": "わたくしは^Cffff00市松ちづる^C808080、^m",
-  "en": "",
+  "en": "I am [Cffff00]Chizuru Ichimatsu[/], a third-year student.",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -776,7 +776,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

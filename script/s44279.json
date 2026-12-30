@@ -29,10 +29,10 @@
    1796
   ],
   "jp": "あれっ、^Cffff00瀬戸^C808080？^m",
-  "en": "",
+  "en": "Huh, [Cffff00]Seto[/]? What're you doing in a place like this?",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    2084
   ],
   "jp": "うるさいわね！^m",
-  "en": "",
+  "en": "Oh, be quiet! Where I go is my own business!",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    2316
   ],
   "jp": "そりゃあ、そうだけどさ…^L",
-  "en": "",
+  "en": "Well, yeah, but...",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    3468
   ],
   "jp": "あたしだって、^m",
-  "en": "",
+  "en": "Even I want to be alone sometimes! So just leave me alone...!!",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    4436
   ],
   "jp": "な…なんなんだよ……^C00ffff◇^C808080^m",
-  "en": "",
+  "en": "Wh... What was that about......[sweat] Did I say something wrong?",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

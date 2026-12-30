@@ -17,10 +17,10 @@
    1328
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29,10 +29,10 @@
    1380
   ],
   "jp": "おう、なんだ新入生だな？^m",
-  "en": "",
+  "en": "Yo, you're a new student, ain'tcha? Here to sign up for a club? A real man goes for sports, right? Sports!",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    2352
   ],
   "jp": "まだ、決めてません^m",
-  "en": "",
+  "en": "I haven't decided yet",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    2584
   ],
   "jp": "オレ、身体が弱いので…^m",
-  "en": "",
+  "en": "I've got a weak constitution, so...",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    3604
   ],
   "jp": "まだ、決めてません^m",
-  "en": "",
+  "en": "I haven't decided yet",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    3836
   ],
   "jp": "オレ、身体が弱いので…^m",
-  "en": "",
+  "en": "I've got a weak constitution, so...",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    4072
   ],
   "jp": "前にも、ここで会いましたよね？^m",
-  "en": "",
+  "en": "We've met here before, haven't we?",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

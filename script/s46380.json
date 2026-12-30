@@ -17,10 +17,10 @@
    552
   ],
   "jp": "あれ…？　^Cffff00しずく^C808080のヤツ、^m",
-  "en": "",
+  "en": "Huh...? [Cffff00]Shizuku[/] said she'd wait here for me, but I don't see her anywhere...",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1892
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    1944
   ],
   "jp": "あの～ご主人様？^L",
-  "en": "",
+  "en": "Um, Master?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    2528
   ],
   "jp": "うわぁっ！^m",
-  "en": "",
+  "en": "Waaah! Don't pop out of nowhere like that, you scared me![gloom]",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 54,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    3292
   ],
   "jp": "あっ、すみません^C00ffff；^C808080^m",
-  "en": "",
+  "en": "Oh, forgive me![gloom] Then... is your business concluded, Master?",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    3504
   ],
   "jp": "い、いや…それが、まだなんだ^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "N-No... Actually, not yet[sweat]",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    4336
   ],
   "jp": "それでは、もうしばらくの間、^m",
-  "en": "",
+  "en": "In that case, I shall wait here for you a while longer.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    4696
   ],
   "jp": "…ああ、悪いな^L",
-  "en": "",
+  "en": "...Yeah, sorry about this.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
    5068
   ],
   "jp": "いいえ、お気になさらないでください^Cff70ff♥^C808080^m",
-  "en": "",
+  "en": "Oh no, please think nothing of it♥ I am quite used to waiting in hiding. Well then......!",
   "max": 54,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -272,7 +272,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    6304
   ],
   "jp": "………………^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "......[sweat]",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

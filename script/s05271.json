@@ -17,10 +17,10 @@
    420
   ],
   "jp": "^WFFFF弊社製^m",
-  "en": "",
+  "en": "In our title 'PANDORA MAX SERIES VOL. 2: Mansion of the Calling Dead', we have found a bug that freezes the game after the ending, just before data is saved. As a result, one of the extras, 'Side Story 2', cannot be viewed.",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    844
   ],
   "jp": "そこで誠に勝手ながら、対応策として、^m",
-  "en": "",
+  "en": "To correct this, we have taken the liberty of letting you use this menu to raise your completion rate in 'Mansion of the Calling Dead', so that 'Side Story 2' can be viewed.[n]* Other parameters may also change slightly as a result. We appreciate your understanding.",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 8,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    1416
   ],
   "jp": "『死者の呼ぶ館』のデータが入った^mメモリーカードを挿入してください。^m達成率上昇を行いますか？^m",
-  "en": "",
+  "en": "Insert the memory card with your 'Mansion of the Calling Dead' data. Raise the completion rate?",
   "max": 96,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    1736
   ],
   "jp": "使用するメモリーカード差込口を選択し^mて下さい。",
-  "en": "",
+  "en": "Select the memory card slot to use.",
   "max": 48,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    2120
   ],
   "jp": "メモリーカードをチェック中です。^m絶対に抜かないで下さい。",
-  "en": "",
+  "en": "Checking the memory card. Do not remove it.",
   "max": 58,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    2492
   ],
   "jp": "「死者の呼ぶ館」を検索中",
-  "en": "",
+  "en": "Searching for 'Mansion of the Calling Dead'",
   "max": 24,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    2772
   ],
   "jp": "メモリーカードから、データを読み込ん^mでいます。絶対に抜かないで下さい。",
-  "en": "",
+  "en": "Loading data from the memory card. Do not remove it.",
   "max": 72,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
    3304
   ],
   "jp": "このデータでよろしいですか？",
-  "en": "",
+  "en": "Is this the right data?",
   "max": 28,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    3552
   ],
   "jp": "データを書き込んでいます。^m絶対に抜かないでください。",
-  "en": "",
+  "en": "Writing data. Do not remove the memory card.",
   "max": 54,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,10 +281,10 @@
    3776
   ],
   "jp": "データのコンバートが終了しました。",
-  "en": "",
+  "en": "Data conversion is complete.",
   "max": 34,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,10 +293,10 @@
    13748
   ],
   "jp": "「死者の呼ぶ館」のデータが^m見つかりませんでした。",
-  "en": "",
+  "en": "No 'Mansion of the Calling Dead' data was found.",
   "max": 50,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    13984
   ],
   "jp": "読み込んだデータは、正しく保存されて^mいないので使用できません。",
-  "en": "",
+  "en": "The loaded data was not saved correctly and cannot be used.",
   "max": 64,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,10 +317,10 @@
    14236
   ],
   "jp": "データの書き込みに失敗しました。",
-  "en": "",
+  "en": "Failed to write the data.",
   "max": 32,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
    14456
   ],
   "jp": "読み込みに失敗しました。",
-  "en": "",
+  "en": "Failed to load the data.",
   "max": 24,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -341,10 +341,10 @@
    14684
   ],
   "jp": "書き込み途中にメモリーカードが抜かれ^mた為、書き込みに失敗しました。",
-  "en": "",
+  "en": "Writing failed because the memory card was removed partway.",
   "max": 68,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -353,10 +353,10 @@
    14952
   ],
   "jp": "読み込み途中にメモリーカードが抜かれ^mた為、読み込みに失敗しました。",
-  "en": "",
+  "en": "Loading failed because the memory card was removed partway.",
   "max": 68,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -365,10 +365,10 @@
    15208
   ],
   "jp": "メモリカードが一杯です。",
-  "en": "",
+  "en": "The memory card is full.",
   "max": 24,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -377,10 +377,10 @@
    15420
   ],
   "jp": "メモリカードが一杯です。",
-  "en": "",
+  "en": "The memory card is full.",
   "max": 24,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -389,10 +389,10 @@
    15632
   ],
   "jp": "フォーマットされていないメモリーカー^mドがセットされています。",
-  "en": "",
+  "en": "The memory card inserted is not formatted.",
   "max": 62,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -401,10 +401,10 @@
    15880
   ],
   "jp": "メモリーカードが差し込まれていません。",
-  "en": "",
+  "en": "No memory card is inserted.",
   "max": 38,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
    16104
   ],
   "jp": "使用されているメモリーカードは正しく^m認識できませんでした。",
-  "en": "",
+  "en": "The memory card in use could not be recognized correctly.",
   "max": 60,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -425,10 +425,10 @@
    16380
   ],
   "jp": "メモリーカードを入れ替えて下さい。",
-  "en": "",
+  "en": "Please switch memory cards.",
   "max": 34,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,20 +437,20 @@
    17420
   ],
   "jp": "指定のデータを読み込んでいいですか？",
-  "en": "",
+  "en": "Load the selected data?",
   "max": 36,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "s05271_06424",
   "ptr": [],
   "jp": "死者の呼ぶ館^m主人　公名　　ＴＩＭＥ　００：００：００",
-  "en": "",
+  "en": "Mansion of the Calling Dead[n]Hero Name  TIME 00:00:00",
   "max": 54,
   "box": "literal",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

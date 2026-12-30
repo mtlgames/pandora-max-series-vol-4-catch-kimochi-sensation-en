@@ -29,10 +29,10 @@
    1160
   ],
   "jp": "…そんなことより、^m",
-  "en": "",
+  "en": "...Never mind that. Haven't we met here before?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1656
   ],
   "jp": "そうだったか？^M",
-  "en": "",
+  "en": "Did we?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    2244
   ],
   "jp": "……う～ん。^m",
-  "en": "",
+  "en": "......Hmmm. Sorry, it's not comin' to me.",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    2424
   ],
   "jp": "い、いえ…気にしないでください^C00ffff；^C808080^L",
-  "en": "",
+  "en": "N-No... please don't worry about it[gloom]",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    3104
   ],
   "jp": "…っと、ごまかすな！^M",
-  "en": "",
+  "en": "...Hey, don't change the subject!",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    3256
   ],
   "jp": "ネタは上がってんだからな‼^m",
-  "en": "",
+  "en": "I've got the goods on ya!! You don't like how the student council president does things, do ya?",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    3512
   ],
   "jp": "今の学園の体制を、^m",
-  "en": "",
+  "en": "Aren't you out to smash the way this whole academy's run!?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

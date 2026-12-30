@@ -5,10 +5,10 @@
    2156
   ],
   "jp": "^Cffffff間違い探しをする",
-  "en": "",
+  "en": "[Cffffff]Spot the Difference",
   "max": 24,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,10 +17,10 @@
    2200
   ],
   "jp": "^Cffffffプロフィールを聞く",
-  "en": "",
+  "en": "[Cffffff]Ask for Her Profile",
   "max": 26,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29,10 +29,10 @@
    2244
   ],
   "jp": "^C404040プロフィールを聞く",
-  "en": "",
+  "en": "[C404040]Ask for Her Profile",
   "max": 26,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -66,40 +66,40 @@
    1776
   ],
   "jp": "日比野まこと、１６歳^m１０月２９日生まれのＡＢ型だよ。",
-  "en": "",
+  "en": "Makoto Hibino, 16! Born October 29th, blood type AB!",
   "max": 54,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "s28356_0b2bc",
   "ptr": [],
   "jp": "今日は何をして遊ぶんだ？",
-  "en": "",
+  "en": "What're we gonna play today?",
   "max": 24,
   "box": "literal",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "s28356_0b2d8",
   "ptr": [],
   "jp": "間違い探しの説明をするから、^mちゃんと聞いとけよな。^S^m最初に、元になる家具の配置が^m３秒間表示されるんだ。^S^m",
-  "en": "",
+  "en": "Mako's gonna explain Spot the Difference, so you'd better listen![sync][n]First, you get to see the original furniture arrangement for 3 seconds.",
   "max": 112,
   "box": "literal",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "s28356_0b34c",
   "ptr": [],
   "jp": "その後に、最初と家具の配置の違う^m部屋が表示されるから、^S^mカーソルを動かして間違っている所で^m○ボタンを押す。^S^m間違いは３ヵ所、^m制限時間は３０秒だよ。",
-  "en": "",
+  "en": "Then you see the room with some of the furniture all different.[sync][n]Move the cursor to the stuff that's wrong and push the ○ button.[sync][n]There's 3 differences, and the time limit's 30 seconds!",
   "max": 156,
   "box": "literal",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,10 +108,10 @@
    3176
   ],
   "jp": "間違い探しに挑戦するのか？^mがんばれよな！",
-  "en": "",
+  "en": "You're gonna try Spot the Difference? You'd better do your best!",
   "max": 42,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,10 +120,10 @@
    3628
   ],
   "jp": "正しい配置は覚えたか？^mそんじゃあ始めようぜ。",
-  "en": "",
+  "en": "Did you memorize the right arrangement? Okay, let's go already!",
   "max": 46,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,10 +132,10 @@
    5780
   ],
   "jp": "すごいな、お前。^m全部正解だぞ。",
-  "en": "",
+  "en": "Hey, you're pretty good. You got 'em all!",
   "max": 32,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -144,10 +144,10 @@
    6500
   ],
   "jp": "残念だったな、^mまた挑戦しろよ。",
-  "en": "",
+  "en": "Ha, too bad for you. You'd better try again!",
   "max": 32,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -156,10 +156,10 @@
    8004
   ],
   "jp": "この子はマコの宝物。^m名前はクレオっていうんだ。",
-  "en": "",
+  "en": "This is Mako's treasure. The name's Cleo!",
   "max": 48,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -168,10 +168,10 @@
    8384
   ],
   "jp": "いつも、ここで寝てるんだよ。^mフカフカで気持ちいいんだ。",
-  "en": "",
+  "en": "This is where Mako always sleeps. It's all fluffy and it feels sooo nice.",
   "max": 56,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -180,10 +180,10 @@
    8764
   ],
   "jp": "この中には、マコの服がしまってある^mんだ。上に飾ってるのは、マコのちっ^mちゃい頃の写真だよ。",
-  "en": "",
+  "en": "Mako's clothes are in here. And those up on top are pictures of Mako from way back when she was teeny.",
   "max": 92,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -192,10 +192,10 @@
    9144
   ],
   "jp": "家の中だと、ここにいることが一番^m多いかな…？　マコ、勉強するの好き^mだからさ。お前は、どうなんだ？",
-  "en": "",
+  "en": "When Mako's home, this is probably where she is the most...? 'Cause Mako likes studying. What about you?",
   "max": 100,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,10 +204,10 @@
    9524
   ],
   "jp": "ここにあるのは物理学の研究書だぞ。^mマコは、全部読んじゃったけどな。",
-  "en": "",
+  "en": "These are research books on physics. Mako's already read every single one, though.",
   "max": 68,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,10 +216,10 @@
    9904
   ],
   "jp": "これ、雑誌の付録なんだけど、^m気に入ってるんだ。^mいいよな、宇宙って。",
-  "en": "",
+  "en": "This was a freebie that came with a magazine, but Mako really likes it. Outer space is the best, huh?",
   "max": 70,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -228,10 +228,10 @@
    10284
   ],
   "jp": "サボテンってさ、水をやりすぎると^mいけないんだよ。^m知ってるか？",
-  "en": "",
+  "en": "You're not supposed to give a cactus too much water. Bet you didn't know that, did you?",
   "max": 64,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -17,10 +17,10 @@
    520
   ],
   "jp": "…さすがに放課後だけあって、^m",
-  "en": "",
+  "en": "...It IS after school, I guess. There aren't many teachers left.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    2160
   ],
   "jp": "ああ…まだいたのか。^m",
-  "en": "",
+  "en": "Uh... you're still here? ...Did you, uh, need something?",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    2352
   ],
   "jp": "…あ、別に用なんてないんです。^m",
-  "en": "",
+  "en": "...Oh, I don't need anything. I'm just wandering around a bit.",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    2652
   ],
   "jp": "あ、ああ…それならいいんだ。^m",
-  "en": "",
+  "en": "U-Uh... that's fine, then. Just, uh... you shouldn't come to the staff room if you don't really need anything.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    2904
   ],
   "jp": "あ、すみません。^m",
-  "en": "",
+  "en": "Oh, sorry. I'll leave right now...[gloom]",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    3188
   ],
   "jp": "あ、ああ…^L",
-  "en": "",
+  "en": "U-Uh... right.",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    4404
   ],
   "jp": "さてと…オレも行くか^L",
-  "en": "",
+  "en": "Well... guess I'll get going, too.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

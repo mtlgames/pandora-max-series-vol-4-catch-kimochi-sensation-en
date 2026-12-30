@@ -44,5 +44,65 @@ Side stories (Extras): the 'Seven Mysteries' ghost stories, 'It Began with a Fai
 Tsubomi), 'Legend of Oracle' (Shiori's novel), 'A Day in the Life of an Exam Student', the 'Gocha-Chiru!' fishing cartoon,
 chibi skits, quizzes, and cameos by heroes of other Pandora MAX volumes.
 
-## Script map
-Scene numbers are the `order` column of tbl/units.tsv (5001+ are the finale's alternative endings).
+# Script map
+
+Read by `batches.py chapters`. Scene numbers are the `order` column of tbl/units.tsv (5000+ is the finale's alternative
+scenes); `scripts:` are the extras outside the scene table. "Not story" gets batch reviews only.
+
+## Prologue
+scenes: 45-75
+
+## The Cleaning Rule and Erika
+scenes: 76-128
+
+## Hinata and Shiori
+scenes: 129-166
+
+## The Council Moves
+scenes: 167-204
+
+## Talks Break Down
+scenes: 205-264
+
+## Around the School 1
+scenes: 265-448
+
+## Around the School 2
+scenes: 449-599
+
+## The Showdown Floors
+scenes: 600-753
+
+## Around the School 3
+scenes: 754-965
+
+## Letters and Partings
+scenes: 966-1208
+
+## Endings 1
+scenes: 5000-5020
+
+## Endings 2
+scenes: 5021-5100
+
+## Side Story Seven Mysteries
+scripts: s30109-s30452
+
+## Side Story Fairy Tale and Oracle
+scripts: s30912-s31098
+
+## Chibi Skits
+scripts: s38928 s52391 s54593-s55685 s59770 s61799 s62401
+
+## Cameos and Races
+scripts: s57181-s58209 s58652
+
+## Extras Dramas
+scripts: s59249-s59677 s59841-s60421
+
+## Gocha-Chiru
+scripts: s00187 s03663-s04006
+
+## Not story
+scenes: 0
+scripts: exe s05163-s28448 s38374 s38952-s39217 s58333 s62390

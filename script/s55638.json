@@ -5,10 +5,10 @@
    6264
   ],
   "jp": "うわっ！",
-  "en": "",
+  "en": "Whoa!",
   "max": 8,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,10 +17,10 @@
    6268
   ],
   "jp": "きゃっ！",
-  "en": "",
+  "en": "Eek!",
   "max": 8,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29,10 +29,10 @@
    6272
   ],
   "jp": "す、すみません^C00ffff；^C808080",
-  "en": "",
+  "en": "S-Sorry[gloom]",
   "max": 32,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -41,10 +41,10 @@
    6276
   ],
   "jp": "あ、いえ…",
-  "en": "",
+  "en": "Oh, no problem...",
   "max": 10,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    6280
   ],
   "jp": "…だいじょうぶ^mですか…？^m市松センパイ？",
-  "en": "",
+  "en": "...Are you okay...? Ichimatsu-senpai?",
   "max": 42,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    6284
   ],
   "jp": "…え、ええ",
-  "en": "",
+  "en": "...Y-Yes.",
   "max": 10,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    6288
   ],
   "jp": "…だいじょうぶ^mですか…？",
-  "en": "",
+  "en": "...Are you okay...?",
   "max": 26,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    6292
   ],
   "jp": "…え、ええ",
-  "en": "",
+  "en": "...Y-Yes.",
   "max": 10,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    6296
   ],
   "jp": "オレ…１年の、^m^N00^N01^m…っていいます",
-  "en": "",
+  "en": "I'm... [name] [family], a first-year.",
   "max": 40,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    6300
   ],
   "jp": "…あ、わたくしは、^m^Cffff00市松ちづる^C808080。^m３年生ですわ",
-  "en": "",
+  "en": "...Ah, I am [Cffff00]Chizuru Ichimatsu[/], a third-year.",
   "max": 62,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    6304
   ],
   "jp": "…市松ちづる？^mこの人が、噂に聞く^m生徒会副会長の？",
-  "en": "",
+  "en": "...Chizuru Ichimatsu? THE vice president?",
   "max": 52,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    6308
   ],
   "jp": "…どうか、^mなさいましたか？",
-  "en": "",
+  "en": "...Is something the matter?",
   "max": 28,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    6312
   ],
   "jp": "い、いや別に…^C00ffff；^C808080",
-  "en": "",
+  "en": "N-No, it's nothing...[gloom]",
   "max": 32,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    6316
   ],
   "jp": "あら…？",
-  "en": "",
+  "en": "Oh...?",
   "max": 8,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    6320
   ],
   "jp": "えっ？",
-  "en": "",
+  "en": "Huh?",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    6324
   ],
   "jp": "…ボタンが、^m取れそうですわ",
-  "en": "",
+  "en": "...Your button is about to come off.",
   "max": 28,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    6328
   ],
   "jp": "あ、ホントだ",
-  "en": "",
+  "en": "Oh, so it is.",
   "max": 12,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    6332
   ],
   "jp": "ホントだ、^m…じゃありません！^Lさあ、上着を^m脱いでください",
-  "en": "",
+  "en": "'So it is', indeed![page]Now, take off your jacket.",
   "max": 60,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    6336
   ],
   "jp": "え、ええ！？",
-  "en": "",
+  "en": "H-Huh!?",
   "max": 12,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    6340
   ],
   "jp": "すぐ済みますわ。^mさ、早く…！",
-  "en": "",
+  "en": "It will take but a moment. Quickly, now...!",
   "max": 30,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    6344
   ],
   "jp": "お願いします^mけっこうです",
-  "en": "",
+  "en": "Yes, please[n]No, thank you",
   "max": 26,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
    6348
   ],
   "jp": "あ、ありがとう^mございます…",
-  "en": "",
+  "en": "Th-Thank you, Senpai...",
   "max": 28,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    6352
   ],
   "jp": "……いえ、^m気になさる程のこと^mではありませんわ。^S^mでは、これで…",
-  "en": "",
+  "en": "...No, it is nothing to concern yourself over.[sync][n]Now, if you will excuse me...",
   "max": 68,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,10 +281,10 @@
    6356
   ],
   "jp": "市松センパイって、^m器用な人だよな。^S^m…なんか、^m感心しちゃうよ…",
-  "en": "",
+  "en": "Ichimatsu-senpai's really good with her hands.[sync][n]...I'm kinda impressed...",
   "max": 68,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,10 +293,10 @@
    6360
   ],
   "jp": "…そうですか。^mでは、これで…",
-  "en": "",
+  "en": "...Is that so? Now, if you will excuse me...",
   "max": 30,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    6364
   ],
   "jp": "…悪いこと、^mしちゃったかな…",
-  "en": "",
+  "en": "...Maybe that was mean of me...",
   "max": 30,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,10 +317,10 @@
    6368
   ],
   "jp": "取れかけた^mボタンか……。^S^m市松センパイって、^m細かいトコに^m気がつく人だな",
-  "en": "",
+  "en": "A loose button, huh...[sync][n]Ichimatsu-senpai sure notices the little things.",
   "max": 78,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

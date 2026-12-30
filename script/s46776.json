@@ -17,10 +17,10 @@
    916
   ],
   "jp": "あとは、生徒会長の出方を待つだけだ。^m",
-  "en": "",
+  "en": "Now all I can do is wait for the president to make his move. But what in the world is that guy planning to pull...?",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    2772
   ],
   "jp": "あの…ご主人様？^m",
-  "en": "",
+  "en": "Um... Master? We may go home now, may we not?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    2956
   ],
   "jp": "…あ、ああ。^m",
-  "en": "",
+  "en": "...Y-Yeah. Well, since we're out anyway, how about we take a little detour on the way back?",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    3500
   ],
   "jp": "^w10はい…^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": "[w10]Yes...♥",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    5976
   ],
   "jp": "天気もいいし^m",
-  "en": "",
+  "en": "The weather is so lovely. Shall we not stop here for a little while?",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    6160
   ],
   "jp": "…そうだな^L",
-  "en": "",
+  "en": "...Yeah, sure.",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    7968
   ],
   "jp": "…こうやって、^m",
-  "en": "",
+  "en": "...This is the first time I have ever walked together with you like this, Master.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -296,7 +296,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -317,10 +317,10 @@
    8192
   ],
   "jp": "そうだっけ…？^m",
-  "en": "",
+  "en": "Is it...? You're always around, so it sure doesn't feel that way...",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -332,7 +332,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -344,7 +344,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -365,10 +365,10 @@
    8504
   ],
   "jp": "わ、わたしは嬉しいです。^m",
-  "en": "",
+  "en": "I-I am happy. It is, um... as if we were an ordinary couple......",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,7 +380,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -401,10 +401,10 @@
    8704
   ],
   "jp": "えっ……？^L",
-  "en": "",
+  "en": "Huh......?",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -425,10 +425,10 @@
    8908
   ],
   "jp": "里にいた時は、^m",
-  "en": "",
+  "en": "When I was in the village, I spent all day, every day in training...",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -440,7 +440,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -449,10 +449,10 @@
    9108
   ],
   "jp": "こんな風に、のんびりお散歩できる^m",
-  "en": "",
+  "en": "To be able to take a leisurely stroll like this is like a dream♥",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -464,7 +464,7 @@
   "en": "",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -485,10 +485,10 @@
    9324
   ],
   "jp": "……そうか。^m",
-  "en": "",
+  "en": "......I see. You've had it pretty rough, haven't you?",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -500,7 +500,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -521,10 +521,10 @@
    9584
   ],
   "jp": "あっ、でも…！^m",
-  "en": "",
+  "en": "Oh, but...! It is thanks to that training that I was able to meet you, Master, so I consider myself fortunate.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -536,7 +536,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -548,7 +548,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -557,10 +557,10 @@
    9836
   ],
   "jp": "ご主人様は…幸せですか？^L",
-  "en": "",
+  "en": "Are you... happy, Master?",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -581,10 +581,10 @@
    9980
   ],
   "jp": "な…なんだよ、急に…^C00ffff；^C808080^L",
-  "en": "",
+  "en": "Wh... Where'd that come from...?[gloom]",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -605,10 +605,10 @@
    10212
   ],
   "jp": "わたしと会えて、^m",
-  "en": "",
+  "en": "Now that you have met me, do you ever think, even just a little, 'How happy I am...'?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -620,7 +620,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -632,7 +632,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -653,10 +653,10 @@
    10444
   ],
   "jp": "……そ、そうだな。^M",
-  "en": "",
+  "en": "......W-Well, let's see.[wait]I'd be a whole lot happier if I hadn't been fed things like miso soup laced with paralysis drugs.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -668,7 +668,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -680,7 +680,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -692,7 +692,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -725,10 +725,10 @@
    12712
   ],
   "jp": "もう…！^m",
-  "en": "",
+  "en": "Oh, honestly...! You are always so quick to tease meee!",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -740,7 +740,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -761,10 +761,10 @@
    12900
   ],
   "jp": "アハハハハハ…！^L",
-  "en": "",
+  "en": "Ahahahahaha...!",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -797,10 +797,10 @@
    14360
   ],
   "jp": "……っと、^Bあーーーーーっ！^b^L",
-  "en": "",
+  "en": "......Wait, [dim]AAAAAAAAH![/dim]",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -821,10 +821,10 @@
    14512
   ],
   "jp": "ど、どうしたんだ⁉^L",
-  "en": "",
+  "en": "Wh-What's wrong!?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -845,10 +845,10 @@
    14724
   ],
   "jp": "わ、わたし…！^m",
-  "en": "",
+  "en": "D-Did I...! Did I put out the fire under the pot...!?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -860,7 +860,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -881,10 +881,10 @@
    14916
   ],
   "jp": "ナベの火…？　なんだ、そりゃ？^L",
-  "en": "",
+  "en": "The fire under the pot...? What are you talking about?",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -905,10 +905,10 @@
    15140
   ],
   "jp": "……わたし、^m",
-  "en": "",
+  "en": "......I was, um, going to practice my cooking, and so...",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -920,7 +920,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -932,7 +932,7 @@
   "en": "",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -941,10 +941,10 @@
    15376
   ],
   "jp": "いっけない！　急いで戻らなきゃ、^m",
-  "en": "",
+  "en": "Oh no! I must hurry back, or the house will burn down...!!",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -956,7 +956,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -977,10 +977,10 @@
    15580
   ],
   "jp": "バ、バカ！^m",
-  "en": "",
+  "en": "Y-You dummy! Tell me that kinda thing sooner! No, wait, just be careful with fire in the first place!!",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -992,7 +992,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1004,7 +1004,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1025,10 +1025,10 @@
    15896
   ],
   "jp": "すみません、ご主人様！^m",
-  "en": "",
+  "en": "Forgive me, Master! I shall go on ahead!",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1040,7 +1040,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1061,10 +1061,10 @@
    16088
   ],
   "jp": "お、おう！^L",
-  "en": "",
+  "en": "R-Right!",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1085,10 +1085,10 @@
    16976
   ],
   "jp": "やれやれ、オレも急いで戻ろう^L",
-  "en": "",
+  "en": "Good grief. I'd better hurry back too.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

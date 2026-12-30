@@ -29,10 +29,10 @@
    1520
   ],
   "jp": "ああ…まだいたのか^L",
-  "en": "",
+  "en": "Ah... you're still here?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1660
   ],
   "jp": "先生こそ、まだここにいたんですか？^m",
-  "en": "",
+  "en": "You're still here too, sir. Don't tell me... are you waiting for [Cffff00]Yukishiro[/]-sensei to come back?",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    2172
   ],
   "jp": "あ、ああ？^m",
-  "en": "",
+  "en": "Ah, what? Don't be silly, I'd never......[sweat]",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    2364
   ],
   "jp": "そうですか…？^L",
-  "en": "",
+  "en": "You sure...?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    2588
   ],
   "jp": "……あ、ああ。^m",
-  "en": "",
+  "en": "......Ah, yeah. Sorry to have stopped you.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    3864
   ],
   "jp": "さてと…オレも行くか^L",
-  "en": "",
+  "en": "Well... guess I'll get going, too.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

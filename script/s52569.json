@@ -17,10 +17,10 @@
    1024
   ],
   "jp": "はい、教えてください^m",
-  "en": "",
+  "en": "Yes, please tell me",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1256
   ],
   "jp": "いいえ、やめておきます^m",
-  "en": "",
+  "en": "No, I'd better not",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

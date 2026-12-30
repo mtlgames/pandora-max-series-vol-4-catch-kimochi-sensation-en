@@ -29,10 +29,10 @@
    1172
   ],
   "jp": "あ、そうか…ごめん、ごめん^L",
-  "en": "",
+  "en": "Oh, right... Sorry, sorry.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -41,10 +41,10 @@
    1356
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1408
   ],
   "jp": "気をつけろよな！^L",
-  "en": "",
+  "en": "Well, watch it!",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    1544
   ],
   "jp": "…ところでさ、^m",
-  "en": "",
+  "en": "...By the way, haven't you and I met somewhere before?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    2240
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    2292
   ],
   "jp": "ええ～？　そうかなあ……。^S^m",
-  "en": "",
+  "en": "Huuuh? I dunno about that......",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    2468
   ],
   "jp": "…そういわれてみれば、^m",
-  "en": "",
+  "en": "...Well, now that you mention it, maybe we kinda sorta did......",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    2664
   ],
   "jp": "だろ…？^L",
-  "en": "",
+  "en": "Right...?",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    3404
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    3456
   ],
   "jp": "でも、それがどーかした？^m",
-  "en": "",
+  "en": "But so what? Who even cares about that?",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    3648
   ],
   "jp": "マコは今、忙しいんだ。^m",
-  "en": "",
+  "en": "Mako's busy right now. So quit getting in the way!",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,7 +224,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    3832
   ],
   "jp": "あっ、ごめん！^L",
-  "en": "",
+  "en": "Oh, sorry!",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    4240
   ],
   "jp": "あっ、ま…待ってくれよ！^m",
-  "en": "",
+  "en": "Ah, w... wait up! At least tell me your name...",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    4928
   ],
   "jp": "^Cffff00日比野まこと^C808080^L",
-  "en": "",
+  "en": "[Cffff00]Makoto Hibino[/]!",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
    6088
   ],
   "jp": "それだけいうと、^m",
-  "en": "",
+  "en": "And with only that, the girl was gone.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -344,7 +344,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -365,10 +365,10 @@
    6716
   ],
   "jp": "…なんか、えらそうな態度だなあ^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "...Man, talk about high and mighty[sweat]",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

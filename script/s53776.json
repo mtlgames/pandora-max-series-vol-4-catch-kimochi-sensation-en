@@ -17,10 +17,10 @@
    712
   ],
   "jp": "^Cffff00えりか^C808080の『^Cff00ff聖悟の情報^C808080』を使った！^m",
-  "en": "",
+  "en": "Used [Cffff00]Erika[/]'s '[Cff00ff]Seigo Info[/]'! [Cffff00]You'll get +1 point every time you win![/]",
   "max": 66,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 54,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1432
   ],
   "jp": "^Cffff00ひなた^C808080の『^Cff00ff聖悟の情報^C808080』を使った！^m",
-  "en": "",
+  "en": "Used [Cffff00]Hinata[/]'s '[Cff00ff]Seigo Info[/]'! [Cffff00]Bonus: +1 point![/]",
   "max": 66,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    2132
   ],
   "jp": "^Cffff00しおり^C808080の『^Cff00ff聖悟の情報^C808080』を使った！^m",
-  "en": "",
+  "en": "Used [Cffff00]Shiori[/]'s '[Cff00ff]Seigo Info[/]'! [Cffff00]You can block Seigo's prediction bonus![/]",
   "max": 66,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    2848
   ],
   "jp": "^Cffff00まこと^C808080の『^Cff00ff聖悟の情報^C808080』を使った！^m",
-  "en": "",
+  "en": "Used [Cffff00]Makoto[/]'s '[Cff00ff]Seigo Info[/]'! [Cffff00]You can peek at Seigo's entire hand![/]",
   "max": 66,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

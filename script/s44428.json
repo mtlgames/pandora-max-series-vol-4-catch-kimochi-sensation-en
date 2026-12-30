@@ -29,10 +29,10 @@
    1380
   ],
   "jp": "…どうしたの？^m",
-  "en": "",
+  "en": "...What's the matter? If you're hurt, I can treat you. The nurse has stepped out for a bit.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    1628
   ],
   "jp": "いや、そうじゃないんだけど…^L",
-  "en": "",
+  "en": "No, it's not that...",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    2496
   ],
   "jp": "ちょっとヒマでさ^m",
-  "en": "",
+  "en": "I just had some time to kill",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    2724
   ],
   "jp": "緊張をほぐそうと思ってさ^m",
-  "en": "",
+  "en": "I figured it'd help me loosen up",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    2960
   ],
   "jp": "あゆりちゃんに会いたくてさ^m",
-  "en": "",
+  "en": "I wanted to see you, Ayuri-chan",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

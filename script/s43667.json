@@ -17,10 +17,10 @@
    588
   ],
   "jp": "よし、しずくと特訓だ！^L",
-  "en": "",
+  "en": "All right, time to train with Shizuku!",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    2600
   ],
   "jp": "お帰りなさい、ご主人様^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": "Welcome home, Master♥",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    2760
   ],
   "jp": "しずく、頼みがあるんだ^L",
-  "en": "",
+  "en": "Shizuku, I need to ask you a favor.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    3656
   ],
   "jp": "^N01は、^m",
-  "en": "",
+  "en": "[name] told Shizuku everything that had happened so far.",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    4896
   ],
   "jp": "…はい、ご主人様^Cff70ff♥^C808080^M",
-  "en": "",
+  "en": "...Yes, Master♥",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    5296
   ],
   "jp": "タイムアタックの特訓を、^m",
-  "en": "",
+  "en": "You wish to train for Time Attack, then. Very well, let us begin.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

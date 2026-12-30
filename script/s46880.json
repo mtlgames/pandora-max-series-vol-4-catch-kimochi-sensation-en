@@ -29,10 +29,10 @@
    1952
   ],
   "jp": "それじゃあ、帰ろうぜ^L",
-  "en": "",
+  "en": "All right, let's head home!",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    2092
   ],
   "jp": "…センパイ、^m",
-  "en": "",
+  "en": "...Senpai, you're going home dressed like that?",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    2348
   ],
   "jp": "おう！　当然だろ？^m",
-  "en": "",
+  "en": "Yo! 'Course I am! It doubles as trainin'.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    2540
   ],
   "jp": "ハハハ…^C00ffff◇^C808080^m",
-  "en": "",
+  "en": "Hahaha...[sweat] That's, uh, just like you, Senpai.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    3144
   ],
   "jp": "さっ、公園までランニングするぞ！^L",
-  "en": "",
+  "en": "C'mon, we're runnin' all the way to the park!",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    3296
   ],
   "jp": "え、ええ～～～っ⁉^L",
-  "en": "",
+  "en": "Wh-Whaaaaat!?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    3948
   ],
   "jp": "グズグズいわずに、走る！^L",
-  "en": "",
+  "en": "Quit whinin' and run!",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    4092
   ],
   "jp": "はーーーーーい^C00ffff▽^C808080^L",
-  "en": "",
+  "en": "Yes, ma'aaaaam[tear]",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    6572
   ],
   "jp": "よ～し！　公園に着いたぞ^L",
-  "en": "",
+  "en": "Awright! We made it to the park!",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,10 +293,10 @@
    7632
   ],
   "jp": "……ゼエ、ゼエ。^m",
-  "en": "",
+  "en": "......Huff, huff. How is she still so full of energy after all that running...?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -308,7 +308,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -320,7 +320,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -353,10 +353,10 @@
    9324
   ],
   "jp": "なんだ、なんだ？^w10^m",
-  "en": "",
+  "en": "What's this, what's this?[w10] You're outta breath already? Pathetic. ...Fine, guess we'll take a breather here.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -368,7 +368,7 @@
   "en": "",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -380,7 +380,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -401,10 +401,10 @@
    10808
   ],
   "jp": "そういって、^Cffff00ひなた^C808080は駆け出した。^m",
-  "en": "",
+  "en": "With that, [Cffff00]Hinata[/] took off at a run. ...Apparently, she intended to climb the jungle gym.",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -416,7 +416,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -428,7 +428,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -461,10 +461,10 @@
    11820
   ],
   "jp": "…ひ、^Cffff00ひなた^C808080センパイ⁉^L",
-  "en": "",
+  "en": "...H-[Cffff00]Hinata[/]-senpai!?",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -485,10 +485,10 @@
    12052
   ],
   "jp": "おう！　お前も早く来いよ‼^L",
-  "en": "",
+  "en": "Yo! Get your butt up here too!!",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -509,10 +509,10 @@
    12952
   ],
   "jp": "^N01は、ふらつく足取りで、^m",
-  "en": "",
+  "en": "On wobbly legs, [name] made his way over to the jungle gym.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -524,7 +524,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -557,10 +557,10 @@
    14252
   ],
   "jp": "…どうだ、気持ちいいだろ？^m",
-  "en": "",
+  "en": "...So? Feels great, huh? I've always loved it here, ever since I was a kid.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -572,7 +572,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -593,10 +593,10 @@
    14456
   ],
   "jp": "好き…って、ジャングルジムの^m",
-  "en": "",
+  "en": "Loved... You mean the top of the jungle gym?",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -608,7 +608,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -629,10 +629,10 @@
    14720
   ],
   "jp": "こうやって、てっぺんまで登ると、^m",
-  "en": "",
+  "en": "When ya climb all the way to the top like this, you can see pretty damn far, right?",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -644,7 +644,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -653,10 +653,10 @@
    15020
   ],
   "jp": "普段は見上げてる大人なんかも自分の^m",
-  "en": "",
+  "en": "Even the grown-ups you're always lookin' up at are down there by your feet... It kinda made me feel like I was a big shot, y'know?",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -668,7 +668,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -680,7 +680,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -689,10 +689,10 @@
    15308
   ],
   "jp": "オレは、ここが大好きだったんだ…。^M",
-  "en": "",
+  "en": "Man, I loved this place...",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -701,10 +701,10 @@
    15476
   ],
   "jp": "悔しくて泣きたくなった時なんかに、^m",
-  "en": "",
+  "en": "When I was so frustrated I wanted to cry, I'd climb up here, and",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -716,7 +716,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -725,10 +725,10 @@
    15684
   ],
   "jp": "急に視界が開けた気がして^m",
-  "en": "",
+  "en": "it was like the whole world opened up all of a sudden. Cleared my head right out.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -740,7 +740,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -749,10 +749,10 @@
    15892
   ],
   "jp": "そんでもって、^m",
-  "en": "",
+  "en": "And then I'd get to feelin' like, 'All right, tomorrow I'm gonna get back out there and give it my all!'",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -764,7 +764,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -776,7 +776,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -785,10 +785,10 @@
    16144
   ],
   "jp": "いっちまえば、^m",
-  "en": "",
+  "en": "I guess you could say this place is kinda like my secret hideout.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -800,7 +800,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -821,10 +821,10 @@
    16340
   ],
   "jp": "…いいんですか？^m",
-  "en": "",
+  "en": "...Are you sure about this? Letting somebody like me into a place that's so important to you...",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -836,7 +836,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -848,7 +848,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -869,10 +869,10 @@
    16636
   ],
   "jp": "バ、バッカだな！^m",
-  "en": "",
+  "en": "D-Dummy! I'd never let anybody else climb up here! You're special, got it!?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -884,7 +884,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -896,7 +896,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -917,10 +917,10 @@
    16880
   ],
   "jp": "そ、そうなんですか⁉^m",
-  "en": "",
+  "en": "I-I am!? Thank you very much, [Cffff00]Hinata[/]-senpai!",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -932,7 +932,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -944,7 +944,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -965,10 +965,10 @@
    17192
   ],
   "jp": "よっと…！^L",
-  "en": "",
+  "en": "Hup...!",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1001,10 +1001,10 @@
    19460
   ],
   "jp": "…さ、もう休憩は充分だろ？^m",
-  "en": "",
+  "en": "...Well, that's enough of a breather, right? Let's get goin'.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1016,7 +1016,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1037,10 +1037,10 @@
    19648
   ],
   "jp": "…そうですね^L",
-  "en": "",
+  "en": "...Yeah, let's.",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1073,10 +1073,10 @@
    22224
   ],
   "jp": "…そんじゃ、^m",
-  "en": "",
+  "en": "...Anyway, I'm headed this way.",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1088,7 +1088,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1109,10 +1109,10 @@
    22400
   ],
   "jp": "…あ、はい^L",
-  "en": "",
+  "en": "...Oh, right.",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1133,10 +1133,10 @@
    22928
   ],
   "jp": "こうやって一緒に帰るのも、^m",
-  "en": "",
+  "en": "Goin' home together like this ain't bad once in a while. I had fun today!",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1148,7 +1148,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1160,7 +1160,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1181,10 +1181,10 @@
    23164
   ],
   "jp": "^Cffff00ひなた^C808080センパイ…^L",
-  "en": "",
+  "en": "[Cffff00]Hinata[/]-senpai...",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1205,10 +1205,10 @@
    23504
   ],
   "jp": "じゃあな…！^L",
-  "en": "",
+  "en": "See ya...!",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1229,10 +1229,10 @@
    24652
   ],
   "jp": "…さてと、オレも行くか^L",
-  "en": "",
+  "en": "...Well, time for me to go too.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

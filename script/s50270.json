@@ -29,10 +29,10 @@
    1476
   ],
   "jp": "あっ、お前…！^L",
-  "en": "",
+  "en": "Ah, it's you...!",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1612
   ],
   "jp": "やあ…！　偶然だね^L",
-  "en": "",
+  "en": "Hey there...! What a coincidence.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    2308
   ],
   "jp": "…もうすぐ、^m",
-  "en": "",
+  "en": "...You're gonna duel [Cffff00]Chizuru[/]-san soon, right? Hey, hey, you think you can win...?",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    2564
   ],
   "jp": "…そ、そんなの、^m",
-  "en": "",
+  "en": "...I-I won't know that till I try.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    3564
   ],
   "jp": "ふ～ん？^m",
-  "en": "",
+  "en": "Hmmm? But Mako wants you to win! Mako doesn't want you to lose!",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    3784
   ],
   "jp": "えっ…ど、どうして？^L",
-  "en": "",
+  "en": "Huh...? Wh-Why?",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    4160
   ],
   "jp": "えへへ^Cff70ff♥^C808080　ど・う・し・て・も！^M",
-  "en": "",
+  "en": "Ehehe♥ Just! Be! Cause!",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    4356
   ],
   "jp": "じゃあね～^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": "Bye-byeee♥",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    5588
   ],
   "jp": "おかしな子だな…^L",
-  "en": "",
+  "en": "What a weird girl...",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

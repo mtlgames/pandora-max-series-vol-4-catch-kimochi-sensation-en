@@ -17,10 +17,10 @@
    608
   ],
   "jp": "…あれ？　入口のところに誰かいる。^m",
-  "en": "",
+  "en": "...Huh? Somebody's at the entrance. From behind, it looks like......",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    2352
   ],
   "jp": "^Cffff00あゆり^C808080ちゃん！^L",
-  "en": "",
+  "en": "[Cffff00]Ayuri[/]-chan!",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    2576
   ],
   "jp": "あら、もう帰っちゃうの…？^L",
-  "en": "",
+  "en": "Oh, are you going home already...?",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    2724
   ],
   "jp": "えっ？　ううん。^m",
-  "en": "",
+  "en": "Huh? No, I've still got something to do...",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    3040
   ],
   "jp": "…あ、そっか。^m",
-  "en": "",
+  "en": "...Oh, right. You have your duel with [Cffff00]Iwashimizu[/]-senpai, don't you?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 54,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    3252
   ],
   "jp": "ああ、そうなんだ^L",
-  "en": "",
+  "en": "Yeah, that's right.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    3692
   ],
   "jp": "がんばってね^L",
-  "en": "",
+  "en": "Good luck.",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    3824
   ],
   "jp": "ありがとう、^Cffff00あゆり^C808080ちゃん^L",
-  "en": "",
+  "en": "Thanks, [Cffff00]Ayuri[/]-chan.",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
    4844
   ],
   "jp": "…あ、そうなんだ^L",
-  "en": "",
+  "en": "...Oh, I see.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,10 +281,10 @@
    4980
   ],
   "jp": "^Cffff00あゆり^C808080ちゃんは…？^L",
-  "en": "",
+  "en": "What about you, [Cffff00]Ayuri[/]-chan...?",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    5208
   ],
   "jp": "わたし…？　わたしは、^m",
-  "en": "",
+  "en": "Me...? I'm just on my way to the nurse's office. I have committee work to do.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,7 +320,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -332,7 +332,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -353,10 +353,10 @@
    5448
   ],
   "jp": "あ、そっか…^L",
-  "en": "",
+  "en": "Oh, okay...",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -377,10 +377,10 @@
    5884
   ],
   "jp": "…じゃあね^L",
-  "en": "",
+  "en": "...Well, see you.",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -401,10 +401,10 @@
    6016
   ],
   "jp": "ああ、うん…^L",
-  "en": "",
+  "en": "Oh, yeah...",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -425,10 +425,10 @@
    7008
   ],
   "jp": "…そういえば、^m",
-  "en": "",
+  "en": "...Come to think of it, the student council called you in, didn't they?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -440,7 +440,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -461,10 +461,10 @@
    7196
   ],
   "jp": "…うん^L",
-  "en": "",
+  "en": "...Yeah.",
   "max": 8,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -485,10 +485,10 @@
    7396
   ],
   "jp": "人を待たせるのって、あまり^m",
-  "en": "",
+  "en": "It isn't very nice to keep people waiting. Shouldn't you hurry up and go?",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -500,7 +500,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -512,7 +512,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -533,10 +533,10 @@
    7636
   ],
   "jp": "あ、ああ…うん^L",
-  "en": "",
+  "en": "O-Oh... Yeah.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -557,10 +557,10 @@
    7844
   ],
   "jp": "…じゃあね^L",
-  "en": "",
+  "en": "...Well, see you.",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -581,10 +581,10 @@
    7976
   ],
   "jp": "うん、ありがとう。^m",
-  "en": "",
+  "en": "Okay. Thanks, [Cffff00]Ayuri[/]-chan...!",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -596,7 +596,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -617,10 +617,10 @@
    9032
   ],
   "jp": "…あ、そうなんだ^L",
-  "en": "",
+  "en": "...Oh, I see.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -641,10 +641,10 @@
    9708
   ],
   "jp": "これから、^Cffff00まこと^C808080って子と勝負する。^m",
-  "en": "",
+  "en": "I'm about to go duel that [Cffff00]Makoto[/] kid... If I told her that, [Cffff00]Ayuri[/]-chan would just worry.[wait]I'd better keep it to myself......",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -656,7 +656,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -668,7 +668,7 @@
   "en": "",
   "max": 54,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -680,7 +680,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -713,10 +713,10 @@
    10796
   ],
   "jp": "^Cffff00あゆり^C808080ちゃんは…？^L",
-  "en": "",
+  "en": "What about you, [Cffff00]Ayuri[/]-chan...?",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -737,10 +737,10 @@
    11024
   ],
   "jp": "わたし、今日は日直なの。^m",
-  "en": "",
+  "en": "I'm on class duty today. I'll be going home in a little while.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -752,7 +752,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -773,10 +773,10 @@
    11212
   ],
   "jp": "あ、そっか…^L",
-  "en": "",
+  "en": "Oh, okay...",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -797,10 +797,10 @@
    11648
   ],
   "jp": "あんまり遅くならないうちに、^m",
-  "en": "",
+  "en": "Make sure you get home before it's too late, okay?",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -812,7 +812,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -833,10 +833,10 @@
    11840
   ],
   "jp": "わかってるって！^L",
-  "en": "",
+  "en": "I know, I know!",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -857,10 +857,10 @@
    12048
   ],
   "jp": "ふふっ…じゃあね^L",
-  "en": "",
+  "en": "Hee hee... See you.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

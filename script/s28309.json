@@ -5,10 +5,10 @@
    2156
   ],
   "jp": "^Cffffff間違い探しをする",
-  "en": "",
+  "en": "[Cffffff]Spot the Difference",
   "max": 24,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,10 +17,10 @@
    2200
   ],
   "jp": "^Cffffffプロフィールを聞く",
-  "en": "",
+  "en": "[Cffffff]Ask for Her Profile",
   "max": 26,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29,10 +29,10 @@
    2244
   ],
   "jp": "^C404040プロフィールを聞く",
-  "en": "",
+  "en": "[C404040]Ask for Her Profile",
   "max": 26,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -66,40 +66,40 @@
    1776
   ],
   "jp": "澤しおり、１７歳^m６月３０日生まれのＡＢ型よ。",
-  "en": "",
+  "en": "Shiori Sawa, age 17. Born on June 30th, blood type AB.",
   "max": 46,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "s28309_0b2d8",
   "ptr": [],
   "jp": "今日は何をして遊ぶの？",
-  "en": "",
+  "en": "And what shall we play today?",
   "max": 22,
   "box": "literal",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "s28309_0b2f0",
   "ptr": [],
   "jp": "間違い探しの説明をするわ。^mちゃんと聞いてね。^S^m最初に、元になる家具の配置が^m３秒間表示されるわ。^S^m",
-  "en": "",
+  "en": "Allow me to explain Spot the Difference. Listen well, now.[sync][n]First, the original arrangement of the furniture will appear for 3 seconds.",
   "max": 104,
   "box": "literal",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "s28309_0b35c",
   "ptr": [],
   "jp": "その後に、最初と家具の配置の違う^m部屋が表示されるから、^S^mカーソルを動かして間違っている所で^m○ボタンを押してね。^S^m間違いは３ヵ所、^m制限時間は３０秒よ。",
-  "en": "",
+  "en": "After that, you'll see the room with some of the furniture changed.[sync][n]Move the cursor to anything that's different and press the ○ button.[sync][n]There are 3 differences, and the time limit is 30 seconds.",
   "max": 158,
   "box": "literal",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,10 +108,10 @@
    3176
   ],
   "jp": "間違い探しに挑戦するの？^mがんばってね^Cff70ff♥^C808080",
-  "en": "",
+  "en": "Will you brave Spot the Difference? Do your best, now♥",
   "max": 56,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,10 +120,10 @@
    3628
   ],
   "jp": "正しい配置は覚えたかしら？^mそれじゃあ始めるわよ。",
-  "en": "",
+  "en": "Have you committed the right arrangement to memory? Then let us begin.",
   "max": 50,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,10 +132,10 @@
    5780
   ],
   "jp": "あなたって、すごいのねえ。^m全部正解よ^Cff70ff♥^C808080",
-  "en": "",
+  "en": "My, aren't you something. You found every single one♥",
   "max": 56,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -144,10 +144,10 @@
    6500
   ],
   "jp": "残念だったわね、^mまた挑戦してね。",
-  "en": "",
+  "en": "Aw, that's too bad. Come try again, okay?",
   "max": 34,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -156,10 +156,10 @@
    8004
   ],
   "jp": "今、一番ハマっている小説なの。^mあなたも一度、読んでごらんなさい。^mとってもステキなんだから。",
-  "en": "",
+  "en": "This is the novel I'm completely lost in right now. You really must read it sometime. It's simply wonderful.",
   "max": 94,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -168,10 +168,10 @@
    8384
   ],
   "jp": "どう、かわいいでしょう？^mレースとかフリルがついてるものが^m大好きなの。",
-  "en": "",
+  "en": "Well, isn't it cute? I just adore anything with lace and frills on it.",
   "max": 72,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -180,10 +180,10 @@
    8764
   ],
   "jp": "この中にはね、大切なコスプレ衣装が^mしまってあるの。^mだ・か・ら、見てはダメよ^Cff70ff♥^C808080",
-  "en": "",
+  "en": "My precious cosplay costumes are tucked away in here. And that means... no... peek... ing♥",
   "max": 96,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -192,10 +192,10 @@
    9144
   ],
   "jp": "ピンクのカバーが綺麗でしょ。^mわたしが、自分でつけたのよ。",
-  "en": "",
+  "en": "Isn't the pink cover lovely? I put it on all by myself.",
   "max": 58,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,10 +204,10 @@
    9524
   ],
   "jp": "本がたくさんあるでしょう？^mわたしも趣味で小説を書くのよ。^m今度、読ませてあげるわね。",
-  "en": "",
+  "en": "See how many books there are? I write novels, too, as a hobby. I'll let you read one someday.",
   "max": 86,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,10 +216,10 @@
    9904
   ],
   "jp": "レジェオラのポスターよ。^mこれでいつでも、ウォリッシュの^m顔を見る事が出来るの^Cff70ff♥^C808080",
-  "en": "",
+  "en": "It's a LegeOra poster. Now I can gaze upon Wallish's face whenever I like♥",
   "max": 96,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -228,10 +228,10 @@
    10284
   ],
   "jp": "レジェオラのポスターよ。^mえっ、何で丸めてるのかって？^mこれは、ほ・ぞ・ん・よ・う^Cff70ff♥^C808080",
-  "en": "",
+  "en": "It's a LegeOra poster. Hm? Why is it rolled up, you ask? This one is for safe... keep... ing♥",
   "max": 100,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

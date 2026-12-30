@@ -5,10 +5,10 @@
    2156
   ],
   "jp": "^Cffffff間違い探しをする",
-  "en": "",
+  "en": "[Cffffff]Spot the Difference",
   "max": 24,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,10 +17,10 @@
    2200
   ],
   "jp": "^Cffffffプロフィールを聞く",
-  "en": "",
+  "en": "[Cffffff]Ask for Her Profile",
   "max": 26,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29,10 +29,10 @@
    2244
   ],
   "jp": "^C404040プロフィールを聞く",
-  "en": "",
+  "en": "[C404040]Ask for Her Profile",
   "max": 26,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -66,40 +66,40 @@
    1776
   ],
   "jp": "ポーチェ・パトランジェ、１５歳^m３月１５日生まれのＡ型です。",
-  "en": "",
+  "en": "I'm Porche Patrange, and I'm 15. I was born on March 15th, and my blood type is A.",
   "max": 60,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "s28402_0af8c",
   "ptr": [],
   "jp": "今日は何をして遊びますか？",
-  "en": "",
+  "en": "What shall we play today?",
   "max": 26,
   "box": "literal",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "s28402_0afa8",
   "ptr": [],
   "jp": "間違い探しの説明をしますから、^mちゃんと聞いてくださいね。^S^m最初に、元になる家具の配置が^m３秒間表示されます。^S^m",
-  "en": "",
+  "en": "I shall explain Spot the Difference, so please listen carefully.[sync][n]First, the original arrangement of the furniture will be shown for 3 seconds.",
   "max": 116,
   "box": "literal",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "s28402_0b020",
   "ptr": [],
   "jp": "その後に、最初と家具の配置の違う^m部屋が表示されるから、^S^mカーソルを動かして間違っている所で^m○ボタンを押してくださいね。^S^m間違いは３ヵ所、^m制限時間は３０秒です。",
-  "en": "",
+  "en": "After that, you'll see the room with some of the furniture changed.[sync][n]Please move the cursor to anything that's different and press the ○ button, okay?[sync][n]There are 3 differences, and the time limit is 30 seconds.",
   "max": 168,
   "box": "literal",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,10 +108,10 @@
    3176
   ],
   "jp": "間違い探しに挑戦するんですね。^mがんばってください！",
-  "en": "",
+  "en": "You're going to try Spot the Difference, then. Please do your best!",
   "max": 52,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,10 +120,10 @@
    3628
   ],
   "jp": "正しい配置は覚えましたか？^mそれでは始めましょう。",
-  "en": "",
+  "en": "Did you memorize the right arrangement? Then let's begin.",
   "max": 50,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,10 +132,10 @@
    5780
   ],
   "jp": "全部正解なんて、すごいです！^mわたし、感動しちゃいました。",
-  "en": "",
+  "en": "You found them all? That's amazing! I'm really moved.",
   "max": 58,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -144,10 +144,10 @@
    6500
   ],
   "jp": "あの…残念でしたね、^mまた挑戦してください。",
-  "en": "",
+  "en": "Um... that was too bad. Please try again.",
   "max": 44,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -156,10 +156,10 @@
    8004
   ],
   "jp": "これは銀細工のオルゴールで、^m私の宝物なんです。とっても素敵な^mメロディーなんですよ。",
-  "en": "",
+  "en": "This is a silver music box, and it's my treasure. It plays a really lovely melody.",
   "max": 86,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -168,10 +168,10 @@
    8384
   ],
   "jp": "シーツや枕カバーって、可愛い絵柄の^mもあるんですけど、清潔な色のものが^m一番だと思うんです。",
-  "en": "",
+  "en": "Sheets and pillowcases do come in cute patterns, too, but I think a nice, clean color is best.",
   "max": 92,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -180,10 +180,10 @@
    8764
   ],
   "jp": "これは、食器棚です。普段は使わない^m銀のフォークやナイフなどをしまって^mいます。",
-  "en": "",
+  "en": "This is a cupboard for tableware. It's where I put away the silver forks and knives and things we don't normally use.",
   "max": 80,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -192,10 +192,10 @@
    9144
   ],
   "jp": "これは、母にもらった鏡台です。^m三面鏡っていって、合わせ鏡もできる^mんですよ。",
-  "en": "",
+  "en": "This is a vanity my mother gave me. It's what they call a three-way mirror, so you can even see yourself from behind.",
   "max": 78,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,10 +204,10 @@
    9524
   ],
   "jp": "これは本棚なんです。^mでも、机としても使えるんですよ。^mすごく便利ですよね。",
-  "en": "",
+  "en": "This is a bookshelf. But you can use it as a desk, too. Isn't that super handy?",
   "max": 76,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,10 +216,10 @@
    9904
   ],
   "jp": "大きな帽子でしょう？^m魔女の帽子って、^mみんなが呼ぶんですよ。",
-  "en": "",
+  "en": "Isn't it a big hat? Everybody calls it my witch's hat.",
   "max": 62,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -228,10 +228,10 @@
    10284
   ],
   "jp": "これは、お掃除の道具です。^m毎日必要なものなので、^m使いやすいようにしてあるんです。",
-  "en": "",
+  "en": "These are my cleaning things. I need them every day, so I keep them where they're easy to use.",
   "max": 84,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

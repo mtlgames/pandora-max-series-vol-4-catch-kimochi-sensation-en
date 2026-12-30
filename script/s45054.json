@@ -29,10 +29,10 @@
    1024
   ],
   "jp": "^Cffff00雪白^C808080先生なら園長室にいましたけど…。^m",
-  "en": "",
+  "en": "[Cffff00]Yukishiro[/]-sensei? She was in the headmaster's office... Did you need her for something, sir?",
   "max": 54,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

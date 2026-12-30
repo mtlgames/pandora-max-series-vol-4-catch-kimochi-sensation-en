@@ -29,10 +29,10 @@
    1668
   ],
   "jp": "あなた…^L",
-  "en": "",
+  "en": "You...",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1796
   ],
   "jp": "^Cffff00市松^C808080センパイ…^L",
-  "en": "",
+  "en": "[Cffff00]Ichimatsu[/]-senpai...",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    2184
   ],
   "jp": "運動部長の^Cffff00岩清水^C808080さんと勝負して、^m",
-  "en": "",
+  "en": "I hear that you competed against [Cffff00]Iwashimizu[/]-san, the head of the sports clubs, and that you defeated her.",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    2428
   ],
   "jp": "男性でありながら、^m",
-  "en": "",
+  "en": "You are a man, and yet you struck down a frail woman with all your might. Are you not ashamed of yourself?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    3220
   ],
   "jp": "か弱き女性…？^M",
-  "en": "",
+  "en": "A frail woman...?[wait]Compared to [Cffff00]Hinata[/]-senpai, I'm pretty sure I'm the frail one here...[sweat]",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    4376
   ],
   "jp": "どうかなさいまして…？^L",
-  "en": "",
+  "en": "Is something the matter...?",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    4520
   ],
   "jp": "え、え～と……。^M",
-  "en": "",
+  "en": "U-Uhh......[wait][Cffff00]Hinata[/]-senpai and [Cffff00]Seto[/] both came at me for real, so isn't it only polite to answer them for real?[wait]Is it really a good thing to go easy on somebody just because she's a girl?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -260,7 +260,7 @@
   "en": "",
   "max": 60,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -272,7 +272,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -296,7 +296,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -308,7 +308,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
    4948
   ],
   "jp": "………………^L",
-  "en": "",
+  "en": "......",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -353,10 +353,10 @@
    5080
   ],
   "jp": "…あ、いや^C00ffff；^C808080^m",
-  "en": "",
+  "en": "...Oh, no[gloom] I mean, I wanna be good to girls, too, but[gloom] Um... it's just......[gloom][gloom][gloom]",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -368,7 +368,7 @@
   "en": "",
   "max": 54,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -380,7 +380,7 @@
   "en": "",
   "max": 70,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -401,10 +401,10 @@
    5632
   ],
   "jp": "……もうけっこうですわ。^m",
-  "en": "",
+  "en": "......That is quite enough. I am in a hurry, so if you will excuse me.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -416,7 +416,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -437,10 +437,10 @@
    6912
   ],
   "jp": "ああ…行っちゃったか^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "Ahh... There she goes.[sweat]",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

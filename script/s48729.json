@@ -17,10 +17,10 @@
    1112
   ],
   "jp": "保健室で拾った鍵がある。^m",
-  "en": "",
+  "en": "I've got the key I picked up in the nurse's office. Let's give it a try...",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1948
   ],
   "jp": "^N01は、バリケードの鍵穴に、^m",
-  "en": "",
+  "en": "[name] tried the key he'd picked up in the nurse's office in the barricade's keyhole.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    2376
   ],
   "jp": "固い音をたて、鍵が開いた。^m",
-  "en": "",
+  "en": "With a hard clack, the lock came open. [name] climbed the stairs leading to the 2nd floor.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

@@ -17,10 +17,10 @@
    628
   ],
   "jp": "…あれ？　入口のところに誰かいる。^m",
-  "en": "",
+  "en": "...Huh? Somebody's at the entrance. From behind, it looks like......",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    2448
   ],
   "jp": "あら…^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": "Well, well...♥",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    2592
   ],
   "jp": "^Cffff00雪白^C808080先生…？^m",
-  "en": "",
+  "en": "[Cffff00]Yukishiro[/]-sensei...? What a coincidence, running into you in a place like this.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    2872
   ],
   "jp": "…ええ、本当ね。^m",
-  "en": "",
+  "en": "...Mm, isn't it just? Drop by the nurse's office once in a while. When I'm in, of course...♥",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    3128
   ],
   "jp": "は、はい…^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": "Y-Yes, ma'am...♥",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    3348
   ],
   "jp": "………それじゃ、またね^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": ".........Well, see you again♥",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    3508
   ],
   "jp": "あ、さよなら…^L",
-  "en": "",
+  "en": "Oh, goodbye...",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    4660
   ],
   "jp": "…^Cffff00雪白^C808080先生って、^m",
-  "en": "",
+  "en": "...[Cffff00]Yukishiro[/]-sensei's oozing grown-up charm. Man, she's great...",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -260,7 +260,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -281,10 +281,10 @@
    5856
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,10 +293,10 @@
    5908
   ],
   "jp": "あら…^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": "Well, well...♥",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,10 +317,10 @@
    6052
   ],
   "jp": "……え？^m",
-  "en": "",
+  "en": "......Huh? Uhh, I'm sorry, who are you again?",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -332,7 +332,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -341,10 +341,10 @@
    6484
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -353,10 +353,10 @@
    6536
   ],
   "jp": "え…？　あたしのこと知らないの？^L",
-  "en": "",
+  "en": "Hm...? You mean you don't know who I am?",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -377,10 +377,10 @@
    6712
   ],
   "jp": "…すみません、どこかで会ったような^m",
-  "en": "",
+  "en": "...I'm sorry, I feel like we've met somewhere, but I just can't quite remember.........",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -392,7 +392,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -404,7 +404,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -425,10 +425,10 @@
    7280
   ],
   "jp": "あたしは^Cffff00雪白やよい^C808080、保健教諭よ。^M",
-  "en": "",
+  "en": "I'm [Cffff00]Yayoi Yukishiro[/], the school nurse.",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,10 +437,10 @@
    7460
   ],
   "jp": "男子生徒の間では、有名だと思ってたん^m",
-  "en": "",
+  "en": "And here I thought I was famous among the boys. I'm crushed, sweetie.",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -452,7 +452,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -473,10 +473,10 @@
    7660
   ],
   "jp": "す、すみません。この学園に入って^m",
-  "en": "",
+  "en": "S-Sorry. Things have been kinda crazy ever since I started here[gloom] Oh, I'm [Cffff00][name] [family][/].",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -488,7 +488,7 @@
   "en": "",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -500,7 +500,7 @@
   "en": "",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -521,10 +521,10 @@
    8012
   ],
   "jp": "ちゃんと知ってるわよ。^m",
-  "en": "",
+  "en": "Oh, I know all about you. I am on the faculty, after all.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -536,7 +536,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -557,10 +557,10 @@
    8204
   ],
   "jp": "あ…！　そ、そうですね^C00ffff；^C808080^m",
-  "en": "",
+  "en": "Oh...! R-Right, of course[gloom] Sorry...[sweat]",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -572,7 +572,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -593,10 +593,10 @@
    8492
   ],
   "jp": "…うふふ^Cff70ff♥^C808080^m",
-  "en": "",
+  "en": "...Hee hee♥ Drop by the nurse's office once in a while. When I'm in, of course...♥",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -608,7 +608,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -620,7 +620,7 @@
   "en": "",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -641,10 +641,10 @@
    8760
   ],
   "jp": "は、はい…^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": "Y-Yes, ma'am...♥",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -665,10 +665,10 @@
    9212
   ],
   "jp": "………それじゃ、またね^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": ".........Well, see you again♥",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -689,10 +689,10 @@
    9372
   ],
   "jp": "あ、さよなら…^L",
-  "en": "",
+  "en": "Oh, goodbye...",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -713,10 +713,10 @@
    10524
   ],
   "jp": "…^Cffff00雪白^C808080先生かあ、^m",
-  "en": "",
+  "en": "...[Cffff00]Yukishiro[/]-sensei, huh? All that grown-up charm... Man, she's great...",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -728,7 +728,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -749,10 +749,10 @@
    10956
   ],
   "jp": "…す、すみません^C00ffff；^C808080^L",
-  "en": "",
+  "en": "...S-Sorry.[gloom]",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

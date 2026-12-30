@@ -29,10 +29,10 @@
    2060
   ],
   "jp": "あんた、うちのクラスの^Cffff00生稲^C808080^m",
-  "en": "",
+  "en": "Hey, you're [Cffff00]Ikuina[/] from our class! What's somebody like you doing on the president's side!?",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    2644
   ],
   "jp": "^Cffff00瀬戸^C808080こそ、コイツの仲間に^m",
-  "en": "",
+  "en": "Look who's talking, [Cffff00]Seto[/]! You joined up with this dude? You two used to fight all the time, and now you're all lovey-dovey~?",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    3632
   ],
   "jp": "な…何よ、それ⁉^L",
-  "en": "",
+  "en": "Wh... What's THAT supposed to mean!?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    4188
   ],
   "jp": "うまくやったよなー、お前！^M",
-  "en": "",
+  "en": "You've really got it made, dude!",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    4348
   ],
   "jp": "正義のヒーローぶりやがってさ。^m",
-  "en": "",
+  "en": "Acting like some hero of justice. You just wanted to hog the spotlight and get all the girls, didn't you!?",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    4608
   ],
   "jp": "………あ～あ、^m",
-  "en": "",
+  "en": ".........Maaan, I wish I'd thought of it first.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    4800
   ],
   "jp": "^Cffff00イクッチ^C808080、てめえ……^L",
-  "en": "",
+  "en": "[Cffff00]Ikucchi[/], you jerk......",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
    5708
   ],
   "jp": "…何となく読めてきた。^m",
-  "en": "",
+  "en": "...It was starting to make sense. It was a pretty shallow kind of anger, but he seemed to mean it.[wait][name] was getting popular with the other students, the girls in particular, and Ikuina must have gotten jealous.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -272,7 +272,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -296,7 +296,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -308,7 +308,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -320,7 +320,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -353,10 +353,10 @@
    6836
   ],
   "jp": "…だから裏切って、^m",
-  "en": "",
+  "en": "...So that's why you betrayed us and joined up with the president?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -368,7 +368,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -389,10 +389,10 @@
    7096
   ],
   "jp": "ああ、お前に痛い目、^m",
-  "en": "",
+  "en": "You got it, dude. Figured I'd teach you a painful lesson.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -404,7 +404,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
    7412
   ],
   "jp": "……ついでに、^m",
-  "en": "",
+  "en": "......While I'm at it, want me to let you in on one more thing?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -428,7 +428,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -437,10 +437,10 @@
    7616
   ],
   "jp": "^Cffff00しずく^C808080ちゃんを、^m",
-  "en": "",
+  "en": "The guy who brought [Cffff00]Shizuku[/]-chan here was ME!",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -452,7 +452,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -461,10 +461,10 @@
    8280
   ],
   "jp": "ビビッただろう、へっへっへっ！^L",
-  "en": "",
+  "en": "Bet that freaked you out, huh? Heh heh heh!",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -485,10 +485,10 @@
    8432
   ],
   "jp": "な…んだとぉっ⁉^L",
-  "en": "",
+  "en": "Wh... WHAT!?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -509,10 +509,10 @@
    9320
   ],
   "jp": "…だが、これで納得がいく。^m",
-  "en": "",
+  "en": "...But now it added up. [Cffff00]Ikuina[/] had been over to the house before, so [Cffff00]Shizuku[/] would have opened the door without a worry.[wait]He had taken [Cffff00]Shizuku[/]'s trust and used it against her.[wait][name] felt angrier than he had ever been.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -524,7 +524,7 @@
   "en": "",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -536,7 +536,7 @@
   "en": "",
   "max": 54,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -548,7 +548,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -560,7 +560,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -572,7 +572,7 @@
   "en": "",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -584,7 +584,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -617,10 +617,10 @@
    11272
   ],
   "jp": "なんなの、コイツ…サイテー！^m",
-  "en": "",
+  "en": "What is with this guy...? He's the WORST! Go on, let him have it!!",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,7 +632,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -653,10 +653,10 @@
    12472
   ],
   "jp": "リメインズか。^m",
-  "en": "",
+  "en": "Remains, huh? Heh, I'll send you home cryin', dude!!",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -668,7 +668,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

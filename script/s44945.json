@@ -29,10 +29,10 @@
    1524
   ],
   "jp": "ああ…どうした？^m",
-  "en": "",
+  "en": "Uh... what's wrong? You don't look so good...",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1708
   ],
   "jp": "別に…どうもしてませんよ^L",
-  "en": "",
+  "en": "Nothing... Nothing's wrong.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    1940
   ],
   "jp": "……ああ。^m",
-  "en": "",
+  "en": "......Uh. I am your homeroom teacher, more or less, so if anything's going on...",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    2132
   ],
   "jp": "でも、先生？　話したら…先生にも、^m",
-  "en": "",
+  "en": "But sir... if I told you, it might cause trouble for you, too. ......Are you okay with that?",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    2632
   ],
   "jp": "ああ…そ、それは…^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "Uh... w-well, that's...[sweat]",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    3872
   ],
   "jp": "わかりやすい人だ…^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "He's so easy to read...[sweat]",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

@@ -29,10 +29,10 @@
    1244
   ],
   "jp": "何よ、はっきりしない男ね。^m",
-  "en": "",
+  "en": "What? Honestly, can't you ever spit it out? Listen, I'm a busy person. Don't talk to me unless you need something.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    1504
   ],
   "jp": "…ゴ、ゴメン^C00ffff；^C808080^L",
-  "en": "",
+  "en": "...S-Sorry[gloom]",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    1744
   ],
   "jp": "…じゃあね^L",
-  "en": "",
+  "en": "...Goodbye.",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    3448
   ],
   "jp": "^N01は、慌てて屋上を後にした^L",
-  "en": "",
+  "en": "[name] beat a hasty retreat from the roof.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

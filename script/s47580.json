@@ -17,10 +17,10 @@
    792
   ],
   "jp": "^N01は、^m",
-  "en": "",
+  "en": "[name] lay down on the concrete floor.",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -41,10 +41,10 @@
    1188
   ],
   "jp": "目の前いっぱいに、^m",
-  "en": "",
+  "en": "The wide-open sky stretched out before him, filling his whole view.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    1812
   ],
   "jp": "一息ついていくか…^L",
-  "en": "",
+  "en": "Guess I'll take a breather...",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

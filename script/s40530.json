@@ -17,10 +17,10 @@
    784
   ],
   "jp": "^N01の手が、^Cffff00しずく^C808080の頭をなでた^L",
-  "en": "",
+  "en": "[name]'s hand stroked [Cffff00]Shizuku[/]'s hair.",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    2216
   ],
   "jp": "………っ？　あっ…あのっ^C00ffff；^C808080^L",
-  "en": "",
+  "en": "......? Ah... U-Um...[gloom]",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    2380
   ],
   "jp": "…やっぱ、お前って犬みたいだぜ。^m",
-  "en": "",
+  "en": "...Man, you really are like a dog. You like your Master THAT much? Talk about simple~!",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    3992
   ],
   "jp": "はい、大好きです^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": "Yes, I love you dearly♥",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    4148
   ],
   "jp": "へっ⁉^L",
-  "en": "",
+  "en": "Huh!?",
   "max": 8,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    4348
   ],
   "jp": "わたし達は、^m",
-  "en": "",
+  "en": "We kunoichi protect our masters and devote ourselves to them at the risk of our lives.",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    4548
   ],
   "jp": "だから、本気で好きになれる方でないと、^m",
-  "en": "",
+  "en": "That is why we cannot serve anyone we are unable to love in earnest. Besides, you are so kind, Master...♥",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,7 +224,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -236,7 +236,7 @@
   "en": "",
   "max": 54,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
    5584
   ],
   "jp": "まっすぐに^N01の目を^m",
-  "en": "",
+  "en": "Looking [name] straight in the eye, [Cffff00]Shizuku[/] said it without a moment's doubt.[wait]She wasn't worked up or embarrassed. Her expression was perfectly natural.[wait]If anyone was flustered, it was [name].",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -272,7 +272,7 @@
   "en": "",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -296,7 +296,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -308,7 +308,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -320,7 +320,7 @@
   "en": "",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -353,10 +353,10 @@
    6732
   ],
   "jp": "…おま、そーゆーこと、^m",
-  "en": "",
+  "en": "...Y-You just come right out and say stuff like that, huh...[sweat]",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -368,7 +368,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -389,10 +389,10 @@
    7696
   ],
   "jp": "こんなことを、^m",
-  "en": "",
+  "en": "It was the first time anyone had ever said such a thing to his face. He had no idea what [Cffff00]Shizuku[/] really meant by it.[wait]But depending on how you took it, wasn't that one passionate declaration of love?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -404,7 +404,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -416,7 +416,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -428,7 +428,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -440,7 +440,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -473,10 +473,10 @@
    9216
   ],
   "jp": "犬でもいいんです。^m",
-  "en": "",
+  "en": "I do not mind being a dog. I shall go on helping you and protecting you, Master.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -488,7 +488,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -500,7 +500,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -509,10 +509,10 @@
    9476
   ],
   "jp": "もっともっと、^m",
-  "en": "",
+  "en": "I shall work harder and harder, that I may be of more use to you. It is all for my precious Master, after all.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -524,7 +524,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -536,7 +536,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -557,10 +557,10 @@
    9720
   ],
   "jp": "そ、そう…サンキュ^C00ffff；^C808080^L",
-  "en": "",
+  "en": "O-Oh, yeah...? Thanks.[gloom]",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -581,10 +581,10 @@
    10628
   ],
   "jp": "なぜか目を合わせるのが照れくさくて、^m",
-  "en": "",
+  "en": "For some reason he was too embarrassed to meet her eyes, so [name] looked the other way as he answered.[wait]He had never felt like this about [Cffff00]Shizuku[/] before. ...It wasn't a bad feeling.",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -596,7 +596,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -608,7 +608,7 @@
   "en": "",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -620,7 +620,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -632,7 +632,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -653,10 +653,10 @@
    11440
   ],
   "jp": "ちぇっ…！^m",
-  "en": "",
+  "en": "Sheesh...! What's with that [Cffff00]Shizuku[/]? She totally throws me off my game.",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -668,7 +668,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -680,7 +680,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -701,10 +701,10 @@
    12348
   ],
   "jp": "そんなことを思いながら、^m",
-  "en": "",
+  "en": "So [name] thought, even as a grin spread across his face.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -716,7 +716,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -749,10 +749,10 @@
    14332
   ],
   "jp": "お電話…ですね^L",
-  "en": "",
+  "en": "The telephone... is ringing.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -773,10 +773,10 @@
    15008
   ],
   "jp": "誰だ、こんな時間に⁉^L",
-  "en": "",
+  "en": "Who'd be calling at this hour!?",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

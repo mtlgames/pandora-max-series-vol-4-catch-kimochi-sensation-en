@@ -29,10 +29,10 @@
    1344
   ],
   "jp": "この勝負には、^m",
-  "en": "",
+  "en": "There's a human life ridin' on this duel.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1536
   ],
   "jp": "^w10人の命……？^m",
-  "en": "",
+  "en": "[w10]A human life......? Don't tell me you...!?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    1788
   ],
   "jp": "……悪いな。^Cffff00しずく^C808080サンが^m",
-  "en": "",
+  "en": "......Sorry. That cake and tea [Cffff00]Shizuku[/]-san had? I did a little tamperin' with 'em.",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    2076
   ],
   "jp": "どうしてもお前に、^m",
-  "en": "",
+  "en": "All to make damn sure you'd take me on.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    2272
   ],
   "jp": "な…んだとぉ！^m",
-  "en": "",
+  "en": "You... did WHAT!? You dragged [Cffff00]Shizuku[/] into this over some stupid duel!?[wait][Cffff00]Takizawa[/]! You bastard, I'll never forgive you for this!!",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    2676
   ],
   "jp": "安心しろ。^m",
-  "en": "",
+  "en": "Relax. All I'm after is a duel with you.",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,7 +248,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -260,7 +260,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    2920
   ],
   "jp": "お前が、この勝負に応じて^m",
-  "en": "",
+  "en": "Just say yes, and no matter who wins, I'll guarantee [Cffff00]Shizuku[/]-san's life.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -296,7 +296,7 @@
   "en": "",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -317,10 +317,10 @@
    3192
   ],
   "jp": "その言葉…ウソじゃねえだろうな^L",
-  "en": "",
+  "en": "You'd better not be lying about that...",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -341,10 +341,10 @@
    3648
   ],
   "jp": "…ああ。^M",
-  "en": "",
+  "en": "...I ain't.",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -353,10 +353,10 @@
    3788
   ],
   "jp": "その代わり…といったらなんだが、^m",
-  "en": "",
+  "en": "In exchange... if you wanna call it that, if I win, you're leavin' this school.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -368,7 +368,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -380,7 +380,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -389,10 +389,10 @@
    4060
   ],
   "jp": "オレが負けた時は^w10………そうだな。^m",
-  "en": "",
+  "en": "If I lose[w10]......let's see. Do whatever you want.",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -404,7 +404,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -425,10 +425,10 @@
    4264
   ],
   "jp": "……わかった^L",
-  "en": "",
+  "en": "......Fine.",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -449,10 +449,10 @@
    5220
   ],
   "jp": "いけません、ご主人様！^m",
-  "en": "",
+  "en": "You must not, Master! To fight with your own friend...!!",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -464,7 +464,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -485,10 +485,10 @@
    5416
   ],
   "jp": "待ってろ、^Cffff00しずく^C808080。^m",
-  "en": "",
+  "en": "Hang on, [Cffff00]Shizuku[/]. I swear I'll save you!",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -500,7 +500,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -521,10 +521,10 @@
    6104
   ],
   "jp": "ご主人様……^L",
-  "en": "",
+  "en": "Master......",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -545,10 +545,10 @@
    7436
   ],
   "jp": "…そう、それでいいんだ。^m",
-  "en": "",
+  "en": "...Yeah. That's more like it. Now let's get this duel started.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -560,7 +560,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -569,10 +569,10 @@
    7644
   ],
   "jp": "勝負の方法は、レインボーピークだ。^m",
-  "en": "",
+  "en": "We'll settle it with Rainbow Peak. ...Takes you back, huh? To that first time I ever gave you a hand...",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -584,7 +584,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -596,7 +596,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -617,10 +617,10 @@
    7908
   ],
   "jp": "うるせえよっ！^m",
-  "en": "",
+  "en": "Shut up! We're running out of time, so just start already!",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,7 +632,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -653,10 +653,10 @@
    8408
   ],
   "jp": "フッ…！^m",
-  "en": "",
+  "en": "Heh...! Then I won't hold back!!",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -668,7 +668,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -689,10 +689,10 @@
    9816
   ],
   "jp": "^Cff00ff『極秘情報メモ』^C808080を使った！^m",
-  "en": "",
+  "en": "Used the [Cff00ff]'Top Secret Memo'[/]! It's now a five-round match!",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -704,7 +704,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

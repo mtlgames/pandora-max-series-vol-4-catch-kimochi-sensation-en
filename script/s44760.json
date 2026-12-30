@@ -29,10 +29,10 @@
    1536
   ],
   "jp": "あら、いらっしゃい^Cff70ff♥^C808080^m",
-  "en": "",
+  "en": "Well, well, come in♥ Did you make it to the student council room yesterday?",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1748
   ],
   "jp": "ええ…おかげさまで^L",
-  "en": "",
+  "en": "Yes... thanks to you.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    2124
   ],
   "jp": "おかげさまだなんて、^m",
-  "en": "",
+  "en": "Thanks to me, he says. You're a funny one, sweetie♥",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    2328
   ],
   "jp": "へ………^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "Huh.........[sweat]",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    3064
   ],
   "jp": "あたし、君に興味がわいてきたわ。^m",
-  "en": "",
+  "en": "I'm starting to take an interest in you. Now that I look closely, you've got a cute face, too♥",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    3288
   ],
   "jp": "…先生、からかってるんですか？^L",
-  "en": "",
+  "en": "...Sensei, are you teasing me?",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    3528
   ],
   "jp": "あら…そう思う？^L",
-  "en": "",
+  "en": "My... do you think so?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    4416
   ],
   "jp": "はぐらかすような返事に、^m",
-  "en": "",
+  "en": "That evasive answer got on [name]'s nerves.[wait]Maybe it was partly because she was older, but [Cffff00]Yayoi[/] never stopped throwing him off his stride.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,7 +248,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -260,7 +260,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -272,7 +272,7 @@
   "en": "",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    5484
   ],
   "jp": "…失礼します！^L",
-  "en": "",
+  "en": "...Excuse me!",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
    7808
   ],
   "jp": "^N01は乱暴に足を踏みならし、^m",
-  "en": "",
+  "en": "[name] stomped his feet",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -341,10 +341,10 @@
    7936
   ],
   "jp": "保健室を出ていった^L",
-  "en": "",
+  "en": "all the way out of the nurse's office.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

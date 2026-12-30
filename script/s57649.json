@@ -29,10 +29,10 @@
    880
   ],
   "jp": "ピンポーン、正解デス。^m",
-  "en": "",
+  "en": "Ding-dong, is correct! Now, next question.[wait]Question 3.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1088
   ],
   "jp": "ガイラル村長の息子の名前は？",
-  "en": "",
+  "en": "What is name of village chief Gyral's son?",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    8964
   ],
   "jp": "スパイラル^m",
-  "en": "",
+  "en": "Spiral",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    9080
   ],
   "jp": "フォルキュアス^m",
-  "en": "",
+  "en": "Phorkyas",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    9200
   ],
   "jp": "ステイン^m",
-  "en": "",
+  "en": "Stein",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    9312
   ],
   "jp": "ヘンデル^m",
-  "en": "",
+  "en": "Hansel",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

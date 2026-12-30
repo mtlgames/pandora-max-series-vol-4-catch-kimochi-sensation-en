@@ -17,10 +17,10 @@
    920
   ],
   "jp": "美術室に行けば、^m",
-  "en": "",
+  "en": "If I go to the art room, I'll be up against that [Cffff00]Makoto[/] girl. Should I head there now?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1780
   ],
   "jp": "まだ行かない^m",
-  "en": "",
+  "en": "Not yet",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    2004
   ],
   "jp": "行く^m",
-  "en": "",
+  "en": "Go",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

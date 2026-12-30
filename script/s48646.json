@@ -29,10 +29,10 @@
    1616
   ],
   "jp": "よし、２階に上がろうぜ。^m",
-  "en": "",
+  "en": "Okay, up to the 2nd floor. Looks like there's a long way to go yet.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1808
   ],
   "jp": "ああ！^L",
-  "en": "",
+  "en": "Yeah!",
   "max": 8,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

@@ -29,10 +29,10 @@
    3472
   ],
   "jp": "…これで委員会関係は^m",
-  "en": "",
+  "en": "...And with that, all the committee posts are filled. All right, homeroom's over.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    3716
   ],
   "jp": "^w05ああ…と、生徒会の決定に従い、^m",
-  "en": "",
+  "en": "[w05]Uh... right, by decision of the student council, all boys are to report to their assigned cleaning areas after this.",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    3980
   ],
   "jp": "ああ…クラス委員、号令しろ^L",
-  "en": "",
+  "en": "Uh... class rep, take it from here.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    6248
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    6300
   ],
   "jp": "起立！　礼…！^L",
-  "en": "",
+  "en": "Stand up! Bow...!",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    8800
   ],
   "jp": "よお、シケたツラしてんなあ^L",
-  "en": "",
+  "en": "Duuude, why the long face?",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    9044
   ],
   "jp": "………ま～な^L",
-  "en": "",
+  "en": "......Yeah, well.",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    9248
   ],
   "jp": "わかるわかる。^m",
-  "en": "",
+  "en": "I hear ya, dude, I hear ya. Cleaning's such a draaag.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,7 +236,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    9684
   ],
   "jp": "あの生徒会長、女みたいなツラして、^m",
-  "en": "",
+  "en": "That council president's got a face like a girl, but man oh man, is he a tyrant!",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -260,7 +260,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -281,10 +281,10 @@
    12112
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,10 +293,10 @@
    12164
   ],
   "jp": "無駄口たたいてないで、さっさと^m",
-  "en": "",
+  "en": "How about you quit yapping and get to your cleaning area!? You're a thousand years too early to bad-mouth the council president!",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -308,7 +308,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -320,7 +320,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -341,10 +341,10 @@
    13168
   ],
   "jp": "…おわっ⁉　まーたアンタかよ^L",
-  "en": "",
+  "en": "...Whoa!? Not YOU again!",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -365,10 +365,10 @@
    13736
   ],
   "jp": "さっき自己紹介したのに、^m",
-  "en": "",
+  "en": "I introduced myself just a minute ago, and you've already forgotten my name? You're as dumb as you look.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,7 +380,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -392,7 +392,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -401,10 +401,10 @@
    13984
   ],
   "jp": "あたしは、^Cffff00瀬戸えりか^C808080よ。^m",
-  "en": "",
+  "en": "I'm [Cffff00]Erika Seto[/]. Kindly get that into your head, would you?",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -416,7 +416,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -437,10 +437,10 @@
    14616
   ],
   "jp": "クラス委員に選ばれたからって、^m",
-  "en": "",
+  "en": "Just 'cause you got picked for class rep, don't go acting all high and mighty!",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -452,7 +452,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -473,10 +473,10 @@
    15236
   ],
   "jp": "いつ誰が、^m",
-  "en": "",
+  "en": "Excuse me!? When did anybody act high and mighty!?",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -488,7 +488,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -497,10 +497,10 @@
    15668
   ],
   "jp": "やるべきこともやらないで、^m",
-  "en": "",
+  "en": "You people don't even do what you're supposed to, and all you do is complain! YOU'RE the ones who don't know your place!",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -512,7 +512,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -524,7 +524,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -545,10 +545,10 @@
    16232
   ],
   "jp": "なんだとー⁉^L",
-  "en": "",
+  "en": "Say whaaat!?",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -569,10 +569,10 @@
    16668
   ],
   "jp": "何よ！^L",
-  "en": "",
+  "en": "What!?",
   "max": 8,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -605,10 +605,10 @@
    19184
   ],
   "jp": "怖えーなぁ^C00ffff◇^C808080^m",
-  "en": "",
+  "en": "Yikes, scary.[sweat] What're you guys makin' a fuss about?",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -620,7 +620,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -641,10 +641,10 @@
    19800
   ],
   "jp": "あ…あんたには関係ないでしょ！^L",
-  "en": "",
+  "en": "Th-This has nothing to do with you!",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -665,10 +665,10 @@
    20256
   ],
   "jp": "オレら、この教室の掃除当番だもん。^m",
-  "en": "",
+  "en": "We're on cleaning duty for this room. Kinda in the way, you makin' a racket in here.",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -680,7 +680,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -689,10 +689,10 @@
    20480
   ],
   "jp": "早くやっちまいたいんで、^m",
-  "en": "",
+  "en": "I wanna get it over with. Think you could help us out?",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -704,7 +704,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -725,10 +725,10 @@
    20972
   ],
   "jp": "うっ…^L",
-  "en": "",
+  "en": "Urk...",
   "max": 8,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -749,10 +749,10 @@
    21520
   ],
   "jp": "悪いね、^Cffff00瀬戸^C808080サン^L",
-  "en": "",
+  "en": "Sorry about that, Miss [Cffff00]Seto[/].",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -773,10 +773,10 @@
    22092
   ],
   "jp": "わ、わかったわよ！^m",
-  "en": "",
+  "en": "F-Fine! But don't you dare slack off. Do it properly!",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -788,7 +788,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -809,10 +809,10 @@
    22768
   ],
   "jp": "…なんだか、^m",
-  "en": "",
+  "en": "...She's always kinda on edge, isn't she...",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -824,7 +824,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -845,10 +845,10 @@
    23572
   ],
   "jp": "典型的な、『真面目さが空回りする』^m",
-  "en": "",
+  "en": "Classic case of bein' so serious she just spins her wheels, I'd say. Don't let it get to you.",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -860,7 +860,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -872,7 +872,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -893,10 +893,10 @@
    23816
   ],
   "jp": "あんた…^Cffff00滝沢^C808080っていったっけ。^m",
-  "en": "",
+  "en": "You're... [Cffff00]Takizawa[/], right? Thanks for the backup.",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -908,7 +908,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -929,10 +929,10 @@
    24332
   ],
   "jp": "いやいや^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": "No sweat♥",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -953,10 +953,10 @@
    25832
   ],
   "jp": "なーにがフォローだよ、バカ！^m",
-  "en": "",
+  "en": "Backup, my butt, dumbass! I was just about to send that chick flying, too!",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -968,7 +968,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -980,7 +980,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1001,10 +1001,10 @@
    26492
   ],
   "jp": "お前、ホントに頭悪いよな。^m",
-  "en": "",
+  "en": "You really are dumb, huh. Try that, and the council president'll come runnin'.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1016,7 +1016,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1028,7 +1028,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1037,10 +1037,10 @@
    26748
   ],
   "jp": "女に手を挙げるなんて、^m",
-  "en": "",
+  "en": "Raisin' a hand to a girl? Far as the council here's concerned, that's gotta be a crime on par with expulsion.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1052,7 +1052,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1064,7 +1064,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1085,10 +1085,10 @@
    27708
   ],
   "jp": "う…^C00ffff；^C808080^L",
-  "en": "",
+  "en": "Ugh...[gloom]",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1109,10 +1109,10 @@
    27852
   ],
   "jp": "……でも、^m",
-  "en": "",
+  "en": "......Still, I really think this is going too far.",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1124,7 +1124,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1145,10 +1145,10 @@
    28464
   ],
   "jp": "まあな。^m",
-  "en": "",
+  "en": "Yeah. I'm with you there, but...",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1160,7 +1160,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1181,10 +1181,10 @@
    30440
   ],
   "jp": "ああ…掃除、進んでるかぁ？^L",
-  "en": "",
+  "en": "Uh... how's the cleaning coming along?",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1205,10 +1205,10 @@
    30588
   ],
   "jp": "見回りですか、先生？^L",
-  "en": "",
+  "en": "Are you making the rounds, sir?",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1229,10 +1229,10 @@
    31032
   ],
   "jp": "ああ…うん、^m",
-  "en": "",
+  "en": "Uh... yeah. I mean, no... You boys want a hand?",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1244,7 +1244,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1265,10 +1265,10 @@
    31212
   ],
   "jp": "えっ…？^L",
-  "en": "",
+  "en": "Huh...?",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1289,10 +1289,10 @@
    31852
   ],
   "jp": "ああ…担任として、^m",
-  "en": "",
+  "en": "Uh... as your homeroom teacher, it, uh... doesn't seem fair to push all the cleaning onto the boys.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1304,7 +1304,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1316,7 +1316,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1337,10 +1337,10 @@
    33524
   ],
   "jp": "そう思ってるなら、^m",
-  "en": "",
+  "en": "If that's what you think, dude, why don't you put a stop to it!? Isn't this, like, sexism!?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1352,7 +1352,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1364,7 +1364,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1385,10 +1385,10 @@
    34516
   ],
   "jp": "ああ…生徒会には、^m",
-  "en": "",
+  "en": "Uh... even we teachers can't touch the student council. Especially not since that president took over...",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1400,7 +1400,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1412,7 +1412,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1433,10 +1433,10 @@
    36284
   ],
   "jp": "確か学園長も同じことをいってたな。^m",
-  "en": "",
+  "en": "Pretty sure the headmaster said the same thing. Never heard of a school tiptoein' around its own students, though.",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1448,7 +1448,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1460,7 +1460,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1481,10 +1481,10 @@
    37280
   ],
   "jp": "ああ…生徒会長の^Cffff00香林^C808080の家は、^m",
-  "en": "",
+  "en": "Uh... the president's family, the [Cffff00]Kobayashi[/]s, donate a great deal of money to this academy, so...",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1496,7 +1496,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1517,10 +1517,10 @@
    39020
   ],
   "jp": "それってさあ、^m",
-  "en": "",
+  "en": "So, like, he bought his power with donations!?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1532,7 +1532,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1541,10 +1541,10 @@
    39224
   ],
   "jp": "きれーな顔して、^m",
-  "en": "",
+  "en": "He's got that pretty face, but what he's doing is downright ugly, man!!",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1556,7 +1556,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1577,10 +1577,10 @@
    40160
   ],
   "jp": "ああ…あまり大声を出すな。^m",
-  "en": "",
+  "en": "Uh... don't shout like that. This isn't something a rank-and-file teacher can do anything about.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1592,7 +1592,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1604,7 +1604,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1613,10 +1613,10 @@
    40968
   ],
   "jp": "それに…このクラスには、^m",
-  "en": "",
+  "en": "Besides... [Cffff00]Kobayashi[/]'s sister is in this class, you know.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1628,7 +1628,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1637,10 +1637,10 @@
    41192
   ],
   "jp": "ああ…^Cffff00香林^C808080の耳に、^m",
-  "en": "",
+  "en": "Uh... if word of this got back to [Cffff00]Kobayashi[/]...",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1652,7 +1652,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1673,10 +1673,10 @@
    42912
   ],
   "jp": "…^Cffff00香林^C808080の妹って、^m",
-  "en": "",
+  "en": "...[Cffff00]Kobayashi[/]'s sister? You don't mean [Cffff00]Ayuri Kobayashi[/]? Come to think of it, they've got the same last name.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1688,7 +1688,7 @@
   "en": "",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1700,7 +1700,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1709,10 +1709,10 @@
    43200
   ],
   "jp": "なあ、お前なら知ってるだろ？^m",
-  "en": "",
+  "en": "Hey, you'd know, right? Is it true...?",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1724,7 +1724,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1745,10 +1745,10 @@
    44140
   ],
   "jp": "^N01は、言葉に詰まった。^M",
-  "en": "",
+  "en": "The words stuck in [name]'s throat.[wait]He wanted to shout that it wasn't true. There was no way a guy like that could be [Cffff00]Ayuri[/]'s flesh and blood.[wait]......But if he said that, his promise to [Cffff00]Ayuri[/] would be...",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1760,7 +1760,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1772,7 +1772,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1784,7 +1784,7 @@
   "en": "",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1796,7 +1796,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1808,7 +1808,7 @@
   "en": "",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1829,10 +1829,10 @@
    52300
   ],
   "jp": "素直に答える^m",
-  "en": "",
+  "en": "Answer honestly",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1865,10 +1865,10 @@
    52524
   ],
   "jp": "適当にごまかす^m",
-  "en": "",
+  "en": "Brush it off with some excuse",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1925,10 +1925,10 @@
    53840
   ],
   "jp": "…う、うん、そうなんだ…^L",
-  "en": "",
+  "en": "...Y-Yeah, that's right...",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1949,10 +1949,10 @@
    54736
   ],
   "jp": "少し迷った後、^m",
-  "en": "",
+  "en": "After a moment's hesitation, [name] answered honestly. Letting it slip from his own mouth meant breaking his promise to [Cffff00]Ayuri[/].[wait]...But even so, he didn't want to lie to his classmates... That was how he saw it.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1964,7 +1964,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1976,7 +1976,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1988,7 +1988,7 @@
   "en": "",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2000,7 +2000,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2012,7 +2012,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2024,7 +2024,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2057,10 +2057,10 @@
    57348
   ],
   "jp": "やっぱ、そうなんだ！^M",
-  "en": "",
+  "en": "I knew it!",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2069,10 +2069,10 @@
    58024
   ],
   "jp": "うわぁ～っ！　ショックだなぁ、オレ。^m",
-  "en": "",
+  "en": "Waaaugh! I'm crushed, dude. To think [Cffff00]Ayuri[/]-chan's the little sister of a guy like THAT...[tear]",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2084,7 +2084,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2096,7 +2096,7 @@
   "en": "",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2117,10 +2117,10 @@
    58964
   ],
   "jp": "…オレだって、^m",
-  "en": "",
+  "en": "...Yeah, well, I was way more crushed than you![gloom]",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2132,7 +2132,7 @@
   "en": "",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2165,10 +2165,10 @@
    60444
   ],
   "jp": "さ、さぁ…どうなんだろう？^m",
-  "en": "",
+  "en": "W-Well... who knows? I'm not really sure, myself...",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2180,7 +2180,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2201,10 +2201,10 @@
    61392
   ],
   "jp": "^N01は、適当に^m",
-  "en": "",
+  "en": "[name] decided to dodge the question.[wait]They would probably find out soon enough, but he just couldn't bring himself to break his promise to [Cffff00]Ayuri[/].",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2216,7 +2216,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2228,7 +2228,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2240,7 +2240,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2252,7 +2252,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2264,7 +2264,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2297,10 +2297,10 @@
    63924
   ],
   "jp": "何、いってんだよ！^m",
-  "en": "",
+  "en": "What're you talking about, dude!? How many people could there be with a weird last name like \"[Cffff00]Kobayashi[/]\"...?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2312,7 +2312,7 @@
   "en": "",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2324,7 +2324,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2333,10 +2333,10 @@
    64724
   ],
   "jp": "うわぁ～っ！　ショックだなぁ、オレ。^m",
-  "en": "",
+  "en": "Waaaugh! I'm crushed, dude. To think [Cffff00]Ayuri[/]-chan's the little sister of a guy like THAT...[tear]",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2348,7 +2348,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2360,7 +2360,7 @@
   "en": "",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2381,10 +2381,10 @@
    65664
   ],
   "jp": "オレだって、^m",
-  "en": "",
+  "en": "Yeah, well, I was way more crushed than you![gloom]",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2396,7 +2396,7 @@
   "en": "",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2429,10 +2429,10 @@
    67140
   ],
   "jp": "………………^L",
-  "en": "",
+  "en": "......",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2453,10 +2453,10 @@
    68024
   ],
   "jp": "^N01は答えなかった。^m",
-  "en": "",
+  "en": "[name] didn't answer. Or, to be exact, he couldn't.[wait]Letting it slip from his own mouth meant breaking his promise to [Cffff00]Ayuri[/].[wait]...But even so, he didn't want to lie to his classmates...",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2468,7 +2468,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2480,7 +2480,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2492,7 +2492,7 @@
   "en": "",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2504,7 +2504,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2516,7 +2516,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2549,10 +2549,10 @@
    70604
   ],
   "jp": "何、黙ってんだよ！^m",
-  "en": "",
+  "en": "What're you clamming up for, dude!? How many people could there be with a weird last name like \"[Cffff00]Kobayashi[/]\"...?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2564,7 +2564,7 @@
   "en": "",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2576,7 +2576,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2585,10 +2585,10 @@
    71404
   ],
   "jp": "うわぁ～っ！　ショックだなぁ、オレ。^m",
-  "en": "",
+  "en": "Waaaugh! I'm crushed, dude. To think [Cffff00]Ayuri[/]-chan's the little sister of a guy like THAT...[tear]",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2600,7 +2600,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2612,7 +2612,7 @@
   "en": "",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2633,10 +2633,10 @@
    72344
   ],
   "jp": "…オレだって、^m",
-  "en": "",
+  "en": "...Yeah, well, I was way more crushed than you![gloom]",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2648,7 +2648,7 @@
   "en": "",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

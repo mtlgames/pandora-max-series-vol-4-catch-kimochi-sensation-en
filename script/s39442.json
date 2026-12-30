@@ -17,10 +17,10 @@
    1092
   ],
   "jp": "家に着いたぞ。^M",
-  "en": "",
+  "en": "Well, I'm home.[wait]...But I wouldn't mind wandering around the neighborhood a little longer...",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    1964
   ],
   "jp": "このまま家に入る^m",
-  "en": "",
+  "en": "Go straight inside",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    2192
   ],
   "jp": "もう少しブラブラする^m",
-  "en": "",
+  "en": "Wander around a little longer",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

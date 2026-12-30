@@ -29,10 +29,10 @@
    892
   ],
   "jp": "………………^L",
-  "en": "",
+  "en": "......",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1024
   ],
   "jp": "き、君は……！^L",
-  "en": "",
+  "en": "Y-You're......!",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    1232
   ],
   "jp": "生徒会長に用があるんでしょ？^m",
-  "en": "",
+  "en": "You're here to see the president, right? Hurry up and come in, then.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    1424
   ],
   "jp": "あ、う…うん^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "Oh, y... yeah.[sweat]",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    2328
   ],
   "jp": "^Cffff00まこと^C808080に促されるままに、^m",
-  "en": "",
+  "en": "At [Cffff00]Makoto[/]'s urging, [name] stepped into the room.",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

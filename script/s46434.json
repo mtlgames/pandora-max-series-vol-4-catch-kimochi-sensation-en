@@ -29,10 +29,10 @@
    1708
   ],
   "jp": "お疲れさま。^m",
-  "en": "",
+  "en": "You must be tired. Do you want to take a break here?",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    2596
   ],
   "jp": "一休みする^m",
-  "en": "",
+  "en": "Take a break",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    2820
   ],
   "jp": "休まずがんばる^m",
-  "en": "",
+  "en": "Keep going without a break",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

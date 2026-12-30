@@ -5,7 +5,7 @@
                                                           shipped English; FILE: only the lines over their box, for
                                                           a fit agent to shorten and `fix` to apply
     python -X utf8 tools/batches.py merge bNNN ... [--overwrite]   check, then write the English into script/
-    python -X utf8 tools/batches.py fix FILE [--dry] [--since PAIRS]   review fixes, id<TAB>English rows from any
+    python -X utf8 tools/batches.py fix FILE [--dry] [--only] [--since PAIRS]   (--only: not to other entries of the same text) review fixes, id<TAB>English rows from any
                                                           batches: check, then overwrite (--dry: check only); --since:
                                                           skip and list rows whose English changed after that pairs file
                                                           (default: the work/review/ one FILE is named after, as
@@ -252,7 +252,7 @@ def problems(entry, en, terms):
     if re.search(r"\\u[0-9a-fA-F]{4}", en) or "\t" in en:
         out.append("escape sequence or tab in the English")
     # beet: descs padded with spaces to a measured wrap of 36 split words in a box that wraps at 38
-    if re.search(r" {3,}", plain.strip(BLANK)) and not re.search(f"[{BLANK}]{{2,}}", jp):
+    if re.search(r" {3,}", TOKEN.sub("x", en).strip(BLANK)) and not re.search(f"[{BLANK}]{{2,}}", jp):
         out.append("run of spaces inside the English (padding to force a wrap? use the line-break code)")
     want = Counter(t.lower() for t in TOKEN.findall(jp) if not free(t))  # [color 0f] == [color 0F]
     have = Counter(t.lower() for t in TOKEN.findall(en) if not free(t))
@@ -396,9 +396,14 @@ def check_batch(batch, entries, terms):
     return bad, dict(rows)
 
 
-def merge(new, overwrite):
-    """Refuses to replace different English unless told to, before anything is written."""
-    new = expand(new)
+def merge(new, overwrite, only=False):
+    """Refuses to replace different English unless told to, before anything is written. English spreads to other
+    entries with the same text; when overwriting, only to those that had the same old English (a split stays split).
+    only: no spreading (a quiz answer that means something else in another question)."""
+    if not only:
+        now = {k: e.get("en") or "" for k, e in index().items()} if overwrite else {}
+        old = {now.get(k, "") for k in new} | {""}
+        new = {k: v for k, v in expand(new).items() if k in new or not overwrite or now.get(k, "") in old}
     if not overwrite:
         for _, _, entries in docs():
             for e in entries:
@@ -632,7 +637,8 @@ def main(argv):
         return pairs(args, ROOT / out, lang2)
     if cmd == "fix":  # a reviewer's corrections across batches: merge takes only whole batches
         dry, since = "--dry" in args, opt(args, "--since")
-        names = [a for a in args if a != "--dry"]
+        only = "--only" in args
+        names = [a for a in args if a not in ("--dry", "--only")]
         if len(names) != 1:
             sys.exit(__doc__)
         rows = [(r[0], "\t".join(r[1:])) for r in read_tsv(ROOT / names[0])]
@@ -650,7 +656,7 @@ def main(argv):
         for line in bad:
             print("  " + line)
         if not bad and not dry:
-            merge(dict(rows), True)
+            merge(dict(rows), True, only)
         return 1 if bad else 0
     overwrite = "--overwrite" in args
     over = opt(args, "--overflow-out")
@@ -663,15 +669,17 @@ def main(argv):
         return check_all(entries, terms_, cmd == "lint")
     if cmd not in ("check", "merge") or not names:
         sys.exit(__doc__)
-    failed = 0
+    failed, passed = 0, {}
     for batch in names:
         bad, rows = check_batch(batch, entries, terms_)
         failed += bool(bad)
         print(f"{batch}: " + ("OK" if not bad else f"{len(bad)} problems"))
         for line in bad:
             print("  " + line)
-        if cmd == "merge" and not bad:
-            merge(rows, overwrite)
+        if not bad:
+            passed.update(rows)
+    if cmd == "merge" and passed:  # one pass over the files for all batches
+        merge(passed, overwrite)
     return 1 if failed else 0
 
 

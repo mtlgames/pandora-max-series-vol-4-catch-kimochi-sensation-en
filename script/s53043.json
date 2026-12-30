@@ -17,10 +17,10 @@
    608
   ],
   "jp": "…あれ？　入口のところに誰かいる。^m",
-  "en": "",
+  "en": "...Huh? Somebody's at the entrance. From behind, it looks like......",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    2352
   ],
   "jp": "^Cffff00しずく^C808080…⁉^L",
-  "en": "",
+  "en": "[Cffff00]Shizuku[/]...!?",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    2836
   ],
   "jp": "シッ…！^m",
-  "en": "",
+  "en": "Shh...! Master, your voice is much too loud!",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    3016
   ],
   "jp": "何いってんだよ。^m",
-  "en": "",
+  "en": "What are you talking about? If somebody sees you here...[gloom]",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    3528
   ],
   "jp": "安心してください。^M",
-  "en": "",
+  "en": "Please set your mind at ease.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    3680
   ],
   "jp": "わたしの姿は、ご主人様にしか見えて^m",
-  "en": "",
+  "en": "No one but you can see me, Master, nor can anyone else hear my voice.",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    3936
   ],
   "jp": "^w05…^w05…^w05…お前、また変な術を使ったな^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "[w05]...[w05]...[w05]...You used some weird jutsu again, didn't you?[sweat]",
   "max": 64,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    4424
   ],
   "jp": "それは、ヒミツです^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": "That is a secret♥",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    4580
   ],
   "jp": "…それで、何しに来たんだ？^m",
-  "en": "",
+  "en": "...So, what are you here for? Do you need me for something?",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    5280
   ],
   "jp": "えっ…⁉^m",
-  "en": "",
+  "en": "Eh...!? I-It is nothing worth troubling you over...[gloom] I merely stopped by while I was out shopping[gloom]",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,7 +320,7 @@
   "en": "",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -332,7 +332,7 @@
   "en": "",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -353,10 +353,10 @@
    5552
   ],
   "jp": "ふ～ん、買物のついでねぇ……^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "Hmmm, out shopping, huh......[sweat]",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -377,10 +377,10 @@
    5792
   ],
   "jp": "ホ、ホントなんですよ^C00ffff；^C808080　別に…^m",
-  "en": "",
+  "en": "I-It is the truth![gloom] It is not... It is not as though I came because I wished to see you, Master, or anything of the sort[C00ffff]；；；[/]",
   "max": 48,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -392,7 +392,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -404,7 +404,7 @@
   "en": "",
   "max": 56,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -425,10 +425,10 @@
    6100
   ],
   "jp": "誰もそんなこといってないだろ…^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "Nobody said you did...[sweat]",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -449,10 +449,10 @@
    6340
   ],
   "jp": "あっ、いけない！^m",
-  "en": "",
+  "en": "Ah, oh no! The jutsu will be wearing off any moment now.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -464,7 +464,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -473,10 +473,10 @@
    6980
   ],
   "jp": "それじゃ、ご主人様、^m",
-  "en": "",
+  "en": "Then, Master, I shall take my leave...[gloom]",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -488,7 +488,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -509,10 +509,10 @@
    8196
   ],
   "jp": "^w05…^w05…^w05…^w05…変なヤツ^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "[w05]...[w05]...[w05]...[w05]...What a weirdo[sweat]",
   "max": 52,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -533,10 +533,10 @@
    8652
   ],
   "jp": "あっ、ご主人様！^L",
-  "en": "",
+  "en": "Ah, Master!",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -557,10 +557,10 @@
    8788
   ],
   "jp": "お前、また来たのかよ^L",
-  "en": "",
+  "en": "You came here again?",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -581,10 +581,10 @@
    9232
   ],
   "jp": "はい！^L",
-  "en": "",
+  "en": "Yes!",
   "max": 8,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -605,10 +605,10 @@
    9360
   ],
   "jp": "…とにかく、^m",
-  "en": "",
+  "en": "...Anyway, just be careful nobody else spots you.",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -620,7 +620,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -641,10 +641,10 @@
    9624
   ],
   "jp": "はい…！　ありがとうございます、^m",
-  "en": "",
+  "en": "Yes...! Thank you, Master. To think that you would worry about me...♥",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -656,7 +656,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -668,7 +668,7 @@
   "en": "",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -677,10 +677,10 @@
    10340
   ],
   "jp": "……あっ、いけない！^m",
-  "en": "",
+  "en": "......Ah, oh no! The jutsu will be wearing off any moment now.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -692,7 +692,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -701,10 +701,10 @@
    10984
   ],
   "jp": "それじゃ、ご主人様、^m",
-  "en": "",
+  "en": "Then, Master, I shall take my leave...[gloom]",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -716,7 +716,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -737,10 +737,10 @@
    12200
   ],
   "jp": "^w05…^w05…^w05…^w05…慌ただしいヤツ^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "[w05]...[w05]...[w05]...[w05]...Always in a rush[sweat]",
   "max": 58,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

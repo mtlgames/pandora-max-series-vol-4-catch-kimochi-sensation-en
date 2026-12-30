@@ -29,10 +29,10 @@
    1112
   ],
   "jp": "あらあら、どうしたのかしら…？^L",
-  "en": "",
+  "en": "Dear me, whatever is the matter...?",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1264
   ],
   "jp": "…す、すみません^C00ffff；^C808080^L",
-  "en": "",
+  "en": "...S-Sorry.[gloom]",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    1724
   ],
   "jp": "しっかりしてね、ウォリッシュ。^m",
-  "en": "",
+  "en": "Pull yourself together, Wallish. ...You are my precious hero, after all♥",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    1984
   ],
   "jp": "は、はい…！^L",
-  "en": "",
+  "en": "Y-Yes...!",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    2204
   ],
   "jp": "はい、よくできました。^m",
-  "en": "",
+  "en": "There, well done. ......Farewell for now, Wallish♥",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    4500
   ],
   "jp": "^Cffff00しおり^C808080の微笑みに見送られて、^m",
-  "en": "",
+  "en": "Seen off by [Cffff00]Shiori[/]'s smile, [name] left the school library.",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

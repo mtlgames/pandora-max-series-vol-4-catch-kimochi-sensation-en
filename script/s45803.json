@@ -29,10 +29,10 @@
    908
   ],
   "jp": "…誰もいないみたいだな^L",
-  "en": "",
+  "en": "...Doesn't look like anybody's here.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1804
   ],
   "jp": "つぶやいて、^N01が戻ろうとした、^m",
-  "en": "",
+  "en": "So [name] muttered, and he was just about to head back when...",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

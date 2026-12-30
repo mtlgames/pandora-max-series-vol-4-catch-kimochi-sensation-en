@@ -29,10 +29,10 @@
    1400
   ],
   "jp": "よお、また会ったな。^m",
-  "en": "",
+  "en": "Yo, we meet again. Good timin'.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1580
   ],
   "jp": "^Cffff00ひなた^C808080センパイ！^m",
-  "en": "",
+  "en": "[Cffff00]Hinata[/]-senpai! Did you need me for something?",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

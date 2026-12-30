@@ -17,10 +17,10 @@
    880
   ],
   "jp": "…そうだ、駅前に行ってみよう^L",
-  "en": "",
+  "en": "...I know, I'll go check out the station.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -41,10 +41,10 @@
    1604
   ],
   "jp": "…って、オレ何しに来たんだ？^m",
-  "en": "",
+  "en": "...Wait, what am I doing here? I can't go far, I've got a package coming.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    2512
   ],
   "jp": "思い直した^N01は、^m",
-  "en": "",
+  "en": "Thinking better of it, [name] turned around to head home.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    3284
   ],
   "jp": "うわっ！^L",
-  "en": "",
+  "en": "Whoa!",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    4364
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    4416
   ],
   "jp": "きゃあっ^L",
-  "en": "",
+  "en": "Eek!",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    5312
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    5364
   ],
   "jp": "き…気をつけてちょうだい。^m",
-  "en": "",
+  "en": "W-Watch where you're going, would you? Whirling around like that in the middle of a crowd is against the rules.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    6424
   ],
   "jp": "眉をひそめ、抗議してきた相手は、^m",
-  "en": "",
+  "en": "The person protesting with knitted brows was quite the beauty.[sync] Maybe it was her perfume, but a sweet scent enveloped [name].[sync] Her arms were folded in a pose that showed off her proudly thrust-out chest all the more.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,7 +236,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -248,7 +248,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -260,7 +260,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -272,7 +272,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -296,7 +296,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
    7620
   ],
   "jp": "あ、すみません^w10…^w10…^w10…^w10…^w10…^L",
-  "en": "",
+  "en": "Oh, I'm sorry[w10]...[w10]...[w10]...[w10]...[w10]...",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -341,10 +341,10 @@
    7968
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -353,10 +353,10 @@
    8020
   ],
   "jp": "な～に、見てるのかな？^L",
-  "en": "",
+  "en": "My, my, what ARE we looking at?",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -377,10 +377,10 @@
    8164
   ],
   "jp": "あ、いや…^C00ffff；^C808080^m",
-  "en": "",
+  "en": "Oh, uh, no...[gloom] N-Nothing at all![gloom]",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -392,7 +392,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
    9132
   ],
   "jp": "いいわけしようとした^N01の鼻を、^m",
-  "en": "",
+  "en": "As [name] tried to make an excuse, manicured fingers pinched his nose.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -428,7 +428,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -449,10 +449,10 @@
    10120
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -461,10 +461,10 @@
    10172
   ],
   "jp": "エ・ッ・チ^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": "Naugh-ty boy♥",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -485,10 +485,10 @@
    10320
   ],
   "jp": "あ、あの…すみません！^L",
-  "en": "",
+  "en": "U-Um... I'm sorry!",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -497,10 +497,10 @@
    10500
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -509,10 +509,10 @@
    10552
   ],
   "jp": "今度から気をつけるのよ^Cff70ff♥^C808080^m",
-  "en": "",
+  "en": "You be more careful from now on, sweetie♥ ...All right?",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -524,7 +524,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -545,10 +545,10 @@
    10748
   ],
   "jp": "は、はい…^L",
-  "en": "",
+  "en": "Y-Yes, ma'am...",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -569,10 +569,10 @@
    12176
   ],
   "jp": "すっかり毒気を抜かれた^N01を^m",
-  "en": "",
+  "en": "Leaving [name] standing there completely disarmed, the beautiful woman disappeared.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -584,7 +584,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -605,10 +605,10 @@
    12812
   ],
   "jp": "い、色っぽいなぁ…^C00ffff◇^C808080^m",
-  "en": "",
+  "en": "M-Man, she was sexy...[sweat] Now THAT's what I call a grown-up woman......",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -620,7 +620,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

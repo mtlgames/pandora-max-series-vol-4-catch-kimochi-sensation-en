@@ -17,10 +17,10 @@
    848
   ],
   "jp": "なんだよ、このバカ犬。^m",
-  "en": "",
+  "en": "What's with this stupid dog? I don't have time to mess around with it.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1700
   ],
   "jp": "^N01は肩をすくめ、^m",
-  "en": "",
+  "en": "[name] shrugged and tried to walk on past the dog. And then...?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    2656
   ],
   "jp": "うなり声が大きくなった。^m",
-  "en": "",
+  "en": "The growling grew louder. The dog's rage had apparently reached its peak.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    3580
   ],
   "jp": "^w05ピ……^w05ピーーーーーーンチッ‼^L",
-  "en": "",
+  "en": "[w05]I'm......[w05]in troubllllllle!!",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

@@ -29,10 +29,10 @@
    2152
   ],
   "jp": "あっ、まだウロウロしてるの？^m",
-  "en": "",
+  "en": "Oh, are you still wandering around? You'd better hurry. The people from the student council are waiting for you.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    2404
   ],
   "jp": "う、うん…^L",
-  "en": "",
+  "en": "Y-Yeah...",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    3348
   ],
   "jp": "がんばってね。^m",
-  "en": "",
+  "en": "Do your best. I'm always cheering for you...!",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    3580
   ],
   "jp": "サンキュ、^Cffff00あゆり^C808080ちゃん！^L",
-  "en": "",
+  "en": "Thanks, [Cffff00]Ayuri[/]-chan!",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    5692
   ],
   "jp": "^Cffff00あゆり^C808080の笑顔に手を振って、^m",
-  "en": "",
+  "en": "Waving back at [Cffff00]Ayuri[/]'s smiling face, [name] left the nurse's office behind.",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

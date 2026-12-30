@@ -17,10 +17,10 @@
    1596
   ],
   "jp": "^N01と^Cffff00あゆり^C808080の目の前に、^m",
-  "en": "",
+  "en": "A giant of a girl suddenly appeared before [name] and [Cffff00]Ayuri[/]. She glared down at [name].",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    2672
   ],
   "jp": "やっと見つけたぜ、^m",
-  "en": "",
+  "en": "Finally found ya, you subversive! So you're the one rebellin' against the student council! I'm [Cffff00]Hinata Iwashimizu[/].",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    2940
   ],
   "jp": "運動部すべてを仕切る、運動部長だよ。^m",
-  "en": "",
+  "en": "I'm the head of all the sports clubs. I run every last one of 'em. Way I hear it, you did whatever the hell you wanted in the gym yesterday.",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    3948
   ],
   "jp": "ごまかす^m",
-  "en": "",
+  "en": "Dodge the question",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    4168
   ],
   "jp": "釈明する^m",
-  "en": "",
+  "en": "Explain yourself",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    4388
   ],
   "jp": "突っぱねる^m",
-  "en": "",
+  "en": "Stand your ground",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,10 +281,10 @@
    5448
   ],
   "jp": "ごまかす^m",
-  "en": "",
+  "en": "Dodge the question",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,10 +317,10 @@
    5668
   ],
   "jp": "釈明する^m",
-  "en": "",
+  "en": "Explain yourself",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -353,10 +353,10 @@
    5888
   ],
   "jp": "突っぱねる^m",
-  "en": "",
+  "en": "Stand your ground",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -389,10 +389,10 @@
    6112
   ],
   "jp": "前にも、ここで会いましたよね？^m",
-  "en": "",
+  "en": "Haven't we met here before?",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

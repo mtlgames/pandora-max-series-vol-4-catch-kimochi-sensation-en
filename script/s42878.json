@@ -29,10 +29,10 @@
    1628
   ],
   "jp": "で、でも……^L",
-  "en": "",
+  "en": "B-But......",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1764
   ],
   "jp": "まさか…ねえ？^L",
-  "en": "",
+  "en": "He couldn't really... could he?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    4000
   ],
   "jp": "…………………^L",
-  "en": "",
+  "en": "......",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    7552
   ],
   "jp": "ああ…学園長、これはいくら何でも、^m",
-  "en": "",
+  "en": "Er... Headmaster, don't you think this is a bit much, whatever the reason...?",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    8064
   ],
   "jp": "うう～～～む^L",
-  "en": "",
+  "en": "Hmmmmm...",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

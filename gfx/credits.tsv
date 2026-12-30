@@ -1,0 +1,131 @@
+# staff roll
+img	clear	text	box	style
+24428_01	all=none	Voice Cast	0,0,88,24	font=sans-b size=14 fill=#41201a
+24428_06	all=none	Voice Cast	0,0,88,24	font=sans-b size=14 fill=#f6eec5 stroke=1,#dec5a4
+24428_02	all=none	Ayuri Kobayashi	0,0,112,24	font=sans-cond-b size=14 fill=#73525a stroke=1,#fff6ee stroke2=1,#e6c58b
+24428_08	all=none	Shizuku	0,0,64,24	font=sans-cond-b size=14 fill=#73525a stroke=1,#fff6ee stroke2=1,#e6c58b
+24475_04	all=none	Chizuru Ichimatsu	0,0,112,24	font=sans-cond-b size=14 fill=#73525a stroke=1,#fff6ee stroke2=1,#e6c58b
+24475_07	all=none	Makoto Hibino	0,0,128,25	font=sans-cond-b size=14 fill=#73525a stroke=1,#fff6ee stroke2=1,#e6c58b
+24517_04	all=none	Shiori Sawa	0,0,88,24	font=sans-cond-b size=14 fill=#73525a stroke=1,#fff6ee stroke2=1,#e6c58b
+24517_07	all=none	Hinata Iwashimizu	0,0,136,24	font=sans-cond-b size=14 fill=#73525a stroke=1,#fff6ee stroke2=1,#e6c58b
+24567_04	all=none	Erika Seto	0,0,112,24	font=sans-cond-b size=14 fill=#73525a stroke=1,#fff6ee stroke2=1,#e6c58b
+24567_07	all=none	Yayoi Yukishiro	0,0,112,24	font=sans-cond-b size=14 fill=#73525a stroke=1,#fff6ee stroke2=1,#e6c58b
+24622_04	all=none	Seigo Kobayashi	0,0,96,24	font=sans-cond-b size=14 fill=#73525a stroke=1,#fff6ee stroke2=1,#e6c58b
+24622_07	all=none	Reito Takizawa	0,0,96,24	font=sans-cond-b size=14 fill=#73525a stroke=1,#fff6ee stroke2=1,#e6c58b
+24428_03	all=none	Fumie Ogura	0,0,136,40	custom=va font=sans-cond-b fill=#412018 stroke=1,#ffffff stroke2=1,#eeeec5
+24428_07	all=none	Kaori Fujisaki	0,0,120,41	custom=va font=sans-cond-b fill=#412018 stroke=1,#ffffff stroke2=1,#eeeec5
+24475_03	all=none	Miwa Kozuki	0,0,96,40	custom=va font=sans-cond-b fill=#412018 stroke=1,#ffffff stroke2=1,#eeeec5
+24475_05	all=none	Miyuki Kuwashima	0,0,120,40	custom=va font=sans-cond-b fill=#412018 stroke=1,#ffffff stroke2=1,#eeeec5
+24517_03	all=none	Kaori	0,0,56,40	custom=va font=sans-cond-b fill=#412018 stroke=1,#ffffff stroke2=1,#eeeec5
+24517_06	all=none	Emiya Nagase	0,0,120,40	custom=va font=sans-cond-b fill=#412018 stroke=1,#ffffff stroke2=1,#eeeec5
+24567_03	all=none	Junko Kusayanagi	0,0,96,39	custom=va font=sans-cond-b fill=#412018 stroke=1,#ffffff stroke2=1,#eeeec5
+24567_06	all=none	Kazumi Seki	0,0,80,39	custom=va font=sans-cond-b fill=#412018 stroke=1,#ffffff stroke2=1,#eeeec5
+24622_05	all=none	Kodai Sano	0,0,192,20	custom=va font=sans-cond-b fill=#412018 stroke=1,#ffffff stroke2=1,#eeeec5
+24622_08	all=none	Atsuya Yamakawa	0,0,192,20	custom=va font=sans-cond-b fill=#412018 stroke=1,#ffffff stroke2=1,#eeeec5
+24680_01	all=none	Atsushi|Mikaki	0,3,106,40	custom=va font=sans-cond-b fill=#412018 stroke=1,#ffffff stroke2=1,#eeeec5
+24680_01		Kenji|Soda	108,32,92,40	custom=va font=sans-cond-b fill=#412018 stroke=1,#ffffff stroke2=1,#eeeec5
+24680_01		Yasuhiro|Hashimoto	0,60,106,40	custom=va font=sans-cond-b fill=#412018 stroke=1,#ffffff stroke2=1,#eeeec5
+24680_01		Masakazu|Yamada	108,92,92,40	custom=va font=sans-cond-b fill=#412018 stroke=1,#ffffff stroke2=1,#eeeec5
+24680_01		Hirotaka|Ishiyama	0,117,106,40	custom=va font=sans-cond-b fill=#412018 stroke=1,#ffffff stroke2=1,#eeeec5
+24680_02	all=none	Nakatsuji	0,2,56,19	font=sans-cond-b size=13 fill=#73525a stroke=1,#fff6ee stroke2=1,#e6c58b align=r
+24680_02		Headmaster	0,63,56,19	font=sans-cond-b size=12 fill=#73525a stroke=1,#fff6ee stroke2=1,#e6c58b xscale=0.9 align=r
+24680_03	all=none	Old Man	0,3,56,19	font=sans-cond-b size=13 fill=#73525a stroke=1,#fff6ee stroke2=1,#e6c58b align=l
+24680_03		Kurata	0,59,56,19	font=sans-cond-b size=13 fill=#73525a stroke=1,#fff6ee stroke2=1,#e6c58b align=l
+24680_03		Ikuina	0,118,56,19	font=sans-cond-b size=13 fill=#73525a stroke=1,#fff6ee stroke2=1,#e6c58b align=l
+24692_02	all=none	Main Programmer	0,0,120,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24692_02		Hidekazu Funakoshi	9,20,111,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24692_03	all=none	Programmers	0,0,112,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24692_03		Takashi Ouchi	8,20,104,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24692_03		Tetsuya Kawahara	8,37,104,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24692_03		Tsuyoshi Sakai	8,54,104,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24692_03		Keita Iizuka	8,71,104,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24692_03		Takehiro Furukawa	8,87,104,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24692_04	all=none	Game Design	0,0,112,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24692_04		Kenji Soda	15,20,97,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24692_04		Yoshihiro Kimura	15,37,97,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24692_04		Makoto Takagi	15,54,97,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24692_04		Akira Nishizawa	15,71,97,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24692_04		Hirotaka Ishiyama	15,87,97,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24692_05	all=none	Scenario	0,0,120,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24692_05		Nobuko Oike	42,20,78,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24692_06	all=none	Character Design / Key Art	0,0,184,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24692_06		Takahiro Seguchi	42,20,142,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24692_07	all=none	Character Key Art / Layout	0,0,200,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24692_07		Kaori Ueno	42,20,158,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24692_07		Shizuka Iida	42,37,158,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24692_08	all=none	Character Coloring	0,0,120,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24692_08		Sachiko Ito	41,20,79,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24692_08		Noriko Oikawa	41,37,79,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24692_08		Yasuko Okada	41,54,79,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24692_09	all=none	Backgrounds	0,0,120,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24692_09		Takamitsu Okutomo	11,20,109,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24692_09		Mayumi Ogawa	11,37,109,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24692_09		Akira Narukami	11,54,109,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24692_09		Yoko Honma	11,71,109,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24726_04	all=none	Pixel Characters	0,0,128,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24726_04		Shizuka Iida	29,20,99,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24726_04		Shingo Yamashita	29,37,99,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24726_04		Kinuko Nagasato	29,54,99,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24726_05	all=none	Opening Production	0,0,120,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24726_05		Kaori Ueno	42,20,78,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24726_05		Sachiko Ito	42,37,78,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24726_06	all=none	Graphics Support	0,0,144,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24726_06		Mizuho Tanaka	42,20,102,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24726_06		Jun Kamiya	42,37,102,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24726_06		Kiyoe Shimura	42,54,102,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24726_07	all=none	Artwork	0,0,120,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24726_07		Mayumi Nakajima	26,20,94,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24726_07		Keiko Fujita	26,37,94,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24726_11	all=none	Voice Production Staff	0,0,144,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24726_12	all=none	Voice Producer	0,0,176,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24726_12		Mas. Sawada (Rock'n Banana)	14,20,162,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24726_13	all=none	Voice Recording & Editing	0,0,184,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24726_13		Rock'n Banana Ltd.	27,20,157,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24765_05	all=none	Voice Recording	0,0,120,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24765_05		Ben (Rock'n Banana)	4,20,116,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24765_06	all=none	Voice Recording Assistant	0,0,192,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24765_06		TK. TAKAHIRO (Rock'n Banana)	18,20,174,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24765_07	all=none	Voice Editing	0,0,200,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24765_07		Shingo Hashimoto (Rock'n Banana)	7,20,193,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24765_07		TK. TAKAHIRO (Rock'n Banana)	7,38,193,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24765_07		Joe	7,55,193,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24765_08	all=none	Voice Editing Staff	0,0,144,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24765_08		Yamaa (Rock'n Banana)	15,20,129,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24765_08		Sakigake Maeda Army	15,37,129,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24765_08		Kinoppy	15,54,129,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24765_08		Kazue Shida	15,71,129,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24765_08		Hakase	15,87,129,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24765_10	all=none	Sound	0,0,112,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24765_10		Atsushi Mikaki	1,20,111,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24765_10		Yasuhiro Hashimoto	1,37,111,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24765_09	all=none	Opening Theme	0,0,240,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24765_09		'Catch! ~Hold Me, My Heart~'	0,20,240,19	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=c valign=t
+24765_09		Vocals: JINA	0,40,240,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=c valign=t
+24765_09		Lyrics: Nobuko Oike	0,56,240,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=c valign=t
+24765_09		Music and Arrangement: Atsushi Mikaki	0,73,240,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=c valign=t
+24807_02	all=none	Debugging	0,0,120,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24807_02		Masanori Yamanaga	11,20,109,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24807_02		Shuichi Matsuzawa	11,37,109,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24807_02		Tomomi Nozue	11,54,109,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24807_02		Yukie Ito	11,71,109,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24807_02		Rei Fukusada	11,87,109,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24807_03	all=none	Casting Cooperation	0,0,248,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24807_03		Yellow Tail / Rock'n Banana	42,20,206,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24807_04	all=none	Special Thanks	0,0,128,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24807_04		Sadako Iijima	31,20,97,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24807_04		Hitoshi Koike	31,37,97,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24807_04		Shu Fukusada	31,54,97,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24807_04		Naoko Shishikura	31,71,97,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24807_04		Keiko Dairaku	31,88,97,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24807_04		Kenichi Ishii	31,105,97,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24807_04		Makiko Iwata	31,122,97,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24807_04		Ayako Shidara	31,139,97,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24807_04		Yuki Yamaki	31,156,97,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24807_05	all=none	Direction	0,0,112,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24807_05		Keiko Wada	13,20,99,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24807_05		Masakazu Yamada	13,37,99,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24807_06	all=none	Producer	0,0,112,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24807_06		Takeo Iijima	42,20,70,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24807_07	all=none	Production & Copyright	0,0,216,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24807_07		Pandora Box Co., Ltd.	42,20,174,17	font=sans-cond-b size=13 fill=#ffffff stroke=2,#000000 align=l valign=t
+24517_08	61,165,70,26=#ffffff	Iwashimizu	65,166,68,22	font=hand fill=#100808 rotate=-4

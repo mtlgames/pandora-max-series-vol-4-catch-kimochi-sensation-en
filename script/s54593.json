@@ -53,7 +53,7 @@
    15380
   ],
   "jp": "^WFFFFダイク",
-  "en": "Dyke",
+  "en": "Daik",
   "max": 12,
   "box": "table",
   "status": "done",
@@ -90,10 +90,10 @@
    15516
   ],
   "jp": "…どうしたの？^mケガなら、わたしが治療するわよ。^m保健の先生、ちょっとお留守なの^L",
-  "en": "",
+  "en": "...What's the matter? If you're hurt, I can treat you. The nurse has stepped out for a bit.",
   "max": 82,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -102,10 +102,10 @@
    15520
   ],
   "jp": "いや、そうじゃないんだけど…^L",
-  "en": "",
+  "en": "No, it's not that...",
   "max": 30,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -114,10 +114,10 @@
    15524
   ],
   "jp": "＜１＞ちょっとヒマでさ",
-  "en": "",
+  "en": "<1> I just had some time to kill",
   "max": 22,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -126,10 +126,10 @@
    15528
   ],
   "jp": "＜２＞緊張をほぐそうと思ってさ",
-  "en": "",
+  "en": "<2> I figured it'd help me loosen up",
   "max": 30,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -138,10 +138,10 @@
    15532
   ],
   "jp": "^CFFFF00あゆり^C808080ちゃんに会いたくてさ^L",
-  "en": "",
+  "en": "I wanted to see you, [CFFFF00]Ayuri[/]-chan",
   "max": 44,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -150,10 +150,10 @@
    15536
   ],
   "jp": "あなた…これから、^m^CFFFF00瀬戸^C808080さんと勝負するんでしょ？^mそんな軽い気持ちでだいじょうぶなの？^L",
-  "en": "",
+  "en": "You're... about to have a match with [CFFFF00]Seto[/]-san, aren't you? Is it really okay to take it so lightly?",
   "max": 104,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -162,10 +162,10 @@
    15540
   ],
   "jp": "ご、ごめん…^CFFFF00あゆり^C808080ちゃん。^m実はオレ…ガラにもなく緊張しちゃって。^mそれで………^L",
-  "en": "",
+  "en": "S-Sorry... [CFFFF00]Ayuri[/]-chan. The truth is, I got all nervous. It's not like me at all. And so.........",
   "max": 98,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -174,10 +174,10 @@
    15544
   ],
   "jp": "…そうだったの？^M",
-  "en": "",
+  "en": "...Is that what it was?",
   "max": 18,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -186,10 +186,10 @@
    15548
   ],
   "jp": "ごめんなさい…わたしったら、^mあなたの気持ちも考えずに、^mひどいこといって……",
-  "en": "",
+  "en": "I'm sorry... I didn't even think about how you were feeling, and I said such an awful thing......",
   "max": 78,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -198,10 +198,10 @@
    15552
   ],
   "jp": "ち、違うよ！　^CFFFF00あゆり^C808080ちゃん；^m^CFFFF00あゆり^C808080ちゃん、純粋にオレのこと^m心配してくれてるだけだろ？^M…それがわかって、^mちょっとうれしかったんだ、オレ^L",
-  "en": "",
+  "en": "N-No! [CFFFF00]Ayuri[/]-chan； You were just honestly worried about me, right, [CFFFF00]Ayuri[/]-chan?[wait]...I could tell, and it made me kinda happy.",
   "max": 174,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -210,10 +210,10 @@
    15556
   ],
   "jp": "本当……？^L",
-  "en": "",
+  "en": "Really......?",
   "max": 12,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -222,10 +222,10 @@
    15560
   ],
   "jp": "ああ…！^mそれじゃ、オレ行くよ^L",
-  "en": "",
+  "en": "Yeah...! Well, I'm gonna get going.",
   "max": 32,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -234,10 +234,10 @@
    15564
   ],
   "jp": "がんばってね！^L",
-  "en": "",
+  "en": "Do your best!",
   "max": 16,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -246,10 +246,10 @@
    15568
   ],
   "jp": "ありがとう、^CFFFF00あゆり^C808080ちゃん！^L",
-  "en": "",
+  "en": "Thank you, [CFFFF00]Ayuri[/]-chan!",
   "max": 44,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -258,10 +258,10 @@
    15572
   ],
   "jp": "^CFFFF00あゆり^C808080の声援を受け、^m主人公は意気揚々と保健室を後にした。^L",
-  "en": "",
+  "en": "With [CFFFF00]Ayuri[/] cheering him on, the hero left the nurse's office in high spirits.",
   "max": 76,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -270,10 +270,10 @@
    15576
   ],
   "jp": "…わかるわ。^m大事な勝負の前だもの。^M",
-  "en": "",
+  "en": "...I understand. It's right before an important match, after all.",
   "max": 38,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -282,10 +282,10 @@
    15580
   ],
   "jp": "でも…あなたが自分の意志で受けた^m勝負なんでしょう？^M",
-  "en": "",
+  "en": "But... you're the one who chose to accept this match, aren't you?",
   "max": 54,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -294,10 +294,10 @@
    15584
   ],
   "jp": "だったら…他の誰にも、^m交代することはできないわ。^M",
-  "en": "",
+  "en": "Then... nobody else can take your place.",
   "max": 52,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -306,10 +306,10 @@
    15588
   ],
   "jp": "それは…わたしなんかよりも、^mあなたの方が、よくわかってるはず。^mそうでしょう…？^L",
-  "en": "",
+  "en": "And that's something... you must know much better than I do. Don't you...?",
   "max": 84,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -318,10 +318,10 @@
    15592
   ],
   "jp": "…ああ、そうだね。^mだいじょうぶ、ちゃんとわかってる。^mだから心配しないで^L",
-  "en": "",
+  "en": "...Yeah, you're right. It's okay, I know. So don't worry.",
   "max": 76,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -330,10 +330,10 @@
    15596
   ],
   "jp": "がんばってね。^m勝つとか、負けるとかじゃなく、^mあなた自身が後悔しないように…^L",
-  "en": "",
+  "en": "Do your best. It's not about winning or losing. Just make sure that you won't have any regrets...",
   "max": 80,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -342,10 +342,10 @@
    15600
   ],
   "jp": "ああ…！^mありがとう、^CFFFF00あゆり^C808080ちゃん！^L",
-  "en": "",
+  "en": "Yeah...! Thank you, [CFFFF00]Ayuri[/]-chan!",
   "max": 54,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -354,10 +354,10 @@
    15604
   ],
   "jp": "^CFFFF00あゆり^C808080の声援を受け、^m主人公は意気揚々と保健室を後にした。^L",
-  "en": "",
+  "en": "With [CFFFF00]Ayuri[/] cheering him on, the hero left the nurse's office in high spirits.",
   "max": 76,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -366,10 +366,10 @@
    15608
   ],
   "jp": "や、やだ！^mさっき教室で会ったばっかりじゃない。^m……もう！^L",
-  "en": "",
+  "en": "Oh, s-stop it! We just saw each other in the classroom a minute ago. ......Honestly!",
   "max": 62,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -378,10 +378,10 @@
    15612
   ],
   "jp": "は、ははっ…；^mジョーダンだよ、ジョーダン；^L",
-  "en": "",
+  "en": "A-Ahaha...； I'm kidding, just kidding；",
   "max": 46,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -390,10 +390,10 @@
    15616
   ],
   "jp": "なんだ、やっぱりそうなんだ。^mあなたって、ジョーダンが好きなのね。^m知らなかったわ、わたし^L",
-  "en": "",
+  "en": "Oh, so you WERE joking. You really like to kid around, don't you? I never knew that about you.",
   "max": 92,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -402,10 +402,10 @@
    15620
   ],
   "jp": "…う～ん、本当はジョーダンなんかじゃ^mないんだけど……^Mま、いっか^L",
-  "en": "",
+  "en": "...Uhhh, I wasn't actually joking, but...[wait]Eh, whatever.",
   "max": 68,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -414,10 +414,10 @@
    15624
   ],
   "jp": "…じゃ、オレ行くよ^L",
-  "en": "",
+  "en": "...Well, I'd better get going.",
   "max": 20,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -426,10 +426,10 @@
    15628
   ],
   "jp": "そっか。^m大事な用があるんだものね。^m……がんばってね^L",
-  "en": "",
+  "en": "Oh, right. You've got something important to do. ...Good luck, okay?",
   "max": 56,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -438,10 +438,10 @@
    15632
   ],
   "jp": "^CFFFF00あゆり^C808080の声援を受け、^m主人公は意気揚々と保健室を後にした。^L",
-  "en": "",
+  "en": "With [CFFFF00]Ayuri[/] cheering him on, the hero left the nurse's office in high spirits.",
   "max": 76,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -450,10 +450,10 @@
    15636
   ],
   "jp": "どうしたの…？^m早く行かないと、^mまた^CFFFF00瀬戸^C808080さんに怒られるわよ^L",
-  "en": "",
+  "en": "What's wrong...? If you don't hurry, [CFFFF00]Seto[/]-san will get mad at you again.",
   "max": 78,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -462,10 +462,10 @@
    15640
   ],
   "jp": "…そ、そうだね；^L",
-  "en": "",
+  "en": "...Y-Yeah, true；",
   "max": 18,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -474,10 +474,10 @@
    15644
   ],
   "jp": "がんばってね。^mわたし、ここで応援してるから^L",
-  "en": "",
+  "en": "Good luck. I'll be right here, cheering you on.",
   "max": 46,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -486,10 +486,10 @@
    15648
   ],
   "jp": "ありがとう、^CFFFF00あゆり^C808080ちゃん！^L",
-  "en": "",
+  "en": "Thank you, [CFFFF00]Ayuri[/]-chan!",
   "max": 44,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  },
  {
@@ -498,10 +498,10 @@
    15652
   ],
   "jp": "^CFFFF00あゆり^C808080の声援を受け、^m主人公は意気揚々と保健室を後にした。^L",
-  "en": "",
+  "en": "With [CFFFF00]Ayuri[/] cheering him on, the hero left the nurse's office in high spirits.",
   "max": 76,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": "cut script"
  }
 ]

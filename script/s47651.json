@@ -17,10 +17,10 @@
    792
   ],
   "jp": "固い音をたて、鍵が開いた^L",
-  "en": "",
+  "en": "With a hard click, the lock came open.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    2412
   ],
   "jp": "屋上か…気になるわね^L",
-  "en": "",
+  "en": "The roof... How it beckons to me.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    2552
   ],
   "jp": "…そうですか？^L",
-  "en": "",
+  "en": "...It does?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    3200
   ],
   "jp": "あら、知らないの…？^M",
-  "en": "",
+  "en": "Oh my, don't you know...?",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    3352
   ],
   "jp": "高い塔のてっぺんに、^m",
-  "en": "",
+  "en": "A treasure hidden at the very top of a tall tower is a staple of any fantasy♥",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    3604
   ],
   "jp": "はあ……^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "Huh......[sweat]",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    3940
   ],
   "jp": "それに、この物々しい鉄格子！^m",
-  "en": "",
+  "en": "And just look at these forbidding iron bars! Why, the princess herself may be waiting up above.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    4192
   ],
   "jp": "ええっ…⁉　マジですか⁉^L",
-  "en": "",
+  "en": "Whaaat...!? Seriously!?",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
    4408
   ],
   "jp": "さあ…^Cff70ff♥^C808080^m",
-  "en": "",
+  "en": "Who can say...♥ Foes are so formidable these days, one never knows.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -272,7 +272,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -293,10 +293,10 @@
    4652
   ],
   "jp": "巧妙に仕掛けられた罠…っていう、^m",
-  "en": "",
+  "en": "Nor can we rule out the possibility that it's a cunningly laid trap......",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -308,7 +308,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
    4856
   ],
   "jp": "し、^Cffff00しおり^C808080センパ～イ^C00ffff；^C808080^L",
-  "en": "",
+  "en": "Sh-[Cffff00]Shiori[/]-senpaaai![gloom]",
   "max": 56,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -353,10 +353,10 @@
    5220
   ],
   "jp": "まあ、ウォリッシュったら^Cff70ff♥^C808080^m",
-  "en": "",
+  "en": "Oh my, Wallish♥ If you fear failure, you shall never grasp success, you know.",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -368,7 +368,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -380,7 +380,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -389,10 +389,10 @@
    5496
   ],
   "jp": "…だいじょうぶ。^m",
-  "en": "",
+  "en": "...It's all right. I'm right here with you. So have a little more faith in yourself♥",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -404,7 +404,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -416,7 +416,7 @@
   "en": "",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -437,10 +437,10 @@
    5760
   ],
   "jp": "は、はい……^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "R-Right......[sweat]",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -461,10 +461,10 @@
    5984
   ],
   "jp": "それじゃ、屋上へ行ってみましょう^L",
-  "en": "",
+  "en": "Now then, let us be off to the rooftop.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

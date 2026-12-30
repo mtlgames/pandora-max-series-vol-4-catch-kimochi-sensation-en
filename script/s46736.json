@@ -29,10 +29,10 @@
    1864
   ],
   "jp": "もう用事は済みましたか？^L",
-  "en": "",
+  "en": "Is your business concluded already?",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    2008
   ],
   "jp": "あ、いいえ^C00ffff；^C808080^m",
-  "en": "",
+  "en": "Oh, no[gloom] Actually... not yet. I'm sorry for keeping you waiting...",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    2340
   ],
   "jp": "いいえ、かまいませんわ。^m",
-  "en": "",
+  "en": "No, I do not mind in the least. It was I who made the decision to wait, after all...",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    2576
   ],
   "jp": "それじゃあ、オレ、^m",
-  "en": "",
+  "en": "Okay, I'll hurry up and finish my business!",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    3508
   ],
   "jp": "あまり無理をなさらないでくださいね^L",
-  "en": "",
+  "en": "Please do not push yourself too hard.",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    5616
   ],
   "jp": "^Cffff00ちづる^C808080の微笑みに見送られ、^m",
-  "en": "",
+  "en": "Seen off by [Cffff00]Chizuru[/]'s smile, [name] left the Class 3-B room.",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,7 +224,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

@@ -17,10 +17,10 @@
    848
   ],
   "jp": "…まだ時間はあるけど、^m",
-  "en": "",
+  "en": "...I've still got time, but should I head to the [C00ff00]sports field[/] early?",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1676
   ],
   "jp": "まだ行かない^m",
-  "en": "",
+  "en": "Not yet",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    1900
   ],
   "jp": "行く^m",
-  "en": "",
+  "en": "Go",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

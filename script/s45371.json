@@ -29,10 +29,10 @@
    1172
   ],
   "jp": "あの…突然、こんなことを聞くのって、^m",
-  "en": "",
+  "en": "Um... this might be a weird thing to ask out of the blue, but... is that okay?",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1448
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    1500
   ],
   "jp": "あら、何かしら？^L",
-  "en": "",
+  "en": "My, whatever could it be?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    1636
   ],
   "jp": "オレ達、どこかで会ってますよね？^L",
-  "en": "",
+  "en": "You and I have met somewhere before, haven't we?",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    1972
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    2024
   ],
   "jp": "あら、先生をナンパするつもり？^L",
-  "en": "",
+  "en": "My, my, are you trying to pick up a teacher?",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    2176
   ],
   "jp": "ち、違いますよ^C00ffff；^C808080^m",
-  "en": "",
+  "en": "N-No, I'm not![gloom] I just......!!",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    2556
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    2608
   ],
   "jp": "いいのよ、嬉しいわ^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": "It's all right, I'm flattered♥",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    2764
   ],
   "jp": "そっ、そうじゃなくて…^C00ffff；^C808080^m",
-  "en": "",
+  "en": "Th-That's not it...[gloom] H-Haven't we really met before?",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,7 +224,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    3484
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    3536
   ],
   "jp": "慌てちゃって、かわいいわね^Cff70ff♥^C808080^m",
-  "en": "",
+  "en": "Look at you, all in a fluster. How cute♥ Yes, we've met.",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -260,7 +260,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -281,10 +281,10 @@
    3744
   ],
   "jp": "や、やっぱり…^L",
-  "en": "",
+  "en": "I-I knew it...",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    3968
   ],
   "jp": "顔なじみのよしみで、よろしくね^Cff70ff♥^C808080^m",
-  "en": "",
+  "en": "Since we're old acquaintances, be nice to me, hmm♥ I'm [Cffff00]Yayoi Yukishiro[/]. Let's be good friends.",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,7 +320,7 @@
   "en": "",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -332,7 +332,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -353,10 +353,10 @@
    4244
   ],
   "jp": "は、はい……^L",
-  "en": "",
+  "en": "Y-Yes, ma'am......",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -377,10 +377,10 @@
    4464
   ],
   "jp": "それで…？^m",
-  "en": "",
+  "en": "So...? Wasn't there something else you wanted?",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -392,7 +392,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
    4652
   ],
   "jp": "いえ、別に…^L",
-  "en": "",
+  "en": "No, it's nothing...",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,10 +437,10 @@
    4872
   ],
   "jp": "あら～？　元気ないわねえ？^m",
-  "en": "",
+  "en": "My, my~? Aren't we down in the dumps? Boys are at their best when they're full of pep♥",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -452,7 +452,7 @@
   "en": "",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -473,10 +473,10 @@
    5084
   ],
   "jp": "は、はあ…^L",
-  "en": "",
+  "en": "Y-Yeah...",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -497,10 +497,10 @@
    6000
   ],
   "jp": "んもう！^L",
-  "en": "",
+  "en": "Oh, honestly!",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -521,10 +521,10 @@
    6880
   ],
   "jp": "じれったそうに、^m",
-  "en": "",
+  "en": "She gave her voluminous curls an impatient toss.[wait]Then she folded her arms beneath her chest, making a point of showing off its fullness.[wait]And then, on purpose or not, she leaned forward in that very pose!",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -536,7 +536,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -548,7 +548,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -560,7 +560,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -572,7 +572,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -584,7 +584,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -605,10 +605,10 @@
    7724
   ],
   "jp": "ううわおうっっっ^C00ffff；^C808080^m",
-  "en": "",
+  "en": "Whoa-ho-hoaaa![gloom] Th-That's cutting it pretty close, Teach~~~~♥",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -620,7 +620,7 @@
   "en": "",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -653,10 +653,10 @@
    8792
   ],
   "jp": "男の子は、やせ我慢でもいいから^m",
-  "en": "",
+  "en": "Boys have to be full of pep, even if they're only putting on a brave face! Got that?",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -668,7 +668,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -689,10 +689,10 @@
    8996
   ],
   "jp": "は…はい^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": "Y... Yes, ma'am♥",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -713,10 +713,10 @@
    9524
   ],
   "jp": "うふふ、よ・ろ・し・い^Cff70ff♥^C808080^M",
-  "en": "",
+  "en": "Mm-hmm, ve-ry good♥",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -725,10 +725,10 @@
    9712
   ],
   "jp": "……あたし、^m",
-  "en": "",
+  "en": "......You know, I do like a boy with lots of pep and a naughty streak♥ Good luck, sweetie♥",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -740,7 +740,7 @@
   "en": "",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -752,7 +752,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -773,10 +773,10 @@
    11924
   ],
   "jp": "^Cffff00やよい^C808080の微笑みに見送られながら、^m",
-  "en": "",
+  "en": "Seen off by [Cffff00]Yayoi[/]'s smile, [name] left the headmaster's office.",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -788,7 +788,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

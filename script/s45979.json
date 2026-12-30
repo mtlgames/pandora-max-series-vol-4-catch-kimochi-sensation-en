@@ -17,10 +17,10 @@
    944
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29,10 +29,10 @@
    996
   ],
   "jp": "ああ…ちょっと！^L",
-  "en": "",
+  "en": "Ah... hold on a minute!",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1748
   ],
   "jp": "どうしたんですか、先生？^L",
-  "en": "",
+  "en": "What's the matter, sir?",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    1980
   ],
   "jp": "ああ…こ、こっちに来い^L",
-  "en": "",
+  "en": "Ah... C-Come over here.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    3168
   ],
   "jp": "中辻は^N01を、^m",
-  "en": "",
+  "en": "Nakatsuji dragged [name] into the nook beside the entrance.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    4108
   ],
   "jp": "な、何するんですかっ⁉^L",
-  "en": "",
+  "en": "Wh-What are you doing!?",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    4612
   ],
   "jp": "ああ…そろそろ、生徒会書記との^m",
-  "en": "",
+  "en": "Ah... The council secretary should be challenging you any time now. Be careful you don't get the rug pulled out from under you...",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    5700
   ],
   "jp": "どうやら彼は、^m",
-  "en": "",
+  "en": "Apparently, he had been waiting here just to offer some advice.[wait]And his read on the situation was pretty much spot on. Perhaps he was actually a capable teacher.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,7 +236,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -248,7 +248,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -260,7 +260,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -272,7 +272,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    6784
   ],
   "jp": "ありがとうございます、中辻先生^L",
-  "en": "",
+  "en": "Thank you very much, Nakatsuji-sensei.",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
    7524
   ],
   "jp": "ああ…別に……^L",
-  "en": "",
+  "en": "Ah... it's nothing......",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -353,10 +353,10 @@
    8652
   ],
   "jp": "モゴモゴつぶやくと、^m",
-  "en": "",
+  "en": "With that mumbled reply, Nakatsuji walked away.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -368,7 +368,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

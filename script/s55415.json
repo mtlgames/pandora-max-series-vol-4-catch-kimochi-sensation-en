@@ -5,10 +5,10 @@
    3396
   ],
   "jp": "^N01くん！",
-  "en": "",
+  "en": "[name]-kun!",
   "max": 10,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,10 +17,10 @@
    3400
   ],
   "jp": "えっ…？^mこの声は…？",
-  "en": "",
+  "en": "Huh...? That voice...",
   "max": 22,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29,10 +29,10 @@
    3404
   ],
   "jp": "うふふ^Cff70ff♥^C808080^m驚いた…？",
-  "en": "",
+  "en": "Hee hee♥ Did I surprise you...?",
   "max": 36,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -41,10 +41,10 @@
    3408
   ],
   "jp": "あゆりちゃん！^mどうしたの？^mオレに何か用…？",
-  "en": "",
+  "en": "Ayuri-chan! What's up? Did you need me...?",
   "max": 46,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    3412
   ],
   "jp": "ううん…ちょっと^m顔が見たくなって^m寄ってみただけ。^S^m偶然、会えるなんて^m思ってなかったけど^m……ね^Cff70ff♥^C808080",
-  "en": "",
+  "en": "No... I just wanted to see you, so I stopped by.[sync][n]I didn't think we'd really run into each other, though...♥",
   "max": 120,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    3416
   ],
   "jp": "そ、そうだ！^m上がって、お茶でも^m飲んでいかない？",
-  "en": "",
+  "en": "H-Hey, I know! Want to come in for some tea?",
   "max": 50,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    3420
   ],
   "jp": "…ううん。^m今日はやめておく。^L今夜の食事は、^mわたしが作るって^m約束しちゃったの",
-  "en": "",
+  "en": "...No, not today.[page]I promised everyone I'd make dinner tonight.",
   "max": 82,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    3424
   ],
   "jp": "そ、そうか…",
-  "en": "",
+  "en": "O-Oh, okay...",
   "max": 12,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    3428
   ],
   "jp": "また今度、お邪魔^mさせてもらうね^Cff70ff♥^C808080",
-  "en": "",
+  "en": "I'll come over some other time, though♥",
   "max": 50,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    3432
   ],
   "jp": "うん…！^mいつでもおいでよ。^Lあゆりちゃんなら、^m大歓迎だからさ！",
-  "en": "",
+  "en": "Any time![page]You're always welcome here, Ayuri-chan!",
   "max": 66,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    3436
   ],
   "jp": "ふふっ…ありがと。^mそれじゃ、またね",
-  "en": "",
+  "en": "Hee hee... Thanks. Well, see you later.",
   "max": 36,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    3440
   ],
   "jp": "…うん！^mまた明日、学校で",
-  "en": "",
+  "en": "...Yeah! See you at school tomorrow.",
   "max": 26,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    3444
   ],
   "jp": "やっぱ可愛いなぁ、^mあゆりちゃん…^Cff70ff♥^C808080^L…さてっと、^mオレも家に入ろっ",
-  "en": "",
+  "en": "Man, Ayuri-chan's cute...♥[page]...Well, time to go in.",
   "max": 84,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    3448
   ],
   "jp": "ただいまー",
-  "en": "",
+  "en": "I'm hooome.",
   "max": 10,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -29,10 +29,10 @@
    1744
   ],
   "jp": "なんだよ、まだ勝負してねえのかよ。^m",
-  "en": "",
+  "en": "What, you still haven't had your duel? You're... kind of a worrier, aren't ya?",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 8,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    1988
   ],
   "jp": "わ、悪いかよ！^m",
-  "en": "",
+  "en": "S-So what!? Fine, I'm a worrier!!",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    2412
   ],
   "jp": "そんなにビクビクすんなって！^m",
-  "en": "",
+  "en": "Don't be so jumpy. You've got me, right?",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    2616
   ],
   "jp": "^Cffff00滝沢^C808080…^L",
-  "en": "",
+  "en": "[Cffff00]Takizawa[/]...",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    2848
   ],
   "jp": "心配事やグチだったら、^m",
-  "en": "",
+  "en": "You got worries, gripes, whatever, I'll hear you out anytime. So pull yourself together...",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    3088
   ],
   "jp": "……サンキュ、^Cffff00滝沢^C808080。^m",
-  "en": "",
+  "en": "......Thanks, [Cffff00]Takizawa[/]. Man, that really makes me feel a whole lot better.",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,7 +236,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
    3380
   ],
   "jp": "どういたしまして^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": "Don't mention it♥",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

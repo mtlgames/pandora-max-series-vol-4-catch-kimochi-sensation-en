@@ -29,10 +29,10 @@
    880
   ],
   "jp": "ピンポーン、正解デス。^m",
-  "en": "",
+  "en": "Ding-dong, is correct! Now, next question.[wait]Question 4.",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1088
   ],
   "jp": "アルフレッドが好きなものは？",
-  "en": "",
+  "en": "What is it that Alfred likes?",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    8964
   ],
   "jp": "お金^m",
-  "en": "",
+  "en": "Money",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    9072
   ],
   "jp": "女の子^m",
-  "en": "",
+  "en": "Girls",
   "max": 8,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    9184
   ],
   "jp": "男の子^m",
-  "en": "",
+  "en": "Boys",
   "max": 8,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    9296
   ],
   "jp": "フォルキュアス^m",
-  "en": "",
+  "en": "Phorkyas",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

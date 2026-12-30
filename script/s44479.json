@@ -29,10 +29,10 @@
    1792
   ],
   "jp": "どうしたの…？^m",
-  "en": "",
+  "en": "What's the matter...? If you don't hurry up and go, [Cffff00]Seto[/]-san will get mad at you again.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    2036
   ],
   "jp": "…そ、そうだね^C00ffff；^C808080^L",
-  "en": "",
+  "en": "...Y-Yeah, you're right.[gloom]",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    2276
   ],
   "jp": "がんばってね。^m",
-  "en": "",
+  "en": "Do your best. I'll be here, cheering you on.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    2464
   ],
   "jp": "ありがとう、^Cffff00あゆり^C808080ちゃん！^L",
-  "en": "",
+  "en": "Thank you, [Cffff00]Ayuri[/]-chan!",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    4580
   ],
   "jp": "^Cffff00あゆり^C808080の声援を受け、^m",
-  "en": "",
+  "en": "With [Cffff00]Ayuri[/] cheering him on, [name] left the nurse's office in high spirits.",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 8,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

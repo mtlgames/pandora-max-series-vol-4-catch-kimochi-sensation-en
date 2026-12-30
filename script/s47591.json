@@ -17,10 +17,10 @@
    1308
   ],
   "jp": "^N01は、屋上へやってきた^L",
-  "en": "",
+  "en": "[name] came out onto the roof.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -41,10 +41,10 @@
    2064
   ],
   "jp": "寝転んでみる^m",
-  "en": "",
+  "en": "Lie down",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    2288
   ],
   "jp": "校庭を見下ろしてみる^m",
-  "en": "",
+  "en": "Look down at the schoolyard",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    2520
   ],
   "jp": "給水塔の上に上がる^m",
-  "en": "",
+  "en": "Climb up the water tower",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    2752
   ],
   "jp": "何もしないで戻る^m",
-  "en": "",
+  "en": "Go back without doing anything",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

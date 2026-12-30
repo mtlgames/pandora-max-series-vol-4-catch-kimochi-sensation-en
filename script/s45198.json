@@ -29,10 +29,10 @@
    1380
   ],
   "jp": "……あなたは、^m",
-  "en": "",
+  "en": "......What is it that you are trying to say?",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1568
   ],
   "jp": "あ、あのさ…^L",
-  "en": "",
+  "en": "H-Hey, um...",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    2412
   ],
   "jp": "今日、一緒に帰りませんか？^m",
-  "en": "",
+  "en": "Want to walk home together today?",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    2652
   ],
   "jp": "…な、なんでもありません^m",
-  "en": "",
+  "en": "...N-Never mind",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

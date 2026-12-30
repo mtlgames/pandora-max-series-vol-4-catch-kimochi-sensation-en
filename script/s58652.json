@@ -3,30 +3,30 @@
   "id": "s58652_01eb0",
   "ptr": [],
   "jp": "Ａ通過なのよ。",
-  "en": "",
+  "en": "You passed A!",
   "max": 14,
   "box": "literal",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "s58652_01ec0",
   "ptr": [],
   "jp": "Ｂ通過なのよ。",
-  "en": "",
+  "en": "You passed B!",
   "max": 14,
   "box": "literal",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "s58652_01ed0",
   "ptr": [],
   "jp": "Ｃ通過なのよ。",
-  "en": "",
+  "en": "You passed C!",
   "max": 14,
   "box": "literal",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

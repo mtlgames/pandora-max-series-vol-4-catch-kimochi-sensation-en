@@ -17,10 +17,10 @@
    608
   ],
   "jp": "…あれ？　入口のところに誰かいる。^m",
-  "en": "",
+  "en": "...Huh? Somebody's at the entrance. From behind, it looks like......",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    2568
   ],
   "jp": "うふふ…^Cff70ff♥^C808080　こんにちわ^L",
-  "en": "",
+  "en": "Hee hee...♥ Hello there.",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    2728
   ],
   "jp": "^Cffff00澤^C808080センパイ…？^m",
-  "en": "",
+  "en": "[Cffff00]Sawa[/]-senpai...? It feels kinda weird, running into you in a place like this.",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    3484
   ],
   "jp": "あら、そうかしら？^m",
-  "en": "",
+  "en": "Oh my, does it? [w05]...[w05]...[w05]...Yes, perhaps it does.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    3688
   ],
   "jp": "どうかしたんですか？^L",
-  "en": "",
+  "en": "Is something wrong?",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    4340
   ],
   "jp": "あら、どうして？^L",
-  "en": "",
+  "en": "Oh? Why do you ask?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    4476
   ],
   "jp": "い、いや^C00ffff；^C808080　なんかオレに用が^m",
-  "en": "",
+  "en": "N-No reason[gloom] I just thought maybe you needed me for something...",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,7 +236,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
    4988
   ],
   "jp": "そうねえ…あったような気もするけど、^m",
-  "en": "",
+  "en": "Let me see... I feel as if I did, and I feel as if I didn't. It must not have been anything important.",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -272,7 +272,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    5256
   ],
   "jp": "はあ……^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "Huh......[sweat]",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
    5708
   ],
   "jp": "それじゃあ、またね^L",
-  "en": "",
+  "en": "Well then, until we meet again.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -353,10 +353,10 @@
    5848
   ],
   "jp": "あ、さよなら…^L",
-  "en": "",
+  "en": "Oh, goodbye...",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -377,10 +377,10 @@
    7000
   ],
   "jp": "…なんだったんだ、いったい？^L",
-  "en": "",
+  "en": "...What on earth was that about?",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -401,10 +401,10 @@
    8904
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
    8956
   ],
   "jp": "うふふ…^Cff70ff♥^C808080　こんにちわ^L",
-  "en": "",
+  "en": "Hee hee...♥ Hello there.",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,10 +437,10 @@
    9116
   ],
   "jp": "……え？^m",
-  "en": "",
+  "en": "......Huh? Uhh, I'm sorry, who are you again?",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -452,7 +452,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -461,10 +461,10 @@
    9572
   ],
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -473,10 +473,10 @@
    9624
   ],
   "jp": "あら、わたしのこと覚えてないの？^L",
-  "en": "",
+  "en": "Oh my, don't you remember me?",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -497,10 +497,10 @@
    9776
   ],
   "jp": "…う～ん、どこかで会ったような気は^m",
-  "en": "",
+  "en": "...Hmm, I feel like we've met somewhere, but I can't quite place it.........",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -512,7 +512,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -524,7 +524,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -545,10 +545,10 @@
    10088
   ],
   "jp": "あら、残念ね。^m",
-  "en": "",
+  "en": "Oh, what a pity. I'm [Cffff00]Shiori Sawa[/]. Charmed to meet you♥",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -560,7 +560,7 @@
   "en": "",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -572,7 +572,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -593,10 +593,10 @@
    10580
   ],
   "jp": "あ、オレは^Cffff00^N00^N01^C808080です^L",
-  "en": "",
+  "en": "Oh, I'm [Cffff00][name] [family][/].",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -617,10 +617,10 @@
    11252
   ],
   "jp": "うふふ…知ってるわよ。^m",
-  "en": "",
+  "en": "Hee hee... I know. That much, at least......♥",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,7 +632,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -653,10 +653,10 @@
    11452
   ],
   "jp": "えっ？　なんでですか？^L",
-  "en": "",
+  "en": "Huh? How come?",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -677,10 +677,10 @@
    11668
   ],
   "jp": "うふふ…それは教えられないわ。^m",
-  "en": "",
+  "en": "Hee hee... I can't tell you that. It's a very precious secret of mine.",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -692,7 +692,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -713,10 +713,10 @@
    11872
   ],
   "jp": "は、はあ…^C00ffff◇^C808080^L",
-  "en": "",
+  "en": "O-Oh, okay...[sweat]",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -737,10 +737,10 @@
    12532
   ],
   "jp": "それじゃあ、がんばってね。わたし、^m",
-  "en": "",
+  "en": "Well then, do your best. I'm usually in the school library, so if you ever long to see me, come and find me there♥",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -752,7 +752,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -764,7 +764,7 @@
   "en": "",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -785,10 +785,10 @@
    13828
   ],
   "jp": "…なんだったんだ、いったい？^L",
-  "en": "",
+  "en": "...What on earth was that about?",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -809,10 +809,10 @@
    14500
   ],
   "jp": "わたしは、^Cffff00澤しおり^C808080よ。^m",
-  "en": "",
+  "en": "I'm [Cffff00]Shiori Sawa[/]. Charmed to meet you♥",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -824,7 +824,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

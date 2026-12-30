@@ -29,10 +29,10 @@
    948
   ],
   "jp": "オレのテレフォンカード、^m",
-  "en": "",
+  "en": "You'd better give me back my phone card.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1204
   ],
   "jp": "わ、わかってるよ^C00ffff；^C808080　ほら…！^L",
-  "en": "",
+  "en": "I-I know, dude.[gloom] Here...!",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    1368
   ],
   "jp": "…よし、確かに受け取ったぞ^L",
-  "en": "",
+  "en": "...Okay, got it back safe and sound.",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    1588
   ],
   "jp": "…じゃあな^L",
-  "en": "",
+  "en": "...Later, dude.",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

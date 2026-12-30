@@ -29,10 +29,10 @@
    5180
   ],
   "jp": "俺は世界最速の男～^L",
-  "en": "",
+  "en": "I'm the fastest man in the world~",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    5320
   ],
   "jp": "^W0080だけどゆっくり進むときもある～^L",
-  "en": "",
+  "en": "But sometimes I take it slow~",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    5476
   ],
   "jp": "^WFFFEだけどもやっぱり最速の男～^L",
-  "en": "",
+  "en": "But I'm still the fastest man around~",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    13992
   ],
   "jp": "　選択肢０１^m",
-  "en": "",
+  "en": "Choice 01",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    14216
   ],
   "jp": "選択肢０２だよね^m",
-  "en": "",
+  "en": "It's choice 02, right?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    14444
   ],
   "jp": "　選択肢０３^m",
-  "en": "",
+  "en": "Choice 03",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    15928
   ],
   "jp": "グッチョイ！",
-  "en": "",
+  "en": "Good choi!",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    17548
   ],
   "jp": "^N00^N01でーっす。{square}^L",
-  "en": "",
+  "en": "[name] [family] heeere.{square}",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    18544
   ],
   "jp": "^N00^N01でーっす。{square}^L",
-  "en": "",
+  "en": "[name] [family] heeere.{square}",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -341,10 +341,10 @@
    19540
   ],
   "jp": "^N00^N01でーっす。{square}^L",
-  "en": "",
+  "en": "[name] [family] heeere.{square}",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -365,10 +365,10 @@
    20240
   ],
   "jp": "おっと…；",
-  "en": "",
+  "en": "Whoops...；",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -389,10 +389,10 @@
    21092
   ],
   "jp": "シカク君さーん、現地の情報を伝えてくださ～い^L",
-  "en": "",
+  "en": "Square-kuuun, please give us your report from the scene!",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -401,10 +401,10 @@
    21504
   ],
   "jp": "こんにちは。^m",
-  "en": "",
+  "en": "Hello. I'm Square-kun{square}",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -416,7 +416,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -437,10 +437,10 @@
    22124
   ],
   "jp": "今、私は南アフリカにある^m",
-  "en": "",
+  "en": "I am now in the Republic of Bonchovina, in South Africa{square}",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -452,7 +452,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -464,7 +464,7 @@
   "en": "",
   "max": 4,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -633,10 +633,10 @@
    46396
   ],
   "jp": "^WFFFF？？？",
-  "en": "",
+  "en": "???",
   "max": 12,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -681,10 +681,10 @@
    46532
   ],
   "jp": "もうすぐ、^C00FFFF瀬戸^C808080の指定した時間だ。^mオレ…本当に勝てるのか？^L",
-  "en": "",
+  "en": "It's almost the time [C00FFFF]Seto[/] set. Can I... really win this?",
   "max": 76,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -693,10 +693,10 @@
    46536
   ],
   "jp": "暗い顔してるな。^m今さらビビッたって、^mどうしようもないだろ…？^L",
-  "en": "",
+  "en": "That's one gloomy face. No use gettin' cold feet now, is there...?",
   "max": 66,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -705,10 +705,10 @@
    46540
   ],
   "jp": "^CFF00FF滝沢^C808080……^L",
-  "en": "",
+  "en": "[CFF00FF]Takizawa[/]...",
   "max": 26,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -717,10 +717,10 @@
    46544
   ],
   "jp": "あ～あ、マジでビビリやがって…。^mしょうがねえなあ、^mアドバイスしてやろうか？^L",
-  "en": "",
+  "en": "Sheesh, you're scared stiff... Guess I got no choice. Want some advice?",
   "max": 80,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -729,10 +729,10 @@
    46548
   ],
   "jp": "なんだよ、アドバイスって？^L",
-  "en": "",
+  "en": "Advice? What kind of advice?",
   "max": 28,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -741,10 +741,10 @@
    46552
   ],
   "jp": "目だけで周囲を見回した^CFFFF00滝沢^C808080は、^m主人公だけに聞こえるような小声で、^mささやいた。^L",
-  "en": "",
+  "en": "Only his eyes moving, [CFFFF00]Takizawa[/] looked around, then whispered so low that only our hero could hear.",
   "max": 98,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -753,10 +753,10 @@
    46556
   ],
   "jp": "約束の時間までに、^m^C00ff00２－Ａの教室^C808080に来いよ。^mオレの情報源に会わせてやる。^M",
-  "en": "",
+  "en": "Come to the [C00ff00]Class 2-A room[/] before it's time. I'll introduce you to my source.",
   "max": 90,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -765,10 +765,10 @@
    46560
   ],
   "jp": "あの人なら、勝負を有利にする方法、^m知ってると思うぜ^L",
-  "en": "",
+  "en": "Might know a way to tip the match in your favor.",
   "max": 54,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -777,10 +777,10 @@
    46564
   ],
   "jp": "２－Ａの教室？^m…ってことは、先輩なのか？^L",
-  "en": "",
+  "en": "The Class 2-A room? ...So it's an upperclassman?",
   "max": 44,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -789,10 +789,10 @@
    46568
   ],
   "jp": "それは会ってからのお楽しみ。^m…じゃあな！^L",
-  "en": "",
+  "en": "You'll find out when you get there. ...Later.",
   "max": 44,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -801,10 +801,10 @@
    46572
   ],
   "jp": "^CFFFF00滝沢^C808080の情報源か…。^m話を聞けると心強いかもしれないな^L",
-  "en": "",
+  "en": "[CFFFF00]Takizawa[/]'s source, huh... Talking to them might be a big help.",
   "max": 70,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -813,10 +813,10 @@
    46576
   ],
   "jp": "ちょっと、いい…？^L",
-  "en": "",
+  "en": "Do you have a minute...?",
   "max": 20,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -825,10 +825,10 @@
    46580
   ],
   "jp": "あ、あゆりちゃん^L",
-  "en": "",
+  "en": "Ah, Ayuri-chan.",
   "max": 18,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -837,10 +837,10 @@
    46584
   ],
   "jp": "…聞いたわよ。^mあなた、クラス委員の^CFFFF00瀬戸^C808080さんと、^m何かの勝負をするって本当なの…？^L",
-  "en": "",
+  "en": "...I heard. Is it true you're having some kind of match with [CFFFF00]Seto[/]-san, the class rep...?",
   "max": 100,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -849,10 +849,10 @@
    46588
   ],
   "jp": "うん…まあね^L",
-  "en": "",
+  "en": "Yeah... kinda.",
   "max": 14,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -861,10 +861,10 @@
    46592
   ],
   "jp": "どうして、そんなこと…^L",
-  "en": "",
+  "en": "Why would you do something like that...?",
   "max": 24,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -873,10 +873,10 @@
    46596
   ],
   "jp": "アイツが生意気だからさ",
-  "en": "",
+  "en": "'Cause she's got an attitude, that's why.",
   "max": 22,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -885,10 +885,10 @@
    46600
   ],
   "jp": "男の意地かな",
-  "en": "",
+  "en": "Call it a man's pride.",
   "max": 12,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -897,10 +897,10 @@
    46604
   ],
   "jp": "^CFFFF00瀬戸^C808080のヤツ、いい気になってるからさ。^S^mオレら男子のこと、^m虫ケラかなんかだと思ってるんだぜ、^mきっと…！^L",
-  "en": "",
+  "en": "That [CFFFF00]Seto[/]'s gotten way too full of herself.[sync] I bet she thinks us guys are a bunch of bugs or something...!",
   "max": 124,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -909,10 +909,10 @@
    46608
   ],
   "jp": "そんな……。^m同じクラスなのに、^mいがみあうなんて悲しいわ。^M",
-  "en": "",
+  "en": "Oh, no... We're all in the same class. It's so sad to see you at each other's throats.",
   "max": 62,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -921,10 +921,10 @@
    46612
   ],
   "jp": "もっと話し合ってみればよかったのに…^L",
-  "en": "",
+  "en": "I wish you'd tried talking it over some more first...",
   "max": 38,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -933,10 +933,10 @@
    46616
   ],
   "jp": "ゴメン、^CFFFF00あゆり^C808080ちゃん。^mでも、もう引き返せないんだ^L",
-  "en": "",
+  "en": "Sorry, [CFFFF00]Ayuri[/]-chan. But there's no turning back now.",
   "max": 68,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -945,10 +945,10 @@
    46620
   ],
   "jp": "…そうなの？^mそれじゃあ気をつけてね。^L",
-  "en": "",
+  "en": "...I see. Then please be careful, okay?",
   "max": 40,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -957,10 +957,10 @@
    46624
   ],
   "jp": "わたしは、これから委員会の仕事で^m^C00FF00保健室^C808080に行くから、^mあなた達の勝負は見られないけれど…。^M",
-  "en": "",
+  "en": "I have to go to the [C00FF00]nurse's office[/] now for my committee work, so I won't be able to watch your match, but...",
   "max": 108,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -969,10 +969,10 @@
    46628
   ],
   "jp": "がんばってね^L",
-  "en": "",
+  "en": "Good luck.",
   "max": 14,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -981,10 +981,10 @@
    46632
   ],
   "jp": "委員会の仕事か。^m^CFFFF00あゆり^C808080ちゃん、^m保健委員になったんだっけな…^L",
-  "en": "",
+  "en": "Committee work, huh? Oh yeah, [CFFFF00]Ayuri[/]-chan joined the health committee, didn't she...?",
   "max": 80,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -993,10 +993,10 @@
    46636
   ],
   "jp": "…男の意地なんだ。^M^CFFFF00あゆり^C808080ちゃんには、^mバカなことやってるとしか、^m思えないかもしれないけど。^Mでも、この勝負に関しては、^mオレは全男子生徒の代表なんだよ^L",
-  "en": "",
+  "en": "...It's a man's pride.[wait]You probably think I'm just being an idiot, [CFFFF00]Ayuri[/]-chan.[wait]But in this match, I'm representing every single guy in this school.",
   "max": 172,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1005,10 +1005,10 @@
    46640
   ],
   "jp": "…そういう考えなら仕方ないわよね。^mみんなのために勝負するなんて、^m偉いと思うわ。^M",
-  "en": "",
+  "en": "...If that's how you feel, I guess there's no helping it. I think it's great of you to fight for everyone.",
   "max": 84,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1017,10 +1017,10 @@
    46644
   ],
   "jp": "でも気をつけてね。^M",
-  "en": "",
+  "en": "But do be careful, okay?",
   "max": 20,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1029,10 +1029,10 @@
    46648
   ],
   "jp": "わたしは、これから委員会の仕事で^m^C00FF00保健室^C808080に行くから、^mあなた達の勝負は見られないけれど…。^M",
-  "en": "",
+  "en": "I have to go to the [C00FF00]nurse's office[/] now for my committee work, so I won't be able to watch your match, but...",
   "max": 108,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1041,10 +1041,10 @@
    46652
   ],
   "jp": "がんばってね^L",
-  "en": "",
+  "en": "Good luck.",
   "max": 14,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1053,10 +1053,10 @@
    46656
   ],
   "jp": "委員会の仕事か。^m^CFFFF00あゆり^C808080ちゃん、^m保健委員になったんだっけな…^L",
-  "en": "",
+  "en": "Committee work, huh? Oh yeah, [CFFFF00]Ayuri[/]-chan joined the health committee, didn't she...?",
   "max": 80,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1065,10 +1065,10 @@
    46660
   ],
   "jp": "逃げなかったのね、あんた。^m案外度胸があるのか、^m…それとも本当のバカなのかしら？^L",
-  "en": "",
+  "en": "So you didn't run away. Do you actually have some guts... or are you just a genuine idiot?",
   "max": 84,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1077,10 +1077,10 @@
    46664
   ],
   "jp": "うるさいな。^mもったいぶってないで用件だけ話せよ^m^L",
-  "en": "",
+  "en": "Oh, shut up. Quit putting on airs and get to the point.",
   "max": 52,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1089,10 +1089,10 @@
    46668
   ],
   "jp": "そんな口きけるのも今のうちだけね。^m^L",
-  "en": "",
+  "en": "Enjoy that smart mouth while you still can.",
   "max": 38,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1101,10 +1101,10 @@
    46672
   ],
   "jp": "勝負の方法は、レインボーピークよ。^m場所は、^C00FF00体育館^C808080。^m時間は…今から３０分後にしましょう^L",
-  "en": "",
+  "en": "Our match will be Rainbow Peak. The place is the [C00FF00]gym[/]. The time... let's make it thirty minutes from now.",
   "max": 106,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1113,10 +1113,10 @@
    46676
   ],
   "jp": "わかった^L",
-  "en": "",
+  "en": "Got it.",
   "max": 10,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1125,10 +1125,10 @@
    46680
   ],
   "jp": "せいぜい、がんばるのね。^mあたしは一足先に体育館で待ってるわ^m^L",
-  "en": "",
+  "en": "Do your best, for whatever that's worth. I'll go on ahead and be waiting for you in the gym.",
   "max": 64,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1137,10 +1137,10 @@
    46684
   ],
   "jp": "本当に、レインボーピークだったぜ。^mそれはそうと、３０分後っていってたな。^M",
-  "en": "",
+  "en": "It really was Rainbow Peak. Anyway, she said thirty minutes from now, right?",
   "max": 76,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1149,20 +1149,20 @@
    46688
   ],
   "jp": "それなら約束の時間までに、^m３カ所くらいブラブラできそうだ。^mどうしようか…？^L",
-  "en": "",
+  "en": "That leaves me enough time to wander around to about three places before the match. What should I do...?",
   "max": 80,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "s39684_13d90",
   "ptr": [],
   "jp": "^T00なはなはなは",
-  "en": "",
+  "en": "[T00]Nahanahanaha!",
   "max": 16,
   "box": "literal",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

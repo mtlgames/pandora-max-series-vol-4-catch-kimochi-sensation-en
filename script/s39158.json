@@ -5,60 +5,60 @@
    2084
   ],
   "jp": "^C0000ffデバック　モード",
-  "en": "",
+  "en": "[C0000ff]Debug Mode",
   "max": 24,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "s39158_008c8",
   "ptr": [],
   "jp": "オプション",
-  "en": "",
+  "en": "Options",
   "max": 10,
   "box": "literal",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "s39158_008d4",
   "ptr": [],
   "jp": "クイズ",
-  "en": "",
+  "en": "Quiz",
   "max": 6,
   "box": "literal",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "s39158_008dc",
   "ptr": [],
   "jp": "グラフック鑑賞",
-  "en": "",
+  "en": "View Graphics",
   "max": 14,
   "box": "literal",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "s39158_008ec",
   "ptr": [],
   "jp": "ミニキャラ劇",
-  "en": "",
+  "en": "Chibi Skits",
   "max": 12,
   "box": "literal",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "s39158_008fc",
   "ptr": [],
   "jp": "障害物競争",
-  "en": "",
+  "en": "Obstacle Race",
   "max": 10,
   "box": "literal",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -67,10 +67,10 @@
    2140
   ],
   "jp": "ゲーム^mアニメ^m文学^m生物^m映画^m歴史^mスポーツ^m料理^m科学^m医学",
-  "en": "",
+  "en": "Games[n]Anime[n]Literature[n]Living Things[n]Movies[n]History[n]Sports[n]Cooking[n]Science[n]Medicine",
   "max": 66,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,10 +79,10 @@
    2196
   ],
   "jp": "オカルト^mＳＦ^m自動車^m国語^m教養^mコンピュータ^m一般常識^mＭＡＸ^mノンセクション",
-  "en": "",
+  "en": "Occult[n]Sci-Fi[n]Cars[n]Japanese[n]Culture[n]Computers[n]General Knowledge[n]MAX[n]Miscellaneous",
   "max": 82,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,10 +91,10 @@
    1848
   ],
   "jp": "^l０",
-  "en": "",
+  "en": "0",
   "max": 4,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,10 +103,10 @@
    1852
   ],
   "jp": "^l１",
-  "en": "",
+  "en": "1",
   "max": 4,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,10 +115,10 @@
    1856
   ],
   "jp": "^l２",
-  "en": "",
+  "en": "2",
   "max": 4,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,10 +127,10 @@
    1860
   ],
   "jp": "^l３",
-  "en": "",
+  "en": "3",
   "max": 4,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,10 +139,10 @@
    1864
   ],
   "jp": "^l４",
-  "en": "",
+  "en": "4",
   "max": 4,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,10 +151,10 @@
    1868
   ],
   "jp": "^l５",
-  "en": "",
+  "en": "5",
   "max": 4,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,10 +163,10 @@
    1872
   ],
   "jp": "^l６",
-  "en": "",
+  "en": "6",
   "max": 4,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,10 +175,10 @@
    1876
   ],
   "jp": "^l７",
-  "en": "",
+  "en": "7",
   "max": 4,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,10 +187,10 @@
    1880
   ],
   "jp": "^l８",
-  "en": "",
+  "en": "8",
   "max": 4,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -199,10 +199,10 @@
    1884
   ],
   "jp": "^l９",
-  "en": "",
+  "en": "9",
   "max": 4,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -211,10 +211,10 @@
    1888
   ],
   "jp": "^l１０",
-  "en": "",
+  "en": "10",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -223,10 +223,10 @@
    1892
   ],
   "jp": "^l１１",
-  "en": "",
+  "en": "11",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,10 +235,10 @@
    1896
   ],
   "jp": "^l１２",
-  "en": "",
+  "en": "12",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -247,10 +247,10 @@
    1900
   ],
   "jp": "^l１３",
-  "en": "",
+  "en": "13",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,10 +259,10 @@
    1904
   ],
   "jp": "^l１４",
-  "en": "",
+  "en": "14",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -271,10 +271,10 @@
    1908
   ],
   "jp": "^l１５",
-  "en": "",
+  "en": "15",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -283,10 +283,10 @@
    1912
   ],
   "jp": "^l１６",
-  "en": "",
+  "en": "16",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -295,10 +295,10 @@
    1916
   ],
   "jp": "^l１７",
-  "en": "",
+  "en": "17",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -308,10 +308,10 @@
    2052
   ],
   "jp": "^l１８",
-  "en": "",
+  "en": "18",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,10 +320,10 @@
    1924
   ],
   "jp": "^l１９",
-  "en": "",
+  "en": "19",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -332,10 +332,10 @@
    1928
   ],
   "jp": "^l２０",
-  "en": "",
+  "en": "20",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -344,10 +344,10 @@
    1932
   ],
   "jp": "^l２１",
-  "en": "",
+  "en": "21",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -356,10 +356,10 @@
    1936
   ],
   "jp": "^l２２",
-  "en": "",
+  "en": "22",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -368,10 +368,10 @@
    1940
   ],
   "jp": "^l２３",
-  "en": "",
+  "en": "23",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,10 +380,10 @@
    1944
   ],
   "jp": "^l２４",
-  "en": "",
+  "en": "24",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -392,10 +392,10 @@
    1948
   ],
   "jp": "^l２５",
-  "en": "",
+  "en": "25",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -404,10 +404,10 @@
    1952
   ],
   "jp": "^l２６",
-  "en": "",
+  "en": "26",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -416,10 +416,10 @@
    1956
   ],
   "jp": "^l２７",
-  "en": "",
+  "en": "27",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -428,10 +428,10 @@
    1960
   ],
   "jp": "^l２８",
-  "en": "",
+  "en": "28",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -440,10 +440,10 @@
    1964
   ],
   "jp": "^l２９",
-  "en": "",
+  "en": "29",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -452,10 +452,10 @@
    1968
   ],
   "jp": "^l３０",
-  "en": "",
+  "en": "30",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -464,10 +464,10 @@
    1972
   ],
   "jp": "^l３１",
-  "en": "",
+  "en": "31",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,10 +476,10 @@
    1976
   ],
   "jp": "^l３２",
-  "en": "",
+  "en": "32",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -488,10 +488,10 @@
    1980
   ],
   "jp": "^l３３",
-  "en": "",
+  "en": "33",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -500,10 +500,10 @@
    1984
   ],
   "jp": "^l３４",
-  "en": "",
+  "en": "34",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -512,10 +512,10 @@
    1988
   ],
   "jp": "^l３５",
-  "en": "",
+  "en": "35",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -524,10 +524,10 @@
    1992
   ],
   "jp": "^l３６",
-  "en": "",
+  "en": "36",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -536,10 +536,10 @@
    1996
   ],
   "jp": "^l３７",
-  "en": "",
+  "en": "37",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -548,10 +548,10 @@
    2000
   ],
   "jp": "^l３８",
-  "en": "",
+  "en": "38",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -560,10 +560,10 @@
    2004
   ],
   "jp": "^l３９",
-  "en": "",
+  "en": "39",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -572,10 +572,10 @@
    2008
   ],
   "jp": "^l４０",
-  "en": "",
+  "en": "40",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -584,10 +584,10 @@
    2012
   ],
   "jp": "^l４１",
-  "en": "",
+  "en": "41",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -596,10 +596,10 @@
    2016
   ],
   "jp": "^l４２",
-  "en": "",
+  "en": "42",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -608,10 +608,10 @@
    2020
   ],
   "jp": "^l４３",
-  "en": "",
+  "en": "43",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -620,10 +620,10 @@
    2024
   ],
   "jp": "^l４４",
-  "en": "",
+  "en": "44",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,10 +632,10 @@
    2028
   ],
   "jp": "^l４５",
-  "en": "",
+  "en": "45",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -644,10 +644,10 @@
    2032
   ],
   "jp": "^l４６",
-  "en": "",
+  "en": "46",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -656,10 +656,10 @@
    2036
   ],
   "jp": "^l４７",
-  "en": "",
+  "en": "47",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -668,10 +668,10 @@
    2040
   ],
   "jp": "^l４８",
-  "en": "",
+  "en": "48",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -680,10 +680,10 @@
    2044
   ],
   "jp": "^l４９",
-  "en": "",
+  "en": "49",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -692,10 +692,10 @@
    2048
   ],
   "jp": "^l５０",
-  "en": "",
+  "en": "50",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

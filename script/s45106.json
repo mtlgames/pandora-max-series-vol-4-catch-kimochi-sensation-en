@@ -29,10 +29,10 @@
    1520
   ],
   "jp": "ああ、ちょっと……^L",
-  "en": "",
+  "en": "Ah, hold on a minute......",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1676
   ],
   "jp": "先生…？^L",
-  "en": "",
+  "en": "Sir...?",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    1892
   ],
   "jp": "ああ…お、お前、^m",
-  "en": "",
+  "en": "Ah... S-So, I hear you're going up against [Cffff00]Chizuru Ichimatsu[/]?",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 50,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    2100
   ],
   "jp": "ええ、まあ…^L",
-  "en": "",
+  "en": "Yeah, sort of...",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    2320
   ],
   "jp": "ああ…アイツは、^m",
-  "en": "",
+  "en": "Ah... that one's tougher than most men. You'd better watch yourself.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    2576
   ],
   "jp": "ああ、ただ…今は、^m",
-  "en": "",
+  "en": "Ah, but... she doesn't seem to be keeping a cool head right now, so I'd say you've got a chance...",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    2816
   ],
   "jp": "えっ？　先生、オレの味方なんかして^m",
-  "en": "",
+  "en": "Huh? Sir, are you sure it's okay for you to be taking my side?",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,7 +236,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
    3432
   ],
   "jp": "ああ…い、そんなわけないだろう。^m",
-  "en": "",
+  "en": "Ah... D-Don't be ridiculous, I'm doing nothing of the sort. W-Well, see you......",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -272,7 +272,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -293,10 +293,10 @@
    4924
   ],
   "jp": "中辻は周囲を見回し、^m",
-  "en": "",
+  "en": "Nakatsuji glanced all around him and hurried away.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -308,7 +308,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
    5552
   ],
   "jp": "中辻先生…^L",
-  "en": "",
+  "en": "Nakatsuji-sensei...",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

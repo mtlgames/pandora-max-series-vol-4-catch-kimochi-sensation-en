@@ -29,10 +29,10 @@
    2072
   ],
   "jp": "来たわね。^m",
-  "en": "",
+  "en": "So you came. All right then, let's see what you're made of!",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    2828
   ],
   "jp": "『^Cff00ffえりかの情報^C808080』を使った！^m",
-  "en": "",
+  "en": "Used '[Cff00ff]Erika Info[/]'! It's now a five-round match.",
   "max": 44,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

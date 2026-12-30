@@ -17,10 +17,10 @@
    540
   ],
   "jp": "図書室には、^m",
-  "en": "",
+  "en": "The head of the culture clubs is waiting in the school library, right? It's still early, but should I go now?",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1396
   ],
   "jp": "まだ行かない^m",
-  "en": "",
+  "en": "Not yet",
   "max": 14,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    1620
   ],
   "jp": "行く^m",
-  "en": "",
+  "en": "Go",
   "max": 6,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

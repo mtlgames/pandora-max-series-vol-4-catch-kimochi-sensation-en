@@ -29,10 +29,10 @@
    1080
   ],
   "jp": "ああ、簡単なことさ。^M",
-  "en": "",
+  "en": "Oh, it is quite simple, really.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -41,10 +41,10 @@
    1232
   ],
   "jp": "僕と勝負したまえ。^m",
-  "en": "",
+  "en": "You will face me in a duel. The rule shall be as publicly pledged: the loser leaves the academy.",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -56,7 +56,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    1484
   ],
   "jp": "ここまでことが大きくなったからには、^m",
-  "en": "",
+  "en": "Now that matters have grown to such proportions, someone must take responsibility.",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    1704
   ],
   "jp": "僕か君、どちらかの当事者が、^m",
-  "en": "",
+  "en": "And who better than one of the parties concerned, either you or I?",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    1892
   ],
   "jp": "そ、そりゃ確かに…^L",
-  "en": "",
+  "en": "W-Well, yeah, I guess so...",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    2428
   ],
   "jp": "では、決まりだ^L",
-  "en": "",
+  "en": "Then it is settled.",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    3764
   ],
   "jp": "ご主人様！^L",
-  "en": "",
+  "en": "Master!",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    3896
   ],
   "jp": "だいじょうぶだ、^Cffff00しずく^C808080。^m",
-  "en": "",
+  "en": "It's okay, [Cffff00]Shizuku[/]. You stay out of this.",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -224,7 +224,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    5300
   ],
   "jp": "…では、始めようか^L",
-  "en": "",
+  "en": "...Now then, shall we begin?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

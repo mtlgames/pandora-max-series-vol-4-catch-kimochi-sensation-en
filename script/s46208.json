@@ -29,10 +29,10 @@
    1520
   ],
   "jp": "…なんだ、お前か^L",
-  "en": "",
+  "en": "...Oh. Just you.",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    1656
   ],
   "jp": "…おう。^m",
-  "en": "",
+  "en": "...Hey. Whatcha doing, [Cffff00]Takizawa[/]?",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,7 +68,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    1932
   ],
   "jp": "ああ、ガッコ見てた。^m",
-  "en": "",
+  "en": "Lookin' at the school. Never really took a good look at it since we got in.",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,7 +104,7 @@
   "en": "",
   "max": 16,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    2172
   ],
   "jp": "あ、そういや、オレも…^L",
-  "en": "",
+  "en": "Oh yeah, now that you mention it, me neither...",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    3068
   ],
   "jp": "つられて、^N01も校舎を眺める。^m",
-  "en": "",
+  "en": "Following his lead, [name] gazed up at the school too. The stately four-story building shone in the sunlight.[wait]In there, he and [Cffff00]Ayuri[/] and [Cffff00]Takizawa[/] and all the rest would spend the next three years.[wait]As he looked, a strange feeling welled up inside him.",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,7 +176,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -188,7 +188,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -200,7 +200,7 @@
   "en": "",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -212,7 +212,7 @@
   "en": "",
   "max": 46,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -224,7 +224,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -236,7 +236,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    4300
   ],
   "jp": "^Cffff00滝沢^C808080…オレさ、がんばるわ^L",
-  "en": "",
+  "en": "[Cffff00]Takizawa[/]... I'm gonna give it all I've got.",
   "max": 42,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,10 +293,10 @@
    4696
   ],
   "jp": "ああん？^L",
-  "en": "",
+  "en": "Huh?",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,10 +317,10 @@
    4824
   ],
   "jp": "３年間、楽しくガッコ通いたいもんな。^m",
-  "en": "",
+  "en": "I wanna have fun coming here for three years. No way I'm gonna lose to some student council.",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -332,7 +332,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -353,10 +353,10 @@
    5272
   ],
   "jp": "おお、熱血してんじゃん。^m",
-  "en": "",
+  "en": "Ooh, somebody's fired up. Guess I'll do my humble best too, then. As your backup.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -368,7 +368,7 @@
   "en": "",
   "max": 40,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -380,7 +380,7 @@
   "en": "",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -401,10 +401,10 @@
    5536
   ],
   "jp": "どうせ、自分のために…ってんだろ^L",
-  "en": "",
+  "en": "Let me guess... You're doing it for yourself.",
   "max": 34,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -425,10 +425,10 @@
    5776
   ],
   "jp": "そ、よくわかってんじゃん^L",
-  "en": "",
+  "en": "Yep. You know me too well.",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

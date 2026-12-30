@@ -29,10 +29,10 @@
    1772
   ],
   "jp": "なんだよ、まだウロウロしてんのか？^m",
-  "en": "",
+  "en": "What, you're still loafing around? You're hopeless.",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1972
   ],
   "jp": "う、うるさいなっ！^m",
-  "en": "",
+  "en": "Sh-Shut up! Just leave me alone![gloom]",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    2408
   ],
   "jp": "バッカだなーお前、^m",
-  "en": "",
+  "en": "Dumbass. I'm saying it 'cause I can't leave you alone. You can't even figure that much out?",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    2664
   ],
   "jp": "放っておけねえ…って、なんで？^L",
-  "en": "",
+  "en": "Can't leave me alone...? Why not?",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    3052
   ],
   "jp": "さあな…知りたかったら自分で考えな^L",
-  "en": "",
+  "en": "Who knows... If you wanna know, use your head.",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    3208
   ],
   "jp": "なんだよ、教えてくれたっていいだろ！^L",
-  "en": "",
+  "en": "Oh, come on, you could at least tell me!",
   "max": 38,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    3452
   ],
   "jp": "自分で口にするコトじゃねーんだよ。^m",
-  "en": "",
+  "en": "It ain't the kind of thing you say yourself. ......Well, don't sweat it. You'll figure it out sooner or later.",
   "max": 36,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,7 +236,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -248,7 +248,7 @@
   "en": "",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    3700
   ],
   "jp": "変なヤツ…^L",
-  "en": "",
+  "en": "What a weirdo...",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,10 +293,10 @@
    5784
   ],
   "jp": "少々複雑な思いを抱きながら、^m",
-  "en": "",
+  "en": "With somewhat mixed feelings, [name] left the A/V room.",
   "max": 30,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -308,7 +308,7 @@
   "en": "",
   "max": 28,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

@@ -17,10 +17,10 @@
    736
   ],
   "jp": "そろそろ、親父のいってた荷物が^m",
-  "en": "",
+  "en": "That package Dad was talking about could be here soon. I'd better get back home...",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -32,7 +32,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -44,7 +44,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    1632
   ],
   "jp": "^N01は家路を急いだ。^M",
-  "en": "",
+  "en": "[name] hurried on home.[wait]Just one more corner and he'd be at his house... when all of a sudden!",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 26,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -92,7 +92,7 @@
   "en": "",
   "max": 22,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    3552
   ],
   "jp": "凶暴そうな犬が現れた！^m",
-  "en": "",
+  "en": "A vicious-looking dog appeared! It was glaring at [name]. Those were the eyes of a beast stalking its prey!",
   "max": 24,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,7 +128,7 @@
   "en": "",
   "max": 20,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -140,7 +140,7 @@
   "en": "",
   "max": 32,
   "box": "append",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    4508
   ],
   "jp": "うなり返す^m",
-  "en": "",
+  "en": "Growl back",
   "max": 12,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    4732
   ],
   "jp": "機嫌を取ってみる^m",
-  "en": "",
+  "en": "Try to get on its good side",
   "max": 18,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    4960
   ],
   "jp": "無視する^m",
-  "en": "",
+  "en": "Ignore it",
   "max": 10,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
