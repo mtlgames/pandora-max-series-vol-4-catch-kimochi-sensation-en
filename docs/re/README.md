@@ -12,4 +12,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| [disc.md](disc.md) | files on the disc, boot file, disc rebuild, boot timeline | rebuild verified; file roles guessed |
+| [disc.md](disc.md) | disc files, prior work, boot timeline, uncompressed EXE RAM map, free space candidates | **verified** |
+| [archives.md](archives.md) | `DATA00.DAT` sector addressing, zero compression, script VM, 3,692-block inventory, `VRAM` TIM format | **verified** |
+| [text.md](text.md) | `op 0x30` VWF text engine, Shift-JIS + custom codes, all 20 `^` control codes, 3 fonts, 25,216 unique strings, Phase 2 warp leads | **verified** |
+| [graphics.md](graphics.md) | complete graphics-text survey across all 904 `VRAM` packs (3,962 unique TIMs) and `CATCHOP.STR` | **verified** |
