@@ -2671,7 +2671,7 @@
    2748
   ],
   "jp": "多角形を利用した描画で、特に立体の^m表現に使われる技術をなんというか？",
-  "en": "What do you call a flat shape[n]with straight sides used to build[n]3D models in computer graphics?",
+  "en": "What kind of rendering uses flat, straight-sided shapes to draw 3D objects?",
   "max": 70,
   "box": "table",
   "status": "done",

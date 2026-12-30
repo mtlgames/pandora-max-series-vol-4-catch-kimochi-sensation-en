@@ -38,5 +38,7 @@ length of the current English: boxes are small (dialogue 43 letters x 3 lines a 
 Notes for this game: `[name]`/`[family]` are the hero's names. Text the hero thinks is in overlay/narration without a
 speaker. Neighbouring scenes are often either/or branches, not a sequence. Honorifics are kept on names. The quiz had its
 own fact check, question by question: it is a game from 2000 asking what the Japanese asks, so dated or debatable trivia is
-no finding here. In quizzes report only English that changes the question, or another listed answer that is as right as the
+no finding here. Two kinds of change are meant, and are no findings: a question on kanji,
+okurigana or Japanese wordplay recast so it works in English, and a false claim hedged or narrowed so it is true (D10 in
+`docs/decisions.md`). In quizzes report only English that changes the question, or another listed answer that is as right as the
 first one (the keyed one).

@@ -2,18 +2,18 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translation and graphics.
+- **Phase:** 8. QA in the emulator (not started).
 - **Done:**
-  - Phase 0: repo wired (hooks, `rom.sha1`, build, check), tools fetched, emulator selfcheck and smoke pass.
-  - Phase 1: complete research and recon documented and verified in `docs/re/` (`disc.md`, `archives.md`, `text.md`, `graphics.md`).
-  - Phase 2: full headless debug tool built and verified (48/48 pass, 0 duplicate/blank shots, no `--debugger` required):
-    - `tools/debug/warp.lua` + `tools/debug/scenes.tsv`: 44 cold-boot scenes skipping both opening FMVs via `BOOT` (`0x80185470`) RAM bytecode patch — covering Title, Options, Load/Save, Data Convert, Name Entry, Credits (`f2400`), Gochachiru Trailer, leftover Dev Debug Menu (`sec 39217`), Prologue, Story scenes/quiz/final showdown/ending, Chibi 0–1, Town & School 1F–4F maps, Item Inventory, Omake Hub + all 9 Omake modes (100% unlocked), all 5 Minigames, Vol. 1–3 Strategy Guides, and Illustration Gallery.
-    - `tools/debug/save.py` + `tools/debug/save_layout.md` + `tests/test_save.py`: exact save format & 32-bit word-sum checksum (`0x8015e158`/`0x8015e1c8`, payload `0x500` B at `block+0x204`, covering `0x801a74a0`, `0x801b4f50`, `0x801a7320`, `0x801b4c20`), PS1 MC directory XOR, auto-captured game-written base (`work/saves/base.mcd`), and 4 edited save fixtures (`work/saves/case_*.mcd`) boot-verified via Title → Continue → Slot 1 → Yes (`--sav-flag 0x801a8930=0x4c`).
-    - `tools/debug/string_viewer.lua` + `tools/debug/view_strings.py`: renders any string IDs through the game's real `op 0x30` VWF dialogue box (~5 frames/string, GPU double-buffer settled, color/dim reset per string), logs `TEXT <id>` for `textcover.py`, and produces 2× zoomed dialogue-box contact sheets (`work/qa/viewer_check/sheet.png`).
-  - Phase 3: `python -X utf8 tools/build.py --identity` passed on 2026-12-31 at 02:54 Sydney time. A fresh unpack and repack matched both the original dump and `build/identity.bin` byte for byte (578,142,768 bytes, SHA-1 `5fd66572f631aa930fb55f387a33961d4ef376b8`). All six tests passed, including `tests/test_identity.py`. The 2,100-frame smoke test on `build/identity.cue` passed (`work/qa/identity_smoke/`).
-  - Phase 4: `python -X utf8 tools/extract.py check` passed against the Japanese dump. The 1,007 JSON files in `script/` cover 46,553 records (39,196 translation entries, 7,357 data entries). All 11 tests passed. See `docs/re/extraction.md` for the pointer format, fixed fields, staging buffers and coverage limits.
-  - Phase 5: `python -X utf8 tools/marker.py check` passed. The diagnostic disc `build/marker.bin` has SHA-1 `bc787cbc36100342631e066af91a3033af84a4e4`. Opening smoke, all 44 cold boots, the Latin keyboard route, both on-disc prologue tags, 51 pen positions and 75 lines of rendered ink passed. The width gate covered 39,191 records across 46 groups. All 15 repository tests passed. See [the marker notes](re/marker.md) for encoding, the fourth font and proof limits.
-- **Next:** Phase 6. Use `tools/windows.py`, `tools/english.py`, `docs/boxes.tsv` and `work/qa/marker/text.tsv` for batch preparation. Exclude scratch fields. Preserve alias lists and staging limits. Translate the graphics survey alongside the script. Use Codex for independent review per D7. The marker names are diagnostic only. Full names, window-specific wrapping, dynamic bubbles and assembled page byte counts need final fit checks. The regular build is still Japanese.
-- **Open bugs:** none.
+  - Phases 0-5: repo, recon (`docs/re/`), debug tool (44 cold-boot scenes, 4 edited saves, string viewer), identity build, extraction, marker disc. Checks in `docs/status.json`.
+  - Phase 6: the whole script (25,125 entries, 61 batches) is translated and reviewed by Codex; all 20 story chapters have a current verdict. Every row of the graphics survey (`docs/re/graphics.md`) is redrawn: 1,390 images, plus the opening movie's credits, lyrics and shirt name (D9). The Japanese title logo stays (D5). `PANDORA.STR` has no Japanese.
+  - Phase 7: `tools/verify.py` unpacks the built disc and reads 36,350 English lines back through the game's pointers, 0 problems; `tests/test_writes.py` keeps the build inside its allowed ranges; `docs/polish.md` has no open line. `build/kimochi_en.bin` has SHA-1 `04591315afeb00e14790cce83e4b9df62b985ff5` and passes the smoke test.
+- **After a text change:** `batches.py fix FILE --only` (without `--only` the English spreads to every entry with the same Japanese; it put names into flower questions), then `batches.py chapters --out work/qa/story/chapters`, `qa_gate.py init`, and a new review of the chapter. Start the review only after refreshing the chapter file.
+- **Next, phase 8:**
+  - Port `tools/cover.py` and `tools/tour.py` from `../pandora-max-series-vol-5-gochachiru-en` (same engine; our `string_viewer.lua` differs in addresses). `cover.py` draws every English page with the game's renderer and gives `textcover.py` its string list.
+  - Measure the heap peak across the tour (`init_heap(0x80010000, 0x130000)`, `docs/re/disc.md`): 471 scripts outgrew their sectors, so the big scenes use more memory than in Japanese. Nobody has measured this yet.
+  - See each redrawn picture in the game at zoom 2, trailers included. So far only the opening movie and the 48 scenes and saves were run on the English disc, and nobody has given visual verdicts on them.
+  - Some handwriting in the concept-art sketches (`gfx/sketches.tsv`) is a best guess.
+- **Open bugs:** none known.
+- **Left Japanese on purpose:** 68 inline strings that nothing in the game points to (`docs/re/extraction.md`), and two scripts nothing loads (`s61799`, `s62401`; listed in `work/insert.txt`).
 - **Not verified:** keyboard input in the PCSX-Redux window (unattended run); dump hash against Redump.
 - **Waiting on the user:** nothing holds up the work. When convenient: open `tools/pcsx/pcsx-redux.exe`, load the disc and check the keyboard moves the menus; compare the dump's hashes with Redump.

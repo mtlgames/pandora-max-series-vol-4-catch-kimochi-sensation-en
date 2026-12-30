@@ -7,6 +7,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Tools:    `python -X utf8 tools/skill.py fetch_emu.py pcsx` (also `psx-bios`, `mkpsxiso`, `armips`, `xdelta3`; `--version` pins)
 - Build:    `python -X utf8 tools/build.py` -> `build/kimochi_en.bin` + `.cue` (checks the dump against `rom.sha1` first; `--identity` = no patches, must equal the dump)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
+- Readback: `python -X utf8 tools/verify.py`  (built disc against the dump; every English line through the game's pointers)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/kimochi_en.cue --out work/qa/smoke --frames 2100 --smoke` (opening movie; the original is black until ~frame 1000)
 - States:   `python -X utf8 tools/debug/save.py make-cases && python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom build/kimochi_en.cue --warp tools/debug/warp.lua --out work/states --jobs 4 --resume --sav-cases "work/saves/case_*.mcd" --sav-route "1500 -;8 start;600 -;8 circle;1200 -;8 circle;360 -;8 circle;360 -;8 circle;180 -;8 up;40 -;8 circle;1200 -" --sav-flag 0x801a8930=0x4c` (44 cold-boot scenes + 4 edited PS1 saves, no user save)
 - Viewer:   `python -X utf8 tools/debug/view_strings.py --rom build/kimochi_en.cue --out work/qa/viewer_check --sec 48928 --start 0 --limit 8` (in-game `op 0x30` string viewer)
