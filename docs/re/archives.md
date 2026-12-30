@@ -5,7 +5,7 @@ All findings below are **verified** by disassembling `SLPS_027.12` (`0x801452a0`
 
 ## Compression: none
 - **verified** (disassembly of `0x801452a0`, `0x80145384`, `0x8015be10`, `0x8014d880..0x8014d930`, and full parse of all
-  4,861 TIMs, 3 fonts, and 1,842 scripts): neither `SLPS_027.12` nor `DATA00.DAT` uses LZ or custom compression.
+  4,861 TIMs, four fonts, and 1,842 scripts): neither `SLPS_027.12` nor `DATA00.DAT` uses LZ or custom compression.
   - Scripts, fonts, `VRAM`/`.TIM` packs, `.VAB`, `.SEQ`, and 3D/sprite assets are all stored uncompressed at 2048-byte
     sector boundaries.
   - Only `PANDORA.STR` and `CATCHOP.STR` use standard PS1 MDEC video compression (and `XA00..03.XA` use ADPCM audio).
@@ -54,11 +54,11 @@ covering **64,251 / 65,191 sectors (98.56%)**:
 |---|---:|---:|---:|---|
 | `SCRIPT` | 1,842 | 23,613 | 46.12 MB | Word 0 = `u32 byte_size` (1,527 unique script bodies; 997 contain JP text) |
 | `VRAM` | 890 | 28,393 | 55.46 MB | Magic `VRAM` + `u32 offsets[]` (`0xffffffff`-terminated) + standard PS1 `.TIM`s |
-| `ASSET_OTHER` | 404 | 10,546 | 20.60 MB | VAB `.VB` waveform bodies, 3D/TMD/sprite/animation binaries (no text) |
+| `ASSET_OTHER` | 403 | 10,428 | 20.37 MB | VAB `.VB` waveform bodies, 3D/TMD/sprite/animation binaries (no text) |
 | `VAB` | 372 | 857 | 1.67 MB | Magic `pBAV` (PS1 VAB soundbank headers) |
 | `HEAD` | 97 | 306 | 0.60 MB | Magic `HEAD` (3D/animation headers; no text) |
 | `SEQ` | 84 | 288 | 0.56 MB | Magic `pQES` (PS1 SEQ music) |
-| `FONT` | 3 | 286 | 0.56 MB | Header `65 00 0f 00` (`sec 12` 117 sec, `sec 129` 52 sec, `sec 30476` 117 sec) |
+| `FONT` | 4 | 404 | 0.79 MB | Header `65 00 0f 00` (12 / 117 sectors, 129 / 52, 30476 / 117, 55735 / 118). The name editor references the last at 54644 +0x1d14. |
 
 ### Unreferenced / gap sectors (940 sectors = 1.44%, 21 gaps)
 - **verified** (full-archive descriptor scan): the remaining 940 sectors consist of 14 unreferenced `VRAM` packs (including

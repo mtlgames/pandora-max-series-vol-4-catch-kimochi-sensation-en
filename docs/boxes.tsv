@@ -1,0 +1,47 @@
+group	wrap	line_max	shot	note
+player	px	64	work/qa/marker/proof/player.png	21,14 1 Name field, four two-byte cells
+speaker	px	80	work/qa/marker/proof/speaker.png	16,138 1 Narrow pink nameplate, including table speakers
+dialogue	px	272	work/qa/marker/proof/dialogue.png	18,160 3 Pink dialogue, bottom-right star reserve
+narration	px	256	work/qa/marker/proof/narration.png	24,16 11 Full-screen narration
+event	px	264	work/qa/marker/proof/event.png	30,162 3 Event dialogue
+choice	px	240	work/qa/marker/proof/choice.png	54,162 3 Event choices, one line per option
+overlay	px	272	work/qa/marker/proof/overlay.png	8,16 4 Upper strip, preserve individual height
+inset	px	256	work/qa/marker/proof/inset.png	46,16 4 Indented selection, preserve individual height
+aside	px	216	work/qa/marker/proof/aside.png	86,16 4 Narrow selection
+caption	px	192	work/qa/marker/proof/caption.png	62,112 1 Centre caption, shared limit
+explanation	px	248	work/qa/marker/proof/explanation.png	36,48 9 Conversion explanation
+convert	px	264	work/qa/marker/proof/convert.png	24,48 3 Conversion prompt
+game	px	264	work/qa/marker/proof/game.png	24,120 2 Imported game label
+prize	px	160	work/qa/marker/proof/prize.png	24,176 1 Imported reward
+count	px	96	work/qa/marker/proof/count.png	192,192 1 Reward counter
+item	px	120	work/qa/marker/proof/item.png	184,52 1 Inventory right column constrains both
+message	px	272	work/qa/marker/proof/message.png	24,108 2 Memory card prompt
+slot	px	160	work/qa/marker/proof/slot.png	89,54 1 Save chapter label
+guide	px	280	work/qa/marker/proof/guide.png	24,16 11 Information column
+letter	px	144	work/qa/marker/proof/letter.png	156,24 10 Reader mail beside illustration
+wide_letter	px	264	work/qa/marker/proof/wide_letter.png	32,152 4 Reader mail below illustration
+backdrop	px	96	work/qa/marker/proof/backdrop.png	35,55 1 Photo scenery list
+photo_no	px	32	work/qa/marker/proof/photo_no.png	210,85 1 Photo slot number
+photo_help	px	288	work/qa/marker/proof/photo_help.png	13,13 12 Photo instructions, combined page
+room_menu	px	144	work/qa/marker/proof/room_menu.png	92,32 1 Room menu, allow for heart
+room_name	px	80	work/qa/marker/proof/room_name.png	16,138 1 Room speaker
+room	px	272	work/qa/marker/proof/room.png	18,160 3 Room description
+gallery	px	256	work/qa/marker/proof/gallery.png	24,16 7 Gallery comment
+result	px	192	work/qa/marker/proof/result.png	90,100 1 Quiz result banner
+rules	px	296	work/qa/marker/proof/rules.png	8,16 11 Rules, per page including header
+footer	px	288	work/qa/marker/proof/footer.png	16,200 1 Rules navigation
+page	px	48	work/qa/marker/proof/page.png	256,16 1 Rules page count
+bubble	px	144	work/qa/marker/proof/bubble.png	168,70 3 Chibi bubble, preserve scroll breaks
+small_bubble	px	88	work/qa/marker/proof/small_bubble.png	90,60 3 Narrow station bubble
+question	px	256	work/qa/marker/proof/question.png	24,16 4 Quiz question
+answer	px	256	work/qa/marker/proof/answer.png	40,148 1 Each of four quiz options
+debug	px	192	work/qa/marker/proof/debug.png	92,48 1 Debug and cut menus
+genre	px	112	work/qa/marker/proof/genre.png	40,40 10 Category column
+level	px	48	work/qa/marker/proof/level.png	130,24 1 Debug number
+table_text	px	272	work/qa/marker/proof/table_text.png	18,160 3 Table dialogue
+help	px	280	work/qa/marker/proof/help.png	16,168 3 Name controls
+tab	px	32	work/qa/marker/proof/tab.png	184,16 1 Keyboard selector
+checkpoint	px	112	work/qa/marker/proof/checkpoint.png	16,138 1 Race checkpoint
+contestant	px	64	work/qa/marker/proof/contestant.png	108,198 1 Quiz player
+rival	px	44	work/qa/marker/proof/rival.png	183,25 1 Narrowest quiz opponent
+card	none	64	work/qa/marker/proof/card.png	16,64 1 PS1 SC title, 32 double-byte positions including mutable prefix

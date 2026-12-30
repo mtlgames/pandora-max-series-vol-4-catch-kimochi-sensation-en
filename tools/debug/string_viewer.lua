@@ -117,6 +117,16 @@ L.on_frame(function(n)
   end
 
   if phase == "boot" then
+    -- The stress run reuses the nameplate coordinates. Blank its first
+    -- literal in RAM before the separate speaker task caches that sprite.
+    if ITEMS[1].rect and state_written and n < 1520 then
+      for slot = 0,31 do
+        local base = r32(0x801a71a8 + slot*4)
+        if base >= 0x80010000 and base < 0x801f0000 and r32(base) == PROLOGUE_SIZE then
+          w32(base + 0x958, 0x40814081)
+        end
+      end
+    end
     if state_written and n >= 1520 then
       local win, sptr = find_dialogue_window()
       if win and (r16(win + WIN_FLAGS) & 0x10) ~= 0 then
@@ -137,6 +147,14 @@ L.on_frame(function(n)
       return
     end
     local it = ITEMS[idx]
+    -- Optional marker probe. Replay the op 30/0a rectangle on the live window.
+    if it.rect then
+      local x, y, w, h = table.unpack(it.rect)
+      w16(active_win + 0xc, x)
+      w16(active_win + 0xe, y)
+      w16(active_win + 0x1090, w)
+      w16(active_win + 0x1092, h)
+    end
     -- Prepend "^l^C808080^b" (clear box, reset default white color & dim tint) and append "^L" (pause) + NUL
     -- 5e 6c = "^l", 5e 43 38 30 38 30 38 30 = "^C808080", 5e 62 = "^b", 5e 4c = "^L"
     local payload = hex_to_bytes("5e6c5e433830383038305e62" .. it.hex .. "5e4c")
@@ -161,7 +179,7 @@ L.on_frame(function(n)
     end
     if n >= wait_until and ((r16(active_win + WIN_FLAGS) & 0x10) ~= 0 or n >= wait_until + 45) then
       -- Wait 3 frames for PS1 double-buffered GPU display list to present the newly drawn glyphs
-      wait_until = n + 3
+      wait_until = n + (ITEMS[idx].rect and 12 or 3)
       phase = "settle"
     end
     return
@@ -171,6 +189,10 @@ L.on_frame(function(n)
     if n >= wait_until then
       local it = ITEMS[idx]
       local shot_name = it.shot or string.format("s%04d", idx)
+      if it.rect then
+        L.log(string.format("PEN %s %d %d", it.id, r16(active_win + 0x1094),
+                            r16(active_win + 0x1096)))
+      end
       L.shot(shot_name)
       if not logged[it.id] then
         L.log("TEXT " .. it.id)

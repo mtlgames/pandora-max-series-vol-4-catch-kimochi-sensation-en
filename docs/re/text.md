@@ -2,7 +2,9 @@
 
 For insertion use the [phase 4 extraction inventory](extraction.md). It supersedes the preliminary counts and resolves the debug stubs, subcommand 0x0c and adjacent staging buffers.
 
-All findings below are **verified** by disassembling `SLPS_027.12` (`0x8015f380..0x80166b0c`), decoding all 3 font blocks
+See [the marker build](marker.md) for the selected English encoding and fourth font found in phase 5.
+
+The initial survey used disassembly of `SLPS_027.12` (`0x8015f380..0x80166b0c`), decoding three font blocks
 in `DATA00.DAT`, and scanning all 1,842 discovered scripts plus `SLPS_027.12`.
 
 ## Text engine (`op 0x30`, `0x8015f380..0x80166b0c`)
@@ -39,8 +41,8 @@ in `DATA00.DAT`, and scanning all 1,842 discovered scripts plus `SLPS_027.12`.
   - `0xfbfc` (`髙`), `0xfab1` (`﨑`), `0xfdfd` (15×15 symbol), plus blank placeholders `0xd100`, `0xdd00`, `0xdddd`, `0xa101`.
 - **Phase 5 English VWF options:**
   1. **Zero-ASM option (2-byte proportional SJIS):** `Ａ..Ｚ` (`0x8260..0x8279`), `ａ..ｚ` (`0x8281..0x829a`), `０..９`
-     (`0x824f..0x8258`), and punctuation are ALREADY present in all 3 fonts with native proportional widths! Editing
-     those glyphs in the 3 fonts gives instant crisp proportional English with zero EXE patches — except fixed-size
+     (`0x824f..0x8258`), and some punctuation are present in the three proportional fonts. The fourth font has
+     fixed-pitch letters for name entry. Font edits alone leave a separate issue with fixed-size
      player name slots (`8` bytes = 4 fullwidth chars at `0x801b4c20`/`0x801b4c29`), which would need either a 1-byte
      ASCII hook or wider name buffers.
   2. **1-byte ASCII hook (preferred to evaluate in Phase 5):** patching `0x801631dc`/`0x801645b0` to advance by 1 byte
@@ -72,7 +74,7 @@ Triggered when `byte[cursor*2] == 0x5e ('^')`; dispatched on `byte[cursor*2 + 1]
 | `^wxx` | 4 | `0x80163428` | Wait `hex(xx)` frames (flag bit 6) | 313 |
 
 ## Font binary format (**verified** via `0x80166850..0x80166938`, `0x8015fa04..0x8015fe68`)
-All 3 font blocks in `DATA00.DAT` share one identical uncompressed format:
+All four font blocks in `DATA00.DAT` share one uncompressed format:
 - `+0x0000 .. +0x0007`: 8-byte header (`u16 0x0065`, `u8 height = 0x0f`, `u8 0`, `u32 0`).
 - `+0x0008 .. +0x746b` (`0x7464` bytes = `7,449` `u32` offsets = `39 × 191`): copied to `0x801b79e8 + slot * 0x7760`.
   Index = `lead_idx * 191 + (trail - 0x40)`. Value = byte offset into bitmap pool (`font + 0x75ec`), or `0xffffffff` if absent.
@@ -84,12 +86,13 @@ All 3 font blocks in `DATA00.DAT` share one identical uncompressed format:
   - Followed by `height * row_bytes` bytes of **2bpp MSB-first** pixel data (`0` = transparent, `1..3` = shade/outline/ink,
     expanded to 4bpp VRAM tiles via `0x8015fd50..0x8015fe68`).
 
-### All 3 font files on disc (**patch all 3!**)
+### Font files on disc
 | `DATA00.DAT` sector | Sectors | Size | Standard SJIS glyphs | Custom glyphs | Notes |
 |---:|---:|---:|---:|---:|---|
 | `12` | 117 | 239,616 B | 3,371 | 14 | Main font (loaded by boot script `0x80185470`) |
 | `129` | 52 | 106,496 B | 1,245 | 9 | Secondary / smaller font |
 | `30476` | 117 | 239,616 B | 3,371 | 13 | Alternate style / bold font |
+| `55735` | 118 | 241,664 B | 3,371 | 13 | Name entry. All 62 Latin alphanumerics have a 15 px advance before spacing. |
 
 ## String pointers and staging buffers (**verified** via `0x801623f0` and `0x80165f6c`)
 Inside scripts, text strings are NUL-terminated, 4-byte aligned (padded with `0x00` + remaining pad count `0x01`/`0x02`/`0x03`),
