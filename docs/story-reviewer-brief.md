@@ -36,5 +36,7 @@ length of the current English: boxes are small (dialogue 43 letters x 3 lines a 
 23 x 3). An empty block when there are none. Fix only what is wrong; don't restyle lines that are fine.
 
 Notes for this game: `[name]`/`[family]` are the hero's names. Text the hero thinks is in overlay/narration without a
-speaker. Neighbouring scenes are often either/or branches, not a sequence. In quizzes the first answer after a question is
-the right one: it must be right in English and the others wrong. Honorifics are kept on names.
+speaker. Neighbouring scenes are often either/or branches, not a sequence. Honorifics are kept on names. The quiz had its
+own fact check, question by question: it is a game from 2000 asking what the Japanese asks, so dated or debatable trivia is
+no finding here. In quizzes report only English that changes the question, or another listed answer that is as right as the
+first one (the keyed one).

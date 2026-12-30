@@ -16,3 +16,4 @@ D1-D3 and D5-D8 are the owner's standing answers, given in the run prompt before
 | D6 | 2026-12-31 | Specs and plans | need approval, pre-approved | Pre-approved; keep going through checkpoints. Never `gh release create`, never change the repo's visibility |
 | D7 | 2026-12-31 | Review agent | claude, codex, opencode, antigravity | codex, through the skill's `review_agent.py` |
 | D8 | 2026-12-31 | Existing saves | use the user's, none | None provided; build the debug tool |
+| D9 | 2026-12-31 | English in the opening movie (agent's default under D3 and D5, not asked) | runtime overlay, full re-encode, only the changed blocks | As in Vol. 5: only the 16x16 blocks under text are written again (`tools/mdec.py`, `tools/movie_catchop.py`), so the patch carries no footage. Song credits, the sung lyrics and the name on Hinata's shirt are English; the logo with its Japanese subtitle stays, like the title screen's (D5) |

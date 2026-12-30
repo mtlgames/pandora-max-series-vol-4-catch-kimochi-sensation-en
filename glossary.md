@@ -185,6 +185,14 @@ spelling to use, "she / her / he / his" only say that a pronoun may stand in for
 | 風塵 | Dust Devil | | whirlwind jutsu | |
 | 墨西中 | Bokusai Junior High | | Ikuina's old school | |
 | 毛利中 | Mori Junior High | | the hero's and Ayuri's old school | |
+| 七不思議の集い | Gathering of the Seven Mysteries | | event at the Sakura mansion | |
+| 桜御殿 | Cherry Blossom Manor | | nickname of the Sakura mansion | |
+| シャンドゥーラ | Shandura | | goddess in LegeOra | |
+| ウォリッシナスク | Wallishnask / Wallish | | LegeOra hero; Wallish is the fans' short form | |
+| エルティアナ | Eltiana | | LegeOra, Geridnir's betrothed | |
+| ドラナイ | Dragon Knights | | fans' short form of the Vol. 1 title | |
+| グーリコ | Gooriko | | | |
+| ラミカル | Lamical | | in the transformation chant | |
 
 - Info items: 'ちづるの情報Ａ' -> 'Chizuru Info A' (same for Seigo, Makoto, Erika, Shiori, Hinata). '３階の鍵' -> '3rd Floor Key'.
 - Classes: １年Ｃ組, １－Ｃ -> Class 1-C. Years: １年 first-year, ２年 second-year, ３年 third-year.

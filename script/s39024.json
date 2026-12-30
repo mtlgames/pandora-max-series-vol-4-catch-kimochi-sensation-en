@@ -331,7 +331,7 @@
    2592
   ],
   "jp": "次の画像データ方式の中で、劣化する^m圧縮方式は？",
-  "en": "Which of these image data formats uses compression that degrades the picture?",
+  "en": "Which of these image formats normally uses lossy compression?",
   "max": 48,
   "box": "table",
   "status": "done",

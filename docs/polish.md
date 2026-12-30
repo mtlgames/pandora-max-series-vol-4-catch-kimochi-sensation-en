@@ -597,3 +597,5 @@ Minor notes from the reviews. One pass ticks each: fixed, or `waived: reason`.
 - [x] fixed: s05204_008b8, s05204_00d18, s05204_00eac, s05204_010c0 - Editorial laughter - Switching between “(lol),” “(LOL)” and “(ha ha)” makes the editorial voice inconsistent. - Use “(ha ha)” and “(cracks up)” for the two levels of laughter.
 - [x] fixed: s28309_0b4a8 - Shiori invites another attempt - The identical Ayuri consolation briefly flattens Shiori’s voice. - Oh dear, what a shame. Do try again, won't you?
 - [x] fixed: s39033_023b8 - Racy pin-up - The same Japanese item appears as “Racy Pin-up” at s24996_00e8c and “Naughty Pinups” here. - Racy Pin-up
+- [x] waived: the Japanese says she can't reach the end of the hallway, not the stairs. s30165_004ac
+- [x] waived: the title carries -san on both names, as the glossary rules. s59864_03e78

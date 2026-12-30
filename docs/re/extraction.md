@@ -41,7 +41,9 @@ labels are translated. Those require the marker build and emulator QA.
   and check all users before expanding into apparently unused space.
 - `literal` denotes 77 additional strings without confirmed display pointers. Examples
   include quiz rules in 58333 and spot-the-difference instructions in 28216–28448.
-  Keep these in place until the marker pass determines how they are used.
+  Nothing shows them: no word of their script holds their offset at any alignment, while the same
+  search finds every string with a pointer (0 of 68 against all of the others, 22 scripts). The build
+  leaves the ones whose English is longer than their place in Japanese and lists them in `work/insert.txt`.
 - Preserve `^` commands, wide spaces, heart and custom button tokens. Check the short
   `^W10` and `^W-1` forms in 48808, 51352 and 54665 before wrapping. Quiz answer
   `s38981_00fc4` ends in a single ASCII space. Its odd byte count is original.

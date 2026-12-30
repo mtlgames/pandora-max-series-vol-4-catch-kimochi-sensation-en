@@ -44,10 +44,11 @@ def unpack():
 
 
 def patched_files():
-    """{disc file path, e.g. "DATA00.DAT": new bytes}: fonts, redrawn pictures, text, code."""
+    """{disc file path, e.g. "DATA00.DAT": new bytes}: fonts, redrawn pictures, text, code, movies."""
     import english
     import extract
     import insert
+    import movies
     dat, exe = map(bytearray, extract.original())
     for sector, count in english.FONTS:
         region = slice(sector * 2048, (sector + count) * 2048)
@@ -57,7 +58,7 @@ def patched_files():
     notes, said = insert.insert(dat, exe)
     print(said, flush=True)
     (ROOT / "work/insert.txt").write_text("\n".join(notes) + "\n", encoding="utf-8")
-    return {"DATA00.DAT": bytes(dat), "SLPS_027.12": code(bytes(exe))}
+    return {"DATA00.DAT": bytes(dat), "SLPS_027.12": code(bytes(exe)), **movies.patches()}
 
 
 def code(exe):
