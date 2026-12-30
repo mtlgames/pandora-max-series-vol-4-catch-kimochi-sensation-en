@@ -1,0 +1,87 @@
+# The Vol. 3 'Rubbish Blazon' trailer (sectors 2369-3129)
+img	clear	text	box	style
+# title plate
+2369_10		Rubbish Blazon	all	custom=logo
+2369_14		Rubbish Blazon	all	custom=logo
+2369_09		Rubbish Blazon	all	custom=logo
+3129_04		Rubbish Blazon	all	custom=logo
+# opening narration
+2369_02		A tale of a world where "magic"	0,0,256,16	custom=cap bg=0 ix=2,4 font=sans-cond-b size=13 tracking=1
+2369_02		and "swords" live in daily life...	0,16,256,16	custom=cap ix=2,4 font=sans-cond-b size=13 tracking=1
+2369_03		A tale of a world where "magic"	0,0,256,16	custom=cap bg=0 ix=2,4 font=sans-cond-b size=13 at=248,0 tracking=1
+2369_03		and "swords" live in daily life...	0,16,256,16	custom=cap ix=2,4 font=sans-cond-b size=13 at=248,0 tracking=1
+2369_04		Among its many great powers	0,0,208,16	custom=cap bg=0 ix=2,4 font=sans-cond-b size=13 align=l tracking=1
+2369_04		there were no great wars,	0,16,208,16	custom=cap ix=2,4 font=sans-cond-b size=13 align=l tracking=1
+2369_04		and people in towns and villages	0,32,208,16	custom=cap ix=2,4 font=sans-cond-b size=13 align=l tracking=1
+2369_04		went about their own lives,	0,48,208,16	custom=cap ix=2,4 font=sans-cond-b size=13 align=l tracking=1
+2369_04		each in their own way.	0,64,208,16	custom=cap ix=2,4 font=sans-cond-b size=13 align=l tracking=1
+# shouts
+2424_02		Chief~!	0,0,248,96	custom=cap bg=0 ix=1 font=bangers size=88
+2424_03		Al~!	0,0,240,80	custom=cap bg=0 ix=1 font=bangers size=80
+# Alfred
+2461_00		"Chief, I'm going to be	0,0,136,16	custom=cap bg=0 ix=2,4 font=sans-cond-b size=13 align=r tracking=0.6
+2461_01		a hero.	0,0,48,16	custom=cap bg=0 ix=2,4 font=sans-cond-b size=13 align=l tracking=0.6
+2461_05		'Cause..."	8,0,88,16	custom=cap bg=0 ix=2,4 pal=2461_00 align=l
+2461_10		'Cause..."	8,0,88,16	custom=cap bg=0 ix=2,4 pal=2461_00 align=l at=0,8
+2461_11		Alfred	0,0,88,16	custom=cap bg=0 ix=2,4 align=l
+2519_02		Heroes get all the girls~!	all	custom=wave
+2519_07		Heroes get all the girls~!	all	custom=wave pal=2519_02
+# Irisha
+2583_02		Irisha: "Are you all right~?"	0,0,224,16	custom=cap bg=0 ix=2,4 pal=2461_00 align=l
+2583_03		If Al's going to be a hero,	0,0,208,16	custom=cap bg=0 ix=2,4 pal=2461_00 align=r
+2583_04		then	0,0,48,16	custom=cap bg=0 ix=2,4 pal=2461_00 align=c
+2583_05		I'm coming along too~♥	0,0,168,16	custom=cap bg=0 ix=2,4 pal=2461_00 align=l
+2583_13	all=none		all	aa=0
+2583_14	all=none		all	aa=0
+2583_11		Main Story Heroine	0,0,248,24	custom=cap bg=0 ix=14,2,1 font=round size=20 align=l
+2583_12		Irisha Milstar	0,0,248,24	custom=cap bg=0 ix=12,3,1 font=round size=22
+# Phorkyas
+2642_01		Hold it right there~!	0,0,136,16	custom=cap bg=0 ix=2,4 font=sans-cond-b size=13 align=l tracking=1
+2642_02		Phorkyas: "Far more than you,	0,0,256,15	custom=cap bg=0 ix=2,4 align=l
+2642_06	all=none		all	aa=0
+2687_15		Phorkyas: "Far more than you,	0,0,256,15	custom=cap bg=0 ix=2,4 align=l
+2687_16		I deserve to be	0,0,120,15	custom=cap bg=0 ix=2,4 align=r
+2687_26		the hero!!"	0,0,136,15	custom=cap bg=0 ix=2,4 pal=2687_15 align=l
+# 'flawless except for the face': 19 | 20 | 21 | 18
+2687_19		Flawless Except His Face	0,0,168,24	custom=cap bg=0 ix=14,3,1 pal=2687_17 font=round size=16
+2687_20		Flawless Except His Face	0,0,168,24	custom=cap bg=0 ix=14,3,1 pal=2687_17 font=round size=16 at=40,0
+2687_21		Flawless Except His Face	0,0,168,24	custom=cap bg=0 ix=14,3,1 pal=2687_17 font=round size=16 at=80,0
+2687_18		Flawless Except His Face	0,0,168,24	custom=cap bg=0 ix=14,3,1 pal=2687_17 font=round size=16 at=120,0
+# his name: 23 (22 above it) | 25 (24 above it) | 17
+2687_22		Phorkyas de Morlot	0,0,296,24	custom=cap bg=0 ix=7,3,1 pal=2687_17 font=round size=23 tracking=2 xscale=1.2
+2687_23		Phorkyas de Morlot	0,0,296,24	custom=cap bg=0 ix=7,3,1 pal=2687_17 font=round size=23 at=0,8 tracking=2 xscale=1.2
+2687_24		Phorkyas de Morlot	0,0,296,24	custom=cap bg=0 ix=7,3,1 pal=2687_17 font=round size=23 at=120,0 tracking=2 xscale=1.2
+2687_25		Phorkyas de Morlot	0,0,296,24	custom=cap bg=0 ix=7,3,1 pal=2687_17 font=round size=23 at=120,8 tracking=2 xscale=1.2
+2687_17		Phorkyas de Morlot	0,0,296,24	custom=cap bg=0 ix=7,3,1 font=round size=23 at=232,0 tracking=2 xscale=1.2
+# Stein
+2749_04		Um...	0,0,40,16	custom=cap bg=0 ix=3,4 font=sans-cond-b size=14
+2749_05		Stein: "M-Master~"	0,0,176,16	custom=cap bg=0 ix=3,2 align=l
+2794_05		Stein: "Master, I'll come along	0,0,240,16	custom=cap bg=0 ix=3,2 align=r
+2794_10		too."	0,0,40,16	custom=cap bg=0 ix=3,2 align=l
+2794_11		A Skilled(?)	0,0,120,24	custom=cap bg=15 ix=14,4 pal=2794_02 font=round size=16 align=r
+2794_16		Mage	0,0,40,24	custom=cap bg=15 ix=14,4 pal=2794_02 font=round size=16 align=l
+2794_12		Stein Endymion	24,0,240,32	custom=cap bg=0 ix=11,4,1 font=round size=27 width=2
+2794_13		Stein Endymion	24,0,240,32	custom=cap bg=0 ix=11,4,1 font=round size=27 width=2 at=248,-24
+# Alfred, the hero
+2855_03		Main Story Hero	0,0,240,24	custom=cap bg=0 ix=14,1,2 font=round size=20 align=l
+2855_11		Alfred Catalusi	8,0,256,23	custom=cap bg=0 ix=13,3,2 pal=2855_06 font=round size=23
+2855_06		Alfred Catalusi	8,0,256,23	custom=cap bg=0 ix=11,3,2 font=round size=23 at=240,-23
+2855_05		Alfred: "HEEEY!!!"	0,0,224,16	custom=cap bg=0 ix=2,4 align=l
+2855_12		Alfred: "Heh..."	0,0,176,16	custom=cap bg=0 ix=2,4 pal=2461_00 align=l
+2855_13		Don't you dare ignore me!!	0,0,248,16	custom=cap bg=0 ix=2,4 pal=2461_00 align=l
+2907_05		Alfred: "HEEEY!!!"	0,0,224,16	custom=cap bg=0 ix=2,4 align=l
+2907_12		Alfred: "Heh..."	0,0,176,16	custom=cap bg=0 ix=2,4 pal=2461_00 align=l
+2907_13		Alfred: "Don't forget the lead	0,0,248,16	custom=cap bg=0 ix=2,4 pal=2907_05 align=r
+2907_14		!!!"	0,0,32,16	custom=cap bg=0 ix=2,4 pal=2907_05 align=l
+2907_16		Being beautiful is a sin.	0,0,136,16	custom=cap bg=0 ix=6,2 font=sans-cond-b size=13
+# closing cards
+2957_00		And then...	0,0,200,32	custom=cap bg=0 ix=11,3 font=round size=32 align=l
+2957_02		Pandora Box pours it all into	0,0,248,26	custom=cap bg=0 ix=10,3,1 font=round size=20
+2957_02		a full-fledged RPG.	0,27,280,24	custom=cap ix=13,3,1 font=round size=19
+2957_02		Pandora MAX Series No. 3	0,53,280,27	custom=cap ix=10,3,1 font=round size=22
+2957_03		Pandora Box pours it all into	0,0,248,26	custom=cap bg=0 ix=10,3,1 font=round size=20 at=248,0
+2957_03		a full-fledged RPG.	0,27,280,24	custom=cap ix=13,3,1 font=round size=19 at=248,0
+2957_03		Pandora MAX Series No. 3	0,53,280,27	custom=cap ix=10,3,1 font=round size=22 at=248,0
+3129_00		Price 1,980 yen	0,0,144,24	custom=cap bg=0 ix=14,4 font=round size=18
+3129_01		A hit, on sale now	0,0,136,24	custom=cap bg=0 ix=15,4 font=round size=18
+3129_05		!!	0,0,24,24	custom=cap bg=0 ix=15,4 font=round size=22

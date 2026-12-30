@@ -68,6 +68,13 @@ local SCENES = {
   name_entry         = { boot_target = 0x0114, mode = 0, idx = 29,   expect_size = 41352 },
   credits            = { boot_target = 0x0224, expect_size = 231172 },
   trailer_gochachiru = { boot_target = 0x01cc, dref = 0x5300e5a0, expect_size = 167988 },
+  trailer_dkg        = { boot_target = 0x01cc, dref = 0x6d00e476, expect_size = 221516 },
+  trailer_mansion    = { boot_target = 0x01cc, dref = 0x8300deda, expect_size = 268136 },
+  trailer_rubbish    = { boot_target = 0x01cc, dref = 0x3900e4e3, expect_size = 115984 },
+  trailer_rubbish2   = { boot_target = 0x01cc, dref = 0x2400e5f3, expect_size = 72772 },
+  trailer_layoff     = { boot_target = 0x01cc, dref = 0x5e00e51c, expect_size = 190952 },
+  trailer_pupa       = { boot_target = 0x01cc, dref = 0x2600e57a, expect_size = 76436 },
+  trailer_oni        = { boot_target = 0x01cc, dref = 0x5400e617, expect_size = 171752 },
   debug_menu         = {
     boot_target = 0x0114, mode = 0, idx = 45, expect_size = 2136,
     hub_patch = { { 0x0040, 0x00000004, 0x00000048 } },  -- skip GOTO +0x00bc -> run sec 39217

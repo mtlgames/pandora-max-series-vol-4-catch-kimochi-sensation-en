@@ -1301,7 +1301,7 @@
    31192
   ],
   "jp": "^W0010………^WFFFE行っちゃった。^M",
-  "en": ".........[WFFFE]They're gone.[wait]What was those people's deal, anyway? I sure am meeting a lot of people today.[wait]Well, some of them weren't exactly people[C00ffff]◇[Cffffff][wait][W0010].........[WFFFE]Wait, what time is it!? What about my exam......!?",
+  "en": ".........[WFFFE]They're gone.[wait]What was the deal with those people, anyway? I sure am meeting a lot of people today.[wait]Well, some of them weren't exactly people[C00ffff]◇[Cffffff][wait][W0010].........[WFFFE]Wait, what time is it!? What about my exam...!?",
   "max": 34,
   "box": "append",
   "status": "done",
@@ -1709,10 +1709,10 @@
    35752
   ],
   "jp": "^N01",
-  "en": "",
+  "en": "School Nurse",
   "max": 4,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

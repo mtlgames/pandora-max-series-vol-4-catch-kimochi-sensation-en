@@ -1,0 +1,24 @@
+# End of the 'Mansion of the Calling Dead' trailer, and the 'Pupa of Darkness' trailer
+img	clear	text	box	style
+62324_01	all=#000000	Regular|price	2,3,36,26	custom=brush font=serif-b fill=#ffffff stroke=1,#00105a size=11 xscale=0.78 shear=0.15
+62324_01		1,980 yen	40,2,92,28	custom=brush font=serif-b fill=#ffffff stroke=1,#00105a size=23 xscale=0.8 shear=0.2
+62324_02	all=#000000	On sale now!	6,1,148,30	custom=brush font=serif-b size=23 fill=#ffffff
+62324_03			all	custom=unlogo
+62324_03		Mansion of the	50,12,210,44	custom=brush font=serif-b fill=#c8001f stroke=1,#520008 shadow=4,3,#000000 shear=0.15 size=31
+62324_03		Calling Dead	70,58,210,46	custom=brush font=serif-b fill=#c8001f stroke=1,#520008 shadow=4,3,#000000 shear=0.15 size=35
+62324_04	all=#000000	-- Welcome to the rift between This World and the Next... --	2,0,252,16	font=serif-b size=11 fill=#ffffff xscale=0.8
+62324_05	all=#000000	Living	0,0,36,16	font=serif-b size=12 fill=#e60000
+62324_05		Dead	36,0,36,16	font=serif-b size=12 fill=#e60000
+62324_06	all=none	This World	0,1,40,14	font=sans-cond-b size=10 aa=0 xscale=0.82 fill=#808080 stroke=1,#303030
+62324_06		Next World	0,21,40,14	font=sans-cond-b size=10 aa=0 xscale=0.82 fill=#808080 stroke=1,#303030
+62324_07	all=#000000	This World	0,1,40,14	font=sans-cond-b size=10 aa=0 xscale=0.82 fill=#ffffff
+62324_07		Next World	0,21,40,14	font=sans-cond-b size=10 aa=0 xscale=0.82 fill=#ffffff
+62348_07		~Kimochi Sensation~	all	custom=wallpaper
+62422_00	all=none	Pupa of Darkness	0,0,80,16	font=serif-b size=11 xscale=0.82 fill=#e00000 stroke=1,#180000
+62422_07	all=none	Pupa of Darkness	0,0,80,16	font=serif-b size=11 xscale=0.82 fill=#ffffff stroke=1,#181818
+62422_06	all=none	Pupa	0,0,48,128	custom=column font=serif-b size=44 fill=#ffffff stroke=2,#101010
+62422_01	all=none	of	0,20,48,100	custom=column font=serif-b size=40 fill=#e60808 stroke=2,#180000
+62422_02	all=none	Darkness	0,0,48,128	custom=column font=serif-b size=30 xscale=0.82 fill=#e60808 stroke=2,#180000
+62422_03	all=none	"Please wait a little, until a new terror emerges...."	2,2,260,20	font=serif-b size=12 fill=#e60808 stroke=1,#180000
+62422_04	all=none	"Please wait a little, until a new terror emerges...."	-246,2,260,20	font=serif-b size=12 fill=#e60808 stroke=1,#180000
+62422_05	all=none	Planned price:|1,980 yen	0,0,96,24	font=sans-cond-b size=11 fill=#ffffff stroke=1,#101010 spacing=0

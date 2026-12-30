@@ -68,9 +68,14 @@ def batches(names, jobs):
 
 def story(names, jobs):
     chosen = [p for p in sorted((STORY / "chapters").glob("*.txt")) if not names or p.stem in names]
+    chosen.sort(key=lambda p: -p.stat().st_size)  # the longest first, or it runs alone at the end
     (STORY / "reports").mkdir(parents=True, exist_ok=True)
-    each(jobs, [("story-reviewer-brief.md", p.relative_to(ROOT).as_posix(), "", STORY / f"reports/{p.stem}.md")
-                for p in chosen])
+    each(jobs, [("story-reviewer-brief.md", p.relative_to(ROOT).as_posix(),
+                 "" if not (old := max(STORY.glob(f"reports_r*/{p.stem}.md"), default=STORY / "none")).exists() else
+                 f"An earlier reader's report on this chapter: {old.relative_to(ROOT).as_posix()}. Its fixes and a polish pass "
+                 "went in since. Read the whole chapter again, check that each of its points is settled in the English of "
+                 "today (a different wording that solves it is fine), and look for damage the edits did.\n",
+                 STORY / f"reports/{p.stem}.md") for p in chosen])
 
 
 def report_of(name):

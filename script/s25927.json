@@ -557,7 +557,7 @@
    34196
   ],
   "jp": "^C00ff00■写真館とは…^C808080^m自分で設定した構図の絵を作成、保存、^m鑑賞できるコーナーです。^m写真館で選択できるコーナーには、^m『写真を撮る』、『写真を見る』、^m『写真を捨てる』、『説明を聞く』、^m『写真館を出る』が存在します^L",
-  "en": "[C00ff00]■ What Is the Photo Studio?[/][n]A corner where you can create, save and view pictures that you have composed yourself. The options in the photo studio are 'Take a Photo', 'View Photos', 'Throw Away Photos', 'Hear the Explanation' and 'Leave the Photo Studio'.",
+  "en": "[C00ff00]■ What Is the Photo Studio?[/][n]Here you can compose, save and view your own pictures. The options in the photo studio are 'Take a Photo', 'View Photos', 'Throw Away Photos', 'Hear the Explanation' and 'Leave the Photo Studio'.",
   "max": 230,
   "box": "direct",
   "status": "done",
@@ -617,7 +617,7 @@
    34556
   ],
   "jp": "方向キー（左スティック）で^m移動したいキャラクターを選択し、^m○ボタンで決定します。^mその後、左右入力でキャラを移動、^m上下入力で重ねの位置を選択し、^m決まったら×ボタンで抜けます。^mＳＴＡＲＴボタンで入力終了です^L",
-  "en": "Select the character you want to move with the directional buttons (left stick) and confirm with the ○ button. Then press left and right to move the character, and up and down to choose the overlap position. When you are done, press the × button to exit. Press the START button to finish.",
+  "en": "Select the character you want to move with the directional buttons (left stick) and confirm with the ○ button. Then press left and right to move the character, and up and down to place them in front of or behind the others. When you are done, press the × button to exit. Press the START button to finish.",
   "max": 216,
   "box": "direct",
   "status": "done",

@@ -26,6 +26,7 @@ custom=NAME in style calls NAME(image, row) of tools/gfx_<group>.py on the RGBA 
 import argparse
 import hashlib
 import importlib
+import re
 import struct
 import sys
 from collections import Counter
@@ -92,6 +93,30 @@ def pack(dat, sector):
     return out
 
 
+def loose(dat):
+    """{script sector: offsets of the TIMs stored inside that script}: whole headers with block sizes that fit."""
+    import extract
+    out = {}
+    for s, block in sorted(extract.inventory(*map(bytes, extract.original())).items()):
+        for m in re.finditer(rb"\x10\0\0\0[\0\1\x08\x09]\0\0\0", block):
+            try:
+                t = Tim(dat, s * 2048 + m.start())
+            except (ValueError, struct.error):
+                continue
+            p, sizes = s * 2048 + m.start() + 8, [t.size]
+            if t.clut:
+                sizes.insert(0, 2 * len(t.clut))
+            for size in sizes:  # a block may be padded by a few bytes
+                n = struct.unpack_from("<I", dat, p)[0]
+                if not 0 <= n - 12 - size <= 8:
+                    break
+                p += n
+            else:
+                if 0 < t.w <= 1024 and 0 < t.h <= 512:
+                    out.setdefault(s, []).append(s * 2048 + m.start())
+    return out
+
+
 def index():
     dat = DAT.read_bytes()
     out = ["img\toffset\tw\th\tbpp\tpalette\thash"]
@@ -101,6 +126,10 @@ def index():
                 t = Tim(dat, at)
             except ValueError:
                 continue
+            out.append(f"{s}_{i:02d}\t{at}\t{t.w}\t{t.h}\t{t.bpp}\t{int(bool(t.clut))}\t{t.hash}")
+    for s, places in loose(dat).items():
+        for i, at in enumerate(places):
+            t = Tim(dat, at)
             out.append(f"{s}_{i:02d}\t{at}\t{t.w}\t{t.h}\t{t.bpp}\t{int(bool(t.clut))}\t{t.hash}")
     INDEX.write_text("\n".join(out) + "\n", encoding="utf-8", newline="\n")
     print(f"{len(out) - 1} TIMs, {len({x.split(chr(9))[6] for x in out[1:]})} different")
@@ -322,10 +351,12 @@ def label(im, row):
 
 def quantize(img, im, lend=None):
     """Palette indices for the drawn picture; untouched pixels keep the index they had."""
+    import numpy as np
     t, pal = tim(img), [rgba(c) for c in palette(img, lend)]
     old, before = t.pixels(), picture(img, lend)
     clear_index = next((n for n, c in enumerate(pal) if c[3] == 0), None)
     solid = [(n, c) for n, c in enumerate(pal[:2 ** t.bpp]) if c[3]]
+    colours, weights = np.array([c[:3] for _, c in solid], int).reshape(-1, 3), np.array((3, 6, 1))
     seen, out = {}, []
     for n, (a, b) in enumerate(zip(before.getdata(), im.getdata())):
         if a == b or a[3] == 0 and b[3] < 128:
@@ -337,7 +368,7 @@ def quantize(img, im, lend=None):
             out.append(clear_index)
             continue
         if b not in seen:
-            seen[b] = min(solid, key=lambda s: sum(k * (p - q) ** 2 for k, p, q in zip((3, 6, 1), s[1], b)))[0]
+            seen[b] = solid[((colours - b[:3]) ** 2 @ weights).argmin()][0]
         out.append(seen[b])
     return out
 
@@ -414,23 +445,34 @@ def board(rows, out, zoom):
     print(out, sheet.size)
 
 
+def check_group(group):
+    """(problems, [(image, its copies)]) of one group."""
+    bad, own = [], []
+    for img, rows in recipes(group).items():
+        if img not in images():
+            bad.append(f"gfx/{group}.tsv: no image {img}")
+            continue
+        own.append((img, copies(img)))
+        try:
+            _, index_, more = draw(img, rows)
+            bad += more
+            if index_ == tim(img).pixels():
+                bad.append(f"{img}: nothing changed")
+        except Exception as e:  # noqa: BLE001  a recipe can go wrong in any way; name it and go on
+            bad.append(f"gfx/{group}.tsv: {img}: {type(e).__name__}: {e}")
+    return bad, own
+
+
 def check(names):
+    from concurrent.futures import ProcessPoolExecutor
     bad, owner = [], {}
-    for group in names or groups():
-        for img, rows in recipes(group).items():
-            if img not in images():
-                bad.append(f"gfx/{group}.tsv: no image {img}")
-                continue
-            for k in copies(img):
-                if owner.setdefault(k, img) != img:
-                    bad.append(f"{k} is drawn as {owner[k]} and as {img}")
-            try:
-                _, index_, more = draw(img, rows)
-                bad += more
-                if index_ == tim(img).pixels():
-                    bad.append(f"{img}: nothing changed")
-            except Exception as e:  # noqa: BLE001  a recipe can go wrong in any way; name it and go on
-                bad.append(f"gfx/{group}.tsv: {img}: {type(e).__name__}: {e}")
+    with ProcessPoolExecutor(6) as pool:
+        for more, own in pool.map(check_group, names or groups()):
+            bad += more
+            for img, same in own:
+                for k in same:
+                    if owner.setdefault(k, img) != img:
+                        bad.append(f"{k} is drawn as {owner[k]} and as {img}")
     print("\n".join(bad) or f"OK: {len(owner)} images")
     return bool(bad)
 

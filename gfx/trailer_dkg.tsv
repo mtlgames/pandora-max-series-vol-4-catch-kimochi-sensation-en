@@ -1,0 +1,86 @@
+# The 'Dragon Knights Glorious' (Pandora MAX Vol. 1) promo trailer
+img	clear	text	box	style
+# story captions, green
+26396_11	all=none	When boys with a dream	0,0,160,35	custom=lines size=15 sy=1.3 fill=#f0fff4 ring=1:#1c6a34 align=r
+26396_12	all=none	learn the secret of their birth,	0,0,160,35	custom=lines size=15 sy=1.3 fill=#f0fff4 ring=1:#1c6a34 align=l
+26396_10	all=#000000	a boy discovers his true self.	0,0,200,34	custom=lines size=16 sy=1.3 fill=#f0fff4 ring=1:#1c6a34
+26396_08	all=#000000	And the birth of the Dragon	0,0,160,35	custom=lines size=15 sy=1.3 fill=#f0fff4 ring=1:#1c6a34 align=r
+26396_09	all=#000000	Knights will change the future.	0,0,160,35	custom=lines size=15 sy=1.3 fill=#f0fff4 ring=1:#1c6a34 align=l
+# dragon captions
+26448_02	all=none	When a man first	0,0,128,28	custom=lines font=round size=16 sy=1.2 fill=#00ffff
+26448_03	all=none	rides a dragon,	0,0,104,28	custom=lines font=round size=16 sy=1.2 fill=#00ffff
+26448_04	all=none	a true man awakens in him.	0,0,192,28	custom=lines font=round size=16 sy=1.2 fill=#00ffff
+26448_05	all=none	rides a dragon,	0,0,104,28	custom=lines font=round size=16 sy=1.2 fill=#ff0000
+26448_06	all=none		all	aa=0
+# character cards
+26487_00		 	all	custom=whites rects=160,2,160,140
+26487_00		Youngest winner|in martial-arts|tournament history,|she takes on the|Dragon Knights' rules:|the world's strongest girl	165,8,154,128	custom=lines size=15 sy=1.1 ring=1:#000000 align=l
+26487_00			118,176,200,48	custom=unname
+26487_00		Lilith Lambardi	112,188,206,36	custom=lines size=26 sy=1.2 italic=0.3 grad=#ffecc8,#c87c28 ring=1:#40180a
+26523_00			all	custom=whites rects=10,2,170,122;180,24,15,28;180,68,12,28
+26523_00		His elder brother is|Michael, ace of the|Sky Dragon Corps.|A thoroughbred of the|noble House of Schwantz	14,6,166,110	custom=lines size=15 sy=1.1 ring=1:#000000 align=l
+26523_00			10,176,196,48	custom=unname grey=1
+26523_00		Billy Schwantz	14,188,196,36	custom=lines size=26 sy=1.2 italic=0.3 grad=#ffffff,#686868 ring=1:#181818
+26559_00			all	custom=whites rects=12,8,262,39;12,46,155,56
+26559_00		From Boheim, a remote frontier village,|a boy sets out|with a dream	18,16,252,78	custom=lines size=17 sy=1.1 align=l
+26559_00			8,176,200,48	custom=unname shape=26595_00,143,40
+26559_00		Daik Thompson	12,188,192,36	custom=lines size=26 sy=1.2 italic=0.3 grad=#b0ecfc,#1838a8 ring=1:#8a5020
+26935_00			all	custom=whites rects=10,2,190,100;200,2,30,36
+26935_00		To dodge a trip to prison,|this hellion from the slums|means to sneak|into the Dragon Knights	14,8,196,84	custom=lines size=17 sy=1.1 ring=1:#000000 align=l
+26935_00			8,176,188,48	custom=unname
+26935_00		Chico Navant	10,188,188,36	custom=lines size=26 sy=1.2 italic=0.3 grad=#ff1800,#900000 ring=1:#d8b000
+26971_00			all	custom=whites rects=150,4,170,66
+26971_00		A beautiful youth|wrapped in mystery	152,14,166,48	custom=lines size=18 sy=1.2 ring=1:#000000 align=l
+26971_00			105,176,215,48	custom=unname
+26971_00		Pat Duquesne	112,188,204,36	custom=lines size=26 sy=1.2 italic=0.3 grad=#98d0ff,#1830d8 ring=1:#d06020
+27007_00			all	custom=whites rects=10,4,198,40;10,42,152,80
+27007_00		Unable to give up|a lifelong dream,|he quit fishing|to brave the Dragon|Knights' grueling trials:|a man of the sea,|36 years old	14,7,176,112	custom=lines size=15 sy=1.1 ring=1:#000000 align=l
+27007_00			14,176,200,48	custom=unname green=1
+27007_00		Bobo Gentatsu	16,188,196,36	custom=lines size=26 sy=1.2 italic=0.3 grad=#289828,#0c5414 ring=1:#062806
+# the entrance exam
+26595_01	all=none	Now, boys take on a gate|only 0.3 percent get through:	0,0,288,55	custom=lines size=20 sy=1.1 italic=0.3 fill=#ffffff ring=1:#202020
+26595_02	all=none	the elite	0,0,96,29	custom=lines size=20 sy=1.1 italic=0.3 fill=#ffffff ring=1:#202020
+26595_05	all=none	Dragon Knights!!	0,0,272,26	custom=lines size=21 sy=1.1 italic=0.3 fill=#ffffff ring=1:#202020
+26595_03	all=none	Dragon Knights!!	-136,0,272,26	custom=lines size=21 sy=1.1 italic=0.3 fill=#ffffff ring=1:#202020
+# Prill
+26654_03	all=none	I'm Prill. You can meet me.	20,3,236,26	custom=lines size=17 sy=1.1 fill=#ffffff ring=1:#181818
+26654_03		If you're a {real} man...	52,28,240,26	custom=lines size=17 sy=1.1 fill=#ffffff ring=1:#181818 hl=#00ffff
+26654_03		I just know we'll meet.	76,53,216,26	custom=lines size=17 sy=1.1 fill=#ffffff ring=1:#181818
+26654_02	all=none	I'm Prill. You can meet me.	-140,3,236,26	custom=lines size=17 sy=1.1 fill=#ffffff ring=1:#181818
+26654_02		If you're a {real} man...	-108,28,240,26	custom=lines size=17 sy=1.1 fill=#ffffff ring=1:#181818 hl=#00ffff
+26654_02		I just know we'll meet.	-84,53,216,26	custom=lines size=17 sy=1.1 fill=#ffffff ring=1:#181818
+26698_01	all=none	Boy, take courage and set out on your journey!	0,0,320,24	custom=lines size=16 italic=0.3 fill=#00ffff ring=1:#103038
+26698_02	all=none	Boy, take courage and set out on your journey!	-160,0,320,24	custom=lines size=16 italic=0.3 fill=#00ffff ring=1:#103038
+# release announcement
+26738_00	all=#000000	Pandora Box poured|everything it had into|this fantasy romance	0,50,320,150	custom=lines size=25 sy=2
+26738_01	all=#000000	Pandora Box poured|everything it had into|this fantasy romance	-160,50,320,150	custom=lines size=25 sy=2
+26738_02	all=#000000	Our first self-release	0,66,320,48	custom=lines size=31 sy=1.3
+26738_02		makes its debut!	0,116,320,66	custom=lines size=40 sy=1.5
+26738_03	all=#000000	Our first self-release	-160,66,320,48	custom=lines size=31 sy=1.3
+26738_03		makes its debut!	-160,116,320,66	custom=lines size=40 sy=1.5
+26776_00	all=#000000	Now on sale!!	0,88,320,64	custom=lines size=48 sy=1.1
+26776_01	all=#000000	Now on sale!!	-160,88,320,64	custom=lines size=48 sy=1.1
+26776_02	all=#000000	1,980 yen	0,16,320,90	custom=lines size=74
+26776_03	all=#000000	1,980 yen	-160,16,320,90	custom=lines size=74
+26805_00	all=#000000	Now on sale	0,45,320,28	custom=lines size=24
+26805_00		Price: 1,980 yen	0,86,320,34	custom=lines size=29
+26805_00		Produced and copyrighted by	0,142,320,20	custom=lines size=15
+26805_00		Pandora Box Co., Ltd.	0,168,320,24	custom=lines size=20
+26805_01	all=#000000	Now on sale	-160,45,320,28	custom=lines size=24
+26805_01		Price: 1,980 yen	-160,86,320,34	custom=lines size=29
+26805_01		Produced and copyrighted by	-160,142,320,20	custom=lines size=15
+26805_01		Pandora Box Co., Ltd.	-160,168,320,24	custom=lines size=20
+# scrolling tickers
+26824_00	all=#000000	Takeo Iijima, one of gaming's finest scenario writers, follows "Burai" and "Fujimaru Jigokuhen" with his greatest work yet, three years in the writing. Complete at last!	0,0,1024,40	custom=lines size=20 sy=1.7
+26824_01	all=#000000	Takeo Iijima, one of gaming's finest scenario writers, follows "Burai" and "Fujimaru Jigokuhen" with his greatest work yet, three years in the writing. Complete at last!	-400,0,1024,40	custom=lines size=20 sy=1.7
+26824_02	all=#000000	Takeo Iijima, one of gaming's finest scenario writers, follows "Burai" and "Fujimaru Jigokuhen" with his greatest work yet, three years in the writing. Complete at last!	-800,0,1024,40	custom=lines size=20 sy=1.7
+26824_03	all=#000000	An unprecedented fantasy romance with a vast scenario of over 600,000 characters. Its name is—	0,0,656,40	custom=lines size=20 sy=1.7
+26824_04	all=#000000	An unprecedented fantasy romance with a vast scenario of over 600,000 characters. Its name is—	-400,0,656,40	custom=lines size=20 sy=1.7
+# logo: only the katakana reading goes
+26841_00	137,58,68,12=#000000		all	aa=0
+26841_01	all=#000000	The mightiest force of the great realm of Kaglantes	0,47,320,22	custom=lines size=15 sy=1.1
+26841_01		"Dragon Knights"	0,90,320,26	custom=lines size=22 fill=#e00000
+26841_01		They kept the peace, helped the weak|and crushed the strong. The people|looked up to them as hope itself.	0,144,320,54	custom=lines size=15 sy=1.1
+26879_01	all=none	Father, I want to be a Dragon Knight.|And then I'll be a real man!	0,8,320,66	custom=lines size=19 sy=1.6 grad=#d0a8f8,#6828b0 ring=1:#180830
+26879_02	all=none	Father, I want to be a Dragon Knight.|And then I'll be a real man!	0,8,320,66	custom=lines size=19 sy=1.6 grad=#d8f098,#489018 ring=1:#102808
+26927_00	all=#000000	Boys with their sights set|on the Dragon Knights gather|in the capital, Kaglantes.	0,3,320,84	custom=lines size=23 italic=0.3

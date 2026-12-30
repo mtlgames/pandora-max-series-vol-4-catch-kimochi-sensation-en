@@ -316,7 +316,7 @@
    13396
   ],
   "jp": "読み込み途中にメモリーカードが抜かれ^mた為、読み込みに失敗しました。",
-  "en": "Loading failed because the memory card was removed partway.",
+  "en": "Loading failed because the memory card was removed while loading.",
   "max": 68,
   "box": "direct",
   "status": "done",

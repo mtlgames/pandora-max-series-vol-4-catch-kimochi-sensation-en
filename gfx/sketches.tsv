@@ -1,0 +1,63 @@
+img	clear	text	box	style
+# coordinates are page coordinates (see tools/gfx_sketches.py); off= is the image's left edge on its page
+37862_00		01 Ayuri	47,14,40,12	custom=note wipe=47,13,34,15 font=comic size=9 aa=0 fill=#201810 align=l
+37862_00		(stunned)	170,16,50,12	custom=note wipe=170,15,43,15 font=comic size=9 aa=0 fill=#201810 align=l
+37862_00		01 Ayuri	136,3,38,11	custom=note wipe=136,1,34,13 font=comic size=9 aa=0 fill=#706050 align=l thr=4
+37862_00		(dejected)	251,2,52,12	custom=note wipe=251,1,52,14 font=comic size=9 aa=0 fill=#706050 align=l thr=4
+37880_00		Heroine A|"Ayuri"	56,39,60,23	custom=note wipe=57,39,56,23 font=comic size=9 aa=0 fill=#201810
+37880_00		(full body)	193,24,48,12	custom=note wipe=204,23,25,14 font=comic size=9 aa=0 fill=#201810
+37934_00		Puff sleeves are|thin; a normal|summer uniform|would need lots|of altering, so I|changed it. Sorry!	255,40,65,68	custom=note wipe=248,47,50,18;258,65,41,28 font=comic size=9 aa=0 fill=#201810 align=l xscale=0.85
+37934_00		The number of|stripes on the|sailor collar|differs by year.	255,123,65,48	custom=note wipe=254,129,48,17;261,146,39,13 font=comic size=9 aa=0 fill=#201810 align=l xscale=0.85
+37934_00		<Year 1>	220,131,33,10	custom=note wipe=227,131,21,10 font=comic size=9 aa=0 fill=#201810 xscale=0.85
+37934_00		Ayuri,|Hidehiko	220,142,34,18	custom=note wipe=230,143,29,9 font=comic size=9 aa=0 fill=#201810 xscale=0.85
+37934_00		<Year 2>	218,187,34,10	custom=note wipe=224,188,18,9 font=comic size=9 aa=0 fill=#201810 xscale=0.85
+37934_00		Makoto,|Hinata	222,196,34,20	custom=note wipe=224,196,36,10 font=comic size=9 aa=0 fill=#201810 align=l xscale=0.85
+37934_00		<Year 3>	264,196,34,10	custom=note wipe=270,194,22,12 font=comic size=9 aa=0 fill=#201810 xscale=0.85
+37934_00		<Uniform, back>	163,199,58,11	custom=note wipe=180,199,40,11 font=comic size=9 aa=0 fill=#201810 xscale=0.85
+37952_00		Erika	141,24,30,12	custom=note wipe=145,24,22,11 font=comic size=9 aa=0 fill=#201810
+37952_00		I tried changing|the earlier|design this time.	145,38,80,32	custom=note wipe=143,37,65,32 font=comic size=9 aa=0 fill=#201810 align=l
+37970_00		Hinata	52,13,34,13	custom=note wipe=57,15,23,10 font=comic size=9 aa=0 fill=#201810
+37970_00		Chest patch|gets her|class and|name	32,61,44,40	custom=note wipe=54,62,26,11;54,73,19,19 font=comic size=9 aa=0 fill=#201810 align=r xscale=0.85
+37988_00		Shiori	76,20,36,15	custom=note wipe=80,19,30,18 font=comic size=9 aa=0 fill=#201810
+38006_00		The top of the sash|sits a bit loose.|Like jeans slung|on your hips.|The point is that|it's wound at a|slight slant.	253,75,66,80	custom=note wipe=254,73,52,40;248,111,59,44 font=comic size=9 aa=0 fill=#201810 align=l xscale=0.8
+38006_00		<Sash>	178,137,36,12	custom=note wipe=180,136,30,14 font=comic size=9 aa=0 fill=#201810
+38006_00		Hand guard:|tied at the|wrist, like|this.	122,182,52,42	custom=note wipe=121,180,47,45 font=comic size=9 aa=0 fill=#201810 align=l
+38006_00		Cord under the chest.|The knot looks|like this.	228,194,90,30	custom=note wipe=229,195,74,22 font=comic size=9 aa=0 fill=#201810 align=l
+38024_00		Shizuku	149,29,40,14	custom=note wipe=156,28,27,17 font=comic size=9 aa=0 fill=#201810
+38042_00		Shizuku|revised	10,52,44,20	custom=note wipe=15,55,34,14 font=comic size=9 aa=0 fill=#201810
+38042_00		Shizuku	163,46,32,13	custom=note wipe=170,47,19,10 font=comic size=9 aa=0 fill=#201810 xscale=0.85
+38042_00		revised	167,60,36,10	custom=note wipe=177,60,16,10 font=comic size=9 aa=0 fill=#201810
+38060_00		Chizuru	20,11,40,12	custom=note wipe=16,10,33,15 font=comic size=9 aa=0 fill=#201810 align=l
+38060_00		(eyes only)	140,12,50,11	custom=note wipe=139,11,40,14 font=comic size=9 aa=0 fill=#201810 align=l
+38096_00		Makoto	197,28,34,13	custom=note wipe=203,29,22,11 font=comic size=9 aa=0 fill=#201810
+38096_00		The scarf is|tied in a|ribbon bow.	237,74,56,28	custom=note wipe=234,75,30,23 font=comic size=9 aa=0 fill=#201810 align=l
+38096_01		The scarf is|tied in a|ribbon bow.	237,74,56,28	custom=note off=248 wipe=236,75,28,23 font=comic size=9 aa=0 fill=#201810 align=l
+38114_00		Yayoi	80,7,28,12	custom=note wipe=83,8,22,10 font=comic size=9 aa=0 fill=#201810
+38114_00		I changed|the old|costume.	89,17,46,31	custom=note wipe=83,19,45,24 font=comic size=9 aa=0 fill=#201810 align=l xscale=0.85
+38114_00		Pointer.	103,50,32,12	custom=note wipe=100,50,26,14 font=comic size=9 aa=0 fill=#201810 align=l xscale=0.8
+38114_00		From a|teacher|image.	102,71,36,30	custom=note wipe=103,74,32,15 font=comic size=9 aa=0 fill=#201810 align=l xscale=0.75
+38150_00		Shiori	1,23,32,12	custom=note wipe=4,23,24,11 font=comic size=9 aa=0 fill=#201810
+38150_00		Hinata	62,17,32,12	custom=note wipe=66,18,24,11 font=comic size=9 aa=0 fill=#201810
+38150_00		Chizuru	136,10,36,12	custom=note wipe=142,11,23,11 font=comic size=9 aa=0 fill=#201810
+38150_00		Makoto	261,41,34,13	custom=note wipe=268,42,21,11 font=comic size=9 aa=0 fill=#201810
+38150_00		Chest|patch|gets her|class|and|name	54,62,32,62	custom=note wipe=65,66,21,31 font=comic size=9 aa=0 fill=#201810 align=r xscale=0.7
+38150_00		Tights	136,158,30,11	custom=note wipe=139,158,29,11 font=comic size=9 aa=0 fill=#201810 align=r
+38150_00		Scarf|tied|in a|bow.	297,86,25,42	custom=note wipe=297,87,23,23 font=comic size=9 aa=0 fill=#201810 align=l
+38168_00		Hero	84,14,28,12	custom=note wipe=88,14,20,11 font=comic size=9 aa=0 fill=#201810
+38204_00		Seigo	161,11,34,13	custom=note wipe=160,11,24,13 font=comic size=9 aa=0 fill=#201810 align=l
+38204_00		(blushing smile)	262,13,58,12	custom=note wipe=267,12,53,14 font=comic size=9 aa=0 fill=#201810 align=r xscale=0.85
+38222_00		Seigo	25,11,34,13	custom=note wipe=23,10,26,15 font=comic size=9 aa=0 fill=#201810 align=l
+38222_00		(business smile)	134,12,66,13	custom=note wipe=133,12,51,14 font=comic size=9 aa=0 fill=#201810 align=l
+38240_00		Seigo	97,17,30,11	custom=note wipe=103,17,20,11 font=comic size=9 aa=0 fill=#201810
+38294_00		Kurata	250,170,42,16	custom=note wipe=255,167,31,23 font=comic size=9 aa=0 fill=#201810
+38312_00		Yayoi	131,22,34,13	custom=note wipe=135,23,26,11 font=comic size=9 aa=0 fill=#201810
+38312_00		full body	129,38,44,12	custom=note wipe=141,37,21,13 font=comic size=9 aa=0 fill=#201810
+38312_00		Erika	204,45,42,15	custom=note wipe=209,44,32,16 font=comic size=9 aa=0 fill=#201810
+38330_00		Scrapped	3,59,30,11	custom=note wipe=16,59,17,11 font=comic size=9 aa=0 fill=#201810 align=r xscale=0.75
+38330_00		Takizawa	33,59,43,12	custom=note wipe=39,58,27,15 font=comic size=9 aa=0 fill=#201810 strike=36,55,74,76
+38330_00		Hair goes to|Kanamori	9,77,46,19	custom=note wipe=18,83,38,12 font=comic size=9 aa=0 fill=#201810 xscale=0.85
+38330_00		Is this settled?|I'm still not|quite sure...	107,167,56,32	custom=note wipe=109,166,52,11;109,177,46,10;109,187,47,12;155,187,13,10 font=comic size=9 aa=0 fill=#201810 align=l xscale=0.85
+38348_01		Kurata|revised	150,26,40,22	custom=note wipe=152,28,35,16 font=comic size=9 aa=0 fill=#201810
+38348_00		Kanamori	254,70,50,14	custom=note off=248 wipe=261,68,36,18 font=comic size=9 aa=0 fill=#201810
+38348_00		Warden	258,125,38,11	custom=note off=248 wipe=262,124,30,13 font=comic size=9 aa=0 fill=#201810 strike=252,130,308,131
+38348_00		Keep as is	272,138,46,10	custom=note off=248 wipe=276,139,33,9 font=comic size=9 aa=0 fill=#201810

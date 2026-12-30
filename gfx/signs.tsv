@@ -1,0 +1,35 @@
+# Signs, plates and shirts inside backgrounds and event pictures (tools/gfx_signs.py)
+img	clear	text	box	style
+15602_00		Shimeiin Academy|Accepted Applicants	all	custom=sign quad=35,37,141,8,142,33,35,55 wipe=32,33,145,4,146,37,32,57 ink=dark:150 fill=#101010
+16216_00		CITY LIBRARY	all	custom=sign quad=2,62,95,67,95,80,2,77 wipe=0,61,98,65,98,81,0,77.5 ink=any fill=#38342e
+37325_00		CITY LIBRARY	all	custom=sign quad=2,62,95,67,95,80,2,77 wipe=0,61,98,65,98,81,0,77.5 ink=any fill=#38342e
+61353_00		CITY LIBRARY	all	custom=sign quad=2,54,95,59,95,72,2,69 wipe=0,53,98,57,98,73,0,69.5 ink=any fill=#38342e keep=236
+61353_02		CITY LIBRARY	all	custom=sign quad=2,14,95,19,95,32,2,29 wipe=0,13,98,17,98,33,0,29.5 ink=any fill=#38342e keep=236 pal=61353_00
+61353_03		CITY LIBRARY	all	custom=sign quad=2,-7,78,-7,78,6,2,6 wipe=0,-1,80,-1,80,8,0,8 ink=any fill=#38342e
+16292_00		MINAMI-MORI|STATION	all	custom=sign quad=128,17,193,22,193,39,128,34 wipe=126,15,195,20,195,41,126,36 board=#e8e8e4 fill=#181818
+60721_00		MINAMI-MORI|STATION	all	custom=sign quad=128,9,193,14,193,31,128,26 wipe=126,7,195,12,195,33,126,28 board=#e8e8e4 fill=#181818
+60721_62		MINAMI-MORI|STATION	all	custom=sign quad=66,9,131,14,131,31,66,26 wipe=64,7,133,12,133,33,64,28 board=#e8e8e4 fill=#181818 pal=60721_00
+60721_63		MINAMI-MORI|STATION	all	custom=sign quad=-34,9,31,14,31,31,-34,26 wipe=-36,7,33,12,33,33,-36,28 board=#e8e8e4 fill=#181818 pal=60721_00
+60721_03		MINAMI-MORI STATION	all	custom=sign quad=68,2,159,2,159,14,68,14 wipe=65,0,162,0,162,15,65,15 board=#e8e8e4 fill=#181818
+60839_03		MINAMI-MORI STATION	all	custom=sign quad=68,2,159,2,159,14,68,14 wipe=65,0,162,0,162,15,65,15 board=#e8e8e4 fill=#181818
+15526_00		SHIMEIIN|ACADEMY	202,139,46,14	custom=plate board=#4a4a4e frame=#2a2a2c fill=#e0e0e0
+15564_00		SHIMEIIN|ACADEMY	202,139,46,14	custom=plate board=#4a4a4e frame=#2a2a2c fill=#e0e0e0
+60006_00		SHIMEIIN|ACADEMY	202,139,46,14	custom=plate board=#4a4436 frame=#2a2620 fill=#ded6c0
+61493_02		SHIMEIIN|ACADEMY	202,131,46,14	custom=plate board=#4a4a4e frame=#2a2a2c fill=#e0e0e0
+19229_00		STUDENT|COUNCIL	163,45,33,13	custom=plate board=#080808 fill=#f0f0f0 skew=-1
+19267_00		STUDENT|COUNCIL	163,45,33,13	custom=plate board=#080808 fill=#f0f0f0 skew=-1
+18399_00		IWASHIMIZU	all	custom=sign quad=213,203,313,171,316,198,217,231 wipe=208,190,318,154,320,212,216,236 ink=dark:120 font=sans-b fill=#101010 stretch=1.2
+21939_00		IWASHIMIZU	all	custom=sign quad=181,97,220,90,221,100,182,108 wipe=179,92,221,86,222,103,180,112 ink=dark:120 font=sans-b fill=#101010 stretch=1.2
+23673_00		IWASHIMIZU	all	custom=sign quad=119,152,171,156,170,168,118,164 wipe=117,146,174,150,173,173,116,169 ink=dark:130 font=sans-b fill=#202020 stretch=1.2
+23889_00		IWASHIMIZU	all	custom=sign quad=121,147,165,154,164,165,120,158 wipe=119,143,166,149,166,168,118,161 ink=dark:130 font=sans-b fill=#202020 stretch=1.2
+3587_00		IWASHIMIZU	all	custom=sign quad=40,104,77,111,76,120,39,113 wipe=38,100,79,107,78,124,37,117 ink=dark:130 font=sans-b fill=#202020 stretch=1.2
+28761_00		IWASHIMIZU	all	custom=sign quad=67,107,109,111,108,120,66,116 wipe=65,102,111,106,110,124,64,121 ink=dark:130 font=sans-b fill=#202020 stretch=1.2
+31654_00		IWASHIMIZU	all	custom=sign quad=77,106,121,115,120,124,75,115 wipe=75,101,124,111,122,129,73,120 ink=dark:130 font=sans-b fill=#202020 stretch=1.2
+31676_00		IWASHIMIZU	all	custom=sign quad=68,111,105,119,103,129,66,121 wipe=66,107,107,114,105,133,64,125 ink=dark:130 font=sans-b fill=#202020 stretch=1.2
+17166_00		NURSE'S	all	custom=sign quad=298,111,325,111,325,117,298,117 wipe=296,108,320,108,320,120,296,120 ink=dark:150 fill=#181818
+61656_03		NURSE'S	all	custom=sign quad=298,103,325,103,325,109,298,109 wipe=296,100,320,100,320,112,296,112 ink=dark:150 fill=#181818
+22733_00		GLORIOUS	all	custom=sign quad=111,80,155,77,155,90,111,93 wipe=109,77,157,74,157,92,109,95 ink=dark:130 fill=#2a2018 font=sans-b
+28959_00		The Tale of the|Bamboo Cutter	all	custom=sign quad=67,14,122,14,122,33,67,33 wipe=65,12,124,12,124,35,65,35 ink=light:110 font=serif-b fill=#f4f4ff
+28959_00		The Bamboo Cutter	all	custom=sign quad=71,104,107,104,107,112,71,112 wipe=70,102,108,102,108,114,70,114 ink=light:110 fill=#f4f4ff turn=180
+35048_00		Welcome|to	all	custom=sign quad=54,90,101,71,104,97,57,115 wipe=50,90,62,82,80,70,100,64,120,60,150,58,170,62,179,70,179,83,173,90,172,100,179,105,178,108,165,106,150,103,120,102,100,104,85,109,60,118,48,118 ink=vivid:28 font=hand fill=#d08a20
+35048_00		Mt. Blama	all	custom=sign quad=107,72,170,72,170,98,107,98 ink=light:999 bend=3 font=hand fill=#4a4ec0

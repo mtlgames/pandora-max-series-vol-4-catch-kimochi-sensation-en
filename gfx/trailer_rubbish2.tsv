@@ -1,0 +1,24 @@
+# The 'Rubbish Blazon 2' promo trailer
+img	clear	text	box	style
+27874_02	all=none	Battle	0,0,112,56	custom=action font=serif-b slant=0.25
+27911_02	all=none	Synthesis	0,0,112,56	custom=action font=serif-b slant=0.25 widen=0.95 tracking=-1
+27948_02	all=none	Item Collecting	0,0,224,48	custom=action font=serif-b slant=0.25
+27987_00	all=none		all	pal=27987_00
+27987_05	all=none		all	pal=27987_00
+27987_08	all=none		all	pal=27987_00
+27987_01	all=none	Sure, that's	0,1,108,30	font=serif-b size=20 fill=#080808 stroke=1,#ffffff pal=27987_00
+27987_02	all=none	Sure, that's	-21,0,108,30	font=serif-b size=20 fill=#080808 stroke=1,#ffffff pal=27987_00
+27987_03	all=none	Sure, that's	-42,2,108,30	font=serif-b size=20 fill=#080808 stroke=1,#ffffff pal=27987_00
+27987_04	all=none	Sure, that's	-76,1,108,30	font=serif-b size=20 fill=#080808 stroke=1,#ffffff pal=27987_00
+27987_06	all=none	fun too, but...	0,4,113,29	font=serif-b size=18 fill=#080808 stroke=1,#ffffff pal=27987_00
+27987_07	all=none	fun too, but...	-27,1,113,29	font=serif-b size=18 fill=#080808 stroke=1,#ffffff pal=27987_00
+27987_10	all=none	fun too, but...	-49,0,113,29	font=serif-b size=18 fill=#080808 stroke=1,#ffffff pal=27987_00
+27987_09	all=none	fun too, but...	-81,3,113,29	font=serif-b size=18 fill=#080808 stroke=1,#ffffff pal=27987_00
+27991_01	all=none	A Man's Romance	0,0,248,48	font=impact size=34 fill=#080808 stroke=2,#c51818
+28030_31	all=none	This time it's	0,0,104,40	font=impact size=19 fill=#080808 stroke=3,#ffffff
+28030_34	all=none	a harem	0,0,144,40	font=sans-b size=28 fill=#de6a73 stroke=3,#ffffff
+28086_22	all=none	!?	0,0,72,40	font=sans-b size=30 fill=#080808 stroke=3,#ffffff
+28204_00	0,0,198,72=none 198,0,10,50=none	Rubbish|Blazon	4,7,194,64	custom=logo font=impact slant=0.3 widen=1.7
+28209_00	all=none	Coming Soon	0,0,200,48	font=impact size=34 fill=#ffffff stroke=1,#414141
+28212_00	all=none	Planned price: 1,980 yen	0,0,280,48	font=sans-cond-b size=28 fill=#ffffff stroke=1,#414141
+28212_01	all=none	Planned price: 1,980 yen	-232,0,280,48	font=sans-cond-b size=28 fill=#ffffff stroke=1,#414141 pal=28212_00

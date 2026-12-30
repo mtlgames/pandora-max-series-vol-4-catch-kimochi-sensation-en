@@ -401,10 +401,10 @@
    3724
   ],
   "jp": "^N01",
-  "en": "",
+  "en": "Harp",
   "max": 4,
   "box": "append",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,7 +413,7 @@
    3776
   ],
   "jp": "退屈な時は、^m",
-  "en": "When you're bored, you can beat up some monsters for fun, or go adventuring in the nearest cave.[wait]You could even play your whole life away, and the girls will be all over you♥",
+  "en": "When you're bored, you can beat up some monsters for fun, or go adventuring in the nearest cave.[wait]You could even spend your whole life having fun, and the girls will be all over you♥",
   "max": 14,
   "box": "append",
   "status": "done",

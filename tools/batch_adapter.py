@@ -11,6 +11,8 @@ NEWLINE = "[n]"
 HONORIFICS = {"さん": "-san", "ちゃん": "-chan", "くん": "-kun", "君": "-kun", "さま": "-sama", "様": "-sama",
               "先生": "-sensei", "センセイ": "-sensei", "センパイ": "-senpai", "先輩": "-senpai"}
 LISTS = set()
+# the Japanese puts the hero's name over someone else's line here: named in English (`batches.py fix FILE --only`)
+WRONG_SPEAKER = {"s57598_01db0", "s57598_01f04", "s58026_00eb0", "s58139_08bcc"}
 SIZE = units.boxes()
 NARRATIVE = {"narration", "overlay", "bubble", "table_text"}  # 3+ lines a page, turned only by the script's own codes
 
@@ -61,7 +63,8 @@ def width(line, entry):
 
 
 def width_problems(entry, en):
-    if en and entry["jp"].strip() in ("^N00", "^N01", "[name]", "[family]"):  # one fix would rename him everywhere
+    if en and entry["jp"].strip() in ("^N00", "^N01", "[name]", "[family]") and entry["id"] not in WRONG_SPEAKER:
+        # one fix would rename him everywhere
         return ["the game puts the hero's name here itself: leave it empty"]
     px, _ = SIZE[entry["box"]]
     if entry["lines"] == 1:  # the game's own longest names pass the measured plate: 8 characters

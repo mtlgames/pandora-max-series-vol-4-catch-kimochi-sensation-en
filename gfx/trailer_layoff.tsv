@@ -1,0 +1,80 @@
+# The 'Morning of the Layoff' trailer. A caption cut into pictures repeats its text, the box shifted left.
+img	clear	text	box	style
+4177_00	all=none	JAPAN, HEISEI SLUMP:	0,5,304,70	custom=head fill=#ffffff stroke=2,#181818
+4177_01	all=none	JAPAN, HEISEI SLUMP:	-248,5,304,70	custom=head fill=#ffffff stroke=2,#181818
+4177_02	all=none	THE BUBBLE HAS BURST	0,5,304,70	custom=head fill=#ffffff stroke=2,#181818
+4177_03	all=none	THE BUBBLE HAS BURST	-248,5,304,70	custom=head fill=#ffffff stroke=2,#181818
+4177_04	all=none	THE FUTURE IS PITCH BLACK	0,5,304,70	custom=head fill=#ffffff stroke=2,#181818
+4177_05	all=none	THE FUTURE IS PITCH BLACK	-248,5,304,70	custom=head fill=#ffffff stroke=2,#181818
+4177_06	all=none	SALARYMEN IN DANGER!!	0,4,296,48	custom=head fill=#ffffff stroke=2,#181818
+4177_07	all=none	SALARYMEN IN DANGER!!	-248,4,296,48	custom=head fill=#ffffff stroke=2,#181818
+4177_08		Morning of the Layoff	all	custom=banner at=0 angle=9 stroke=2,#101010
+4177_09		Morning of the Layoff	all	custom=banner at=128 angle=9 stroke=2,#101010
+4223_00	all=none	One morning, Taizo Ogawara felt|a sudden tap on the shoulder.	0,2,304,52	custom=head fill=#ffffff stroke=1,#181818 spacing=2
+4223_01	all=none	One morning, Taizo Ogawara felt|a sudden tap on the shoulder.	-248,2,304,52	custom=head fill=#ffffff stroke=1,#181818 spacing=2
+4223_02		PAT.	all	custom=pat
+4223_04	all=none	Mr. Ogawara.	0,2,104,20	custom=head fill=#ffffff stroke=1,#181818
+4223_05	all=none	I'm afraid that at the end of this week,	0,2,280,20	custom=head fill=#ffffff stroke=1,#181818
+4223_07	all=none	I'm afraid that at the end of this week,	-248,2,280,20	custom=head fill=#ffffff stroke=1,#181818
+4223_06	all=none	we'll have to let you go.	0,2,224,20	custom=head fill=#ffffff stroke=1,#181818
+4223_08	all=none	L	0,3,32,42	custom=head fill=#ffffff stroke=1,#181818
+4223_09	all=none	AY	0,3,48,42	custom=head fill=#ffffff stroke=1,#181818 wide=1
+4223_10	all=none	OF	0,3,40,42	custom=head fill=#ffffff stroke=1,#181818 wide=1
+4223_11	all=none	F!	0,3,48,42	custom=head fill=#ffffff stroke=1,#181818 wide=1
+4272_01	all=none	Taizo Ogawara, 46.|The world gave him the cold shoulder.	0,2,296,52	custom=head fill=#ffffff stroke=2,#181818
+4272_02	all=none	Taizo Ogawara, 46.|The world gave him the cold shoulder.	-248,2,296,52	custom=head fill=#ffffff stroke=2,#181818
+4472_01	all=none	No way,	0,1,56,26	custom=head fill=#ffffff stroke=2,#080808
+4472_02	all=none	me, laid off...?	0,1,200,26	custom=head fill=#ffffff stroke=2,#080808
+4472_03	all=none	NO!!	0,4,240,72	custom=head font=round fill=#ffffff stroke=1,#181818
+4514_01	all=none	I WON'T BE|LAID OFF!!	0,8,304,144	custom=head fill=#ffffff stroke=1,#181818 spacing=8
+4514_02	all=none	I WON'T BE|LAID OFF!!	-248,8,304,144	custom=head fill=#ffffff stroke=1,#181818 spacing=8
+4562_00	all=none	...That's it. I'll just build a bomb.	0,5,288,38	custom=head fill=#ffffff stroke=1,#181818
+4562_01	all=none	...That's it. I'll just build a bomb.	-248,5,288,38	custom=head fill=#ffffff stroke=1,#181818
+4562_02	all=none	Then I'll blow the company sky-high.	0,5,256,38	custom=head fill=#ffffff stroke=1,#181818
+4562_03	all=none	Then I'll blow the company sky-high.	-248,5,256,38	custom=head fill=#ffffff stroke=1,#181818
+4562_04	all=none	BLAME THE COMPANY	0,4,304,80	custom=head fill=#ffffff stroke=1,#181818
+4562_05	all=none	BLAME THE COMPANY	-248,4,304,80	custom=head fill=#ffffff stroke=1,#181818
+4562_06	all=none	BLAME THE POLITICIANS	0,4,304,80	custom=head fill=#ffffff stroke=1,#181818
+4562_07	all=none	BLAME THE POLITICIANS	-248,4,304,80	custom=head fill=#ffffff stroke=1,#181818
+4562_08	all=none	BLAME JAPAN	0,4,304,80	custom=head fill=#ffffff stroke=1,#181818
+4562_09	all=none	BLAME JAPAN	-248,4,304,80	custom=head fill=#ffffff stroke=1,#181818
+4589_02	all=none	BUT	1,36,46,100	custom=head fill=#ffffff stroke=1,#080808
+4589_04	all=none	BUT	1,-52,46,100	custom=head fill=#ffffff stroke=1,#080808
+4589_03	all=none	HOWEVER	2,30,116,108	custom=head fill=#ffffff stroke=1,#080808
+4589_05	all=none	HOWEVER	2,-50,116,108	custom=head fill=#ffffff stroke=1,#080808
+4589_09		Putting his plot to blow up|the company into action,	0,3,304,50	custom=tile fill=#ffffff stroke=1,#838383
+4589_10		Putting his plot to blow up|the company into action,	-248,3,304,50	custom=tile fill=#ffffff stroke=1,#838383
+4589_11		"The Man Who|Stole the Sun,"	6,3,188,50	custom=tile fill=#ffffff stroke=1,#838383
+4589_12		Taizo|Ogawara.	6,3,132,50	custom=tile fill=#ffffff stroke=1,#838383
+4639_01	all=none	B	all	custom=bang
+4639_02	all=none	AN	all	custom=bang wide=1
+4639_03	all=none	G!	all	custom=bang
+4639_04	all=none	But someone had beaten|him to the company.	0,2,160,44	custom=head fill=#ffffff stroke=1,#181818
+4639_05	all=none	But someone had beaten|him to the company.	-120,2,160,44	custom=head fill=#ffffff stroke=1,#181818
+4639_06	all=none	A terrorist army has seized the building,|and like it or not,	0,2,264,44	custom=head fill=#ffffff stroke=1,#181818
+4639_07	all=none	A terrorist army has seized the building,|and like it or not,	-248,2,264,44	custom=head fill=#ffffff stroke=1,#181818
+4639_08	all=none	he ends up having to fight them...	0,4,256,40	custom=head fill=#ffffff stroke=1,#181818
+4639_09	all=none	he ends up having to fight them...	-248,4,256,40	custom=head fill=#ffffff stroke=1,#181818
+4639_10	all=none	It's Die Hard, starring a laid-off man.	0,4,280,40	custom=head fill=#ffffff stroke=1,#181818
+4639_11	all=none	It's Die Hard, starring a laid-off man.	-248,4,280,40	custom=head fill=#ffffff stroke=1,#181818
+4693_02	all=none	Why?	0,0,120,32	custom=head font=round fill=#ffffff stroke=3,#394120
+4693_03	all=none	How come??	0,2,160,34	custom=head font=round fill=#ffffff stroke=3,#394120
+4693_04	all=none	Why is this happening???	0,2,216,34	custom=head font=round fill=#ffffff stroke=3,#394120
+4693_06	all=none	TAIZO,	0,3,96,58	custom=head fill=#f6f6f6 stroke=1,#414a31 wide=1
+4693_07	all=none	4	0,3,32,58	custom=head fill=#f6f6f6 stroke=1,#414a31
+4693_08	all=none	6,	0,3,32,58	custom=head fill=#f6f6f6 stroke=1,#414a31
+4693_09	all=none	A	0,3,48,58	custom=head fill=#f6f6f6 stroke=1,#414a31
+4693_11	all=none	MAN	0,3,48,58	custom=head fill=#f6f6f6 stroke=1,#414a31 wide=1
+4693_12	all=none	!!	0,3,16,54	custom=head fill=#f6f6f6 stroke=1,#414a31
+4693_10	all=none	Can he really save the company|that threw him away!?	0,1,304,46	custom=head fill=#f6f6f6 stroke=1,#414a31
+4693_05	all=none	Can he really save the company|that threw him away!?	-248,1,304,46	custom=head fill=#f6f6f6 stroke=1,#414a31
+4693_17	all=none	Following|"Dragon Knights Glorious,"	0,3,288,58	custom=head fill=#f6f6f6 stroke=1,#414a31
+4693_13	all=none	Following|"Dragon Knights Glorious,"	-248,3,288,58	custom=head fill=#f6f6f6 stroke=1,#414a31
+4693_14	all=none	Takeo Iijima presents the game|every salaryman has waited for:	0,3,272,58	custom=head fill=#f6f6f6 stroke=1,#414a31
+4693_15	all=none	Takeo Iijima presents the game|every salaryman has waited for:	-248,3,272,58	custom=head fill=#f6f6f6 stroke=1,#414a31
+4693_16	all=none	a game to heal your heart,|here at last!	0,3,248,54	custom=head fill=#f6f6f6 stroke=1,#414a31
+4736_02	all=none	Everyone, will you make me happy?	0,0,256,16	font=game fill=#ffffff shadow=1,1,#313131
+4736_03	all=none	Everyone, will you make me happy?	-248,0,256,16	font=game fill=#ffffff shadow=1,1,#313131
+4736_04	all=none	With the happiness of Japan's salarymen|at heart. Coming soon.	0,2,320,60	custom=head fill=#f6f6f6 stroke=3,#101010 spacing=1
+4736_05	all=none	With the happiness of Japan's salarymen|at heart. Coming soon.	-248,2,320,60	custom=head fill=#f6f6f6 stroke=3,#101010 spacing=1
+4736_06	all=none	Planned price: 1,980 yen	0,0,96,16	font=sans-cond-b size=12 fill=#bd9452 stroke=1,#393129 xscale=0.82 aa=0

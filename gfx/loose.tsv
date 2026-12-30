@@ -1,0 +1,14 @@
+# Pictures stored inside scripts (gfx.loose): the item window, the disc prompts of the data transfer, the load prompt
+img	clear	text	box	style
+24996_01	all=none	Continue training?	0,0,176,20	font=round size=17 fill=#7bcdb4 stroke=1,#184a4a align=l
+24996_02	all=none	Yes	0,0,40,20	font=round size=17 fill=#e6cd73 stroke=1,#5a4a18 align=l
+24996_03	all=none	No	0,0,56,20	font=round size=17 fill=#e6cd73 stroke=1,#5a4a18 align=l pal=24996_02
+24996_05		Items Held	24,3,83,17	custom=weave area=23,3,85,18 from=107,1 font=sans-cond-b size=14 fill=#ffc5ff shadow=1,1,#0a6ac8
+58246_01	4,3,250,49=#ffffff	Checking the CD...	4,3,250,49	font=sans-cond-b fill=#000000 spacing=4 size=19
+58246_03	4,3,251,50=#ffffff	This is not the|Rubbish Blazon CD.	4,3,250,49	font=sans-cond-b fill=#000000 pal=58246_01 spacing=4 size=19
+58246_05	4,4,250,80=#ffffff	Please insert the Catch!|~Kimochi Sensation~ CD|and press the ○ button.	4,4,250,80	font=sans-cond-b fill=#000000 pal=58246_01 spacing=4 size=18
+58246_07	4,8,251,56=#ffffff	Please insert the|Rubbish Blazon CD	4,8,250,56	font=sans-cond-b fill=#000000 pal=58246_01 spacing=6 size=18 valign=b
+58246_08	4,0,250,20=#ffffff	and press the ○ button.	4,0,250,20	font=sans-cond-b fill=#000000 pal=58246_01 size=18 valign=t
+58246_13	4,3,251,50=#ffffff	This is not the Catch!|~Kimochi Sensation~ CD.	4,3,250,49	font=sans-cond-b fill=#000000 pal=58246_01 spacing=4 size=18
+59758_01		Load the data?	10,10,204,58	custom=weave area=44,16,140,42 from=8,34 font=sans-b size=16 fill=#ffffff stroke=1,#101010
+59758_02		Yes|No	30,8,60,40	custom=weave area=26,6,54,42 from=81,15 font=sans-b size=14 fill=#ffffff stroke=1,#101010 align=l spacing=6

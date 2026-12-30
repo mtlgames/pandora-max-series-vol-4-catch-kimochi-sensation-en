@@ -114,13 +114,19 @@ def pack(files, out_bin):
     with tempfile.TemporaryDirectory(dir=ROOT / "work", prefix="pack-") as tmp:
         tmp = Path(tmp)
         shutil.copy(DISC / "layout.xml", tmp)
-        shutil.copytree(DISC / "tree", tmp / "tree", copy_function=os.link)  # links, not 550 MB of copies per build
-        for name, data in files.items():
-            path = tmp / "tree" / name
-            if not path.is_file():
+        for name in files:
+            if not (DISC / "tree" / name).is_file():
                 sys.exit(f"{name}: not a file on the disc")
-            path.unlink()  # drop the link first: writing through it would edit the pristine tree
-            path.write_bytes(data)
+
+        def place(src, dst):  # links, not 550 MB of copies per build
+            name = Path(src).relative_to(DISC / "tree").as_posix()
+            if name in files:
+                Path(dst).write_bytes(files[name])
+            elif name == "DATA00.DAT":  # Windows can't delete a link to a file another process has mapped (gfx.py)
+                shutil.copyfile(src, dst)
+            else:
+                os.link(src, dst)
+        shutil.copytree(DISC / "tree", tmp / "tree", copy_function=place)
         run(ISO_TOOLS / "mkpsxiso.exe", "-y", "-o", out_bin, "-c", out_bin.with_suffix(".cue"), "layout.xml", cwd=tmp)
 
 

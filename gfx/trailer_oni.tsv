@@ -1,0 +1,73 @@
+# Promo trailer of 'ONI Zero ~Revival~' (tools/gfx_trailer_oni.py)
+img	clear	text	box	style
+# The marquee: 'After 4 long years, breaking the silence, the one | that shook the video game world, that | legendary series - at last, ... now | returns!!'
+3153_00	all=none	4	0,0,8,8	custom=big base=90 align=r
+3153_01	all=none	yea	0,0,8,8	custom=big base=94 align=r
+3153_02	all=none	rs	0,0,8,8	custom=big base=91 align=l
+3153_03	all=none	on,	0,0,8,8	custom=big base=76 align=c
+3153_04	all=none	brea	0,0,8,8	custom=big base=87 align=r
+3153_05	all=none	king	0,0,8,8	custom=big base=88 align=l
+3153_06	all=none	the	0,0,8,8	custom=big base=84 align=c
+3153_07	all=none	sile	0,0,8,8	custom=big base=90 align=r
+3153_08	all=none	nce	0,0,8,8	custom=big base=81 align=l
+3153_10	all=none	the	0,0,8,8	custom=big base=86 align=c
+3153_11	all=none	—	0,0,8,8	custom=big base=33 align=c
+3153_12	all=none	one	0,0,8,8	custom=big base=81 align=c
+3233_00	all=none	the	0,0,8,8	custom=big base=86 align=c
+3233_03	all=none	that	0,0,8,8	custom=big base=92 align=c
+3233_04	all=none	shook	0,0,8,8	custom=big base=90 align=c
+3233_06	all=none	vide	0,0,8,8	custom=big base=90 align=r
+3233_07	all=none	o ga	0,0,8,8	custom=big base=91 align=c
+3233_08	all=none	me	0,0,8,8	custom=big base=86 align=l
+3233_09	all=none	wor	0,0,8,8	custom=big base=83 align=r
+3233_10	all=none	ld,	0,0,8,8	custom=big base=87 align=l
+3233_11	all=none	th	0,0,8,8	custom=big base=90 align=r
+3233_12	all=none	at	0,0,8,8	custom=big base=67 align=l
+3320_00	all=none	th	0,0,8,8	custom=big base=90 align=r
+3320_02	all=none	leg	0,0,8,8	custom=big base=84 align=r
+3320_03	all=none	end	0,0,8,8	custom=big base=88 align=c
+3320_04	all=none	ary	0,0,8,8	custom=big base=67 align=l
+3320_05	all=none	ser	0,0,8,8	custom=big base=77 align=r
+3320_06	all=none	ies	0,0,8,8	custom=big base=80 align=l
+3320_07	all=none	—	0,0,8,8	custom=big base=36 align=c
+3320_08	all=none	at	0,0,8,8	custom=big base=84 align=c
+3320_09	all=none	last	0,0,8,8	custom=big base=88 align=c
+3320_11	all=none	…	0,0,8,8	custom=big base=68 align=c
+3320_12	all=none	now	0,0,8,8	custom=big base=78 align=c
+3384_00	all=none	…	0,0,8,8	custom=big base=73 align=c
+3384_02	all=none	retu	0,0,8,8	custom=big base=93 align=r
+3384_03	all=none	rns	0,0,8,8	custom=big base=91 align=l
+3153_09	all=none	,	0,0,32,32	font=serif-b size=72 fill=#ffffff stroke=1,#414141
+3320_10	all=none	,	0,0,32,40	font=serif-b size=72 fill=#ffffff stroke=1,#414141
+# The series list: a line is two images, 128 px each
+3187_10	all=none	1990  Kinin Kouma-roku ONI|Chronicle of the Demon-Taming Oni Ninja	0,0,255,32	custom=lines sizes=14,12 fill=#ffffff stroke=1,#838383
+3187_02	all=none	1990  Kinin Kouma-roku ONI|Chronicle of the Demon-Taming Oni Ninja	-128,0,255,32	custom=lines sizes=14,12 fill=#ffffff stroke=1,#838383
+3187_03	all=none	1992  Onnin Densetsu ONI II|Legend of the Onnin	0,0,255,32	custom=lines sizes=14,12 fill=#ffffff stroke=1,#838383
+3187_04	all=none	1992  Onnin Densetsu ONI II|Legend of the Onnin	-128,0,255,32	custom=lines sizes=14,12 fill=#ffffff stroke=1,#838383
+3187_05	all=none	1993  ONI III: Kuro no Hakaishin|The Black God of Destruction	0,0,255,32	custom=lines sizes=14,12 fill=#ffffff stroke=1,#838383
+3187_06	all=none	1993  ONI III: Kuro no Hakaishin|The Black God of Destruction	-128,0,255,32	custom=lines sizes=14,12 fill=#ffffff stroke=1,#838383
+3187_07	all=none	1994  ONI IV: Kishin no Ketsuzoku|Bloodline of the Fierce Gods	0,0,255,32	custom=lines sizes=14,12 fill=#ffffff stroke=1,#838383
+3187_08	all=none	1994  ONI IV: Kishin no Ketsuzoku|Bloodline of the Fierce Gods	-128,0,255,32	custom=lines sizes=14,12 fill=#ffffff stroke=1,#838383
+3187_09	all=none	1995  ONI V: Onnin o Tsugu Mono|Heirs of the Onnin	0,0,255,32	custom=lines sizes=14,12 fill=#ffffff stroke=1,#838383
+3187_01	all=none	1995  ONI V: Onnin o Tsugu Mono|Heirs of the Onnin	-128,0,255,32	custom=lines sizes=14,12 fill=#ffffff stroke=1,#838383
+3271_02	all=none	1994  Kishin Kourinden ONI|Advent of the Fierce God	0,0,248,31	custom=lines sizes=14,12 fill=#ffffff stroke=1,#838383
+3271_03	all=none	1996  Bakumatsu Kourinden ONI|Advent in the Last Days of the Shogun	0,0,248,31	custom=lines sizes=14,12 fill=#ffffff stroke=1,#838383
+# Series total / 700,000 (red across two images, then the white flash) / sold
+3271_04	all=none	Series total	0,0,120,32	font=serif-b size=20 fill=#ffffff stroke=1,#838383
+3271_05	all=none	sold!!	0,0,88,32	font=serif-b size=22 fill=#ffffff stroke=1,#838383
+3271_06	all=none	700,000	0,0,224,64	custom=lines sizes=56 fill=#ff3900 stroke=3,#4a4a4a
+3271_01	all=none	700,000	-112,0,224,64	custom=lines sizes=56 fill=#ff3900 stroke=3,#4a4a4a pal=3271_06
+3271_07	all=none	700,000	0,0,232,64	custom=lines sizes=56 fill=#ffffff stroke=2,#dedede stroke2=2,#313131
+# A full-fledged, purely Japanese RPG, from Pandora Box
+3352_05	all=none	A full-scale RPG in|pure Japanese style!!	0,0,304,48	custom=lines sizes=22,22 fill=#ffffff stroke=1,#838383
+3352_04	all=none	A full-scale RPG in|pure Japanese style!!	-152,0,304,48	custom=lines sizes=22,22 fill=#ffffff stroke=1,#838383
+3352_06	all=none	Pandora Box presents!	0,0,208,32	font=serif-b size=19 fill=#ffffff stroke=1,#838383
+# Production going well!! (two halves of one line of images, then its right end)
+3398_03	all=none	Development is|going strong!!	0,0,296,62	custom=lines sizes=28,28 fill=#ffffff stroke=1,#838383
+3398_01	all=none	Development is|going strong!!	0,-31,296,62	custom=lines sizes=28,28 fill=#ffffff stroke=1,#838383
+3398_02	all=none	Development is|going strong!!	-200,1,296,62	custom=lines sizes=28,28 fill=#ffffff stroke=1,#838383
+# Descending this winter
+3398_07	all=none	Arriving|this winter	0,0,240,64	custom=lines sizes=28,28 fill=#ffffff stroke=2,#94394a stroke2=1,#414141
+3398_06	all=none	Arriving|this winter	-120,0,240,64	custom=lines sizes=28,28 fill=#ffffff stroke=2,#94394a stroke2=1,#414141
+# The logo's subtitle
+3398_05	86,139,122,22=none	~ Revival ~	86,139,122,20	font=serif-b size=17 fill=#ffffff stroke=1,#414141

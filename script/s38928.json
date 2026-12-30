@@ -149,7 +149,7 @@
    7424
   ],
   "jp": "…ねえ、君？^mお酒好きな女の人、^mキライ…？^m＜１＞好きです^m＜２＞嫌いです",
-  "en": "...Tell me, sweetie. Do you hate women who like to drink...?",
+  "en": "...Say, sweetie? Do you hate women who like to drink...?[n]<1> I like them[n]<2> I hate them",
   "max": 76,
   "box": "table",
   "status": "done",
@@ -245,7 +245,7 @@
    7456
   ],
   "jp": "…は、はい。^mすみません……",
-  "en": "...N-No. Sorry......",
+  "en": "...N-No. Sorry...",
   "max": 28,
   "box": "table",
   "status": "done",
@@ -437,7 +437,7 @@
    7520
   ],
   "jp": "今夜のご主人様の^mお食事です。^M本当は、買ってきた^mお弁当じゃなくて、^Mわたしの手料理を^m食べていただけると^mいいのですが…",
-  "en": "Your supper for tonight, Master.[wait]In truth, rather than a store-bought meal,[wait]I do wish you would eat my home cooking, but...",
+  "en": "Your supper for tonight, Master.[wait]In truth, rather than a store-bought meal,[wait]I do wish I could serve you one I had made myself...",
   "max": 124,
   "box": "table",
   "status": "done",
