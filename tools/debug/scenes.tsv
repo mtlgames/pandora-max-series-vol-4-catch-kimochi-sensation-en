@@ -1,0 +1,59 @@
+# Scene list for scene_states.py regen (SLPS-02712: Catch! Kimochi Sensation).
+# Columns: scene<TAB>addr=val[<TAB>frames]
+# Flags:
+#   0x801a8930 = BOOT task PC low byte (0xa7 Title, 0x4c MainHub, 0x5a SaveLoad, 0x78 Omake/Direct, 0x82 Options, 0x8e Credits)
+#   0x801b4c3c = MAIN_HUB op 0x31 slot 9 (scene index low byte)
+
+# Core menus & system screens
+title	0x801a8930=0xa7	2100
+options	0x801a8930=0x82	1400
+saveload	0x801a8930=0x5a	1500
+save_screen	0x801a8930=0x78	1500
+data_convert	0x801b4c3c=0xb3	1500
+name_entry	0x801b4c3c=0x1d	1500
+credits	0x801a8930=0x8e	2400
+trailer_gochachiru	0x801a8930=0x78	1600
+debug_menu	0x801a8930=0x4c	1500
+
+# Main story, dialogue, endings, quiz, chibi, maps, inventory
+prologue	0x801b4c3c=0x2d	1600
+story_school	0x801b4c3c=0x37	1600
+story_fanclub	0x801b4c3c=0x1c	1600
+story_mid	0x801b4c3c=0x90	1600
+story_late	0x801b4c3c=0x20	1600
+story_quiz	0x801b4c3c=0x1a	1600
+final_showdown	0x801b4c3c=0x06	1800
+ending_route	0x801b4c3c=0x01	1800
+chibi_0	0x801a8930=0x4c	1700
+chibi_1	0x801a8930=0x4c	1700
+town_map	0x801a8930=0x4c	1500
+school_1f	0x801a8930=0x4c	1500
+school_2f	0x801a8930=0x4c	1500
+school_3f	0x801a8930=0x4c	1500
+school_4f	0x801a8930=0x4c	1500
+item_menu	0x801a8930=0x78	1500
+
+# Omake (Extras) Hub + all 9 modes
+omake_hub	0x801a8930=0x78	1500
+omake_gals_room	0x801a8930=0x78	1500
+omake_gaiden	0x801a8930=0x78	1500
+omake_photo	0x801a8930=0x78	1500
+omake_minigames	0x801a8930=0x78	1500
+omake_gallery	0x801a8930=0x78	1500
+omake_sound	0x801a8930=0x78	1500
+omake_info	0x801a8930=0x78	1500
+omake_trailers	0x801a8930=0x78	1500
+omake_gochachiru	0x801a8930=0x78	1600
+
+# All 5 Minigames
+minigame_quiz	0x801a8930=0x78	1500
+minigame_foresight	0x801a8930=0x78	1600
+minigame_obstacle	0x801a8930=0x78	1600
+minigame_rainbow	0x801a8930=0x78	1500
+minigame_placement	0x801a8930=0x78	1600
+
+# Pandora MAX Information Corner guides & Illustration Gallery / 4-Koma
+guide_vol1	0x801a8930=0x78	1500
+guide_vol2	0x801a8930=0x78	1500
+guide_vol3	0x801a8930=0x78	1500
+omake_illust	0x801a8930=0x78	1500
