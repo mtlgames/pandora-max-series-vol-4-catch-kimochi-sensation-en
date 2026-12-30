@@ -28,10 +28,10 @@
   "id": "s24996_00dac",
   "ptr": [],
   "jp": "^lバグだ！",
-  "en": "",
+  "en": "It's a bug!",
   "max": 10,
   "box": "literal",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -40,10 +40,10 @@
    3512
   ],
   "jp": "^lあき",
-  "en": "",
+  "en": "Empty",
   "max": 6,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -52,10 +52,10 @@
    3516
   ],
   "jp": "^lごちゃちるテレカ",
-  "en": "",
+  "en": "Gocha-Chiru Card",
   "max": 18,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -64,10 +64,10 @@
    3520
   ],
   "jp": "^lピンクのボール",
-  "en": "",
+  "en": "Pink Ball",
   "max": 16,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -76,10 +76,10 @@
    3524
   ],
   "jp": "^lかすみのお弁当",
-  "en": "",
+  "en": "Kasumi's Lunch",
   "max": 16,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -88,10 +88,10 @@
    3528
   ],
   "jp": "^lキーホルダー",
-  "en": "",
+  "en": "Key Ring",
   "max": 14,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,10 +100,10 @@
    3532
   ],
   "jp": "^lエッチなグラビア",
-  "en": "",
+  "en": "Racy Pin-up",
   "max": 18,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,10 +112,10 @@
    3536
   ],
   "jp": "^lかすみの手紙",
-  "en": "",
+  "en": "Kasumi's Letter",
   "max": 14,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,10 +124,10 @@
    3540
   ],
   "jp": "^l極秘情報メモ",
-  "en": "",
+  "en": "Top Secret Memo",
   "max": 14,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -136,10 +136,10 @@
    3544
   ],
   "jp": "^lＰＭＳ攻略本",
-  "en": "",
+  "en": "PMS Guidebook",
   "max": 14,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,10 +148,10 @@
    3548
   ],
   "jp": "^lハンカチーフ",
-  "en": "",
+  "en": "Handkerchief",
   "max": 14,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,10 +160,10 @@
    3552
   ],
   "jp": "^l白い封筒",
-  "en": "",
+  "en": "White Envelope",
   "max": 10,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -172,10 +172,10 @@
    3556
   ],
   "jp": "^l金色の羽",
-  "en": "",
+  "en": "Golden Feather",
   "max": 10,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -184,10 +184,10 @@
    3560
   ],
   "jp": "^l聖悟情報Ａ",
-  "en": "",
+  "en": "Seigo Info A",
   "max": 12,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -196,10 +196,10 @@
    3564
   ],
   "jp": "^l聖悟情報Ｂ",
-  "en": "",
+  "en": "Seigo Info B",
   "max": 12,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -208,10 +208,10 @@
    3568
   ],
   "jp": "^l聖悟情報Ｃ",
-  "en": "",
+  "en": "Seigo Info C",
   "max": 12,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -220,10 +220,10 @@
    3572
   ],
   "jp": "^l聖悟情報Ｄ",
-  "en": "",
+  "en": "Seigo Info D",
   "max": 12,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -232,10 +232,10 @@
    3576
   ],
   "jp": "^lまこと情報Ａ",
-  "en": "",
+  "en": "Makoto Info A",
   "max": 14,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -244,10 +244,10 @@
    3580
   ],
   "jp": "^lまこと情報Ｂ",
-  "en": "",
+  "en": "Makoto Info B",
   "max": 14,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -256,10 +256,10 @@
    3584
   ],
   "jp": "^lまこと情報Ｃ",
-  "en": "",
+  "en": "Makoto Info C",
   "max": 14,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,10 +268,10 @@
    3588
   ],
   "jp": "^lちづる情報Ａ",
-  "en": "",
+  "en": "Chizuru Info A",
   "max": 14,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -280,10 +280,10 @@
    3592
   ],
   "jp": "^lちづる情報Ｂ",
-  "en": "",
+  "en": "Chizuru Info B",
   "max": 14,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -292,10 +292,10 @@
    3596
   ],
   "jp": "^lちづる情報Ｃ",
-  "en": "",
+  "en": "Chizuru Info C",
   "max": 14,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -304,10 +304,10 @@
    3600
   ],
   "jp": "^lえりか情報",
-  "en": "",
+  "en": "Erika Info",
   "max": 12,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -316,10 +316,10 @@
    3604
   ],
   "jp": "^lしおり情報",
-  "en": "",
+  "en": "Shiori Info",
   "max": 12,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -328,10 +328,10 @@
    3608
   ],
   "jp": "^lひなた情報",
-  "en": "",
+  "en": "Hinata Info",
   "max": 12,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -340,10 +340,10 @@
    3612
   ],
   "jp": "^l一階の鍵",
-  "en": "",
+  "en": "1st Floor Key",
   "max": 10,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -352,10 +352,10 @@
    3616
   ],
   "jp": "^l二階の鍵",
-  "en": "",
+  "en": "2nd Floor Key",
   "max": 10,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -364,10 +364,10 @@
    3620
   ],
   "jp": "^l三階の鍵",
-  "en": "",
+  "en": "3rd Floor Key",
   "max": 10,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -376,10 +376,10 @@
    3624
   ],
   "jp": "^l四階の鍵",
-  "en": "",
+  "en": "4th Floor Key",
   "max": 10,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -388,10 +388,10 @@
    3628
   ],
   "jp": "^l謎の鍵",
-  "en": "",
+  "en": "Mystery Key",
   "max": 8,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -400,10 +400,10 @@
    3632
   ],
   "jp": "^l肩たたき券",
-  "en": "",
+  "en": "Massage Coupon",
   "max": 12,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -412,10 +412,10 @@
    3636
   ],
   "jp": "^l所持アイテムなし",
-  "en": "",
+  "en": "No items",
   "max": 18,
   "box": "table",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

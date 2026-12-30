@@ -5,10 +5,10 @@
    143880
   ],
   "jp": "校門",
-  "en": "",
+  "en": "School Gate",
   "max": 4,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,10 +17,10 @@
    143920
   ],
   "jp": "校門夕方",
-  "en": "",
+  "en": "Evening Gate",
   "max": 8,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29,10 +29,10 @@
    143960
   ],
   "jp": "合格発表",
-  "en": "",
+  "en": "Exam Results",
   "max": 8,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -41,10 +41,10 @@
    144000
   ],
   "jp": "自室朝",
-  "en": "",
+  "en": "Morning Room",
   "max": 6,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -53,10 +53,10 @@
    144040
   ],
   "jp": "自室夜",
-  "en": "",
+  "en": "Night Room",
   "max": 6,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    144080
   ],
   "jp": "キッチン",
-  "en": "",
+  "en": "Kitchen",
   "max": 8,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
    144120
   ],
   "jp": "玄関朝",
-  "en": "",
+  "en": "Morning Hall",
   "max": 6,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,10 +89,10 @@
    144160
   ],
   "jp": "玄関夜",
-  "en": "",
+  "en": "Night Hall",
   "max": 6,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,10 +101,10 @@
    144200
   ],
   "jp": "玄関夕方",
-  "en": "",
+  "en": "Evening Hall",
   "max": 8,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
    144240
   ],
   "jp": "住宅街朝",
-  "en": "",
+  "en": "Morning Town",
   "max": 8,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,10 +125,10 @@
    144280
   ],
   "jp": "住宅街夜",
-  "en": "",
+  "en": "Night Town",
   "max": 8,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
    144320
   ],
   "jp": "住宅街夕",
-  "en": "",
+  "en": "Evening Town",
   "max": 8,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    144360
   ],
   "jp": "校庭",
-  "en": "",
+  "en": "Schoolyard",
   "max": 4,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
    144400
   ],
   "jp": "図書館前",
-  "en": "",
+  "en": "City Library",
   "max": 8,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,10 +173,10 @@
    144440
   ],
   "jp": "公園",
-  "en": "",
+  "en": "Park",
   "max": 4,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
    144480
   ],
   "jp": "駅前",
-  "en": "",
+  "en": "Station",
   "max": 4,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
    144520
   ],
   "jp": "自宅朝",
-  "en": "",
+  "en": "Morning Home",
   "max": 6,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,10 +209,10 @@
    144560
   ],
   "jp": "自宅夜",
-  "en": "",
+  "en": "Night Home",
   "max": 6,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
    144600
   ],
   "jp": "自宅夕方",
-  "en": "",
+  "en": "Evening Home",
   "max": 8,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
    144640
   ],
   "jp": "居間朝",
-  "en": "",
+  "en": "Morning Den",
   "max": 6,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
    144680
   ],
   "jp": "居間夜",
-  "en": "",
+  "en": "Night Den",
   "max": 6,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
    144720
   ],
   "jp": "居間夕",
-  "en": "",
+  "en": "Evening Den",
   "max": 6,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
    144760
   ],
   "jp": "洗面所",
-  "en": "",
+  "en": "Washroom",
   "max": 6,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,10 +281,10 @@
    144800
   ],
   "jp": "風塵後",
-  "en": "",
+  "en": "Gust of Wind",
   "max": 6,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,10 +293,10 @@
    144840
   ],
   "jp": "教室朝",
-  "en": "",
+  "en": "Classroom",
   "max": 6,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
    144880
   ],
   "jp": "放課後",
-  "en": "",
+  "en": "After School",
   "max": 6,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,10 +317,10 @@
    144920
   ],
   "jp": "入学式",
-  "en": "",
+  "en": "Ceremony",
   "max": 6,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
    144960
   ],
   "jp": "連絡通路",
-  "en": "",
+  "en": "Walkway",
   "max": 8,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -341,10 +341,10 @@
    145000
   ],
   "jp": "視聴覚室",
-  "en": "",
+  "en": "A/V Room",
   "max": 8,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -353,10 +353,10 @@
    145040
   ],
   "jp": "保健室",
-  "en": "",
+  "en": "Infirmary",
   "max": 6,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -365,10 +365,10 @@
    145080
   ],
   "jp": "屋上",
-  "en": "",
+  "en": "Rooftop",
   "max": 4,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -377,10 +377,10 @@
    145120
   ],
   "jp": "図書室",
-  "en": "",
+  "en": "Library",
   "max": 6,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -389,10 +389,10 @@
    145160
   ],
   "jp": "職員室",
-  "en": "",
+  "en": "Staff Room",
   "max": 6,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -401,10 +401,10 @@
    145200
   ],
   "jp": "校舎廊下",
-  "en": "",
+  "en": "Hallway",
   "max": 8,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
    145240
   ],
   "jp": "体育館",
-  "en": "",
+  "en": "Gym",
   "max": 6,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -425,10 +425,10 @@
    145280
   ],
   "jp": "校舎玄関",
-  "en": "",
+  "en": "Front Hall",
   "max": 8,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,10 +437,10 @@
    145320
   ],
   "jp": "指導室",
-  "en": "",
+  "en": "Counseling",
   "max": 6,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -449,10 +449,10 @@
    145360
   ],
   "jp": "美術室",
-  "en": "",
+  "en": "Art Room",
   "max": 6,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -461,10 +461,10 @@
    145400
   ],
   "jp": "学園長室",
-  "en": "",
+  "en": "Head's Office",
   "max": 8,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -473,10 +473,10 @@
    145440
   ],
   "jp": "香林邸夜",
-  "en": "",
+  "en": "Seigo's House",
   "max": 8,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -485,10 +485,10 @@
    145480
   ],
   "jp": "バリケード",
-  "en": "",
+  "en": "Barricade",
   "max": 10,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -497,10 +497,10 @@
    145520
   ],
   "jp": "校舎階段",
-  "en": "",
+  "en": "Staircase",
   "max": 8,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -509,10 +509,10 @@
    145560
   ],
   "jp": "図書館内",
-  "en": "",
+  "en": "Library Hall",
   "max": 8,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -521,10 +521,10 @@
    145600
   ],
   "jp": "生徒会Ａ",
-  "en": "",
+  "en": "Council A",
   "max": 8,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -533,10 +533,10 @@
    145640
   ],
   "jp": "生徒会Ｂ",
-  "en": "",
+  "en": "Council B",
   "max": 8,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -545,10 +545,10 @@
    145680
   ],
   "jp": "日本間",
-  "en": "",
+  "en": "Tatami Room",
   "max": 6,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

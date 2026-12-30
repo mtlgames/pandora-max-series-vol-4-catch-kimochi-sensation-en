@@ -1,0 +1,24 @@
+img	clear	text	box	style
+5509_03	10,3,76,11=at:8,7	Options	8,2,80,12	font=sans-b size=11 fill=#de5a8b
+5509_04	10,3,76,11=at:8,7	Extras	8,2,80,12	font=sans-b size=11 fill=#de5a8b
+5509_06	10,3,76,11=at:8,7	Continue	8,2,80,12	font=sans-b size=11 fill=#de5a8b
+5509_07	10,3,76,11=at:8,7	Load Data	8,2,80,12	font=sans-b size=11 fill=#de5a8b
+5509_08	10,3,76,11=at:8,7	New Game	8,2,80,12	font=sans-b size=11 fill=#de5a8b
+5509_42	all=none	©Takahiro Seguchi	0,0,104,16	font=sans-b size=11 fill=#184a94 stroke=1,#bdeeff
+24396_05	20,3,57,34=at:12,20	Slot 1	22,4,54,16	font=sans-b size=14 fill=#ffffff stroke=1,#101010
+24396_05		Slot 2	22,20,54,16	font=sans-b size=14 fill=#737373 stroke=1,#101010
+24396_11	20,3,57,34=at:12,20	Slot 1	22,4,54,16	font=sans-b size=14 fill=#737373 stroke=1,#101010 pal=24396_05
+24396_11		Slot 2	22,20,54,16	font=sans-b size=14 fill=#ffffff stroke=1,#101010
+24396_13	20,3,57,34=at:12,20	Yes	22,4,54,16	font=sans-b size=14 fill=#ffffff stroke=1,#101010 pal=24396_05
+24396_13		No	22,20,54,16	font=sans-b size=14 fill=#737373 stroke=1,#101010
+24396_14	20,3,57,34=at:12,20	Yes	22,4,54,16	font=sans-b size=14 fill=#737373 stroke=1,#101010 pal=24396_05
+24396_14		No	22,20,54,16	font=sans-b size=14 fill=#ffffff stroke=1,#101010
+24396_16	all=none	Ending	0,0,88,16	font=sans-b size=13 fill=#ffffff stroke=1,#101010 pal=24396_15
+62348_00	all=none	BGM Volume	0,0,80,16	font=sans-cond-b size=14 fill=#ffffff stroke=1,#5a5a5a
+62348_03	all=none	SE Volume	0,0,56,16	font=sans-cond-b size=13 fill=#ffffff stroke=1,#5a5a5a xscale=0.92 pal=62348_00
+62348_04	all=none	Voice	0,0,56,16	font=sans-cond-b size=14 fill=#ffffff stroke=1,#5a5a5a pal=62348_00
+62348_08	all=none	Message Speed	0,0,96,16	font=sans-cond-b size=14 fill=#ffffff stroke=1,#de5a8b
+62348_11	all=none	OK	0,0,32,16	font=sans-cond-b size=14 fill=#ffffff stroke=1,#de5a8b
+62348_12	all=none	Vibration	0,0,64,16	font=sans-cond-b size=14 fill=#ffffff stroke=1,#de5a8b
+62348_13	all=none	Choice Color	0,0,96,16	font=sans-cond-b size=14 fill=#ffffff stroke=1,#de5a8b
+65135_10	36,31,122,17=none	Give it another try	34,33,124,14	font=comic size=13 fill=#ffcd6a stroke=1,#292018 align=r

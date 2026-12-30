@@ -158,6 +158,11 @@ local function cheats()
   end
 end
 
+-- Any story scene: --var IDX=64 --var SIZE=<byte_size, word 0 of its script> (index: tbl/units.tsv `order`, -5000 for the finale)
+if IDX ~= nil then
+  SCENE = "idx"
+  SCENES.idx = { boot_target = 0x0114, mode = 0, idx = tonumber(IDX), expect_size = tonumber(SIZE) }
+end
 local cfg = (SCENE ~= nil and SCENE ~= "") and SCENES[SCENE] or nil
 if SCENE ~= nil and SCENE ~= "" and not cfg then
   error("warp.lua: unknown scene " .. tostring(SCENE))
