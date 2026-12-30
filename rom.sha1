@@ -1,2 +1,3 @@
 # SHA-1 of the supported dump, in sha1sum format (`sha1sum -c rom.sha1` works too). One line per file for discs.
-<sha1>  rom/<file>
+ce5ed403d76fac48ad26282a16a67b1f407a0b28  rom/Pandora Max Series Vol. 4 - Catch! Kimochi Sensation (Japan).cue
+5fd66572f631aa930fb55f387a33961d4ef376b8  rom/Pandora Max Series Vol. 4 - Catch! Kimochi Sensation (Japan).bin
