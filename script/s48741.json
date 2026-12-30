@@ -17,7 +17,7 @@
    832
   ],
   "jp": "鍵が、かかってるんだったな…^L",
-  "en": "Oh right, it's locked...",
+  "en": "Oh, right... I need a key.",
   "max": 30,
   "box": "append",
   "status": "done",
@@ -41,7 +41,7 @@
    1632
   ],
   "jp": "^N01の手元に、そんなものはない。^M",
-  "en": "[name] had no such thing on him.[wait]He would have to go and find it somewhere.[wait]He decided to walk around the 1st floor and see if he'd missed anything.",
+  "en": "[name] didn't have a key on him.[wait]He would have to go and find one somewhere.[wait]He decided to walk around the 1st floor and see if he'd missed anything.",
   "max": 34,
   "box": "append",
   "status": "done",

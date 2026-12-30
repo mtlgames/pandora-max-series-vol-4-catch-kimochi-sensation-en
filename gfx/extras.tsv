@@ -27,10 +27,10 @@ img	clear	text	box	style
 25700_03		Play the main story|at least once to|unlock this option.	4,3,96,42	custom=wipe area=5,4,94,40 dark=185 grow=1 how=tex font=sans-cond-b size=11 spacing=1 xscale=0.87 fill=#31415a
 25700_04		Clear the main story|at least once to|unlock this option.	4,3,96,42	custom=wipe area=5,4,94,40 dark=185 grow=1 how=tex font=sans-cond-b size=11 spacing=1 xscale=0.87 fill=#31415a
 25614_02			0,0,1,1	custom=wipe area=2,19,76,32 ink=#628bde tol=45 grow=1
-25614_02		It Starts with	5,19,74,14	font=sans-b size=11 fill=#628bde stroke=1,#ffffff align=l
+25614_02		It Began with	5,19,74,14	font=sans-b size=11 fill=#628bde stroke=1,#ffffff align=l
 25614_02		a Fairy Tale	3,37,74,14	font=sans-b size=11 fill=#628bde stroke=1,#ffffff align=r
 25614_03			0,0,1,1	custom=wipe area=2,19,76,32 ink=#a4731f tol=45 grow=1
-25614_03		It Starts with	5,19,74,14	font=sans-b size=11 fill=#a4731f stroke=1,#fff6de align=l
+25614_03		It Began with	5,19,74,14	font=sans-b size=11 fill=#a4731f stroke=1,#fff6de align=l
 25614_03		a Fairy Tale	3,37,74,14	font=sans-b size=11 fill=#a4731f stroke=1,#fff6de align=r
 25614_04			0,0,1,1	custom=wipe area=2,36,66,44 ink=#6a7341 halo=#ffffff tol=34 grow=1
 25614_04		Legend|of|Oracle	4,34,72,45	font=serif-b size=14 spacing=0 align=l fill=#6a7341 stroke=1,#ffffff

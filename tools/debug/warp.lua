@@ -128,10 +128,25 @@ local SCENES = {
 
 local SCRIPT_SLOTS    = 0x801a71a8  -- op 0x09 sub 1 loaded script pointer table
 
+-- The scenes below name scripts by their Japanese size and place; tools/insert.py lists where the English ones went.
+-- --var JP=1: the disc is the original or the marker build.
+local MOVED = { sizes = {}, refs = {} }
+if not JP then
+  local ok, t = pcall(dofile, ROOT .. "work/moved.lua")
+  if ok then MOVED = t else L.log("WARP no work/moved.lua: " .. tostring(t)) end
+end
+local function same_size(got, want)
+  if got == want then return true end
+  for _, s in ipairs(MOVED.sizes[want] or {}) do
+    if got == s then return true end
+  end
+  return false
+end
+
 local function find_script_in_slots(want_sz)
   for i = 0, 31 do
     local base = r32(SCRIPT_SLOTS + i * 4)
-    if base >= 0x80010000 and base < 0x80200000 and r32(base) == want_sz then
+    if base >= 0x80010000 and base < 0x80200000 and same_size(r32(base), want_sz) then
       return base
     end
   end
@@ -143,7 +158,7 @@ local function find_task_by_size(want_sz)
   local guard = 0
   while cur >= 0x80010000 and cur < 0x80200000 and guard < 32 do
     local base = r32(cur + 0x40)
-    if base >= 0x80010000 and base < 0x80200000 and r32(base) == want_sz then
+    if base >= 0x80010000 and base < 0x80200000 and same_size(r32(base), want_sz) then
       return cur, base
     end
     cur = r32(cur + 0x50)
@@ -190,7 +205,7 @@ L.on_frame(function(n)
       end
       if cfg.dref then
         w32(BOOT_BASE + 0x01ec, 0)
-        w32(BOOT_BASE + 0x01f0, cfg.dref)
+        w32(BOOT_BASE + 0x01f0, MOVED.refs[cfg.dref] or cfg.dref)
       end
       boot_patched = true
       L.log("WARP_BOOT " .. SCENE .. " frame " .. n)

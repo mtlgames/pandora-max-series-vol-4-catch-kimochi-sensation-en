@@ -53,7 +53,7 @@
    1744
   ],
   "jp": "つぶやいて、^N01が戻ろうとした、^m",
-  "en": "So [name] muttered, and he was just about to head back when...",
+  "en": "[name] muttered to himself and was just about to head back when...",
   "max": 34,
   "box": "append",
   "status": "done",
@@ -161,7 +161,7 @@
    4180
   ],
   "jp": "見ると、^m",
-  "en": "He looked and saw a small girl standing there, holding a stack of books piled up higher than her head.[wait]...From where [name] stood, all he could see was books.",
+  "en": "There stood a small girl holding a stack of books piled higher than her head.[wait]...From where [name] stood, all he could see was books.",
   "max": 10,
   "box": "append",
   "status": "done",

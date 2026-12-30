@@ -221,7 +221,7 @@
    4768
   ],
   "jp": "そう考えた^N01は、^m",
-  "en": "So thinking, [name] stayed right where he was. And then...?",
+  "en": "With that in mind, [name] stayed right where he was. And then...?",
   "max": 20,
   "box": "append",
   "status": "done",
@@ -761,7 +761,7 @@
    14132
   ],
   "jp": "^N01は、恐る恐る包みを開いた。^m",
-  "en": "Nervously, [name] opened the package. What emerged was a keychain with a carved wooden doll on it.",
+  "en": "Nervously, [name] opened the package. Inside was a keychain with a carved wooden doll on it.",
   "max": 32,
   "box": "append",
   "status": "done",
@@ -1793,7 +1793,7 @@
    27916
   ],
   "jp": "すみません…趣味じゃない物を、^m",
-  "en": "I'm sorry... Having something that isn't your style pushed on you...... it must be a bother.",
+  "en": "I'm sorry... It must be awful having someone force a gift on you when it's not even your style...",
   "max": 32,
   "box": "append",
   "status": "done",

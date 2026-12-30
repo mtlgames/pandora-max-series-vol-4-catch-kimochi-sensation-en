@@ -71,8 +71,21 @@ def width(text):
     return sum(map(advance, text))
 
 
-def font(block, keyboard=False):
-    """Repack only the bitmap pool. Preserve all custom codes, aliases and non-Latin art."""
+def in_cell(data):
+    """The same letter in the middle of 8 pixels, the width of a name-entry cell (tools/name_entry.py)."""
+    w = data[0] >> 4
+    out, left = bytearray([8 * 16 + 15, data[1]]), (8 - w) // 2
+    for y in range(15):
+        row = data[2 + y * ((w + 3) // 4):][:(w + 3) // 4]
+        px = [0] * left + [row[x // 4] >> (6 - 2 * (x % 4)) & 3 for x in range(w)]
+        px += [0] * (8 - len(px))
+        out += bytes(sum(v << (6 - 2 * i) for i, v in enumerate(px[at:at + 4])) for at in (0, 4))
+    return bytes(out)
+
+
+def font(block, keyboard=False, cells=False):
+    """Repack only the bitmap pool. Preserve all custom codes, aliases and non-Latin art.
+    cells: the name editor's cells are 8 pixels wide."""
     out = bytearray(block)
     pool = bytearray()
     offsets = {}
@@ -87,15 +100,21 @@ def font(block, keyboard=False):
             if p != MISSING:
                 raise ValueError("English range occupied")
             c = chr(32+n)
-            if keyboard and c in fixed:
+            if keyboard and cells:
+                data = in_cell(glyph(c))
+            elif keyboard and c in fixed:
                 # The name editor advances a fixed 16 pixels per letter.
                 struct.pack_into("<I", out, cell, struct.unpack_from("<I",out,8+4*fixed[c])[0])
                 continue
-            data = glyph(c)
+            else:
+                data = glyph(c)
         elif idx in latin and not keyboard:
             data = glyph(latin[idx])
         elif p == MISSING:
             continue
+        elif cells and keyboard and 21 * 191 <= idx < 0x746c // 4 - 2:
+            struct.pack_into("<I", out, cell, MISSING)  # room for the cells' letters: rare kanji (9940 on), which only
+            continue  # the Japanese name conversion shows
         else:
             start = POOL + p
             header = block[start]

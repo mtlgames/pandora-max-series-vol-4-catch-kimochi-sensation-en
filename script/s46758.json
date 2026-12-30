@@ -137,7 +137,7 @@
    5824
   ],
   "jp": "は～い、どちら様ですか？^L",
-  "en": "Cominggg! Who is it, please?",
+  "en": "Coooming! Who is it, please?",
   "max": 26,
   "box": "append",
   "status": "done",
@@ -353,7 +353,7 @@
    10408
   ],
   "jp": "あ、あなたは……！^L",
-  "en": "Y-You are......!",
+  "en": "I-It's you...!",
   "max": 20,
   "box": "append",
   "status": "done",
@@ -377,7 +377,7 @@
    12052
   ],
   "jp": "それから数十分後、^m",
-  "en": "Some tens of minutes later, [name] arrived back in front of his house. By now, it was completely dark out.",
+  "en": "A little while later, [name] arrived back home. By then, it was completely dark out.",
   "max": 20,
   "box": "append",
   "status": "done",

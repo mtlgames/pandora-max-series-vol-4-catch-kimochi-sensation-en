@@ -31,7 +31,7 @@
    2572
   ],
   "jp": "サッカーの試合中、ボールを手で持て^mるポジションは？",
-  "en": "Which soccer position is allowed to hold the ball during a match?",
+  "en": "Which soccer position can legally catch the ball with both hands while it's in play?",
   "max": 52,
   "box": "table",
   "status": "done",
@@ -55,7 +55,7 @@
    2776
   ],
   "jp": "ミッドフィルダー",
-  "en": "Midfield",
+  "en": "Midfielder",
   "max": 16,
   "box": "table",
   "status": "done",
@@ -67,7 +67,7 @@
    2780
   ],
   "jp": "ディフェンス",
-  "en": "Defense",
+  "en": "Defender",
   "max": 12,
   "box": "table",
   "status": "done",
@@ -355,7 +355,7 @@
    2856
   ],
   "jp": "トリプル",
-  "en": "A triple",
+  "en": "A three-pointer",
   "max": 8,
   "box": "table",
   "status": "done",
@@ -451,7 +451,7 @@
    2600
   ],
   "jp": "ボクシングは、通常１ラウンド何分で^m行われる？",
-  "en": "How long is a normal round of boxing?",
+  "en": "How long is a standard round in men's professional boxing?",
   "max": 46,
   "box": "table",
   "status": "done",
@@ -511,7 +511,7 @@
    2604
   ],
   "jp": "巨人長嶋監督が、現役選手を引退する^m時に残した名言は？",
-  "en": "What famous words did Giants manager Nagashima leave behind when he retired as a player?",
+  "en": "What did Shigeo Nagashima famously say when he retired as a baseball player?",
   "max": 54,
   "box": "table",
   "status": "done",
@@ -619,7 +619,7 @@
    2928
   ],
   "jp": "マラソン",
-  "en": "Marathon running",
+  "en": "Running",
   "max": 8,
   "box": "table",
   "status": "done",
@@ -751,7 +751,7 @@
    2620
   ],
   "jp": "ゴルフで、各ホールでの第１打のこと^mを何ショットという？",
-  "en": "In golf, what do you call the first shot on each hole?",
+  "en": "What's the golf term for the stroke that starts each hole?",
   "max": 56,
   "box": "table",
   "status": "done",
@@ -775,7 +775,7 @@
    2968
   ],
   "jp": "ファースト・ショット",
-  "en": "The first shot",
+  "en": "The fairway shot",
   "max": 20,
   "box": "table",
   "status": "done",
@@ -811,7 +811,7 @@
    2624
   ],
   "jp": "カヌーを漕ぐ櫂のことを何という？",
-  "en": "What do you call the thing you row a canoe with?",
+  "en": "What do you normally use to propel a canoe through the water?",
   "max": 32,
   "box": "table",
   "status": "done",
@@ -1135,7 +1135,7 @@
    3064
   ],
   "jp": "得点が２桁を超えた時の状態",
-  "en": "The score has hit double digits",
+  "en": "The score has passed 99",
   "max": 26,
   "box": "table",
   "status": "done",
@@ -1291,7 +1291,7 @@
    2656
   ],
   "jp": "ラグビーでボールを持っている選手に^m体当たりするプレイをなんという？",
-  "en": "In rugby, what do you call throwing yourself at the player who has the ball?",
+  "en": "In rugby, what do you call grabbing the ball carrier and bringing them to the ground?",
   "max": 68,
   "box": "table",
   "status": "done",
@@ -1591,7 +1591,7 @@
    2676
   ],
   "jp": "ハンドボールは１チーム何人で^mプレイするもの？",
-  "en": "How many players are there on a handball team?",
+  "en": "How many players does each handball team have on the court at a time?",
   "max": 46,
   "box": "table",
   "status": "done",
@@ -1651,7 +1651,7 @@
    2680
   ],
   "jp": "サッカーは１チーム何人で^mプレイするもの？",
-  "en": "How many players are there on a soccer team?",
+  "en": "How many players does each soccer team normally field at a time?",
   "max": 42,
   "box": "table",
   "status": "done",
@@ -1891,7 +1891,7 @@
    2696
   ],
   "jp": "ボーリングで左右どちらかの溝に^mボールを落とすことをなんというか？",
-  "en": "In bowling, your ball drops into the channel on the left or right side of the lane. What kind of ball is that?",
+  "en": "In bowling, a shot that rolls into a channel beside the lane is called what kind of ball?",
   "max": 66,
   "box": "table",
   "status": "done",
@@ -1903,7 +1903,7 @@
    3268
   ],
   "jp": "ガーター",
-  "en": "Gutter",
+  "en": "Gutter ball",
   "max": 8,
   "box": "table",
   "status": "done",
@@ -1927,7 +1927,7 @@
    3276
   ],
   "jp": "ガーダー",
-  "en": "Girder",
+  "en": "Girder ball",
   "max": 8,
   "box": "table",
   "status": "done",
@@ -1939,7 +1939,7 @@
    3280
   ],
   "jp": "ガルーダ",
-  "en": "Garuda",
+  "en": "Garuda ball",
   "max": 8,
   "box": "table",
   "status": "done",
@@ -2431,7 +2431,7 @@
    2732
   ],
   "jp": "ゴルフでコースに設置してある池など^mにボールが落ちることをなんという？",
-  "en": "In golf, what do you call it when your ball lands in a pond or other water on the course?",
+  "en": "In golf, what's the traditional term for a pond or similar body of water on the course?",
   "max": 70,
   "box": "table",
   "status": "done",
@@ -2611,7 +2611,7 @@
    2744
   ],
   "jp": "『ラクロス』とはもともと^mどこの国の競技？",
-  "en": "Which country does lacrosse originally come from?",
+  "en": "In which country were the rules of modern lacrosse first drawn up?",
   "max": 42,
   "box": "table",
   "status": "done",
@@ -2671,7 +2671,7 @@
    2748
   ],
   "jp": "オーストラリア生まれのスポーツで^mパンチあり、キックありの^m『ケンカラグビー』の正式名称は？",
-  "en": "What's the real name of 'brawl rugby', the sport born in Australia where punches and kicks fly?",
+  "en": "What's the real name of the sport nicknamed 'brawl rugby', where punches and kicks fly?",
   "max": 92,
   "box": "table",
   "status": "done",
@@ -2683,7 +2683,7 @@
    3476
   ],
   "jp": "オージーフットボール",
-  "en": "Aussie football",
+  "en": "Australian rules football",
   "max": 20,
   "box": "table",
   "status": "done",
@@ -2911,7 +2911,7 @@
    2764
   ],
   "jp": "ゲートボールは１チーム何人で行われるか？",
-  "en": "How many players are there on a gateball team?",
+  "en": "How many players per team are on the court at a time in gateball?",
   "max": 40,
   "box": "table",
   "status": "done",
@@ -2923,7 +2923,7 @@
    3540
   ],
   "jp": "５人",
-  "en": "5 people",
+  "en": "5 players",
   "max": 4,
   "box": "table",
   "status": "done",
@@ -2935,7 +2935,7 @@
    3544
   ],
   "jp": "６人",
-  "en": "6 people",
+  "en": "6 players",
   "max": 4,
   "box": "table",
   "status": "done",
@@ -2959,7 +2959,7 @@
    3552
   ],
   "jp": "８人",
-  "en": "8 people",
+  "en": "8 players",
   "max": 4,
   "box": "table",
   "status": "done",

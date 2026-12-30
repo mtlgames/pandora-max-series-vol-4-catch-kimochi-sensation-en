@@ -61,6 +61,8 @@ def width(line, entry):
 
 
 def width_problems(entry, en):
+    if en and entry["jp"].strip() in ("^N00", "^N01", "[name]", "[family]"):  # one fix would rename him everywhere
+        return ["the game puts the hero's name here itself: leave it empty"]
     px, _ = SIZE[entry["box"]]
     if entry["lines"] == 1:  # the game's own longest names pass the measured plate: 8 characters
         px = max(px, units.width(entry["jp"]), dict(speaker=128, rival=64, item=128).get(entry["box"], 0))
@@ -68,6 +70,8 @@ def width_problems(entry, en):
         return [f"over {32} cells"] if len(en) > 32 else []
     wrapped = units.wrap(en, px)
     out = [f"over {px} pixels: {line!r}" for line in wrapped if units.width(line) > px]
+    if entry["box"] in ("inset", "aside", "choice") and len(wrapped) != entry["jp"].count("[n]") + 1:
+        out.append(f"{len(wrapped)} lines, the menu cursor counts on {entry['jp'].count('[n]') + 1}: " + " / ".join(wrapped))
     if entry["box"] in units.PAGED:
         return out  # layout() turns the page
     count, most = 0, 0

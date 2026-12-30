@@ -90,25 +90,27 @@ def token_width(token):
 
 
 def width(text):
-    """Pixels of one line of tokens and characters."""
+    """Pixels of one line of tokens and characters. The build puts no space between letters (asm/names.asm and
+    insert.tighten), one pixel less than the Japanese game's: the English letters bring their outline."""
     total = sum(token_width(t) for t in TOKEN.findall(text))
     for c in TOKEN.sub("", text):
-        total += english.advance(c) if " " <= c <= "~" else SYMBOLS.get(c, 16)
+        total += (english.advance(c) if " " <= c <= "~" else SYMBOLS.get(c, 16)) - 1
     return total
 
 
-def wrap(text, limit):
-    """Lines of at most `limit` pixels. [n] is a hard break; [wait] ends its line."""
+def wrap(text, limit, used=0):
+    """Lines of at most `limit` pixels, the first one `used` pixels less. [n] is a hard break; [wait] ends its line."""
     out = []
     for para in re.split(r"\[n\]|(?<=\[wait\])", text):
         line = ""
         for word in para.strip().split(" "):
-            if line and width(line + " " + word) > limit:
+            if (line or used) and width(line + " " + word if line else word) > limit - used:
                 out.append(line)
-                line = word
+                line, used = word, 0
             else:
                 line = f"{line} {word}" if line else word
         out.append(line)
+        used = 0
     return out
 
 
@@ -116,10 +118,12 @@ def wrap(text, limit):
 PAGED = {"dialogue", "event", "room"}
 
 
-def pages(text, limit, count):
-    """Wrapped lines of one unit as pages of at most `count`, each a list of lines; [wait] always ends a page."""
+def pages(text, limit, count, x=0, used=0):
+    """Wrapped lines of one unit as pages of at most `count`, each a list of lines; [wait] always ends a page.
+    The first page has `used` lines and `x` pixels taken."""
     out, page = [], []
-    for line in wrap(text, limit):
+    full = count
+    for line in wrap(text, limit, x):
         page.append(line)
         if line.endswith("[wait]"):
             out.append(page)
@@ -127,25 +131,37 @@ def pages(text, limit, count):
     if page:
         out.append(page)
     result = []
+    count = full - used
     for page in out:
         while len(page) > count:
             need = -(-len(page) // count)  # turn at a sentence end when that costs no extra page
             cut = next((n for n in range(count, 0, -1) if re.search(r"[.!?…♥)\"\]]$", page[n - 1])
                         and -(-(len(page) - n) // count) < need), count)
             result.append(page[:cut])
-            page = page[cut:]
+            page, count = page[cut:], full
         result.append(page)
+        count = full
     return result
 
 
-def layout(unit, en, limit):
-    """The stored text of a unit's English: codes back in, wrapped with ^m, turned with ^M where a page is full."""
+def layout(unit, en, limit, start=(0, 0)):
+    """The stored text of a unit's English: codes back in, wrapped with ^m, turned with ^M where a page is full.
+    start: (pixels, line) where the last unit stopped, if this one goes on in the same page."""
+    x, used = start
+    glue = english.advance(" ") if x else 0
+    turn = ""
+    if x and width(wrap(en, limit, x + glue)[0]) == 0:  # not even the first word fits beside the last unit
+        x, used, turn = 0, used + 1, "[n]"
+    gap = " " if x and glue else ""
     if unit["box"] in PAGED:
-        text = [[line.removesuffix("[wait]") for line in page] for page in pages(en, limit, unit["lines"])]
+        if used >= unit["lines"]:
+            x, used, turn, gap = 0, 0, "[wait]", ""
+        text = [[line.removesuffix("[wait]") for line in page]
+                for page in pages(en, limit, unit["lines"], x + glue if x else 0, used)]
         body = "[wait]".join("[n]".join(page) for page in text)
     else:
-        body = "[n]".join(wrap(en, limit)).replace("[wait][n]", "[wait]")
-    return unit["head"] + to_raw(body) + unit["tail"]
+        body = "[n]".join(wrap(en, limit, x + glue if x else 0)).replace("[wait][n]", "[wait]")
+    return unit["head"] + to_raw(turn + gap + body) + unit["tail"]
 
 
 def boxes():

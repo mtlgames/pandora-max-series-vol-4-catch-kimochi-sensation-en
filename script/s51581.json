@@ -29,7 +29,7 @@
    1552
   ],
   "jp": "用事はもう済んだの？^L",
-  "en": "Are you done with your business?",
+  "en": "So, are you done with what you had to do?",
   "max": 22,
   "box": "append",
   "status": "done",
@@ -149,7 +149,7 @@
    2268
   ],
   "jp": "えっ、^Bあれは………^bって、^m",
-  "en": "Oh, [dim]that was.........[/dim] Wait, why do I have to tell YOU?",
+  "en": "Oh, [dim]that was...[/dim] Wait, why do I have to tell YOU?",
   "max": 30,
   "box": "append",
   "status": "done",

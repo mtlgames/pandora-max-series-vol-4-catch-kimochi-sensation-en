@@ -293,7 +293,7 @@
    12164
   ],
   "jp": "無駄口たたいてないで、さっさと^m",
-  "en": "How about you quit yapping and get to your cleaning area!? You're a thousand years too early to bad-mouth the council president!",
+  "en": "How about you quit yapping and get to your cleaning area!? Who do you think you are, bad-mouthing the council president!?",
   "max": 32,
   "box": "append",
   "status": "done",
@@ -665,7 +665,7 @@
    20256
   ],
   "jp": "オレら、この教室の掃除当番だもん。^m",
-  "en": "We're on cleaning duty for this room. Kinda in the way, you makin' a racket in here.",
+  "en": "We're on cleaning duty for this room. Kinda hard to work with you guys makin' all that racket.",
   "max": 36,
   "box": "append",
   "status": "done",
@@ -749,7 +749,7 @@
    21520
   ],
   "jp": "悪いね、^Cffff00瀬戸^C808080サン^L",
-  "en": "Sorry about that, Miss [Cffff00]Seto[/].",
+  "en": "Sorry about that, [Cffff00]Seto[/]-san.",
   "max": 34,
   "box": "append",
   "status": "done",
@@ -1037,7 +1037,7 @@
    26748
   ],
   "jp": "女に手を挙げるなんて、^m",
-  "en": "Raisin' a hand to a girl? Far as the council here's concerned, that's gotta be a crime on par with expulsion.",
+  "en": "Raisin' a hand to a girl? Far as the council here's concerned, that's gotta be enough to get you expelled.",
   "max": 24,
   "box": "append",
   "status": "done",
@@ -1289,7 +1289,7 @@
    31852
   ],
   "jp": "ああ…担任として、^m",
-  "en": "Uh... as your homeroom teacher, it, uh... doesn't seem fair to push all the cleaning onto the boys.",
+  "en": "Uh... as your homeroom teacher, I don't think it's, uh... fair to stick the boys with all the cleaning.",
   "max": 20,
   "box": "append",
   "status": "done",
@@ -2297,7 +2297,7 @@
    63924
   ],
   "jp": "何、いってんだよ！^m",
-  "en": "What're you talking about, dude!? How many people could there be with a weird last name like \"[Cffff00]Kobayashi[/]\"...?",
+  "en": "What're you talking about, dude!? How many families use those weird kanji for '[Cffff00]Kobayashi[/]'...?",
   "max": 20,
   "box": "append",
   "status": "done",
@@ -2549,7 +2549,7 @@
    70604
   ],
   "jp": "何、黙ってんだよ！^m",
-  "en": "What're you clamming up for, dude!? How many people could there be with a weird last name like \"[Cffff00]Kobayashi[/]\"...?",
+  "en": "What're you clamming up for, dude!? How many families use those weird kanji for '[Cffff00]Kobayashi[/]'...?",
   "max": 20,
   "box": "append",
   "status": "done",

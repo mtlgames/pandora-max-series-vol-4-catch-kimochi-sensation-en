@@ -713,7 +713,7 @@
    17200
   ],
   "jp": "そんならさあ、やっぱコイツの家に、^m",
-  "en": "Well, in that case, dude, we've just gotta go to this guy's house!",
+  "en": "Well then, Ayuri-chan, you've just gotta go to his place!",
   "max": 36,
   "box": "append",
   "status": "done",
@@ -1073,7 +1073,7 @@
    24488
   ],
   "jp": "それから数十分後、^m",
-  "en": "A few dozen minutes later, [name] and the others were on their way home.[wait]They'd figured that if they hung around the classroom any longer, the spectators would catch them.",
+  "en": "A little while later, [name] and the others were on their way home.[wait]They'd figured that if they hung around the classroom any longer, the spectators would catch them.",
   "max": 20,
   "box": "append",
   "status": "done",
@@ -1817,7 +1817,7 @@
    44256
   ],
   "jp": "気恥ずかしいので、そっぽを向く^m",
-  "en": "Look away, because it's embarrassing",
+  "en": "Look away, embarrassed",
   "max": 32,
   "box": "append",
   "status": "done",

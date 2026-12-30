@@ -363,7 +363,7 @@
    13716
   ],
   "jp": "保存途中にメモリーカードが抜かれた為^mデータの保存に失敗しました。",
-  "en": "Saving failed because the memory card was removed partway.",
+  "en": "Saving failed because the memory card was removed while saving.",
   "max": 66,
   "box": "direct",
   "status": "done",

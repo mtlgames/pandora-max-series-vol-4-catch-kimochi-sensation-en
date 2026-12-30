@@ -27,10 +27,6 @@ img	clear	text	box	style
 3959_05	all=none	5	0,0,32,16	font=sans-b size=13 fill=#f66a6a stroke=1,#100800
 3959_05		6	32,0,32,16	font=sans-b size=13 fill=#f66a6a stroke=1,#100800
 3959_05		7	64,0,32,16	font=sans-b size=13 fill=#f66a6a stroke=1,#100800
-39077_17			17,0,31,16	custom=scrub ink=button grow=0
-39077_17			65,0,31,16	custom=scrub ink=button grow=0
-39077_17		OK	16,0,32,16	font=sans-cond-b size=13 fill=#4aace6 stroke=1,#292929
-39077_17		Back	64,0,32,16	font=sans-cond-b size=13 fill=#4aace6 stroke=1,#292929
 39077_27	10,5,20,18=inpaint 47,5,20,18=inpaint	Q.	8,6,20,16	font=sans-b size=14 fill=#297b6a stroke=1,#f6f6de align=r
 39077_45	47,15,26,18=inpaint	total	46,16,29,16	font=sans-cond-b size=13 fill=#008bd5 stroke=1,#ffffff
 39077_45	47,44,26,18=inpaint	total	46,45,29,16	font=sans-cond-b size=13 fill=#008bd5 stroke=1,#ffffff

@@ -91,7 +91,7 @@
    2576
   ],
   "jp": "５色のｉＭａｃが出る以前に発売され^mていた、初期型のｉＭａｃの色は何色^mだった？",
-  "en": "What color was the original iMac, the model sold before the five-color iMacs came out?",
+  "en": "What did Apple call the color of[n]the original iMac, before the five[n]new colors came out?",
   "max": 80,
   "box": "table",
   "status": "done",
@@ -1531,7 +1531,7 @@
    2672
   ],
   "jp": "『バーチャルリアリティ』を^m日本語にすると？",
-  "en": "What do you call a computer-made world that feels as if it were real?",
+  "en": "What do you call a computer-generated[n]world you can explore with a headset?",
   "max": 44,
   "box": "table",
   "status": "done",
@@ -1591,7 +1591,7 @@
    2676
   ],
   "jp": "絵や写真などの画像データを^mコンピュータに取り込む装置の^m名前は？",
-  "en": "What is the name of the device that loads image data, such as pictures and photos, into a computer?",
+  "en": "What's the generic name for a device[n]that digitizes printed pictures[n]and photos for a computer?",
   "max": 66,
   "box": "table",
   "status": "done",
@@ -2239,7 +2239,7 @@
    3360
   ],
   "jp": "世界的ハード分解団体",
-  "en": "A global hardware-smashing club",
+  "en": "A global hardware teardown club",
   "max": 20,
   "box": "table",
   "status": "done",
@@ -2527,7 +2527,7 @@
    3436
   ],
   "jp": "電子レンジ",
-  "en": "Electronic oven",
+  "en": "Microwave oven",
   "max": 10,
   "box": "table",
   "status": "done",
@@ -2551,7 +2551,7 @@
    2740
   ],
   "jp": "『プログラム内蔵式^mコンピュータ』を開発した国は？",
-  "en": "Which country developed the 'stored-program computer'?",
+  "en": "Which country built the first[n]computer to run a program stored[n]in electronic memory?",
   "max": 50,
   "box": "table",
   "status": "done",
@@ -2563,7 +2563,7 @@
    3444
   ],
   "jp": "イギリス",
-  "en": "England",
+  "en": "The United Kingdom",
   "max": 8,
   "box": "table",
   "status": "done",
@@ -2671,7 +2671,7 @@
    2748
   ],
   "jp": "多角形を利用した描画で、特に立体の^m表現に使われる技術をなんというか？",
-  "en": "Drawing with many-sided shapes is a technique used especially for 3D objects. What is it called?",
+  "en": "What do you call a flat shape[n]with straight sides used to build[n]3D models in computer graphics?",
   "max": 70,
   "box": "table",
   "status": "done",

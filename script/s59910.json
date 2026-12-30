@@ -1385,7 +1385,7 @@
    31856
   ],
   "jp": "は、はい！^L",
-  "en": "Y-Yes, Master!",
+  "en": "Y-Yes!",
   "max": 12,
   "box": "append",
   "status": "done",
@@ -1409,7 +1409,7 @@
    33216
   ],
   "jp": "今のところは、ごまかせたようだ。^m",
-  "en": "For now, it looked like he'd gotten away with it. [name] let out a secret sigh.",
+  "en": "For now, it looked like he'd gotten away with it. [name] quietly breathed a sigh of relief.",
   "max": 34,
   "box": "append",
   "status": "done",
@@ -1841,7 +1841,7 @@
    43792
   ],
   "jp": "子供だけを置いていくなんて、^m",
-  "en": "For him to go away and leave his child all alone, your father must really trust you.",
+  "en": "Your father must really trust you to leave the two of you here on your own.",
   "max": 30,
   "box": "append",
   "status": "done",
@@ -2453,7 +2453,7 @@
    61072
   ],
   "jp": "^Cffff00しずく^C808080ちゃんだってさ、^m",
-  "en": "C'mon, [Cffff00]Shizuku[/]-chan, even you gotta be a LITTLE aware of this guy, right!?",
+  "en": "C'mon, [Cffff00]Shizuku[/]-chan, you gotta see him as more than a brother sometimes, right!?",
   "max": 40,
   "box": "append",
   "status": "done",
@@ -2501,7 +2501,7 @@
    62292
   ],
   "jp": "はあ？　い、意識ですか…^L",
-  "en": "Pardon? A-Aware, you say...?",
+  "en": "Pardon? M-More than a brother, you say...?",
   "max": 26,
   "box": "append",
   "status": "done",

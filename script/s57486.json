@@ -113,7 +113,7 @@
    1944
   ],
   "jp": "そう思った瞬間、^m",
-  "en": "The instant that thought hit me, I took off running on pure reflex.",
+  "en": "The instant that thought hit [name], he took off running on pure reflex.",
   "max": 18,
   "box": "append",
   "status": "done",
@@ -617,7 +617,7 @@
    14488
   ],
   "jp": "それでは、^m",
-  "en": "Now, I must be hurrying along, so please excuse me here~[wait]You've been ever so helpful~",
+  "en": "Now, I must be hurrying along, so if you'll excuse me~[wait]You've been ever so helpful~",
   "max": 12,
   "box": "append",
   "status": "done",

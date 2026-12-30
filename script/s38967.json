@@ -91,7 +91,7 @@
    2576
   ],
   "jp": "食用の部分が根ではないものはどれ？",
-  "en": "Which of these has an edible part that is NOT a root?",
+  "en": "Which of these vegetables has an[n]edible underground part that is a[n]stem rather than a root?",
   "max": 34,
   "box": "table",
   "status": "done",
@@ -451,7 +451,7 @@
    2600
   ],
   "jp": "花が咲く時期、枝に葉がついている^m植物は次のうちどれ？",
-  "en": "Which of these plants has leaves on its branches while it's in bloom?",
+  "en": "Which of these typically blooms[n]with the previous year's leaves[n]still on its branches?",
   "max": 54,
   "box": "table",
   "status": "done",
@@ -511,7 +511,7 @@
    2604
   ],
   "jp": "防虫剤に使われる『しょうのう』の^mもとになる植物は何？",
-  "en": "Which plant is the source of camphor, which is used in mothballs?",
+  "en": "Which tree produces 'shono', a[n]substance traditionally used in[n]Japan to keep moths out of clothes?",
   "max": 54,
   "box": "table",
   "status": "done",
@@ -751,7 +751,7 @@
    2620
   ],
   "jp": "トンボの幼虫のことをなんて呼ぶ？",
-  "en": "What do you call a dragonfly larva?",
+  "en": "What's the Japanese word for a[n]dragonfly larva?",
   "max": 32,
   "box": "table",
   "status": "done",
@@ -763,7 +763,7 @@
    2964
   ],
   "jp": "ヤゴ",
-  "en": "A nymph",
+  "en": "Yago",
   "max": 4,
   "box": "table",
   "status": "done",
@@ -775,7 +775,7 @@
    2968
   ],
   "jp": "ベゴ",
-  "en": "A lymph",
+  "en": "Bego",
   "max": 4,
   "box": "table",
   "status": "done",
@@ -787,7 +787,7 @@
    2972
   ],
   "jp": "マゴ",
-  "en": "An oomph",
+  "en": "Mago",
   "max": 4,
   "box": "table",
   "status": "done",
@@ -799,7 +799,7 @@
    2976
   ],
   "jp": "ルゴ",
-  "en": "A triumph",
+  "en": "Rugo",
   "max": 4,
   "box": "table",
   "status": "done",
@@ -811,7 +811,7 @@
    2624
   ],
   "jp": "ポケットが無いのはどれ？",
-  "en": "Which of these does NOT have a pocket?",
+  "en": "Which of these has neither a pouch[n]nor a pocket?",
   "max": 24,
   "box": "table",
   "status": "done",
@@ -931,7 +931,7 @@
    2632
   ],
   "jp": "『アメショー』って何の略？",
-  "en": "What is the Japanese word 'Amesho' short for?",
+  "en": "Where does the Japanese term[n]'Amesho' come from?",
   "max": 26,
   "box": "table",
   "status": "done",
@@ -991,7 +991,7 @@
    2636
   ],
   "jp": "海で暮らす動物ラッコは分類上は何の^m仲間か？",
-  "en": "Sea otters live in the ocean. Which animal are they classified as relatives of?",
+  "en": "Which animal belongs to the same[n]family as the sea otter?",
   "max": 44,
   "box": "table",
   "status": "done",
@@ -1411,7 +1411,7 @@
    2664
   ],
   "jp": "次のうち、毒をもつ種が存在しないの^mは？",
-  "en": "Which of these has NO poisonous species?",
+  "en": "Which of these groups has NO[n]poisonous or venomous species?",
   "max": 40,
   "box": "table",
   "status": "done",
@@ -1783,7 +1783,7 @@
    3236
   ],
   "jp": "トキ",
-  "en": "Toki (crested ibis)",
+  "en": "Toki",
   "max": 4,
   "box": "table",
   "status": "done",
@@ -2107,7 +2107,7 @@
    3324
   ],
   "jp": "カイ",
-  "en": "Shellfish",
+  "en": "Clam",
   "max": 4,
   "box": "table",
   "status": "done",
@@ -2371,7 +2371,7 @@
    2728
   ],
   "jp": "夏の朝に咲く花の名前は？",
-  "en": "What's the name of the flower that blooms on summer mornings?",
+  "en": "Which summer flower is called[n]'asagao' in Japanese?",
   "max": 24,
   "box": "table",
   "status": "done",
@@ -2803,7 +2803,7 @@
    3508
   ],
   "jp": "舌の形が人間と同じ為",
-  "en": "Their tongues are shaped like ours",
+  "en": "They shape sounds with their tongues",
   "max": 20,
   "box": "table",
   "status": "done",
@@ -2887,7 +2887,7 @@
    3532
   ],
   "jp": "ハリツキザメ",
-  "en": "Clingy shark",
+  "en": "Clingfish",
   "max": 12,
   "box": "table",
   "status": "done",
@@ -2935,7 +2935,7 @@
    3544
   ],
   "jp": "アゲハチョウ",
-  "en": "Swallowtail butterfly",
+  "en": "Chinese swallowtail butterfly",
   "max": 12,
   "box": "table",
   "status": "done",
@@ -2959,7 +2959,7 @@
    3552
   ],
   "jp": "カラスアゲハ",
-  "en": "Black swallowtail butterfly",
+  "en": "Common peacock butterfly",
   "max": 12,
   "box": "table",
   "status": "done",
@@ -2971,7 +2971,7 @@
    2768
   ],
   "jp": "世界最大といわれている蛇は？",
-  "en": "Which snake is said to be the biggest in the world?",
+  "en": "Which snake is the heaviest[n]in the world?",
   "max": 28,
   "box": "table",
   "status": "done",
@@ -2995,7 +2995,7 @@
    3560
   ],
   "jp": "バイソン",
-  "en": "Bison",
+  "en": "Bullsnake",
   "max": 8,
   "box": "table",
   "status": "done",

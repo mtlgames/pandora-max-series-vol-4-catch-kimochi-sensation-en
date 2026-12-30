@@ -165,7 +165,7 @@
   "id": "s58333_19d2c",
   "ptr": [],
   "jp": "方向キーの上下左右入力でカーソルを^m動かし○ボタンで決定します。^mジャンルセレクトウインドウの一番右下を^m選択するとジャンルの決定がランダムと^mなります。^mジャンルに見合った問題が出題されます。",
-  "en": "Move the cursor with up, down, left and right on the directional buttons, and confirm with the ○ button. If you choose the bottom right corner of the genre select window, the genre is picked at random. You will be asked a question from that genre.",
+  "en": "Move the cursor with the directional buttons and confirm with the ○ button. Choose the bottom right corner of the genre select window to pick a genre at random. Your opponent will be asked a question from that genre.",
   "max": 194,
   "box": "literal",
   "status": "done",

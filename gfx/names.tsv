@@ -13,9 +13,10 @@ img	clear	text	box	style
 57273_07		:Delete	98,1,42,16	custom=panel tex=57273_05:64,12,64,16 bg=#94e641,#bdee73,#94de41,#94de39,#00a400,#ffa46a,#835239 area=95,0,40,18 font=sans-b size=12 fill=#fffff6 stroke=1,#202020 align=l
 57273_07		:Move Cursor	47,17,90,15	custom=panel tex=57273_05:64,12,64,16 bg=#94e641,#bdee73,#94de41,#94de39,#00a400,#ffa46a,#835239 area=45,16,95,17 font=sans-b size=12 fill=#fffff6 stroke=1,#202020 align=l
 57273_07		:Default	73,32,66,14	custom=panel tex=57273_05:64,12,64,16 bg=#94e641,#bdee73,#94de41,#94de39,#00a400,#ffa46a,#835239 area=68,31,76,14 font=sans-b size=12 fill=#fffff6 stroke=1,#202020 align=l
-57273_08		:Convert	28,2,70,16	custom=panel tex=57273_05:64,12,64,16 bg=#94e641,#bdee73,#94de41,#94de39,#00a400,#ffa46a,#835239 area=24,0,40,16 font=sans-b size=12 fill=#fffff6 stroke=1,#202020 align=l
+# Convert and Character Type are gone: the English board has one page (tools/name_entry.py)
+57273_08			0,0,16,16	custom=panel tex=57273_05:64,12,64,16 bg=#94e641,#bdee73,#94de41,#94de39,#ffa46a,#835239 area=0,0,64,16 font=sans-b size=12 fill=#fffff6 stroke=1,#202020 align=l
 57273_08		:Confirm	61,32,70,14	custom=panel tex=57273_05:64,12,64,16 bg=#94e641,#bdee73,#94de41,#94de39,#00a400,#ffa46a,#835239 area=0,29,6,16;57,29,40,16 font=sans-b size=12 fill=#fffff6 stroke=1,#202020 align=l
-57273_08		:Character Type	46,18,92,15	custom=panel tex=57273_05:64,12,64,16 bg=#94e641,#bdee73,#94de41,#94de39,#00a400,#ffa46a,#835239 area=45,16,76,17 font=sans-b size=12 fill=#fffff6 stroke=1,#202020 align=l
+57273_08			0,16,16,16	custom=panel tex=57273_05:64,12,64,16 bg=#94e641,#bdee73,#94de41,#94de39,#ffa46a,#835239 area=0,16,45,15;45,16,76,17 font=sans-b size=12 fill=#fffff6 stroke=1,#202020 align=l
 57273_19		Please enter the main|character's name.	10,24,180,52	custom=panel tex=57273_19:16,8,168,22 bg=#cdacf6,#debdf6,#c59cf6,#f6cdff,#bd8bf6,#bd8bee font=sans-b size=13 fill=#ffffff stroke=1,#080808 stroke2=1,#105294 spacing=10 area=8,22,188,60
 57273_20		That name is invalid.|Please enter a valid name.	10,24,180,52	custom=panel tex=57273_19:16,8,168,22 bg=#cdacf6,#debdf6,#c59cf6,#f6cdff,#bd8bf6,#bd8bee font=sans-b size=13 fill=#ffffff stroke=1,#080808 stroke2=1,#105294 spacing=10 area=8,22,188,60
 57321_01	all=none	Convert	0,0,64,24	pal=57321_06 font=sans-b size=14 fill=#c5204a stroke=2,#ffffff

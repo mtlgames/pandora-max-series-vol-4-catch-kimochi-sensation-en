@@ -209,7 +209,7 @@
    12420
   ],
   "jp": "オレが飼おうか？^m飼ってくれる人を探そう^mかわいそうだけど^m　放っておくしかないね",
-  "en": "Should I keep him?[n]Let's find an owner[n]Sad, but let him be",
+  "en": "Should I keep him?[n]Let's find an owner[n]Poor guy. We'll have to[n]leave him here",
   "max": 82,
   "box": "table",
   "status": "done",
@@ -473,7 +473,7 @@
    12508
   ],
   "jp": "元気なのはいいけど^m飼い主さんを、^m心配させるなよ。^S^mわかった…？",
-  "en": "Pep's a good thing, but don't make your owner worry.[sync][n]Got it...?",
+  "en": "It's great you've got so much energy, but don't worry your owner.[sync][n]Got it...?",
   "max": 68,
   "box": "table",
   "status": "done",
@@ -533,7 +533,7 @@
    12528
   ],
   "jp": "…本当によかった",
-  "en": "...I'm really glad.",
+  "en": "...Mako's so glad.",
   "max": 16,
   "box": "table",
   "status": "done",

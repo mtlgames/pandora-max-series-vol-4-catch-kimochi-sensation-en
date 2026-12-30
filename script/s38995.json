@@ -211,7 +211,7 @@
    2584
   ],
   "jp": "病院内で医療器具等を通じて^m他の患者に感染する事を^mなんというか？",
-  "en": "What is it called when one patient infects another inside a hospital, through medical equipment and the like?",
+  "en": "What do you call an illness caught from another patient through contaminated equipment during a hospital stay?",
   "max": 66,
   "box": "table",
   "status": "done",
@@ -235,7 +235,7 @@
    2872
   ],
   "jp": "院内病",
-  "en": "Indoor disease",
+  "en": "Ward disease",
   "max": 6,
   "box": "table",
   "status": "done",
@@ -247,7 +247,7 @@
    2876
   ],
   "jp": "ホスピタルシック",
-  "en": "Hospital sick",
+  "en": "Hospital sickness",
   "max": 16,
   "box": "table",
   "status": "done",
@@ -835,7 +835,7 @@
    3032
   ],
   "jp": "麻痺薬",
-  "en": "Numbing drug",
+  "en": "Paralytic",
   "max": 6,
   "box": "table",
   "status": "done",
@@ -919,7 +919,7 @@
    3056
   ],
   "jp": "睡眠薬",
-  "en": "One that puts you to sleep",
+  "en": "One used solely to induce sleep",
   "max": 6,
   "box": "table",
   "status": "done",
@@ -1051,7 +1051,7 @@
    2640
   ],
   "jp": "『乳幼児突然死症候群』を指す略称は^m次の内どれ？",
-  "en": "Which of these is the abbreviation for \"sudden infant death syndrome\"?",
+  "en": "Which abbreviation refers to the sudden, unexplained death of a baby under one year old?",
   "max": 48,
   "box": "table",
   "status": "done",
@@ -1200,7 +1200,7 @@
    3144
   ],
   "jp": "蝿",
-  "en": "Fly",
+  "en": "Housefly",
   "max": 2,
   "box": "table",
   "status": "done",
@@ -1224,7 +1224,7 @@
    3152
   ],
   "jp": "犬",
-  "en": "Dogs",
+  "en": "Dog",
   "max": 2,
   "box": "table",
   "status": "done",
@@ -1524,7 +1524,7 @@
    3232
   ],
   "jp": "スペシウム",
-  "en": "Specium",
+  "en": "Spacium",
   "max": 10,
   "box": "table",
   "status": "done",
@@ -1764,7 +1764,7 @@
    3296
   ],
   "jp": "シロクログマ",
-  "en": "Shirokuroguma (white-black bear)",
+  "en": "Black-and-white bear",
   "max": 12,
   "box": "table",
   "status": "done",
@@ -2160,7 +2160,7 @@
    3400
   ],
   "jp": "風病",
-  "en": "Wind disease",
+  "en": "Rubellitis",
   "max": 4,
   "box": "table",
   "status": "done",
@@ -2172,7 +2172,7 @@
    3404
   ],
   "jp": "赤風",
-  "en": "Red wind",
+  "en": "Rubellosis",
   "max": 4,
   "box": "table",
   "status": "done",
@@ -2184,7 +2184,7 @@
    3408
   ],
   "jp": "風熱",
-  "en": "Wind fever",
+  "en": "Rubelloma",
   "max": 4,
   "box": "table",
   "status": "done",
@@ -2196,7 +2196,7 @@
    2720
   ],
   "jp": "フグ中毒の原因である毒素の名前は？",
-  "en": "What is the name of the toxin behind blowfish poisoning?",
+  "en": "Which compound causes blowfish poisoning?",
   "max": 34,
   "box": "table",
   "status": "done",
@@ -2220,7 +2220,7 @@
    3416
   ],
   "jp": "テトロトコロテン",
-  "en": "Tetrotokoroten",
+  "en": "Tetrodoughnut",
   "max": 16,
   "box": "table",
   "status": "done",
@@ -2633,7 +2633,7 @@
    3524
   ],
   "jp": "医療用の針と糸で縫合",
-  "en": "Sew it with surgical thread",
+  "en": "Sew it with surgical needle and thread",
   "max": 20,
   "box": "table",
   "status": "done",
@@ -2645,7 +2645,7 @@
    3528
   ],
   "jp": "医療用はんだごてで溶接",
-  "en": "Weld it with surgical solder",
+  "en": "Weld it with a medical soldering iron",
   "max": 22,
   "box": "table",
   "status": "done",
@@ -2743,7 +2743,7 @@
    2800
   ],
   "jp": "夢を手がかりとして深層の自我を^m明らかにする精神分析の方法とは？",
-  "en": "Which method of psychoanalysis uses dreams as clues to bring the deepest self to light?",
+  "en": "Which psychoanalytic method explores the unconscious through the scenes you remember on waking?",
   "max": 64,
   "box": "table",
   "status": "done",
@@ -2804,7 +2804,7 @@
    2804
   ],
   "jp": "心理療法を英語でいうとなんという？",
-  "en": "What is the medical term for treating people by psychological means?",
+  "en": "What is the medical term for treating emotional problems through methods such as counseling?",
   "max": 34,
   "box": "table",
   "status": "done",
@@ -2852,7 +2852,7 @@
    3584
   ],
   "jp": "サイコロ・セラピー",
-  "en": "Cyclotherapy",
+  "en": "Dice-o-therapy",
   "max": 18,
   "box": "table",
   "status": "done",
@@ -2865,7 +2865,7 @@
    2808
   ],
   "jp": "インフルエンザのワクチンを作るのに^m使用される原料は？",
-  "en": "What is used as an ingredient to make influenza vaccine?",
+  "en": "What is traditionally used to grow the virus for flu vaccines?",
   "max": 54,
   "box": "table",
   "status": "done",

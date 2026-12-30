@@ -53,7 +53,7 @@
    2480
   ],
   "jp": "ぶっきらぼうな返事になるのは^m",
-  "en": "Nobody could blame him for sounding curt.[wait]But the voice that came leaping into the sulky [name]'s ear was one he knew very well.",
+  "en": "Nobody could blame him for sounding curt.[wait]Still annoyed, [name] heard a very familiar voice on the other end.",
   "max": 30,
   "box": "append",
   "status": "done",
@@ -233,7 +233,7 @@
    4296
   ],
   "jp": "どうした？^m",
-  "en": "What's wrong? Were you lonely without your father's voice?",
+  "en": "What's the matter? Miss hearing your old man's voice?",
   "max": 12,
   "box": "append",
   "status": "done",
@@ -1121,7 +1121,7 @@
    15304
   ],
   "jp": "安心しろ！^m",
-  "en": "Don't you worry! If you get expelled, I'll put you to work in my business as the second generation!",
+  "en": "Don't you worry! If they kick you out, you can come work with me! I'll train you to take over the business!",
   "max": 12,
   "box": "append",
   "status": "done",
@@ -1301,7 +1301,7 @@
    16380
   ],
   "jp": "……ふーん。^m",
-  "en": "......Huh. In that case, kick and struggle till you're satisfied! I'll come and pick up your bones after. That's a parent's duty!",
+  "en": "...Huh. Then fight till you've got nothin' left! If you crash and burn, I'll pick up the pieces. That's what dads are for!",
   "max": 14,
   "box": "append",
   "status": "done",
@@ -1781,7 +1781,7 @@
    24284
   ],
   "jp": "電話の内容を知らない^Cffff00しずく^C808080には、^m",
-  "en": "[Cffff00]Shizuku[/] knew nothing of the phone call, so she had no idea why [name] was suddenly in such good spirits.[wait]But she must have sensed something in her own way. She gave him a bright smile.",
+  "en": "[Cffff00]Shizuku[/] didn't know what they'd talked about, so she had no idea why [name] was suddenly in such good spirits.[wait]But she must have sensed something in her own way. She gave him a bright smile.",
   "max": 50,
   "box": "append",
   "status": "done",

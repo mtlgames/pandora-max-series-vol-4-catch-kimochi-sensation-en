@@ -413,7 +413,7 @@
    9452
   ],
   "jp": "そうなんだ、よかった！^m",
-  "en": "Oh, good! We're the only two who applied to this high school, aren't we?",
+  "en": "Oh, good! We're the only two from our junior high who applied here, right?",
   "max": 24,
   "box": "append",
   "status": "done",
@@ -653,7 +653,7 @@
    14960
   ],
   "jp": "受験番号は何番なの？^L",
-  "en": "What's your examinee number?",
+  "en": "What's your exam number?",
   "max": 22,
   "box": "append",
   "status": "done",
@@ -725,7 +725,7 @@
    16096
   ],
   "jp": "^Cffff00本間^C808080さんは楽勝だぜ。^M",
-  "en": "[Cffff00]Honma[/]-san's a shoo-in.[wait]I mean, she's the perfect honor student: top marks and total pulkritood. The problem here is me[gloom][wait]I can't even remember how you spell \"pulkritood\"...[wait]And the reason a guy like me pushed his luck and applied to this school[wait]is that I heard [Cffff00]Honma[/]-san was applying.[wait]......Not that I'd ever tell anybody that, of course.",
+  "en": "[Cffff00]Honma[/]-san's a shoo-in.[wait]I mean, she's the perfect honor student. Straight A's and drop-dead gorjus. The problem here is me[gloom][wait]I can't even remember how you spell \"gorjus\"...[wait]And the reason a guy like me pushed his luck and applied to this school[wait]is that I heard [Cffff00]Honma[/]-san was applying.[wait]...Not that I'd ever tell anybody that, of course.",
   "max": 38,
   "box": "append",
   "status": "done",
@@ -1949,7 +1949,7 @@
    34520
   ],
   "jp": "だって……今、^m",
-  "en": "Well...... just now, you looked like it was a huge bother... ......Did you hate the idea that much?",
+  "en": "Well... you just looked so put out when I asked... Did you hate the idea that much?",
   "max": 16,
   "box": "append",
   "status": "done",

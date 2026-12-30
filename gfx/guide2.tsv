@@ -127,7 +127,7 @@ img	clear	text	box	style
 63169_01	all=none	The scenario changes depending on whether you have 'just one', 'just two', or 'all three'.	8,7,230,0	custom=page from=0 end=3
 63169_02	all=none	Like the item 'Shogo's Lighter', there is an item called the 'Midori Doll'. It's about as important to the story as the lighter. You can get it outside the mansion from Day 3 on.	8,7,230,0	custom=page from=0 end=6
 63169_03	all=none	After the scene where the hero is attacked at the mansion's front door, try chasing the culprit (the attacker)!|That will bring many mysteries about the dolls to light.	8,7,230,0	custom=page from=0 end=6
-63169_04	all=none	The cigarettes never turn up, but you can get the lighter as an item.|You'll find it lying in old man Sakura's... room.	8,7,230,0	custom=page from=0 end=5
+63169_04	all=none	The cigarettes never turn up, but you can get the lighter as an item.|You'll find it lying in Old Man Sakura's... room.	8,7,230,0	custom=page from=0 end=5
 63169_05	all=none	Before dinner on Day 1, pick 'Explore the mansion'.|Go into the [Toilet] then, and you'll get the item 'Handkerchief'.	0,7,238,0	custom=page from=0 end=4
 63169_06	all=none	They're items that convert over to future Pandora MAX Series games.|Which title they carry over to is...|...a secret!	0,7,238,0	custom=page from=0 end=4
 63169_07	all=none	There are two, 'Tell her about the mummy' and 'Tell her about Endo'. They branch on whether or not the hero thinks [the mummy = Endo].	8,7,230,0	custom=page from=0 end=5

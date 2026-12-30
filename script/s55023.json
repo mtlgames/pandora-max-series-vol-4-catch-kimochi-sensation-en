@@ -185,7 +185,7 @@
    7240
   ],
   "jp": "は、はい^C00ffff；^C808080^mい、いいえ^C00ffff；^C808080",
-  "en": "Y-Yes[gloom] I-I mean, no[gloom]",
+  "en": "Y-Yes[gloom][n]N-No[gloom]",
   "max": 56,
   "box": "table",
   "status": "done",

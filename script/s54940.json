@@ -65,7 +65,7 @@
    13276
   ],
   "jp": "がんばってね^m手伝おうか？",
-  "en": "Good luck with that[n]Want some help?",
+  "en": "Good luck![n]Want some help?",
   "max": 26,
   "box": "table",
   "status": "done",
@@ -317,7 +317,7 @@
    13360
   ],
   "jp": "おかしなご主人様。^mそれじゃ、わたし、^m先に帰ってますね",
-  "en": "You are a funny one, Master. Well, I shall go on ahead home.",
+  "en": "You are a funny one, Master. Well, I shall go home ahead of you.",
   "max": 56,
   "box": "table",
   "status": "done",
@@ -353,7 +353,7 @@
    13372
   ],
   "jp": "せ、生徒会長…！？^mこんなやつに会うなんて^mついてないぜ…^C00ffff◇^C808080",
-  "en": "The student council president!? Of all the rotten luck...[sweat]",
+  "en": "Th-The student council president!? Of all the rotten luck...[sweat]",
   "max": 76,
   "box": "table",
   "status": "done",
@@ -629,7 +629,7 @@
    13464
   ],
   "jp": "がんばれよ^m手伝おうか？",
-  "en": "Good luck with that[n]Want some help?",
+  "en": "Do your best![n]Want some help?",
   "max": 24,
   "box": "table",
   "status": "done",
@@ -785,7 +785,7 @@
    13516
   ],
   "jp": "では、ご主人様。^mわたしは、^m先に戻ってますね",
-  "en": "Well then, Master, I shall go on ahead home.",
+  "en": "Well then, Master, I shall go home ahead of you.",
   "max": 46,
   "box": "table",
   "status": "done",

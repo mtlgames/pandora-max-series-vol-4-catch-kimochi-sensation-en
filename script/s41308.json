@@ -53,7 +53,7 @@
    3132
   ],
   "jp": "買ってきたコンビニ弁当を前に、^m",
-  "en": "With the convenience store boxed lunch he'd bought sitting in front of him, [name] heaved his umpteenth sigh.",
+  "en": "Staring at the bento he'd picked up at the convenience store, [name] sighed for the umpteenth time.",
   "max": 32,
   "box": "append",
   "status": "done",
@@ -137,7 +137,7 @@
    5160
   ],
   "jp": "買ってきたお弁当じゃ、^m",
-  "en": "Does a store-bought lunch not whet your appetite? Perhaps I should cook something for you after all.",
+  "en": "Does a store-bought meal not whet your appetite? Perhaps I should cook something for you after all.",
   "max": 24,
   "box": "append",
   "status": "done",
@@ -281,7 +281,7 @@
    6956
   ],
   "jp": "そういえば、コイツの使う妙な技。^m",
-  "en": "Come to think of it, there are those weird moves she's got. If I used them right, they might come in handy.[wait]......No, wait a sec. It's also a fact that in just a few days, I've been a victim of her airheadedness more times than I can stand.[wait]And with the kind of power she's got... when she messes up, the damage is no joke......",
+  "en": "Come to think of it, those weird moves of hers might come in handy if we used 'em right.[wait]...Wait a sec. It's only been a few days, and I've already lost count of how many times she's goofed up and I've paid for it.[wait]And with the kind of power she's got... when she messes up, the damage is no joke...",
   "max": 34,
   "box": "append",
   "status": "done",

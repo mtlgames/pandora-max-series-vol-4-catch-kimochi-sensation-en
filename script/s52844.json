@@ -761,7 +761,7 @@
    13160
   ],
   "jp": "お弁当です。^m",
-  "en": "It's a bento. There's nothing very special in it, but I made sure to make plenty...",
+  "en": "It's a bento. There's nothing very special in it, but I made plenty...",
   "max": 14,
   "box": "append",
   "status": "done",
@@ -977,7 +977,7 @@
    17352
   ],
   "jp": "軽い音を立てて、^m",
-  "en": "With a light click, the lid of the basket opened.[wait]A delicious smell wafted out all around, and a whole array of colorful dishes leapt to [name]'s eyes.",
+  "en": "With a light click, the lid of the basket opened.[wait]A delicious smell wafted out, and a whole array of colorful dishes caught [name]'s eye.",
   "max": 18,
   "box": "append",
   "status": "done",
@@ -1733,7 +1733,7 @@
    29588
   ],
   "jp": "アルバイト？^m",
-  "en": "A part-time job? My dad did......?",
+  "en": "A part-time job? My dad...?",
   "max": 14,
   "box": "append",
   "status": "done",
@@ -1805,7 +1805,7 @@
    29956
   ],
   "jp": "はあ…そうですか^L",
-  "en": "Uh-huh... If you say so.",
+  "en": "Oh... I see.",
   "max": 18,
   "box": "append",
   "status": "done",
