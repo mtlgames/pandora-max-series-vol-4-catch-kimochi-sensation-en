@@ -1,0 +1,223 @@
+[
+ {
+  "id": "s47591_00304",
+  "ptr": [
+   792
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s47591_00528",
+  "ptr": [
+   1308
+  ],
+  "jp": "^N01は、屋上へやってきた^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47591_0066c",
+  "ptr": [
+   1664
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s47591_0086c",
+  "ptr": [
+   2064
+  ],
+  "jp": "寝転んでみる^m",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47591_0087c",
+  "ptr": [
+   2148
+  ],
+  "jp": "^C808080",
+  "en": "",
+  "max": 8,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s47591_00888",
+  "ptr": [
+   2132
+  ],
+  "jp": "^Cff8000",
+  "en": "",
+  "max": 8,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s47591_0094c",
+  "ptr": [
+   2288
+  ],
+  "jp": "校庭を見下ろしてみる^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47591_00964",
+  "ptr": [
+   2372
+  ],
+  "jp": "^C808080",
+  "en": "",
+  "max": 8,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s47591_00970",
+  "ptr": [
+   2356
+  ],
+  "jp": "^Cff8000",
+  "en": "",
+  "max": 8,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s47591_00a34",
+  "ptr": [
+   2520
+  ],
+  "jp": "給水塔の上に上がる^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47591_00a4c",
+  "ptr": [
+   2604
+  ],
+  "jp": "^C808080",
+  "en": "",
+  "max": 8,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s47591_00a58",
+  "ptr": [
+   2588
+  ],
+  "jp": "^Cff8000",
+  "en": "",
+  "max": 8,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s47591_00b1c",
+  "ptr": [
+   2752
+  ],
+  "jp": "何もしないで戻る^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s47591_00b30",
+  "ptr": [
+   2836
+  ],
+  "jp": "^C808080",
+  "en": "",
+  "max": 8,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s47591_00b3c",
+  "ptr": [
+   2820
+  ],
+  "jp": "^Cff8000",
+  "en": "",
+  "max": 8,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s47591_04588",
+  "ptr": [
+   1548,
+   1624,
+   1660,
+   2060,
+   2128,
+   2144,
+   2284,
+   2352,
+   2368,
+   2516,
+   2584,
+   2600,
+   2748,
+   2816,
+   2832
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 320,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s47591_05190",
+  "ptr": [
+   684,
+   752,
+   788,
+   1304
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 2056,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ }
+]

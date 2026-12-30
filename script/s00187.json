@@ -1,0 +1,8751 @@
+[
+ {
+  "id": "s00187_00358",
+  "ptr": [
+   868
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0039c",
+  "ptr": [
+   912
+  ],
+  "jp": "^Cffff60ナレーション^Cffffff^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_003d0",
+  "ptr": [
+   964
+  ],
+  "jp": "「ここは、世界のどこかにある、^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_00408",
+  "ptr": [
+   1020
+  ],
+  "jp": "地図にない場所、ごちゃ村です。^M",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_00440",
+  "ptr": [
+   1076
+  ],
+  "jp": "ごちゃ村は、平和でのどかです。^M",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_00478",
+  "ptr": [
+   1132
+  ],
+  "jp": "チルちゃんと、仲良しのケロッパは^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_004b0",
+  "ptr": [
+   1188
+  ],
+  "jp": "今日も元気に遊んでいます^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_005c8",
+  "ptr": [
+   1492
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0060c",
+  "ptr": [
+   1536
+  ],
+  "jp": "あっ、うわさをすれば、さっそく^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_00644",
+  "ptr": [
+   1592
+  ],
+  "jp": "チルちゃんとケロッパが^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_00674",
+  "ptr": [
+   1640
+  ],
+  "jp": "やってきました」^L",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_00784",
+  "ptr": [
+   1936
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_007c8",
+  "ptr": [
+   1980
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_007f4",
+  "ptr": [
+   2024
+  ],
+  "jp": "「私ね、つくづく思うの。^M",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_00824",
+  "ptr": [
+   2072
+  ],
+  "jp": "湖があって川がある。^M",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_00850",
+  "ptr": [
+   2116
+  ],
+  "jp": "川があって海がある。^M",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0087c",
+  "ptr": [
+   2160
+  ],
+  "jp": "で、そこに棲息している魚が^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_008b0",
+  "ptr": [
+   2212
+  ],
+  "jp": "いるじゃあない。^M",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_008d8",
+  "ptr": [
+   2252
+  ],
+  "jp": "聞いてる、ケロッパ？」^L",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_009f0",
+  "ptr": [
+   2556
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_00a34",
+  "ptr": [
+   2600
+  ],
+  "jp": "^Cffff60ケロッパ^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_00a64",
+  "ptr": [
+   2648
+  ],
+  "jp": "「んももももも」^L",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_00b74",
+  "ptr": [
+   2944
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_00bb8",
+  "ptr": [
+   2988
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_00be4",
+  "ptr": [
+   3032
+  ],
+  "jp": "「でさ、川に棲んでる連中も^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_00c18",
+  "ptr": [
+   3084
+  ],
+  "jp": "海に棲んでる連中も、それぞれの^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_00c50",
+  "ptr": [
+   3140
+  ],
+  "jp": "テリトリーっちゅーものがあるのよ。^M",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_00c8c",
+  "ptr": [
+   3200
+  ],
+  "jp": "まー、縄張りって奴ね」^L",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_00da4",
+  "ptr": [
+   3504
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_00de8",
+  "ptr": [
+   3548
+  ],
+  "jp": "^Cffff60ケロッパ^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_00e18",
+  "ptr": [
+   3596
+  ],
+  "jp": "「んもももももももも」^L",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_00f30",
+  "ptr": [
+   3900
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_00f74",
+  "ptr": [
+   3944
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_00fa0",
+  "ptr": [
+   3988
+  ],
+  "jp": "「そこで、私は不思議に思いました。^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_00fdc",
+  "ptr": [
+   4048
+  ],
+  "jp": "川魚って、なんで海に行かないのか？^M",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_01018",
+  "ptr": [
+   4108
+  ],
+  "jp": "だって、川と海はつながっている^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_01050",
+  "ptr": [
+   4164
+  ],
+  "jp": "わけでしょ。だから、川を泳ぐ魚は^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_01088",
+  "ptr": [
+   4220
+  ],
+  "jp": "自然と海に行きついちゃうでしょ。^M",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_010c0",
+  "ptr": [
+   4276
+  ],
+  "jp": "なんで、フナもコイもナマズも^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_010f4",
+  "ptr": [
+   4328
+  ],
+  "jp": "ドジョウもウナギもタニシも^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_01128",
+  "ptr": [
+   4380
+  ],
+  "jp": "海に行かないのよ。謎でしょ」^L",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_01244",
+  "ptr": [
+   4688
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_01288",
+  "ptr": [
+   4732
+  ],
+  "jp": "^Cffff60ケロッパ^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_012b8",
+  "ptr": [
+   4780
+  ],
+  "jp": "「んーーーーももももももも」^L",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_013d4",
+  "ptr": [
+   5088
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_01418",
+  "ptr": [
+   5132
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_01444",
+  "ptr": [
+   5176
+  ],
+  "jp": "「んーーーっふっふっふっふ^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_01560",
+  "ptr": [
+   5484
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_015a4",
+  "ptr": [
+   5528
+  ],
+  "jp": "そうね、海の水は塩っ辛いものね。^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_015dc",
+  "ptr": [
+   5584
+  ],
+  "jp": "川の魚は甘党なのよ。^M",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_01608",
+  "ptr": [
+   5628
+  ],
+  "jp": "だから、しょっぱいのがだめ。^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0163c",
+  "ptr": [
+   5680
+  ],
+  "jp": "あんた、そう言ってんのね。^M",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_01670",
+  "ptr": [
+   5732
+  ],
+  "jp": "んー、んー、わかる、わかるわ。^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_016a8",
+  "ptr": [
+   5788
+  ],
+  "jp": "そこまでは、私もわかるわよ。^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_016dc",
+  "ptr": [
+   5840
+  ],
+  "jp": "じゃあさ、川と海の境目ってどこよ」^L",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_01800",
+  "ptr": [
+   6156
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_01844",
+  "ptr": [
+   6200
+  ],
+  "jp": "^Cffff60ケロッパ^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_01874",
+  "ptr": [
+   6248
+  ],
+  "jp": "「んもも」^L",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_01980",
+  "ptr": [
+   6540
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_019c4",
+  "ptr": [
+   6584
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_019f0",
+  "ptr": [
+   6628
+  ],
+  "jp": "「そんなこと言われたって、^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_01a24",
+  "ptr": [
+   6680
+  ],
+  "jp": "確かめられないじゃないのさ。^M",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_01a58",
+  "ptr": [
+   6732
+  ],
+  "jp": "川と海がつながっているってことは、^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_01a94",
+  "ptr": [
+   6792
+  ],
+  "jp": "徐々に水がしょっぱくなるのか、^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_01acc",
+  "ptr": [
+   6848
+  ],
+  "jp": "突然しょっぱくなるのかってことよ。^M",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_01bf0",
+  "ptr": [
+   7164
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_01c34",
+  "ptr": [
+   7208
+  ],
+  "jp": "そして、その境目にいる魚も^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_01c68",
+  "ptr": [
+   7260
+  ],
+  "jp": "どうなるのかってことね」^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_01d80",
+  "ptr": [
+   7564
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_01dc4",
+  "ptr": [
+   7608
+  ],
+  "jp": "^Cffff60ケロッパ^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_01df4",
+  "ptr": [
+   7656
+  ],
+  "jp": "「んももも、んもも」^L",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_01f08",
+  "ptr": [
+   7956
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_01f4c",
+  "ptr": [
+   8000
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_01f78",
+  "ptr": [
+   8044
+  ],
+  "jp": "「だから、それはいいのよ。^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_01fac",
+  "ptr": [
+   8096
+  ],
+  "jp": "私が言いたいのはね…」^L",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_020c4",
+  "ptr": [
+   8400
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_02108",
+  "ptr": [
+   8444
+  ],
+  "jp": "^Cffff60ケロッパ^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_02138",
+  "ptr": [
+   8492
+  ],
+  "jp": "「んもももも」^L",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_02248",
+  "ptr": [
+   8788
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0228c",
+  "ptr": [
+   8832
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_022b8",
+  "ptr": [
+   8876
+  ],
+  "jp": "「わかったわよ。あんたの考えは^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_022f0",
+  "ptr": [
+   8932
+  ],
+  "jp": "とてもよくわかったわ。^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_02320",
+  "ptr": [
+   8980
+  ],
+  "jp": "じゃあ、洗濯機はどうなるのよ」^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_02440",
+  "ptr": [
+   9292
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_02484",
+  "ptr": [
+   9336
+  ],
+  "jp": "^Cffff60ケロッパ^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_024b4",
+  "ptr": [
+   9384
+  ],
+  "jp": "「んもももももも」^L",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_025c8",
+  "ptr": [
+   9684
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0260c",
+  "ptr": [
+   9728
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_02638",
+  "ptr": [
+   9772
+  ],
+  "jp": "「あんたね、それじゃあ洗濯機の^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_02670",
+  "ptr": [
+   9828
+  ],
+  "jp": "立場ってものがないじゃあないのさ。^M",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_026ac",
+  "ptr": [
+   9888
+  ],
+  "jp": "川と海がそんな仕組みに^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_026dc",
+  "ptr": [
+   9936
+  ],
+  "jp": "なっていたとは驚きだけど…」^L",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_027f8",
+  "ptr": [
+   10244
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0283c",
+  "ptr": [
+   10288
+  ],
+  "jp": "^Cffff60ケロッパ^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0286c",
+  "ptr": [
+   10336
+  ],
+  "jp": "「んももももも！」^L",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_02980",
+  "ptr": [
+   10636
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_029c4",
+  "ptr": [
+   10680
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_029f0",
+  "ptr": [
+   10724
+  ],
+  "jp": "「もういいわ。これ以上話しても、^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_02a28",
+  "ptr": [
+   10780
+  ],
+  "jp": "むだね。交渉決裂ってことよ」^L",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_02b44",
+  "ptr": [
+   11088
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_02b88",
+  "ptr": [
+   11132
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_02bb4",
+  "ptr": [
+   11176
+  ],
+  "jp": "「…釣れないわね」^L",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_02cc8",
+  "ptr": [
+   11476
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_02d0c",
+  "ptr": [
+   11520
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_02d38",
+  "ptr": [
+   11564
+  ],
+  "jp": "「釣れないわね。変よ。^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_02d68",
+  "ptr": [
+   11612
+  ],
+  "jp": "こんなに釣れないのって、^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_02d98",
+  "ptr": [
+   11660
+  ],
+  "jp": "何かわけがあるはずだわ」^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_02f48",
+  "ptr": [
+   12092
+  ],
+  "jp": "ここに魚はいない^m餌がついていない^m釣りがヘタなだけ^m",
+  "en": "",
+  "max": 54,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0304c",
+  "ptr": [
+   12376
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_03090",
+  "ptr": [
+   12420
+  ],
+  "jp": "^Cffff60ブッチ^Cffffff^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_030c0",
+  "ptr": [
+   12468
+  ],
+  "jp": "「わっ、わっ、チルちゃん、^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_030f4",
+  "ptr": [
+   12520
+  ],
+  "jp": "チルちゃんだね、チルちゃんだよっ！^M",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_03130",
+  "ptr": [
+   12580
+  ],
+  "jp": "わっ、わっ、わっ、^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0315c",
+  "ptr": [
+   12624
+  ],
+  "jp": "うれしいなったら、うれしいな。^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_03194",
+  "ptr": [
+   12680
+  ],
+  "jp": "ボキね、きのう海に行ってね、^M",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_031c8",
+  "ptr": [
+   12732
+  ],
+  "jp": "石っころの数を数えたんだけどさ、^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_03200",
+  "ptr": [
+   12788
+  ],
+  "jp": "ものすごく多くて、１日かかっても^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_03238",
+  "ptr": [
+   12844
+  ],
+  "jp": "数え終わらないんだよ。そんでね、^M",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_03270",
+  "ptr": [
+   12900
+  ],
+  "jp": "今日もね、海に行って石っころを^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_032a8",
+  "ptr": [
+   12956
+  ],
+  "jp": "数えたんだけどさ、きのうね、^M",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_032dc",
+  "ptr": [
+   13008
+  ],
+  "jp": "どこまで数えたのか忘れたんで、^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_03314",
+  "ptr": [
+   13064
+  ],
+  "jp": "また１から数え直してたの。^M",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_03348",
+  "ptr": [
+   13116
+  ],
+  "jp": "そしたらね、アリンコの集団がさ^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_03380",
+  "ptr": [
+   13172
+  ],
+  "jp": "海辺を歩いていたんだよ。^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_033b0",
+  "ptr": [
+   13220
+  ],
+  "jp": "すごかったんだーーー。^M",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_033e0",
+  "ptr": [
+   13268
+  ],
+  "jp": "なんてったって、^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_03408",
+  "ptr": [
+   13308
+  ],
+  "jp": "海辺でアリンコだからね^L",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_03520",
+  "ptr": [
+   13612
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_03564",
+  "ptr": [
+   13656
+  ],
+  "jp": "そんで、あとをつけてたら^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_03594",
+  "ptr": [
+   13704
+  ],
+  "jp": "チルちゃんに出会ったの。^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_035c4",
+  "ptr": [
+   13752
+  ],
+  "jp": "いやあ、これも運命ってやつ？」^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_036e4",
+  "ptr": [
+   14064
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_03728",
+  "ptr": [
+   14108
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_03754",
+  "ptr": [
+   14152
+  ],
+  "jp": "「………………………………」^L",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_03870",
+  "ptr": [
+   14460
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_038b4",
+  "ptr": [
+   14504
+  ],
+  "jp": "^Cffff60ブッチ^Cffffff^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_038e4",
+  "ptr": [
+   14552
+  ],
+  "jp": "「ところでチルちゃん、^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_03914",
+  "ptr": [
+   14600
+  ],
+  "jp": "^CF88828水たまり^Cffffffで何してるの？」^L",
+  "en": "",
+  "max": 42,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_03a3c",
+  "ptr": [
+   14920
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_03a80",
+  "ptr": [
+   14964
+  ],
+  "jp": "^Cffff60ブッチ^Cffffff^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_03ab0",
+  "ptr": [
+   15012
+  ],
+  "jp": "「きゃあ～～～～～～～～‼」^L",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_03bcc",
+  "ptr": [
+   15320
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_03c10",
+  "ptr": [
+   15364
+  ],
+  "jp": "^Cffff60ブッチ^Cffffff^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_03c40",
+  "ptr": [
+   15412
+  ],
+  "jp": "「きゃあ～～～～～～～～‼」^L",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_03dbc",
+  "ptr": [
+   15792
+  ],
+  "jp": "釣りを続けよう^mもう少しこのままでいよう^m",
+  "en": "",
+  "max": 42,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_03eb4",
+  "ptr": [
+   16064
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_03ef8",
+  "ptr": [
+   16108
+  ],
+  "jp": "^Cffff60山猫先生^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_03f28",
+  "ptr": [
+   16156
+  ],
+  "jp": "「や、チル君。相変わらず、^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_03f5c",
+  "ptr": [
+   16208
+  ],
+  "jp": "元気いっぱいだ、よしよし。^M",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_03f90",
+  "ptr": [
+   16260
+  ],
+  "jp": "でも、このままだと^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_03fbc",
+  "ptr": [
+   16304
+  ],
+  "jp": "ブッチ君が死んでしまうからね。^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_03ff4",
+  "ptr": [
+   16360
+  ],
+  "jp": "そろそろ、許してあげなさい。ね？」^L",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_04118",
+  "ptr": [
+   16676
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0415c",
+  "ptr": [
+   16720
+  ],
+  "jp": "^Cffff60山猫先生^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0418c",
+  "ptr": [
+   16768
+  ],
+  "jp": "「もう、死んでいるかもしれないね」^L",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_04310",
+  "ptr": [
+   17156
+  ],
+  "jp": "そろそろ放してあげる^mまだ噛み付いている^m",
+  "en": "",
+  "max": 42,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_04408",
+  "ptr": [
+   17428
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0444c",
+  "ptr": [
+   17472
+  ],
+  "jp": "^Cffff60山猫先生^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0447c",
+  "ptr": [
+   17520
+  ],
+  "jp": "「チル君は、ガンコだからなあ。^M",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_044b4",
+  "ptr": [
+   17576
+  ],
+  "jp": "わかった、わかった。先生が、^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_044e8",
+  "ptr": [
+   17628
+  ],
+  "jp": "タイヤキを買ってあげよう。^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0451c",
+  "ptr": [
+   17680
+  ],
+  "jp": "だから、ついてきなさい」^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_04634",
+  "ptr": [
+   17984
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_04678",
+  "ptr": [
+   18028
+  ],
+  "jp": "^Cffff60山猫先生^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_046a8",
+  "ptr": [
+   18076
+  ],
+  "jp": "「わっはっは。チル君はお茶目だね。^M",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_046e4",
+  "ptr": [
+   18136
+  ],
+  "jp": "こりゃあ、早くタイヤキ買わないと、^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_04720",
+  "ptr": [
+   18196
+  ],
+  "jp": "先生も大変なことになっちゃうな。^M",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_04758",
+  "ptr": [
+   18252
+  ],
+  "jp": "わっはっは。ケロッパ君もおいで。^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_04790",
+  "ptr": [
+   18308
+  ],
+  "jp": "一緒に食べようね」^L",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_048a4",
+  "ptr": [
+   18608
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_048e8",
+  "ptr": [
+   18652
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_04914",
+  "ptr": [
+   18696
+  ],
+  "jp": "「やっぱりタイヤキっていうのは、^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0494c",
+  "ptr": [
+   18752
+  ],
+  "jp": "あんこがいっぱい入ってなくちゃね」^L",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_04a70",
+  "ptr": [
+   19068
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_04ab4",
+  "ptr": [
+   19112
+  ],
+  "jp": "^Cffff60ケロッパ^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_04ae4",
+  "ptr": [
+   19160
+  ],
+  "jp": "「んももももも」^L",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_04bf4",
+  "ptr": [
+   19456
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_04c38",
+  "ptr": [
+   19500
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_04c64",
+  "ptr": [
+   19544
+  ],
+  "jp": "「あら、あんなところに^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_04c94",
+  "ptr": [
+   19592
+  ],
+  "jp": "イモが浮かんでいるわ。^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_04cc4",
+  "ptr": [
+   19640
+  ],
+  "jp": "誰が浮かべたのかしら。汚いわね」^L",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_04de4",
+  "ptr": [
+   19952
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_04e28",
+  "ptr": [
+   19996
+  ],
+  "jp": "^Cffff60ケロッパ^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_04e58",
+  "ptr": [
+   20044
+  ],
+  "jp": "「んもも」^L",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_04f64",
+  "ptr": [
+   20336
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_04fa8",
+  "ptr": [
+   20380
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_04fd4",
+  "ptr": [
+   20424
+  ],
+  "jp": "「まー、あのイモはブッチだっての？^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_05010",
+  "ptr": [
+   20484
+  ],
+  "jp": "大変だわ、助けなさいよ、ケロッパ」^L",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_05134",
+  "ptr": [
+   20800
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_05178",
+  "ptr": [
+   20844
+  ],
+  "jp": "^Cffff60ブッチ^Cffffff^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_051a8",
+  "ptr": [
+   20892
+  ],
+  "jp": "「う…うーーーーーん……」^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_052c4",
+  "ptr": [
+   21200
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_05308",
+  "ptr": [
+   21244
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_05334",
+  "ptr": [
+   21288
+  ],
+  "jp": "「ブッチ！　ブッチ、大丈夫⁉」^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_05454",
+  "ptr": [
+   21600
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_05498",
+  "ptr": [
+   21644
+  ],
+  "jp": "^Cffff60ブッチ^Cffffff^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_054c8",
+  "ptr": [
+   21692
+  ],
+  "jp": "「わっ、わっ、わっ、チルちゃん。^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_05500",
+  "ptr": [
+   21748
+  ],
+  "jp": "チルちゃんだ、チルちゃんだね？^M",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_05538",
+  "ptr": [
+   21804
+  ],
+  "jp": "ボキ、すごく恐かったよ。^M",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_05568",
+  "ptr": [
+   21852
+  ],
+  "jp": "よく覚えていないけれど、^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_05598",
+  "ptr": [
+   21900
+  ],
+  "jp": "何かとっても恐い目にあったような^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_055d0",
+  "ptr": [
+   21956
+  ],
+  "jp": "気がするんだよ。なんだか、^M",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_05604",
+  "ptr": [
+   22008
+  ],
+  "jp": "死んでしまいそうなくらい^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_05634",
+  "ptr": [
+   22056
+  ],
+  "jp": "とってもとっても恐かったんだよ」^L",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_05754",
+  "ptr": [
+   22368
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_05798",
+  "ptr": [
+   22412
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_057c4",
+  "ptr": [
+   22456
+  ],
+  "jp": "「あんた、池でおぼれていたのよ。^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_057fc",
+  "ptr": [
+   22512
+  ],
+  "jp": "私が発見しなかったら、^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0582c",
+  "ptr": [
+   22560
+  ],
+  "jp": "きっと死んでいたと思うわ。^M",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_05860",
+  "ptr": [
+   22612
+  ],
+  "jp": "私って、命の恩人よ」^L",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_05974",
+  "ptr": [
+   22912
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_059b8",
+  "ptr": [
+   22956
+  ],
+  "jp": "^Cffff60ブッチ^Cffffff^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_059e8",
+  "ptr": [
+   23004
+  ],
+  "jp": "「わっ、わっ、そうなの。^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_05a18",
+  "ptr": [
+   23052
+  ],
+  "jp": "ボキは、おぼれてしまったんだね。^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_05a50",
+  "ptr": [
+   23108
+  ],
+  "jp": "チルちゃんがいてくれて、^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_05a80",
+  "ptr": [
+   23156
+  ],
+  "jp": "本当に助かったよ」^L",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_05b94",
+  "ptr": [
+   23456
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_05bd8",
+  "ptr": [
+   23500
+  ],
+  "jp": "^Cffff60ケロッパ^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_05c08",
+  "ptr": [
+   23548
+  ],
+  "jp": "「んもももも」^L",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_05d18",
+  "ptr": [
+   23844
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_05d5c",
+  "ptr": [
+   23888
+  ],
+  "jp": "^Cffff60ブッチ^Cffffff^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_05d8c",
+  "ptr": [
+   23936
+  ],
+  "jp": "「…チルちゃん、^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_05db4",
+  "ptr": [
+   23976
+  ],
+  "jp": "ケロッパはなんて言ってるの？」^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_05ed4",
+  "ptr": [
+   24288
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_05f18",
+  "ptr": [
+   24332
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_05f44",
+  "ptr": [
+   24376
+  ],
+  "jp": "「あんたは、大馬鹿者だって」^L",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_06060",
+  "ptr": [
+   24684
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_060a4",
+  "ptr": [
+   24728
+  ],
+  "jp": "^Cffff60ブッチ^Cffffff^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_060d4",
+  "ptr": [
+   24776
+  ],
+  "jp": "「そうだね、ごめんよ、チルちゃん、^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_06110",
+  "ptr": [
+   24836
+  ],
+  "jp": "迷惑かけてしまって。ボキ、^M",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_06144",
+  "ptr": [
+   24888
+  ],
+  "jp": "もう帰らなくっちゃいけないよ。^M",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0617c",
+  "ptr": [
+   24944
+  ],
+  "jp": "とっても遅いもの^L",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0628c",
+  "ptr": [
+   25240
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_062d0",
+  "ptr": [
+   25284
+  ],
+  "jp": "さようなら、^m",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_062f4",
+  "ptr": [
+   25320
+  ],
+  "jp": "今日は本当にありがとうね」^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_06410",
+  "ptr": [
+   25628
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_06454",
+  "ptr": [
+   25672
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_06480",
+  "ptr": [
+   25716
+  ],
+  "jp": "「いいことしたわね、私たち」^L",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0659c",
+  "ptr": [
+   26024
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_065e0",
+  "ptr": [
+   26068
+  ],
+  "jp": "^Cffff60ケロッパ^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_06610",
+  "ptr": [
+   26116
+  ],
+  "jp": "「んももももも」^L",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_06720",
+  "ptr": [
+   26412
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_06764",
+  "ptr": [
+   26456
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_06790",
+  "ptr": [
+   26500
+  ],
+  "jp": "「帰って、こけももジュース飲みましょうね」^L",
+  "en": "",
+  "max": 44,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_068bc",
+  "ptr": [
+   26824
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_06900",
+  "ptr": [
+   26868
+  ],
+  "jp": "^Cffff60ケロッパ^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_06930",
+  "ptr": [
+   26916
+  ],
+  "jp": "「んももももも」^L",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_06a48",
+  "ptr": [
+   27220
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_06a8c",
+  "ptr": [
+   27264
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_06ab8",
+  "ptr": [
+   27308
+  ],
+  "jp": "「死んじゃったかしら？」^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_06bd0",
+  "ptr": [
+   27612
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_06c14",
+  "ptr": [
+   27656
+  ],
+  "jp": "^Cffff60山猫先生^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_06c44",
+  "ptr": [
+   27704
+  ],
+  "jp": "「…うーん、どうだろう。^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_06c74",
+  "ptr": [
+   27752
+  ],
+  "jp": "少し返してあげたほうが^M",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_06ca4",
+  "ptr": [
+   27800
+  ],
+  "jp": "いいと思うけれどね」^L",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_06db8",
+  "ptr": [
+   28100
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_06dfc",
+  "ptr": [
+   28144
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_06e28",
+  "ptr": [
+   28188
+  ],
+  "jp": "「はい」^L",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_06f30",
+  "ptr": [
+   28476
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_06f74",
+  "ptr": [
+   28520
+  ],
+  "jp": "^Cffff60ブッチ^Cffffff^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_06fa4",
+  "ptr": [
+   28568
+  ],
+  "jp": "「…う、うーーーーーーん……」^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_070c4",
+  "ptr": [
+   28880
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_07108",
+  "ptr": [
+   28924
+  ],
+  "jp": "^Cffff60ブッチ^Cffffff^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_07138",
+  "ptr": [
+   28972
+  ],
+  "jp": "「あれ？　あれ、あれ、あれ？^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0716c",
+  "ptr": [
+   29024
+  ],
+  "jp": "ボキ、一体どうしちゃったんだろ。^M",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_071a4",
+  "ptr": [
+   29080
+  ],
+  "jp": "…そうだ、アリンコを^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_071d0",
+  "ptr": [
+   29124
+  ],
+  "jp": "追いかけてる途中だったよ。^M",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_07204",
+  "ptr": [
+   29176
+  ],
+  "jp": "チルちゃん、さようなら。^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_07234",
+  "ptr": [
+   29224
+  ],
+  "jp": "山猫先生、こんにちは、さようなら。^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_07270",
+  "ptr": [
+   29284
+  ],
+  "jp": "ケロッパも、さようなら」^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_07388",
+  "ptr": [
+   29588
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_073cc",
+  "ptr": [
+   29632
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_073f8",
+  "ptr": [
+   29676
+  ],
+  "jp": "「ねえ、先生。^m",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_07420",
+  "ptr": [
+   29716
+  ],
+  "jp": "先生は何でも知っているのよね？」^L",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_07540",
+  "ptr": [
+   30028
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_07584",
+  "ptr": [
+   30072
+  ],
+  "jp": "^Cffff60山猫先生^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_075b4",
+  "ptr": [
+   30120
+  ],
+  "jp": "「そうだなあ。天ぷらそばで^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_075e8",
+  "ptr": [
+   30172
+  ],
+  "jp": "そば抜きを頼める店はなかなかの店^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_07620",
+  "ptr": [
+   30228
+  ],
+  "jp": "だってことぐらいは知っているかな」^L",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_07744",
+  "ptr": [
+   30544
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_07788",
+  "ptr": [
+   30588
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_077b4",
+  "ptr": [
+   30632
+  ],
+  "jp": "「ここ、魚が釣れないのよ」^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_078d0",
+  "ptr": [
+   30940
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_07914",
+  "ptr": [
+   30984
+  ],
+  "jp": "^Cffff60山猫先生^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_07944",
+  "ptr": [
+   31032
+  ],
+  "jp": "「ここは水たまりだからね」^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_07a60",
+  "ptr": [
+   31340
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_07aa4",
+  "ptr": [
+   31384
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_07ad0",
+  "ptr": [
+   31428
+  ],
+  "jp": "「…水たまり？」^L",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_07be0",
+  "ptr": [
+   31724
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_07c24",
+  "ptr": [
+   31768
+  ],
+  "jp": "^Cffff60山猫先生^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_07c54",
+  "ptr": [
+   31816
+  ],
+  "jp": "「そう、水たまりだ」^L",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_07d68",
+  "ptr": [
+   32116
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_07dac",
+  "ptr": [
+   32160
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_07dd8",
+  "ptr": [
+   32204
+  ],
+  "jp": "「水たまり？」^L",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_07ee8",
+  "ptr": [
+   32500
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_07f2c",
+  "ptr": [
+   32544
+  ],
+  "jp": "^Cffff60山猫先生^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_07f5c",
+  "ptr": [
+   32592
+  ],
+  "jp": "「先生は水たまりじゃないよ」^L",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_08078",
+  "ptr": [
+   32900
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_080bc",
+  "ptr": [
+   32944
+  ],
+  "jp": "^Cffff60山猫先生^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_080ec",
+  "ptr": [
+   32992
+  ],
+  "jp": "「しょうがないなあ。^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_08118",
+  "ptr": [
+   33036
+  ],
+  "jp": "だめだよ、先生に噛み付いても。^M",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_08150",
+  "ptr": [
+   33092
+  ],
+  "jp": "せっかくだから、一緒に^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_08180",
+  "ptr": [
+   33140
+  ],
+  "jp": "タイヤキでも食べに行こうか。^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_081b4",
+  "ptr": [
+   33192
+  ],
+  "jp": "さあ、ケロッパ君もおいで」^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_082d8",
+  "ptr": [
+   33508
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0831c",
+  "ptr": [
+   33552
+  ],
+  "jp": "^Cffff60ブッチ^Cffffff^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0834c",
+  "ptr": [
+   33600
+  ],
+  "jp": "「う…うーーーーん……」^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_08464",
+  "ptr": [
+   33904
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_084a8",
+  "ptr": [
+   33948
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_084d4",
+  "ptr": [
+   33992
+  ],
+  "jp": "「見て、見て見て、ケロッパ！^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_08508",
+  "ptr": [
+   34044
+  ],
+  "jp": "ついに魚が食いついたわ。^M",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_08538",
+  "ptr": [
+   34092
+  ],
+  "jp": "ひゃっほーー、あせっちゃダメ、^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_08570",
+  "ptr": [
+   34148
+  ],
+  "jp": "あせっちゃダメよ。^M",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0859c",
+  "ptr": [
+   34192
+  ],
+  "jp": "ここはゆっくりと…」^L",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_086b0",
+  "ptr": [
+   34492
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_086f4",
+  "ptr": [
+   34536
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_08720",
+  "ptr": [
+   34580
+  ],
+  "jp": "「ケロッパ、今日は大漁よ。^M",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_08754",
+  "ptr": [
+   34632
+  ],
+  "jp": "それに疑問も解けたわ。^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_08784",
+  "ptr": [
+   34680
+  ],
+  "jp": "私、池でブタを釣ったのよ。^M",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_087b8",
+  "ptr": [
+   34732
+  ],
+  "jp": "池も川も同じようなものだから、^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_087f0",
+  "ptr": [
+   34788
+  ],
+  "jp": "これはカワブタよ、河豚。^M",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_08820",
+  "ptr": [
+   34836
+  ],
+  "jp": "河豚っていったらフグのことで、^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_08858",
+  "ptr": [
+   34892
+  ],
+  "jp": "超高級な海の魚なのよ。^M",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_08888",
+  "ptr": [
+   34940
+  ],
+  "jp": "ようするに、海の魚だって、^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_088bc",
+  "ptr": [
+   34992
+  ],
+  "jp": "考え方１つで川でも池でも釣れるっ^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_088f4",
+  "ptr": [
+   35048
+  ],
+  "jp": "てことよ。^M",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_08918",
+  "ptr": [
+   35084
+  ],
+  "jp": "さ、家に帰ったら^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_08940",
+  "ptr": [
+   35124
+  ],
+  "jp": "さっそくフグを食べましょう。^M",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_08974",
+  "ptr": [
+   35176
+  ],
+  "jp": "けけけけけ」^L",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_08a80",
+  "ptr": [
+   35468
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_08ac4",
+  "ptr": [
+   35512
+  ],
+  "jp": "^Cffff60ケロッパ^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_08af4",
+  "ptr": [
+   35560
+  ],
+  "jp": "「んもももももも」^L",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_08c14",
+  "ptr": [
+   35872
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_08c58",
+  "ptr": [
+   35916
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_08c84",
+  "ptr": [
+   35960
+  ],
+  "jp": "「…まさか、餌がついていないって^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_08cbc",
+  "ptr": [
+   36016
+  ],
+  "jp": "ことはないわよね」^L",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_08dd0",
+  "ptr": [
+   36316
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_08e14",
+  "ptr": [
+   36360
+  ],
+  "jp": "^Cffff60ケロッパ^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_08e44",
+  "ptr": [
+   36408
+  ],
+  "jp": "「んももももも」^L",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_08f54",
+  "ptr": [
+   36704
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_08f98",
+  "ptr": [
+   36748
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_08fc4",
+  "ptr": [
+   36792
+  ],
+  "jp": "「その話はもういいわよ。^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_08ff4",
+  "ptr": [
+   36840
+  ],
+  "jp": "今は、釣りに集中させてちょうだい」^L",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_09118",
+  "ptr": [
+   37156
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0915c",
+  "ptr": [
+   37200
+  ],
+  "jp": "^Cffff60ケロッパ^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0918c",
+  "ptr": [
+   37248
+  ],
+  "jp": "「んもももももも」^L",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_092a0",
+  "ptr": [
+   37548
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_092e4",
+  "ptr": [
+   37592
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_09310",
+  "ptr": [
+   37636
+  ],
+  "jp": "「ちょっとあんた、^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0933c",
+  "ptr": [
+   37680
+  ],
+  "jp": "餌がついているか見てきて」^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_09458",
+  "ptr": [
+   37988
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0949c",
+  "ptr": [
+   38032
+  ],
+  "jp": "^Cffff60ケロッパ^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_094cc",
+  "ptr": [
+   38080
+  ],
+  "jp": "「んもも」^L",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_095d8",
+  "ptr": [
+   38372
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0961c",
+  "ptr": [
+   38416
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_09648",
+  "ptr": [
+   38460
+  ],
+  "jp": "「とっとと行ってきなさいよっ！」^L",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_09768",
+  "ptr": [
+   38772
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_097ac",
+  "ptr": [
+   38816
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_097d8",
+  "ptr": [
+   38860
+  ],
+  "jp": "「ちゃんと餌がついているか^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0980c",
+  "ptr": [
+   38912
+  ],
+  "jp": "どうか確かめてくるのよ」^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_09924",
+  "ptr": [
+   39216
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_09968",
+  "ptr": [
+   39260
+  ],
+  "jp": "^Cffff60ケロッパ^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_09998",
+  "ptr": [
+   39308
+  ],
+  "jp": "「んももも」^L",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_09aa4",
+  "ptr": [
+   39600
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_09ae8",
+  "ptr": [
+   39644
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_09b14",
+  "ptr": [
+   39688
+  ],
+  "jp": "「…釣れないわ」^L",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_09c24",
+  "ptr": [
+   39984
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_09c68",
+  "ptr": [
+   40028
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_09c94",
+  "ptr": [
+   40072
+  ],
+  "jp": "「ケロッパ。もういいわ。出てきて」^L",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_09db8",
+  "ptr": [
+   40388
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_09dfc",
+  "ptr": [
+   40432
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_09e28",
+  "ptr": [
+   40476
+  ],
+  "jp": "「ケロッパ。あんた、聞こえないの？^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_09e64",
+  "ptr": [
+   40536
+  ],
+  "jp": "早く出てらっしゃいよ！」^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_09f7c",
+  "ptr": [
+   40840
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_09fc0",
+  "ptr": [
+   40884
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_09fec",
+  "ptr": [
+   40928
+  ],
+  "jp": "「…もう餌はいいから。^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0a01c",
+  "ptr": [
+   40976
+  ],
+  "jp": "早く出てきなさいよ」^L",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0a130",
+  "ptr": [
+   41276
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0a174",
+  "ptr": [
+   41320
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0a1a0",
+  "ptr": [
+   41364
+  ],
+  "jp": "「…ちょっと、寂しいじゃないの。^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0a1d8",
+  "ptr": [
+   41420
+  ],
+  "jp": "なんかつまらなくなってきたわ。^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0a210",
+  "ptr": [
+   41476
+  ],
+  "jp": "ケロッパ、出てきてよ」^L",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0a328",
+  "ptr": [
+   41780
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0a36c",
+  "ptr": [
+   41824
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0a398",
+  "ptr": [
+   41868
+  ],
+  "jp": "「…いいわ。あんたの言う通りよ。^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0a3d0",
+  "ptr": [
+   41924
+  ],
+  "jp": "洗濯機の立場は、この際^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0a400",
+  "ptr": [
+   41972
+  ],
+  "jp": "なかったことにしようじゃないの」^L",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0a520",
+  "ptr": [
+   42284
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0a564",
+  "ptr": [
+   42328
+  ],
+  "jp": "^Cffff60ケロッパ^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0a594",
+  "ptr": [
+   42376
+  ],
+  "jp": "「んも」^L",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0a69c",
+  "ptr": [
+   42664
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0a6e0",
+  "ptr": [
+   42708
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0a70c",
+  "ptr": [
+   42752
+  ],
+  "jp": "「…ところで、餌はついてたの？」^L",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0a82c",
+  "ptr": [
+   43064
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0a870",
+  "ptr": [
+   43108
+  ],
+  "jp": "^Cffff60ケロッパ^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0a8a0",
+  "ptr": [
+   43156
+  ],
+  "jp": "「んーもも」^L",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0a9ac",
+  "ptr": [
+   43448
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0a9f0",
+  "ptr": [
+   43492
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0aa1c",
+  "ptr": [
+   43536
+  ],
+  "jp": "「そう。餌はなかったんだ。^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0aa50",
+  "ptr": [
+   43588
+  ],
+  "jp": "じゃあ、釣れるわけないわね。^M",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0aa84",
+  "ptr": [
+   43640
+  ],
+  "jp": "餌を探すところから^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0aab0",
+  "ptr": [
+   43684
+  ],
+  "jp": "始めないとならないわね」^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0abc8",
+  "ptr": [
+   43988
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0ac0c",
+  "ptr": [
+   44032
+  ],
+  "jp": "^Cffff60ブッチ^Cffffff^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0ac3c",
+  "ptr": [
+   44080
+  ],
+  "jp": "「わっわっわっ、わーーっ、^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0ac70",
+  "ptr": [
+   44132
+  ],
+  "jp": "チルちゃんだ、チルちゃんだ、^M",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0aca4",
+  "ptr": [
+   44184
+  ],
+  "jp": "チルちゃんだねっ！　ボキは^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0acd8",
+  "ptr": [
+   44236
+  ],
+  "jp": "チルちゃんに会えてうれしいよ。^M",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0ad10",
+  "ptr": [
+   44292
+  ],
+  "jp": "とっても、とってもうれしいよ」^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0aec8",
+  "ptr": [
+   44732
+  ],
+  "jp": "無理やりに餌にしてしまおう^m餌になるように頼んでみよう^mだまして餌にしてしまおう^m",
+  "en": "",
+  "max": 82,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0afe8",
+  "ptr": [
+   45044
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0b02c",
+  "ptr": [
+   45088
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0b058",
+  "ptr": [
+   45132
+  ],
+  "jp": "「まー、ブッチ。私も会えて^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0b08c",
+  "ptr": [
+   45184
+  ],
+  "jp": "うれしいわ。ささ、こっちに寄って、^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0b0c8",
+  "ptr": [
+   45244
+  ],
+  "jp": "これをくわえて池に飛びこんで」^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0b1e8",
+  "ptr": [
+   45556
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0b22c",
+  "ptr": [
+   45600
+  ],
+  "jp": "^Cffff60ブッチ^Cffffff^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0b25c",
+  "ptr": [
+   45648
+  ],
+  "jp": "「え？　なになに？」^L",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0b370",
+  "ptr": [
+   45948
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0b3b4",
+  "ptr": [
+   45992
+  ],
+  "jp": "^Cffff60ブッチ^Cffffff^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0b3e4",
+  "ptr": [
+   46040
+  ],
+  "jp": "「きゃ～～～～～～～‼」^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0b4fc",
+  "ptr": [
+   46344
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0b540",
+  "ptr": [
+   46388
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0b56c",
+  "ptr": [
+   46432
+  ],
+  "jp": "「まー、ブッチ。あなたって、^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0b5a0",
+  "ptr": [
+   46484
+  ],
+  "jp": "とってもタイミングがいいお方。^M",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0b5d8",
+  "ptr": [
+   46540
+  ],
+  "jp": "餌になってみたくない？」^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0b6f0",
+  "ptr": [
+   46844
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0b734",
+  "ptr": [
+   46888
+  ],
+  "jp": "^Cffff60ブッチ^Cffffff^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0b764",
+  "ptr": [
+   46936
+  ],
+  "jp": "「餌？　それってとっても^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0b794",
+  "ptr": [
+   46984
+  ],
+  "jp": "おいしいものかな？　それとも、^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0b7cc",
+  "ptr": [
+   47040
+  ],
+  "jp": "とっても楽しいことかな？」^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0b8e8",
+  "ptr": [
+   47348
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0b92c",
+  "ptr": [
+   47392
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0b958",
+  "ptr": [
+   47436
+  ],
+  "jp": "「そうね、あんたじゃなきゃ^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0b98c",
+  "ptr": [
+   47488
+  ],
+  "jp": "できないことかしらね。^M",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0b9bc",
+  "ptr": [
+   47536
+  ],
+  "jp": "お願いよ。餌になってよ」^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0bad4",
+  "ptr": [
+   47840
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0bb18",
+  "ptr": [
+   47884
+  ],
+  "jp": "^Cffff60ブッチ^Cffffff^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0bb48",
+  "ptr": [
+   47932
+  ],
+  "jp": "「え？　ボキじゃないとできない？^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0bb80",
+  "ptr": [
+   47988
+  ],
+  "jp": "うれしいな、ボキ、チルちゃんの^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0bbb8",
+  "ptr": [
+   48044
+  ],
+  "jp": "役に立ってみたいよ、頑張るよ」^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0bcd8",
+  "ptr": [
+   48356
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0bd1c",
+  "ptr": [
+   48400
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0bd48",
+  "ptr": [
+   48444
+  ],
+  "jp": "「そう、じゃあ、お願いするわ」^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0be68",
+  "ptr": [
+   48756
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0beac",
+  "ptr": [
+   48800
+  ],
+  "jp": "^Cffff60ブッチ^Cffffff^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0bedc",
+  "ptr": [
+   48848
+  ],
+  "jp": "「きゃ～～～～～～～‼」^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0bff4",
+  "ptr": [
+   49152
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0c038",
+  "ptr": [
+   49196
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0c064",
+  "ptr": [
+   49240
+  ],
+  "jp": "「ブッチ。この池の中に、^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0c094",
+  "ptr": [
+   49288
+  ],
+  "jp": "おもしろいものがあるのよ」^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0c1b0",
+  "ptr": [
+   49596
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0c1f4",
+  "ptr": [
+   49640
+  ],
+  "jp": "^Cffff60ブッチ^Cffffff^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0c224",
+  "ptr": [
+   49688
+  ],
+  "jp": "「わー、なになに。^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0c250",
+  "ptr": [
+   49732
+  ],
+  "jp": "おもしろいものって何かな？^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0c284",
+  "ptr": [
+   49784
+  ],
+  "jp": "ボキ、ワクワクしちゃうね」^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0c3a0",
+  "ptr": [
+   50092
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0c3e4",
+  "ptr": [
+   50136
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0c410",
+  "ptr": [
+   50180
+  ],
+  "jp": "「ここからじゃ見えないわ。^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0c444",
+  "ptr": [
+   50232
+  ],
+  "jp": "中に入ってみないと。そうだ、^M",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0c478",
+  "ptr": [
+   50284
+  ],
+  "jp": "あんたがおぼれるといけないから、^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0c4b0",
+  "ptr": [
+   50340
+  ],
+  "jp": "この釣り針をくわえさせてあげるわ」^L",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0c5d4",
+  "ptr": [
+   50656
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0c618",
+  "ptr": [
+   50700
+  ],
+  "jp": "^Cffff60ブッチ^Cffffff^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0c648",
+  "ptr": [
+   50748
+  ],
+  "jp": "「え、釣り針？　あ、いたたたた」^L",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0c768",
+  "ptr": [
+   51060
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0c7ac",
+  "ptr": [
+   51104
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0c7d8",
+  "ptr": [
+   51148
+  ],
+  "jp": "「これで大丈夫よ」^L",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0c8ec",
+  "ptr": [
+   51448
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0c930",
+  "ptr": [
+   51492
+  ],
+  "jp": "^Cffff60ブッチ^Cffffff^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0c960",
+  "ptr": [
+   51540
+  ],
+  "jp": "「痛いよ、チルちゃん、なんか^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0c994",
+  "ptr": [
+   51592
+  ],
+  "jp": "お口の中がとっても痛いよ」^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0cab0",
+  "ptr": [
+   51900
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0caf4",
+  "ptr": [
+   51944
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0cb20",
+  "ptr": [
+   51988
+  ],
+  "jp": "「さあ、行ってらっしゃい」^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0cc3c",
+  "ptr": [
+   52296
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0cc80",
+  "ptr": [
+   52340
+  ],
+  "jp": "^Cffff60ブッチ^Cffffff^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0ccb0",
+  "ptr": [
+   52388
+  ],
+  "jp": "「きゃ～～～～～～～‼」^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0cdc8",
+  "ptr": [
+   52692
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0ce0c",
+  "ptr": [
+   52736
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0ce38",
+  "ptr": [
+   52780
+  ],
+  "jp": "「釣れたかしら？」^L",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0cf4c",
+  "ptr": [
+   53080
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0cf90",
+  "ptr": [
+   53124
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0cfbc",
+  "ptr": [
+   53168
+  ],
+  "jp": "「…まだだわ」^L",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0d0cc",
+  "ptr": [
+   53464
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0d110",
+  "ptr": [
+   53508
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0d13c",
+  "ptr": [
+   53552
+  ],
+  "jp": "「そろそろ、釣れたかも」^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0d254",
+  "ptr": [
+   53856
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0d298",
+  "ptr": [
+   53900
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0d2c4",
+  "ptr": [
+   53944
+  ],
+  "jp": "「…まだだわ。餌が悪いのかしら」^L",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0d3e4",
+  "ptr": [
+   54256
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0d428",
+  "ptr": [
+   54300
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0d454",
+  "ptr": [
+   54344
+  ],
+  "jp": "「これがダメなら帰りましょうか」^L",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0d574",
+  "ptr": [
+   54656
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0d5b8",
+  "ptr": [
+   54700
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0d5e4",
+  "ptr": [
+   54744
+  ],
+  "jp": "「やったわ。かかったわ、ケロッパ」^L",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0d708",
+  "ptr": [
+   55060
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0d74c",
+  "ptr": [
+   55104
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0d778",
+  "ptr": [
+   55148
+  ],
+  "jp": "「…ブッチって餌に向いてるわ。^M",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0d7b0",
+  "ptr": [
+   55204
+  ],
+  "jp": "これからも、^m",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0d7d4",
+  "ptr": [
+   55240
+  ],
+  "jp": "餌はブッチに頼みましょうよ」^L",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0d8f0",
+  "ptr": [
+   55548
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0d934",
+  "ptr": [
+   55592
+  ],
+  "jp": "^Cffff60ケロッパ^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0d964",
+  "ptr": [
+   55640
+  ],
+  "jp": "「んもももももも」^L",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0da78",
+  "ptr": [
+   55940
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0dabc",
+  "ptr": [
+   55984
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0dae8",
+  "ptr": [
+   56028
+  ],
+  "jp": "「それにしても、ブッチにお礼を^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0db20",
+  "ptr": [
+   56084
+  ],
+  "jp": "言いたいのに、どこ行ったのかしら。^M",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0db5c",
+  "ptr": [
+   56144
+  ],
+  "jp": "まったく、恥ずかしがりやさん^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0db90",
+  "ptr": [
+   56196
+  ],
+  "jp": "なんだから。さ、帰りましょ」^L",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0dcac",
+  "ptr": [
+   56504
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0dcf0",
+  "ptr": [
+   56548
+  ],
+  "jp": "^Cffff60ケロッパ^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0dd20",
+  "ptr": [
+   56596
+  ],
+  "jp": "「んももももも」^L",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0de38",
+  "ptr": [
+   56900
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0de7c",
+  "ptr": [
+   56944
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0dea8",
+  "ptr": [
+   56988
+  ],
+  "jp": "「私、釣りに向いていないのかしら」^L",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0dfcc",
+  "ptr": [
+   57304
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0e010",
+  "ptr": [
+   57348
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0e03c",
+  "ptr": [
+   57392
+  ],
+  "jp": "「つまんないわね、釣りって」^L",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0e158",
+  "ptr": [
+   57700
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0e19c",
+  "ptr": [
+   57744
+  ],
+  "jp": "^Cffff60イタチ男^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0e1cc",
+  "ptr": [
+   57792
+  ],
+  "jp": "「釣れないのかよん」^L",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0e2e0",
+  "ptr": [
+   58092
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0e324",
+  "ptr": [
+   58136
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0e350",
+  "ptr": [
+   58180
+  ],
+  "jp": "「はい」^L",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0e458",
+  "ptr": [
+   58468
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0e49c",
+  "ptr": [
+   58512
+  ],
+  "jp": "^Cffff60イタチ男^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0e4cc",
+  "ptr": [
+   58560
+  ],
+  "jp": "「それは、釣りがヘタだからだよん」^L",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0e5f0",
+  "ptr": [
+   58876
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0e634",
+  "ptr": [
+   58920
+  ],
+  "jp": "^Cffff60イタチ男^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0e664",
+  "ptr": [
+   58968
+  ],
+  "jp": "「お、またきたよん！」^L",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0e77c",
+  "ptr": [
+   59272
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0e7c0",
+  "ptr": [
+   59316
+  ],
+  "jp": "^Cffff60イタチ男^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0e7f0",
+  "ptr": [
+   59364
+  ],
+  "jp": "「ひょっとして、^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0e818",
+  "ptr": [
+   59404
+  ],
+  "jp": "その竿が悪いのかもよん」^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0e930",
+  "ptr": [
+   59708
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0e974",
+  "ptr": [
+   59752
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0e9a0",
+  "ptr": [
+   59796
+  ],
+  "jp": "「竿？」^L",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0eaa8",
+  "ptr": [
+   60084
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0eaec",
+  "ptr": [
+   60128
+  ],
+  "jp": "^Cffff60イタチ男^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0eb1c",
+  "ptr": [
+   60176
+  ],
+  "jp": "「そうだよん。もしよかったら、^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0eb54",
+  "ptr": [
+   60232
+  ],
+  "jp": "この竿を貸してあげてもいいよん」^L",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0ec74",
+  "ptr": [
+   60544
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0ecb8",
+  "ptr": [
+   60588
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0ece4",
+  "ptr": [
+   60632
+  ],
+  "jp": "「え？　いいの？」^L",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0edf8",
+  "ptr": [
+   60932
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0ee3c",
+  "ptr": [
+   60976
+  ],
+  "jp": "^Cffff60イタチ男^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0ee6c",
+  "ptr": [
+   61024
+  ],
+  "jp": "「でも、ただはダメよん。おいらの^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0eea4",
+  "ptr": [
+   61080
+  ],
+  "jp": "釣り竿で釣った魚は、１匹^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0eed4",
+  "ptr": [
+   61128
+  ],
+  "jp": "１００ゴールドで買取ってもらうよん。^M",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0ef10",
+  "ptr": [
+   61188
+  ],
+  "jp": "それでいいなら、貸してあげるよん」^L",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0f094",
+  "ptr": [
+   61576
+  ],
+  "jp": "それでも借りる^mそれなら借りない^m",
+  "en": "",
+  "max": 34,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0f184",
+  "ptr": [
+   61840
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0f1c8",
+  "ptr": [
+   61884
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0f1f4",
+  "ptr": [
+   61928
+  ],
+  "jp": "「いらないわ、そんな竿」^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0f30c",
+  "ptr": [
+   62232
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0f350",
+  "ptr": [
+   62276
+  ],
+  "jp": "^Cffff60イタチ男^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0f380",
+  "ptr": [
+   62324
+  ],
+  "jp": "「そうかよん。だったら、^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0f3b0",
+  "ptr": [
+   62372
+  ],
+  "jp": "かってにするといいよん」^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0f4c8",
+  "ptr": [
+   62676
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0f50c",
+  "ptr": [
+   62720
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0f538",
+  "ptr": [
+   62764
+  ],
+  "jp": "「もしかしたら、餌が悪いのかも」^L",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0f658",
+  "ptr": [
+   63076
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0f69c",
+  "ptr": [
+   63120
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0f6c8",
+  "ptr": [
+   63164
+  ],
+  "jp": "「いいわ。その条件を飲みましょう」^L",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0f7ec",
+  "ptr": [
+   63480
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0f830",
+  "ptr": [
+   63524
+  ],
+  "jp": "^Cffff60イタチ男^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0f860",
+  "ptr": [
+   63572
+  ],
+  "jp": "「うっひょひょひょ。^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0f88c",
+  "ptr": [
+   63616
+  ],
+  "jp": "そうこなくっちゃ、いけないよん。^M",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0f8c4",
+  "ptr": [
+   63672
+  ],
+  "jp": "さ、釣り竿を交換するよん」^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0f9e0",
+  "ptr": [
+   63980
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0fa24",
+  "ptr": [
+   64024
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0fa50",
+  "ptr": [
+   64068
+  ],
+  "jp": "「この竿でもダメじゃん」^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0fb68",
+  "ptr": [
+   64372
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0fbac",
+  "ptr": [
+   64416
+  ],
+  "jp": "^Cffff60イタチ男^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0fbdc",
+  "ptr": [
+   64464
+  ],
+  "jp": "「あせっちゃダメだよん」^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0fcf4",
+  "ptr": [
+   64768
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0fd38",
+  "ptr": [
+   64812
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0fd64",
+  "ptr": [
+   64856
+  ],
+  "jp": "「ダメじゃん、すぐ釣れないと」^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0fe84",
+  "ptr": [
+   65168
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0fec8",
+  "ptr": [
+   65212
+  ],
+  "jp": "^Cffff60イタチ男^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_0fef8",
+  "ptr": [
+   65260
+  ],
+  "jp": "「おっ！　きたよん！」^L",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_10010",
+  "ptr": [
+   65564
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_10054",
+  "ptr": [
+   65608
+  ],
+  "jp": "^Cffff60イタチ男^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_10084",
+  "ptr": [
+   65656
+  ],
+  "jp": "「うっひょひょひょ、^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_100b0",
+  "ptr": [
+   65700
+  ],
+  "jp": "やっぱり竿じゃないかもよん。^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_100e4",
+  "ptr": [
+   65752
+  ],
+  "jp": "おいらの腕がいいのかもよん」^L",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_10200",
+  "ptr": [
+   66060
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_10244",
+  "ptr": [
+   66104
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_10270",
+  "ptr": [
+   66148
+  ],
+  "jp": "「確か、私の竿で釣った魚は^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_102a4",
+  "ptr": [
+   66200
+  ],
+  "jp": "５００ゴールドで^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_102cc",
+  "ptr": [
+   66240
+  ],
+  "jp": "買ってくれるんだったかしら？」^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_103ec",
+  "ptr": [
+   66552
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_10430",
+  "ptr": [
+   66596
+  ],
+  "jp": "^Cffff60イタチ男^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_10460",
+  "ptr": [
+   66644
+  ],
+  "jp": "「…………」^L",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_1056c",
+  "ptr": [
+   66936
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_105b0",
+  "ptr": [
+   66980
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_105dc",
+  "ptr": [
+   67024
+  ],
+  "jp": "「ね。たしか、そうだったかしら？」^L",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_10700",
+  "ptr": [
+   67340
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_10744",
+  "ptr": [
+   67384
+  ],
+  "jp": "^Cffff60イタチ男^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_10774",
+  "ptr": [
+   67432
+  ],
+  "jp": "「馬鹿は休み休み言えだよん。^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_107a8",
+  "ptr": [
+   67484
+  ],
+  "jp": "釣り竿のせいにしちゃ…」^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_108c0",
+  "ptr": [
+   67788
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_10904",
+  "ptr": [
+   67832
+  ],
+  "jp": "^Cffff60イタチ男^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_10934",
+  "ptr": [
+   67880
+  ],
+  "jp": "「ひゃあ～～～～～～～っ‼」^w20",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_10a54",
+  "ptr": [
+   68192
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_10a98",
+  "ptr": [
+   68236
+  ],
+  "jp": "^Cffff60イタチ男^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_10ac8",
+  "ptr": [
+   68284
+  ],
+  "jp": "「わ、わかったよん。^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_10af4",
+  "ptr": [
+   68328
+  ],
+  "jp": "この魚はやるよん。^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_10b20",
+  "ptr": [
+   68372
+  ],
+  "jp": "だ、だから、放すんだよん」^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_10c3c",
+  "ptr": [
+   68680
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_10c80",
+  "ptr": [
+   68724
+  ],
+  "jp": "^Cffff60イタチ男^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_10cb0",
+  "ptr": [
+   68772
+  ],
+  "jp": "「はぁ、はぁ、はぁ、チルなんか^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_10ce8",
+  "ptr": [
+   68828
+  ],
+  "jp": "商売相手にするんじゃなかったよん。^M",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_10d24",
+  "ptr": [
+   68888
+  ],
+  "jp": "まったく、踏んだり蹴ったりだよん。^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_10d60",
+  "ptr": [
+   68948
+  ],
+  "jp": "ほれっ」^L",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_10e68",
+  "ptr": [
+   69236
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_10eac",
+  "ptr": [
+   69280
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_10ed8",
+  "ptr": [
+   69324
+  ],
+  "jp": "「全部」^L",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_10fe0",
+  "ptr": [
+   69612
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_11024",
+  "ptr": [
+   69656
+  ],
+  "jp": "^Cffff60イタチ男^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_11054",
+  "ptr": [
+   69704
+  ],
+  "jp": "「ふざけるんじゃないよん。お前の^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_1108c",
+  "ptr": [
+   69760
+  ],
+  "jp": "竿で釣ったのはその１匹だけだよん」^L",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_111b0",
+  "ptr": [
+   70076
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_111f4",
+  "ptr": [
+   70120
+  ],
+  "jp": "^Cffff60イタチ男^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_11224",
+  "ptr": [
+   70168
+  ],
+  "jp": "「わ、わかったよん。全部やるよん。^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_11260",
+  "ptr": [
+   70228
+  ],
+  "jp": "だから、噛まないでくれよん」^L",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_1137c",
+  "ptr": [
+   70536
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_113c0",
+  "ptr": [
+   70580
+  ],
+  "jp": "^Cffff60イタチ男^Cffffff^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_113f0",
+  "ptr": [
+   70628
+  ],
+  "jp": "「…まったく、もう。たまらんよん」^L",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_11514",
+  "ptr": [
+   70944
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_11558",
+  "ptr": [
+   70988
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_11584",
+  "ptr": [
+   71032
+  ],
+  "jp": "「危うく、イタチ男に^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_115b0",
+  "ptr": [
+   71076
+  ],
+  "jp": "だまされるとこだったわ、ケロッパ。^M",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_115ec",
+  "ptr": [
+   71136
+  ],
+  "jp": "これからは、もっと注意しなくちゃ」^L",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_11710",
+  "ptr": [
+   71452
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_11754",
+  "ptr": [
+   71496
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_11780",
+  "ptr": [
+   71540
+  ],
+  "jp": "「あらっ⁉　これは、何かしら。^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_117b8",
+  "ptr": [
+   71596
+  ],
+  "jp": "いつの間にこんなに魚が…」^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_118d4",
+  "ptr": [
+   71904
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_11918",
+  "ptr": [
+   71948
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_11944",
+  "ptr": [
+   71992
+  ],
+  "jp": "「不思議だわ。誰もいないのに、^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_1197c",
+  "ptr": [
+   72048
+  ],
+  "jp": "魚だけがここにある。きっと神様ね。^M",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_119b8",
+  "ptr": [
+   72108
+  ],
+  "jp": "私がよい子だから、神様がくれたの。^M",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_119f4",
+  "ptr": [
+   72168
+  ],
+  "jp": "ケロッパ、よかったわね」^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_11b0c",
+  "ptr": [
+   72472
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s00187_11b50",
+  "ptr": [
+   72516
+  ],
+  "jp": "^Cffff60チル^Cffffff^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_11b7c",
+  "ptr": [
+   72560
+  ],
+  "jp": "「釣りって楽しいわ。^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_11ba8",
+  "ptr": [
+   72604
+  ],
+  "jp": "さ、ケロッパ、帰りましょ」^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s00187_12e84",
+  "ptr": [
+   760,
+   836,
+   864,
+   908,
+   960,
+   1016,
+   1072,
+   1128,
+   1184,
+   1384,
+   1460,
+   1488,
+   1532,
+   1588,
+   1636,
+   1828,
+   1904,
+   1932,
+   1976,
+   2020,
+   2068,
+   2112,
+   2156,
+   2208,
+   2248,
+   2448,
+   2524,
+   2552,
+   2596,
+   2644,
+   2836,
+   2912,
+   2940,
+   2984,
+   3028,
+   3080,
+   3136,
+   3196,
+   3396,
+   3472,
+   3500,
+   3544,
+   3592,
+   3792,
+   3868,
+   3896,
+   3940,
+   3984,
+   4044,
+   4104,
+   4160,
+   4216,
+   4272,
+   4324,
+   4376,
+   4580,
+   4656,
+   4684,
+   4728,
+   4776,
+   4980,
+   5056,
+   5084,
+   5128,
+   5172,
+   5376,
+   5452,
+   5480,
+   5524,
+   5580,
+   5624,
+   5676,
+   5728,
+   5784,
+   5836,
+   6048,
+   6124,
+   6152,
+   6196,
+   6244,
+   6432,
+   6508,
+   6536,
+   6580,
+   6624,
+   6676,
+   6728,
+   6788,
+   6844,
+   7056,
+   7132,
+   7160,
+   7204,
+   7256,
+   7456,
+   7532,
+   7560,
+   7604,
+   7652,
+   7848,
+   7924,
+   7952,
+   7996,
+   8040,
+   8092,
+   8292,
+   8368,
+   8396,
+   8440,
+   8488,
+   8680,
+   8756,
+   8784,
+   8828,
+   8872,
+   8928,
+   8976,
+   9184,
+   9260,
+   9288,
+   9332,
+   9380,
+   9576,
+   9652,
+   9680,
+   9724,
+   9768,
+   9824,
+   9884,
+   9932,
+   10136,
+   10212,
+   10240,
+   10284,
+   10332,
+   10528,
+   10604,
+   10632,
+   10676,
+   10720,
+   10776,
+   10980,
+   11056,
+   11084,
+   11128,
+   11172,
+   11368,
+   11444,
+   11472,
+   11516,
+   11560,
+   11608,
+   11656,
+   12268,
+   12344,
+   12372,
+   12416,
+   12464,
+   12516,
+   12576,
+   12620,
+   12676,
+   12728,
+   12784,
+   12840,
+   12896,
+   12952,
+   13004,
+   13060,
+   13112,
+   13168,
+   13216,
+   13264,
+   13304,
+   13504,
+   13580,
+   13608,
+   13652,
+   13700,
+   13748,
+   13956,
+   14032,
+   14060,
+   14104,
+   14148,
+   14352,
+   14428,
+   14456,
+   14500,
+   14548,
+   14596,
+   14812,
+   14888,
+   14916,
+   14960,
+   15008,
+   15212,
+   15288,
+   15316,
+   15360,
+   15408,
+   15956,
+   16032,
+   16060,
+   16104,
+   16152,
+   16204,
+   16256,
+   16300,
+   16356,
+   16568,
+   16644,
+   16672,
+   16716,
+   16764,
+   17320,
+   17396,
+   17424,
+   17468,
+   17516,
+   17572,
+   17624,
+   17676,
+   17876,
+   17952,
+   17980,
+   18024,
+   18072,
+   18132,
+   18192,
+   18248,
+   18304,
+   18500,
+   18576,
+   18604,
+   18648,
+   18692,
+   18748,
+   18960,
+   19036,
+   19064,
+   19108,
+   19156,
+   19348,
+   19424,
+   19452,
+   19496,
+   19540,
+   19588,
+   19636,
+   19844,
+   19920,
+   19948,
+   19992,
+   20040,
+   20228,
+   20304,
+   20332,
+   20376,
+   20420,
+   20480,
+   20692,
+   20768,
+   20796,
+   20840,
+   20888,
+   21092,
+   21168,
+   21196,
+   21240,
+   21284,
+   21492,
+   21568,
+   21596,
+   21640,
+   21688,
+   21744,
+   21800,
+   21848,
+   21896,
+   21952,
+   22004,
+   22052,
+   22260,
+   22336,
+   22364,
+   22408,
+   22452,
+   22508,
+   22556,
+   22608,
+   22804,
+   22880,
+   22908,
+   22952,
+   23000,
+   23048,
+   23104,
+   23152,
+   23348,
+   23424,
+   23452,
+   23496,
+   23544,
+   23736,
+   23812,
+   23840,
+   23884,
+   23932,
+   23972,
+   24180,
+   24256,
+   24284,
+   24328,
+   24372,
+   24576,
+   24652,
+   24680,
+   24724,
+   24772,
+   24832,
+   24884,
+   24940,
+   25132,
+   25208,
+   25236,
+   25280,
+   25316,
+   25520,
+   25596,
+   25624,
+   25668,
+   25712,
+   25916,
+   25992,
+   26020,
+   26064,
+   26112,
+   26304,
+   26380,
+   26408,
+   26452,
+   26496,
+   26716,
+   26792,
+   26820,
+   26864,
+   26912,
+   27112,
+   27188,
+   27216,
+   27260,
+   27304,
+   27504,
+   27580,
+   27608,
+   27652,
+   27700,
+   27748,
+   27796,
+   27992,
+   28068,
+   28096,
+   28140,
+   28184,
+   28368,
+   28444,
+   28472,
+   28516,
+   28564,
+   28772,
+   28848,
+   28876,
+   28920,
+   28968,
+   29020,
+   29076,
+   29120,
+   29172,
+   29220,
+   29280,
+   29480,
+   29556,
+   29584,
+   29628,
+   29672,
+   29712,
+   29920,
+   29996,
+   30024,
+   30068,
+   30116,
+   30168,
+   30224,
+   30436,
+   30512,
+   30540,
+   30584,
+   30628,
+   30832,
+   30908,
+   30936,
+   30980,
+   31028,
+   31232,
+   31308,
+   31336,
+   31380,
+   31424,
+   31616,
+   31692,
+   31720,
+   31764,
+   31812,
+   32008,
+   32084,
+   32112,
+   32156,
+   32200,
+   32392,
+   32468,
+   32496,
+   32540,
+   32588,
+   32792,
+   32868,
+   32896,
+   32940,
+   32988,
+   33032,
+   33088,
+   33136,
+   33188,
+   33400,
+   33476,
+   33504,
+   33548,
+   33596,
+   33796,
+   33872,
+   33900,
+   33944,
+   33988,
+   34040,
+   34088,
+   34144,
+   34188,
+   34384,
+   34460,
+   34488,
+   34532,
+   34576,
+   34628,
+   34676,
+   34728,
+   34784,
+   34832,
+   34888,
+   34936,
+   34988,
+   35044,
+   35080,
+   35120,
+   35172,
+   35360,
+   35436,
+   35464,
+   35508,
+   35556,
+   35764,
+   35840,
+   35868,
+   35912,
+   35956,
+   36012,
+   36208,
+   36284,
+   36312,
+   36356,
+   36404,
+   36596,
+   36672,
+   36700,
+   36744,
+   36788,
+   36836,
+   37048,
+   37124,
+   37152,
+   37196,
+   37244,
+   37440,
+   37516,
+   37544,
+   37588,
+   37632,
+   37676,
+   37880,
+   37956,
+   37984,
+   38028,
+   38076,
+   38264,
+   38340,
+   38368,
+   38412,
+   38456,
+   38664,
+   38740,
+   38768,
+   38812,
+   38856,
+   38908,
+   39108,
+   39184,
+   39212,
+   39256,
+   39304,
+   39492,
+   39568,
+   39596,
+   39640,
+   39684,
+   39876,
+   39952,
+   39980,
+   40024,
+   40068,
+   40280,
+   40356,
+   40384,
+   40428,
+   40472,
+   40532,
+   40732,
+   40808,
+   40836,
+   40880,
+   40924,
+   40972,
+   41168,
+   41244,
+   41272,
+   41316,
+   41360,
+   41416,
+   41472,
+   41672,
+   41748,
+   41776,
+   41820,
+   41864,
+   41920,
+   41968,
+   42176,
+   42252,
+   42280,
+   42324,
+   42372,
+   42556,
+   42632,
+   42660,
+   42704,
+   42748,
+   42956,
+   43032,
+   43060,
+   43104,
+   43152,
+   43340,
+   43416,
+   43444,
+   43488,
+   43532,
+   43584,
+   43636,
+   43680,
+   43880,
+   43956,
+   43984,
+   44028,
+   44076,
+   44128,
+   44180,
+   44232,
+   44288,
+   44936,
+   45012,
+   45040,
+   45084,
+   45128,
+   45180,
+   45240,
+   45448,
+   45524,
+   45552,
+   45596,
+   45644,
+   45840,
+   45916,
+   45944,
+   45988,
+   46036,
+   46236,
+   46312,
+   46340,
+   46384,
+   46428,
+   46480,
+   46536,
+   46736,
+   46812,
+   46840,
+   46884,
+   46932,
+   46980,
+   47036,
+   47240,
+   47316,
+   47344,
+   47388,
+   47432,
+   47484,
+   47532,
+   47732,
+   47808,
+   47836,
+   47880,
+   47928,
+   47984,
+   48040,
+   48248,
+   48324,
+   48352,
+   48396,
+   48440,
+   48648,
+   48724,
+   48752,
+   48796,
+   48844,
+   49044,
+   49120,
+   49148,
+   49192,
+   49236,
+   49284,
+   49488,
+   49564,
+   49592,
+   49636,
+   49684,
+   49728,
+   49780,
+   49984,
+   50060,
+   50088,
+   50132,
+   50176,
+   50228,
+   50280,
+   50336,
+   50548,
+   50624,
+   50652,
+   50696,
+   50744,
+   50952,
+   51028,
+   51056,
+   51100,
+   51144,
+   51340,
+   51416,
+   51444,
+   51488,
+   51536,
+   51588,
+   51792,
+   51868,
+   51896,
+   51940,
+   51984,
+   52188,
+   52264,
+   52292,
+   52336,
+   52384,
+   52584,
+   52660,
+   52688,
+   52732,
+   52776,
+   52972,
+   53048,
+   53076,
+   53120,
+   53164,
+   53356,
+   53432,
+   53460,
+   53504,
+   53548,
+   53748,
+   53824,
+   53852,
+   53896,
+   53940,
+   54148,
+   54224,
+   54252,
+   54296,
+   54340,
+   54548,
+   54624,
+   54652,
+   54696,
+   54740,
+   54952,
+   55028,
+   55056,
+   55100,
+   55144,
+   55200,
+   55236,
+   55440,
+   55516,
+   55544,
+   55588,
+   55636,
+   55832,
+   55908,
+   55936,
+   55980,
+   56024,
+   56080,
+   56140,
+   56192,
+   56396,
+   56472,
+   56500,
+   56544,
+   56592,
+   56792,
+   56868,
+   56896,
+   56940,
+   56984,
+   57196,
+   57272,
+   57300,
+   57344,
+   57388,
+   57592,
+   57668,
+   57696,
+   57740,
+   57788,
+   57984,
+   58060,
+   58088,
+   58132,
+   58176,
+   58360,
+   58436,
+   58464,
+   58508,
+   58556,
+   58768,
+   58844,
+   58872,
+   58916,
+   58964,
+   59164,
+   59240,
+   59268,
+   59312,
+   59360,
+   59400,
+   59600,
+   59676,
+   59704,
+   59748,
+   59792,
+   59976,
+   60052,
+   60080,
+   60124,
+   60172,
+   60228,
+   60436,
+   60512,
+   60540,
+   60584,
+   60628,
+   60824,
+   60900,
+   60928,
+   60972,
+   61020,
+   61076,
+   61124,
+   61184,
+   61732,
+   61808,
+   61836,
+   61880,
+   61924,
+   62124,
+   62200,
+   62228,
+   62272,
+   62320,
+   62368,
+   62568,
+   62644,
+   62672,
+   62716,
+   62760,
+   62968,
+   63044,
+   63072,
+   63116,
+   63160,
+   63372,
+   63448,
+   63476,
+   63520,
+   63568,
+   63612,
+   63668,
+   63872,
+   63948,
+   63976,
+   64020,
+   64064,
+   64264,
+   64340,
+   64368,
+   64412,
+   64460,
+   64660,
+   64736,
+   64764,
+   64808,
+   64852,
+   65060,
+   65136,
+   65164,
+   65208,
+   65256,
+   65456,
+   65532,
+   65560,
+   65604,
+   65652,
+   65696,
+   65748,
+   65952,
+   66028,
+   66056,
+   66100,
+   66144,
+   66196,
+   66236,
+   66444,
+   66520,
+   66548,
+   66592,
+   66640,
+   66828,
+   66904,
+   66932,
+   66976,
+   67020,
+   67232,
+   67308,
+   67336,
+   67380,
+   67428,
+   67480,
+   67680,
+   67756,
+   67784,
+   67828,
+   67876,
+   68084,
+   68160,
+   68188,
+   68232,
+   68280,
+   68324,
+   68368,
+   68572,
+   68648,
+   68676,
+   68720,
+   68768,
+   68824,
+   68884,
+   68944,
+   69128,
+   69204,
+   69232,
+   69276,
+   69320,
+   69504,
+   69580,
+   69608,
+   69652,
+   69700,
+   69756,
+   69968,
+   70044,
+   70072,
+   70116,
+   70164,
+   70224,
+   70428,
+   70504,
+   70532,
+   70576,
+   70624,
+   70836,
+   70912,
+   70940,
+   70984,
+   71028,
+   71072,
+   71132,
+   71344,
+   71420,
+   71448,
+   71492,
+   71536,
+   71592,
+   71796,
+   71872,
+   71900,
+   71944,
+   71988,
+   72044,
+   72104,
+   72164,
+   72364,
+   72440,
+   72468,
+   72512,
+   72556,
+   72600
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 4776,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ }
+]

@@ -1,0 +1,281 @@
+[
+ {
+  "id": "s49124_002a0",
+  "ptr": [
+   684
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49124_004cc",
+  "ptr": [
+   1192
+  ],
+  "jp": "？？？",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49124_004e8",
+  "ptr": [
+   1244
+  ],
+  "jp": "まあ、すばらしいわ！^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49124_00514",
+  "ptr": [
+   1288
+  ],
+  "jp": "あなたって、すごいのねえ^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49124_00588",
+  "ptr": [
+   1380
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49124_005a4",
+  "ptr": [
+   1432
+  ],
+  "jp": "は、はあ…^L",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49124_006f4",
+  "ptr": [
+   1800
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49124_00918",
+  "ptr": [
+   2316
+  ],
+  "jp": "驚いたことに少女は、^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49124_00944",
+  "ptr": [
+   2360
+  ],
+  "jp": "^N01のハッタリを、^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49124_00970",
+  "ptr": [
+   2404
+  ],
+  "jp": "すんなり信じてしまったようだった^L",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49124_00b9c",
+  "ptr": [
+   2984
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49124_00dc8",
+  "ptr": [
+   3492
+  ],
+  "jp": "しおり",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49124_00de4",
+  "ptr": [
+   3544
+  ],
+  "jp": "うふふ…^m",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49124_00e04",
+  "ptr": [
+   3576
+  ],
+  "jp": "わたしも頑張って追いつくわ。^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49124_00e38",
+  "ptr": [
+   3628
+  ],
+  "jp": "^Cffff00澤しおり^C808080よ、よろしくね^Cff70ff♥^C808080^L",
+  "en": "",
+  "max": 58,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49124_010b8",
+  "ptr": [
+   4300
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49124_012dc",
+  "ptr": [
+   4816
+  ],
+  "jp": "少女はそういって微笑むと、^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49124_01310",
+  "ptr": [
+   4868
+  ],
+  "jp": "^N01の前から去っていった^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49124_05060",
+  "ptr": [
+   1036,
+   1156,
+   1188,
+   1376,
+   3336,
+   3456,
+   3488
+  ],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 40,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49124_05088",
+  "ptr": [
+   576,
+   652,
+   680,
+   1240,
+   1284,
+   1428,
+   2876,
+   2952,
+   2980,
+   3540,
+   3572,
+   3624
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 1360,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49124_055d8",
+  "ptr": [
+   1692,
+   1760,
+   1796,
+   2312,
+   2356,
+   2400,
+   4192,
+   4260,
+   4296,
+   4812,
+   4864
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 680,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ }
+]

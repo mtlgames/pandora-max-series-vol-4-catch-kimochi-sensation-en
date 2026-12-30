@@ -1,0 +1,470 @@
+[
+ {
+  "id": "s44439_003c8",
+  "ptr": [
+   980
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44439_005f4",
+  "ptr": [
+   1488
+  ],
+  "jp": "あゆり",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44439_00610",
+  "ptr": [
+   1540
+  ],
+  "jp": "あなた…これから、^Cffff00瀬戸^C808080さんと^m",
+  "en": "",
+  "max": 46,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44439_00654",
+  "ptr": [
+   1608
+  ],
+  "jp": "勝負するんでしょ？^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44439_00680",
+  "ptr": [
+   1652
+  ],
+  "jp": "そんな軽い気持ちでだいじょうぶなの？^L",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44439_00720",
+  "ptr": [
+   1788
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44439_0073c",
+  "ptr": [
+   1840
+  ],
+  "jp": "ご、ごめん…^Cffff00あゆり^C808080ちゃん。実はオレ^m",
+  "en": "",
+  "max": 52,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44439_00788",
+  "ptr": [
+   1916
+  ],
+  "jp": "ガラにもなく緊張しちゃって。^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44439_007bc",
+  "ptr": [
+   1968
+  ],
+  "jp": "それで………^L",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44439_00b80",
+  "ptr": [
+   2908
+  ],
+  "jp": "あゆり",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44439_00b9c",
+  "ptr": [
+   2960
+  ],
+  "jp": "…そうだったの？^M",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44439_00c40",
+  "ptr": [
+   3124
+  ],
+  "jp": "ごめんなさい…わたしったら、^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44439_00c74",
+  "ptr": [
+   3176
+  ],
+  "jp": "あなたの気持ちも考えずに、^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44439_00ca8",
+  "ptr": [
+   3228
+  ],
+  "jp": "ひどいこといって……^L",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44439_00d18",
+  "ptr": [
+   3316
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44439_00d34",
+  "ptr": [
+   3368
+  ],
+  "jp": "ち、違うよ！　^Cffff00あゆり^C808080ちゃん^C00ffff；^C808080^m",
+  "en": "",
+  "max": 62,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44439_00d88",
+  "ptr": [
+   3452
+  ],
+  "jp": "^Cffff00あゆり^C808080ちゃん、純粋にオレのこと^m",
+  "en": "",
+  "max": 48,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44439_00dd0",
+  "ptr": [
+   3524
+  ],
+  "jp": "心配してくれてるだけだろ？^M",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44439_00e04",
+  "ptr": [
+   3576
+  ],
+  "jp": "…それがわかって、^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44439_00e30",
+  "ptr": [
+   3620
+  ],
+  "jp": "ちょっとうれしかったんだ、オレ^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44439_00f04",
+  "ptr": [
+   3808
+  ],
+  "jp": "あゆり",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44439_00f20",
+  "ptr": [
+   3860
+  ],
+  "jp": "本当……？^L",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44439_011dc",
+  "ptr": [
+   4536
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44439_011f8",
+  "ptr": [
+   4588
+  ],
+  "jp": "ああ…！^m",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44439_01218",
+  "ptr": [
+   4620
+  ],
+  "jp": "それじゃ、オレ行くよ^L",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44439_014a0",
+  "ptr": [
+   5244
+  ],
+  "jp": "あゆり",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44439_014bc",
+  "ptr": [
+   5296
+  ],
+  "jp": "がんばってね！^L",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44439_01528",
+  "ptr": [
+   5380
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44439_01544",
+  "ptr": [
+   5432
+  ],
+  "jp": "ありがとう、^Cffff00あゆり^C808080ちゃん！^L",
+  "en": "",
+  "max": 44,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44439_01b60",
+  "ptr": [
+   7028
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44439_01d84",
+  "ptr": [
+   7544
+  ],
+  "jp": "^Cffff00あゆり^C808080の声援を受け、^m",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44439_01dc0",
+  "ptr": [
+   7604
+  ],
+  "jp": "^N01は^m",
+  "en": "",
+  "max": 8,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44439_01de0",
+  "ptr": [
+   7636
+  ],
+  "jp": "意気揚々と保健室を後にした^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44439_05b34",
+  "ptr": [
+   1332,
+   1452,
+   1484,
+   1784,
+   2904,
+   3312,
+   3804,
+   4532,
+   5240,
+   5376
+  ],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 40,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44439_05b5c",
+  "ptr": [
+   872,
+   948,
+   976,
+   1536,
+   1604,
+   1648,
+   1836,
+   1912,
+   1964,
+   2956,
+   3120,
+   3172,
+   3224,
+   3364,
+   3448,
+   3520,
+   3572,
+   3616,
+   3856,
+   4584,
+   4616,
+   5292,
+   5428
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 1360,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44439_060ac",
+  "ptr": [
+   6920,
+   6988,
+   7024,
+   7540,
+   7600,
+   7632
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 680,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ }
+]

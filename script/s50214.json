@@ -1,0 +1,340 @@
+[
+ {
+  "id": "s50214_003c4",
+  "ptr": [
+   976
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s50214_005f0",
+  "ptr": [
+   1484
+  ],
+  "jp": "生稲",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50214_0060c",
+  "ptr": [
+   1536
+  ],
+  "jp": "この学園っていいよな。^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50214_0063c",
+  "ptr": [
+   1584
+  ],
+  "jp": "可愛い子チャンが、たっくさんいてさ…。^m",
+  "en": "",
+  "max": 40,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50214_0067c",
+  "ptr": [
+   1648
+  ],
+  "jp": "お前はどの子が好みなんだ？^M",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50214_0072c",
+  "ptr": [
+   1824
+  ],
+  "jp": "オレの好みはなあ……^L",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50214_009d0",
+  "ptr": [
+   2476
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50214_009ec",
+  "ptr": [
+   2528
+  ],
+  "jp": "女の子全員だっていうんだろ？^L",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50214_00ebc",
+  "ptr": [
+   3736
+  ],
+  "jp": "生稲",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50214_00ed8",
+  "ptr": [
+   3788
+  ],
+  "jp": "その通り！　やっぱ、^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50214_00f04",
+  "ptr": [
+   3832
+  ],
+  "jp": "このオレの愛はすべての女の子に^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50214_00f3c",
+  "ptr": [
+   3888
+  ],
+  "jp": "平等に与えられるべきだよな、うん^L",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50214_00fb8",
+  "ptr": [
+   3988
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50214_00fd4",
+  "ptr": [
+   4040
+  ],
+  "jp": "……はいはい^C00ffff◇^C808080^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50214_0100c",
+  "ptr": [
+   4096
+  ],
+  "jp": "ま、がんばってくれや^L",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50214_010d4",
+  "ptr": [
+   4272
+  ],
+  "jp": "生稲",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50214_010f0",
+  "ptr": [
+   4324
+  ],
+  "jp": "おう！　がってんでいっ‼^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50214_01164",
+  "ptr": [
+   4416
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50214_01180",
+  "ptr": [
+   4468
+  ],
+  "jp": "……じゃあな^L",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50214_01780",
+  "ptr": [
+   6036
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s50214_019a4",
+  "ptr": [
+   6552
+  ],
+  "jp": "満面の笑みを浮かべた^Cffff00生稲^C808080に^m",
+  "en": "",
+  "max": 44,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50214_019e8",
+  "ptr": [
+   6620
+  ],
+  "jp": "見送られ、^m",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50214_01a0c",
+  "ptr": [
+   6656
+  ],
+  "jp": "^N01は、視聴覚室を後にした^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50214_05760",
+  "ptr": [
+   1328,
+   1448,
+   1480,
+   2472,
+   3732,
+   3984,
+   4268,
+   4412
+  ],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 40,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s50214_05788",
+  "ptr": [
+   868,
+   944,
+   972,
+   1532,
+   1580,
+   1644,
+   1820,
+   2524,
+   3784,
+   3828,
+   3884,
+   4036,
+   4092,
+   4320,
+   4464
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 1360,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s50214_05cd8",
+  "ptr": [
+   5928,
+   5996,
+   6032,
+   6548,
+   6616,
+   6652
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 680,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ }
+]

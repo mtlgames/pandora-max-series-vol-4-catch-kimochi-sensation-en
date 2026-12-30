@@ -1,0 +1,431 @@
+[
+ {
+  "id": "s40224_0036c",
+  "ptr": [
+   888
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s40224_005e0",
+  "ptr": [
+   1468
+  ],
+  "jp": "生稲",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40224_005fc",
+  "ptr": [
+   1520
+  ],
+  "jp": "そんなもんかあ？^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40224_00624",
+  "ptr": [
+   1560
+  ],
+  "jp": "勝負に勝とうが、負けようが、^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40224_00658",
+  "ptr": [
+   1612
+  ],
+  "jp": "仲間だったら迎えてやるんじゃねえの？^L",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40224_00bb4",
+  "ptr": [
+   2960
+  ],
+  "jp": "ちづる",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40224_00bd0",
+  "ptr": [
+   3012
+  ],
+  "jp": "………………^L",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40224_00c38",
+  "ptr": [
+   3092
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40224_00c54",
+  "ptr": [
+   3144
+  ],
+  "jp": "いいじゃないか、そんなこと。^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40224_00c88",
+  "ptr": [
+   3196
+  ],
+  "jp": "さすがにオレ、疲れたよ。^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40224_00cb8",
+  "ptr": [
+   3244
+  ],
+  "jp": "早く帰りたいんだ、行こうぜ^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40224_010fc",
+  "ptr": [
+   4312
+  ],
+  "jp": "生稲",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40224_01118",
+  "ptr": [
+   4364
+  ],
+  "jp": "ヒュ～！^m",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40224_01138",
+  "ptr": [
+   4396
+  ],
+  "jp": "カッコつけちゃって、この色男がっ！^L",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40224_011b8",
+  "ptr": [
+   4500
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40224_011d4",
+  "ptr": [
+   4552
+  ],
+  "jp": "ち、違うって！^m",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40224_011fc",
+  "ptr": [
+   4592
+  ],
+  "jp": "オレは…ただ……^L",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40224_0139c",
+  "ptr": [
+   5040
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s40224_0159c",
+  "ptr": [
+   5440
+  ],
+  "jp": "女性を大切にしたい^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40224_015b4",
+  "ptr": [
+   5524
+  ],
+  "jp": "^C808080",
+  "en": "",
+  "max": 8,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s40224_015c0",
+  "ptr": [
+   5508
+  ],
+  "jp": "^Cff8000",
+  "en": "",
+  "max": 8,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s40224_01684",
+  "ptr": [
+   5672
+  ],
+  "jp": "女性を傷つけたくない^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40224_0169c",
+  "ptr": [
+   5756
+  ],
+  "jp": "^C808080",
+  "en": "",
+  "max": 8,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s40224_016a8",
+  "ptr": [
+   5740
+  ],
+  "jp": "^Cff8000",
+  "en": "",
+  "max": 8,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s40224_0176c",
+  "ptr": [
+   5904
+  ],
+  "jp": "女性を怒らせたくない^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40224_01784",
+  "ptr": [
+   5988
+  ],
+  "jp": "^C808080",
+  "en": "",
+  "max": 8,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s40224_01790",
+  "ptr": [
+   5972
+  ],
+  "jp": "^Cff8000",
+  "en": "",
+  "max": 8,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s40224_01854",
+  "ptr": [
+   6136
+  ],
+  "jp": "勝負の後に、しこりを残したくない^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40224_01878",
+  "ptr": [
+   6220
+  ],
+  "jp": "^C808080",
+  "en": "",
+  "max": 8,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s40224_01884",
+  "ptr": [
+   6204
+  ],
+  "jp": "^Cff8000",
+  "en": "",
+  "max": 8,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s40224_054ac",
+  "ptr": [
+   4924,
+   5000,
+   5036,
+   5436,
+   5504,
+   5520,
+   5668,
+   5736,
+   5752,
+   5900,
+   5968,
+   5984,
+   6132,
+   6200,
+   6216
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 320,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s40224_055ec",
+  "ptr": [
+   1240,
+   1360,
+   1464,
+   2956,
+   3088,
+   4308,
+   4496
+  ],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 40,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s40224_05614",
+  "ptr": [
+   780,
+   856,
+   884,
+   1516,
+   1556,
+   1608,
+   3008,
+   3140,
+   3192,
+   3240,
+   4360,
+   4392,
+   4548,
+   4588
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 4776,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ }
+]

@@ -1,0 +1,507 @@
+[
+ {
+  "id": "s54593_03c20",
+  "ptr": [
+   15364
+  ],
+  "jp": "^WFFFF主人公",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54593_03c30",
+  "ptr": [
+   15368
+  ],
+  "jp": "^WFFFF滝沢",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54593_03c3c",
+  "ptr": [
+   15372
+  ],
+  "jp": "^WFFFFあゆり",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54593_03c4c",
+  "ptr": [
+   15376
+  ],
+  "jp": "^WFFFFシカク君",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54593_03c5c",
+  "ptr": [
+   15380
+  ],
+  "jp": "^WFFFFダイク",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54593_03c6c",
+  "ptr": [
+   15384
+  ],
+  "jp": "^WFFFFアルフレッド",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54593_03c80",
+  "ptr": [
+   15388
+  ],
+  "jp": "^WFFFFみなしごハッチ",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54593_03d28",
+  "ptr": [
+   15512,
+   15516
+  ],
+  "jp": "…どうしたの？^mケガなら、わたしが治療するわよ。^m保健の先生、ちょっとお留守なの^L",
+  "en": "",
+  "max": 82,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54593_03d7c",
+  "ptr": [
+   15520
+  ],
+  "jp": "いや、そうじゃないんだけど…^L",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54593_03d9c",
+  "ptr": [
+   15524
+  ],
+  "jp": "＜１＞ちょっとヒマでさ",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54593_03db4",
+  "ptr": [
+   15528
+  ],
+  "jp": "＜２＞緊張をほぐそうと思ってさ",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54593_03dd4",
+  "ptr": [
+   15532
+  ],
+  "jp": "^CFFFF00あゆり^C808080ちゃんに会いたくてさ^L",
+  "en": "",
+  "max": 44,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54593_03e04",
+  "ptr": [
+   15536
+  ],
+  "jp": "あなた…これから、^m^CFFFF00瀬戸^C808080さんと勝負するんでしょ？^mそんな軽い気持ちでだいじょうぶなの？^L",
+  "en": "",
+  "max": 104,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54593_03e70",
+  "ptr": [
+   15540
+  ],
+  "jp": "ご、ごめん…^CFFFF00あゆり^C808080ちゃん。^m実はオレ…ガラにもなく緊張しちゃって。^mそれで………^L",
+  "en": "",
+  "max": 98,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54593_03ed4",
+  "ptr": [
+   15544
+  ],
+  "jp": "…そうだったの？^M",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54593_03ee8",
+  "ptr": [
+   15548
+  ],
+  "jp": "ごめんなさい…わたしったら、^mあなたの気持ちも考えずに、^mひどいこといって……",
+  "en": "",
+  "max": 78,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54593_03f38",
+  "ptr": [
+   15552
+  ],
+  "jp": "ち、違うよ！　^CFFFF00あゆり^C808080ちゃん；^m^CFFFF00あゆり^C808080ちゃん、純粋にオレのこと^m心配してくれてるだけだろ？^M…それがわかって、^mちょっとうれしかったんだ、オレ^L",
+  "en": "",
+  "max": 174,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54593_03fe8",
+  "ptr": [
+   15556
+  ],
+  "jp": "本当……？^L",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54593_03ff8",
+  "ptr": [
+   15560
+  ],
+  "jp": "ああ…！^mそれじゃ、オレ行くよ^L",
+  "en": "",
+  "max": 32,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54593_0401c",
+  "ptr": [
+   15564
+  ],
+  "jp": "がんばってね！^L",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54593_04030",
+  "ptr": [
+   15568
+  ],
+  "jp": "ありがとう、^CFFFF00あゆり^C808080ちゃん！^L",
+  "en": "",
+  "max": 44,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54593_04060",
+  "ptr": [
+   15572
+  ],
+  "jp": "^CFFFF00あゆり^C808080の声援を受け、^m主人公は意気揚々と保健室を後にした。^L",
+  "en": "",
+  "max": 76,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54593_040b0",
+  "ptr": [
+   15576
+  ],
+  "jp": "…わかるわ。^m大事な勝負の前だもの。^M",
+  "en": "",
+  "max": 38,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54593_040d8",
+  "ptr": [
+   15580
+  ],
+  "jp": "でも…あなたが自分の意志で受けた^m勝負なんでしょう？^M",
+  "en": "",
+  "max": 54,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54593_04110",
+  "ptr": [
+   15584
+  ],
+  "jp": "だったら…他の誰にも、^m交代することはできないわ。^M",
+  "en": "",
+  "max": 52,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54593_04148",
+  "ptr": [
+   15588
+  ],
+  "jp": "それは…わたしなんかよりも、^mあなたの方が、よくわかってるはず。^mそうでしょう…？^L",
+  "en": "",
+  "max": 84,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54593_041a0",
+  "ptr": [
+   15592
+  ],
+  "jp": "…ああ、そうだね。^mだいじょうぶ、ちゃんとわかってる。^mだから心配しないで^L",
+  "en": "",
+  "max": 76,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54593_041f0",
+  "ptr": [
+   15596
+  ],
+  "jp": "がんばってね。^m勝つとか、負けるとかじゃなく、^mあなた自身が後悔しないように…^L",
+  "en": "",
+  "max": 80,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54593_04244",
+  "ptr": [
+   15600
+  ],
+  "jp": "ああ…！^mありがとう、^CFFFF00あゆり^C808080ちゃん！^L",
+  "en": "",
+  "max": 54,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54593_0427c",
+  "ptr": [
+   15604
+  ],
+  "jp": "^CFFFF00あゆり^C808080の声援を受け、^m主人公は意気揚々と保健室を後にした。^L",
+  "en": "",
+  "max": 76,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54593_042cc",
+  "ptr": [
+   15608
+  ],
+  "jp": "や、やだ！^mさっき教室で会ったばっかりじゃない。^m……もう！^L",
+  "en": "",
+  "max": 62,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54593_0430c",
+  "ptr": [
+   15612
+  ],
+  "jp": "は、ははっ…；^mジョーダンだよ、ジョーダン；^L",
+  "en": "",
+  "max": 46,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54593_0433c",
+  "ptr": [
+   15616
+  ],
+  "jp": "なんだ、やっぱりそうなんだ。^mあなたって、ジョーダンが好きなのね。^m知らなかったわ、わたし^L",
+  "en": "",
+  "max": 92,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54593_0439c",
+  "ptr": [
+   15620
+  ],
+  "jp": "…う～ん、本当はジョーダンなんかじゃ^mないんだけど……^Mま、いっか^L",
+  "en": "",
+  "max": 68,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54593_043e4",
+  "ptr": [
+   15624
+  ],
+  "jp": "…じゃ、オレ行くよ^L",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54593_043fc",
+  "ptr": [
+   15628
+  ],
+  "jp": "そっか。^m大事な用があるんだものね。^m……がんばってね^L",
+  "en": "",
+  "max": 56,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54593_04438",
+  "ptr": [
+   15632
+  ],
+  "jp": "^CFFFF00あゆり^C808080の声援を受け、^m主人公は意気揚々と保健室を後にした。^L",
+  "en": "",
+  "max": 76,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54593_04488",
+  "ptr": [
+   15636
+  ],
+  "jp": "どうしたの…？^m早く行かないと、^mまた^CFFFF00瀬戸^C808080さんに怒られるわよ^L",
+  "en": "",
+  "max": 78,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54593_044d8",
+  "ptr": [
+   15640
+  ],
+  "jp": "…そ、そうだね；^L",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54593_044ec",
+  "ptr": [
+   15644
+  ],
+  "jp": "がんばってね。^mわたし、ここで応援してるから^L",
+  "en": "",
+  "max": 46,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54593_0451c",
+  "ptr": [
+   15648
+  ],
+  "jp": "ありがとう、^CFFFF00あゆり^C808080ちゃん！^L",
+  "en": "",
+  "max": 44,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54593_0454c",
+  "ptr": [
+   15652
+  ],
+  "jp": "^CFFFF00あゆり^C808080の声援を受け、^m主人公は意気揚々と保健室を後にした。^L",
+  "en": "",
+  "max": 76,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ }
+]

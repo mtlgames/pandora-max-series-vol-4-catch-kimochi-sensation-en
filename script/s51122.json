@@ -1,0 +1,604 @@
+[
+ {
+  "id": "s51122_00458",
+  "ptr": [
+   1124
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s51122_00684",
+  "ptr": [
+   1632
+  ],
+  "jp": "？？？",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51122_006a0",
+  "ptr": [
+   1684
+  ],
+  "jp": "早くドア閉めろよ！^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51122_006cc",
+  "ptr": [
+   1728
+  ],
+  "jp": "バレちゃうだろ！^L",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51122_00738",
+  "ptr": [
+   1812
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51122_00754",
+  "ptr": [
+   1864
+  ],
+  "jp": "へっ？^S^m",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51122_008a0",
+  "ptr": [
+   2196
+  ],
+  "jp": "バレるって、何が…？^M",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51122_009b0",
+  "ptr": [
+   2468
+  ],
+  "jp": "ね、猫…⁉^L",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51122_00b04",
+  "ptr": [
+   2784
+  ],
+  "jp": "まこと",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51122_00b20",
+  "ptr": [
+   2836
+  ],
+  "jp": "今朝、拾ったんだ。^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51122_00b4c",
+  "ptr": [
+   2880
+  ],
+  "jp": "今日は美術室が使われないの^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51122_00b80",
+  "ptr": [
+   2932
+  ],
+  "jp": "知ってたから、連れてきた^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51122_00bf4",
+  "ptr": [
+   3024
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51122_00c10",
+  "ptr": [
+   3076
+  ],
+  "jp": "連れてきたって…^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51122_00c38",
+  "ptr": [
+   3116
+  ],
+  "jp": "ここで飼う気か^C00ffff◇^C808080^L",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51122_00ee0",
+  "ptr": [
+   3772
+  ],
+  "jp": "まこと",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51122_00efc",
+  "ptr": [
+   3824
+  ],
+  "jp": "バカだなー、お前！^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51122_00f28",
+  "ptr": [
+   3868
+  ],
+  "jp": "そんなことできるワケないだろ。^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51122_00f60",
+  "ptr": [
+   3924
+  ],
+  "jp": "ちゃんと、うちに連れて帰るよ。^M",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51122_01254",
+  "ptr": [
+   4680
+  ],
+  "jp": "だから、それまで秘密だぞ？^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51122_012cc",
+  "ptr": [
+   4776
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51122_012e8",
+  "ptr": [
+   4828
+  ],
+  "jp": "ああ、^m",
+  "en": "",
+  "max": 8,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51122_01308",
+  "ptr": [
+   4860
+  ],
+  "jp": "見つからない方がいいだろうな。^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51122_01340",
+  "ptr": [
+   4916
+  ],
+  "jp": "わかった、黙ってるよ^L",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51122_0149c",
+  "ptr": [
+   5240
+  ],
+  "jp": "まこと",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51122_014b8",
+  "ptr": [
+   5292
+  ],
+  "jp": "そうか！^L",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51122_017a0",
+  "ptr": [
+   6012
+  ],
+  "jp": "まこと",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51122_017bc",
+  "ptr": [
+   6064
+  ],
+  "jp": "よかったなあ、ネコ！^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51122_017e8",
+  "ptr": [
+   6108
+  ],
+  "jp": "もう少し我慢したら、^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51122_01814",
+  "ptr": [
+   6152
+  ],
+  "jp": "うちの子になれるからな^Cff70ff♥^C808080^L",
+  "en": "",
+  "max": 42,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51122_01998",
+  "ptr": [
+   6572
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s51122_01ad0",
+  "ptr": [
+   6852
+  ],
+  "jp": "う～ん、ちょっと可愛いかも^Cff70ff♥^C808080^L",
+  "en": "",
+  "max": 46,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51122_01f2c",
+  "ptr": [
+   7992
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s51122_02158",
+  "ptr": [
+   8500
+  ],
+  "jp": "まこと",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51122_02174",
+  "ptr": [
+   8552
+  ],
+  "jp": "そんじゃ、頼んだぞ。^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51122_021a0",
+  "ptr": [
+   8596
+  ],
+  "jp": "絶対に秘密だからな^L",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51122_02210",
+  "ptr": [
+   8684
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51122_0222c",
+  "ptr": [
+   8736
+  ],
+  "jp": "ああ、約束するって^L",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51122_02834",
+  "ptr": [
+   10312
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s51122_02a58",
+  "ptr": [
+   10828
+  ],
+  "jp": "少女に向かって、^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51122_02a80",
+  "ptr": [
+   10868
+  ],
+  "jp": "力強くうなずいてみせたあと、^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51122_02ab4",
+  "ptr": [
+   10920
+  ],
+  "jp": "^N01は、美術室を後にした^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51122_06804",
+  "ptr": [
+   1476,
+   1596,
+   1628,
+   1808,
+   2780,
+   3020,
+   3768,
+   4772,
+   5236,
+   6008,
+   8344,
+   8464,
+   8496,
+   8680
+  ],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 40,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s51122_0682c",
+  "ptr": [
+   1016,
+   1092,
+   1120,
+   1680,
+   1724,
+   1860,
+   2192,
+   2464,
+   2832,
+   2876,
+   2928,
+   3072,
+   3112,
+   3820,
+   3864,
+   3920,
+   4676,
+   4824,
+   4856,
+   4912,
+   5288,
+   6060,
+   6104,
+   6148,
+   7884,
+   7960,
+   7988,
+   8548,
+   8592,
+   8732
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 680,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s51122_06ad4",
+  "ptr": [
+   6456,
+   6532,
+   6568,
+   6848
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 680,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s51122_06d7c",
+  "ptr": [
+   10204,
+   10272,
+   10308,
+   10824,
+   10864,
+   10916
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 680,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ }
+]

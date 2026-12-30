@@ -1,0 +1,353 @@
+[
+ {
+  "id": "s50725_003a8",
+  "ptr": [
+   948
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s50725_005d4",
+  "ptr": [
+   1456
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50725_005f0",
+  "ptr": [
+   1508
+  ],
+  "jp": "あれっ、^Cffff00瀬戸^C808080だけか？^L",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50725_006c8",
+  "ptr": [
+   1700
+  ],
+  "jp": "えりか",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50725_006e4",
+  "ptr": [
+   1752
+  ],
+  "jp": "悪かったわね。^m",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50725_0070c",
+  "ptr": [
+   1792
+  ],
+  "jp": "あたしの顔なんて、^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50725_00738",
+  "ptr": [
+   1836
+  ],
+  "jp": "どうせ見たくもないでしょうよ^L",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50725_007c0",
+  "ptr": [
+   1948
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50725_007dc",
+  "ptr": [
+   2000
+  ],
+  "jp": "お前さあ……^C00ffff◇^C808080^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50725_00814",
+  "ptr": [
+   2056
+  ],
+  "jp": "なんで、そう突っかかって来るかなあ。^m",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50725_00850",
+  "ptr": [
+   2116
+  ],
+  "jp": "そんなにオレが気に入らない？^L",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50725_009b4",
+  "ptr": [
+   2448
+  ],
+  "jp": "えりか",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50725_009d0",
+  "ptr": [
+   2500
+  ],
+  "jp": "……っ！^M",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50725_00a6c",
+  "ptr": [
+   2656
+  ],
+  "jp": "そ、そんなの^C00ffff；^C808080^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50725_00aa4",
+  "ptr": [
+   2712
+  ],
+  "jp": "あんたにいう必要ないでしょ^C00ffff；^C808080^L",
+  "en": "",
+  "max": 46,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50725_00b2c",
+  "ptr": [
+   2824
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50725_00b48",
+  "ptr": [
+   2876
+  ],
+  "jp": "なんでだよ⁉^m",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50725_00b6c",
+  "ptr": [
+   2912
+  ],
+  "jp": "オレのことなんだし、^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50725_00b98",
+  "ptr": [
+   2956
+  ],
+  "jp": "聞く権利くらいあると思うぜ^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50725_00ef0",
+  "ptr": [
+   3788
+  ],
+  "jp": "えりか",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50725_00f0c",
+  "ptr": [
+   3840
+  ],
+  "jp": "うっ……^C00ffff；^C808080^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50725_00f40",
+  "ptr": [
+   3892
+  ],
+  "jp": "^Bうるさーーーいっ‼^b^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50725_00f70",
+  "ptr": [
+   3940
+  ],
+  "jp": "いわないったら、いわないわよっ！^L",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50725_012c8",
+  "ptr": [
+   4772
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50725_012e4",
+  "ptr": [
+   4824
+  ],
+  "jp": "な…なんなんだ……^C00ffff◇^C808080^L",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50725_050bc",
+  "ptr": [
+   1300,
+   1420,
+   1452,
+   1696,
+   1944,
+   2444,
+   2820,
+   3784,
+   4768
+  ],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 40,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s50725_050e4",
+  "ptr": [
+   840,
+   916,
+   944,
+   1504,
+   1748,
+   1788,
+   1832,
+   1996,
+   2052,
+   2112,
+   2496,
+   2652,
+   2708,
+   2872,
+   2908,
+   2952,
+   3836,
+   3888,
+   3936,
+   4820
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 2040,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ }
+]

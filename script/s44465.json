@@ -1,0 +1,422 @@
+[
+ {
+  "id": "s44465_004d8",
+  "ptr": [
+   1252
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44465_00704",
+  "ptr": [
+   1760
+  ],
+  "jp": "あゆり",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44465_00720",
+  "ptr": [
+   1812
+  ],
+  "jp": "や、やだ！^m",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44465_00744",
+  "ptr": [
+   1848
+  ],
+  "jp": "さっき教室で会ったばっかりじゃない。^m",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44465_00780",
+  "ptr": [
+   1908
+  ],
+  "jp": "……もう！^L",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44465_00808",
+  "ptr": [
+   2020
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44465_00824",
+  "ptr": [
+   2072
+  ],
+  "jp": "は、ははっ…^C00ffff；^C808080^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44465_0085c",
+  "ptr": [
+   2128
+  ],
+  "jp": "ジョーダンだよ、ジョーダン^C00ffff；^C808080^L",
+  "en": "",
+  "max": 46,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44465_00c40",
+  "ptr": [
+   3100
+  ],
+  "jp": "あゆり",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44465_00c5c",
+  "ptr": [
+   3152
+  ],
+  "jp": "なんだ、やっぱりそうなんだ。^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44465_00c90",
+  "ptr": [
+   3204
+  ],
+  "jp": "あなたって、ジョーダンが好きなのね。^m",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44465_00ccc",
+  "ptr": [
+   3264
+  ],
+  "jp": "知らなかったわ、わたし^L",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44465_00e40",
+  "ptr": [
+   3668
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44465_00f78",
+  "ptr": [
+   3948
+  ],
+  "jp": "…う～ん、本当はジョーダンなんかじゃ^m",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44465_00fb4",
+  "ptr": [
+   4008
+  ],
+  "jp": "ないんだけど……^Sま、いっか^L",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44465_010f0",
+  "ptr": [
+   4348
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44465_0131c",
+  "ptr": [
+   4856
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44465_01338",
+  "ptr": [
+   4908
+  ],
+  "jp": "…じゃ、オレ行くよ^L",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44465_01704",
+  "ptr": [
+   5856
+  ],
+  "jp": "あゆり",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44465_01720",
+  "ptr": [
+   5908
+  ],
+  "jp": "そっか。^m",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44465_01740",
+  "ptr": [
+   5940
+  ],
+  "jp": "大事な用があるんだものね。^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44465_01774",
+  "ptr": [
+   5992
+  ],
+  "jp": "……がんばってね^L",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44465_017e0",
+  "ptr": [
+   6076
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44465_017fc",
+  "ptr": [
+   6128
+  ],
+  "jp": "ありがとう、^Cffff00あゆり^C808080ちゃん！^L",
+  "en": "",
+  "max": 44,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44465_01e1c",
+  "ptr": [
+   7728
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44465_02040",
+  "ptr": [
+   8244
+  ],
+  "jp": "^Cffff00あゆり^C808080の声援を受け、^m",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44465_0207c",
+  "ptr": [
+   8304
+  ],
+  "jp": "^N01は^m",
+  "en": "",
+  "max": 8,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44465_0209c",
+  "ptr": [
+   8336
+  ],
+  "jp": "意気揚々と保健室を後にした^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44465_05df8",
+  "ptr": [
+   1604,
+   1724,
+   1756,
+   2016,
+   3096,
+   4700,
+   4820,
+   4852,
+   5852,
+   6072
+  ],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 40,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44465_05e20",
+  "ptr": [
+   1144,
+   1220,
+   1248,
+   1808,
+   1844,
+   1904,
+   2068,
+   2124,
+   3148,
+   3200,
+   3260,
+   4240,
+   4316,
+   4344,
+   4904,
+   5904,
+   5936,
+   5988,
+   6124
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 680,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44465_060c8",
+  "ptr": [
+   3552,
+   3628,
+   3664,
+   3944,
+   4004
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 680,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44465_06370",
+  "ptr": [
+   7620,
+   7688,
+   7724,
+   8240,
+   8300,
+   8332
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 680,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ }
+]

@@ -1,0 +1,444 @@
+[
+ {
+  "id": "s49952_00468",
+  "ptr": [
+   1140
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49952_00694",
+  "ptr": [
+   1648
+  ],
+  "jp": "まこと",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49952_006b0",
+  "ptr": [
+   1700
+  ],
+  "jp": "遅い！　遅いぞ…！^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49952_006dc",
+  "ptr": [
+   1744
+  ],
+  "jp": "あんまり遅いから、^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49952_00708",
+  "ptr": [
+   1788
+  ],
+  "jp": "帰っちゃおうかと思ったぞ^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49952_0077c",
+  "ptr": [
+   1880
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49952_00798",
+  "ptr": [
+   1932
+  ],
+  "jp": "えっ…？^m",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49952_007b8",
+  "ptr": [
+   1964
+  ],
+  "jp": "もしかして、オレを待ってたのか？^L",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49952_00920",
+  "ptr": [
+   2300
+  ],
+  "jp": "まこと",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49952_0093c",
+  "ptr": [
+   2352
+  ],
+  "jp": "そうだよ。^m",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49952_00960",
+  "ptr": [
+   2388
+  ],
+  "jp": "お前のこと、^m",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49952_00984",
+  "ptr": [
+   2424
+  ],
+  "jp": "手伝ってやろうと思ってさ！^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49952_009fc",
+  "ptr": [
+   2520
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49952_00a18",
+  "ptr": [
+   2572
+  ],
+  "jp": "ええっ？^L",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49952_00d3c",
+  "ptr": [
+   3352
+  ],
+  "jp": "まこと",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49952_00d58",
+  "ptr": [
+   3404
+  ],
+  "jp": "なんだよう、^m",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49952_00d7c",
+  "ptr": [
+   3440
+  ],
+  "jp": "マコじゃ役不足だっていうのか？^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49952_00df8",
+  "ptr": [
+   3540
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49952_00e14",
+  "ptr": [
+   3592
+  ],
+  "jp": "そうじゃないけど…。^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49952_00e40",
+  "ptr": [
+   3636
+  ],
+  "jp": "なんでオレの味方しようと思ったんだ？^L",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49952_00fac",
+  "ptr": [
+   3976
+  ],
+  "jp": "まこと",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49952_00fc8",
+  "ptr": [
+   4028
+  ],
+  "jp": "だって、友達じゃん。^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49952_00ff4",
+  "ptr": [
+   4072
+  ],
+  "jp": "友達って、助け合うものなんだぞ。^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49952_0102c",
+  "ptr": [
+   4128
+  ],
+  "jp": "知らないのか、お前^L",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49952_0109c",
+  "ptr": [
+   4216
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49952_010b8",
+  "ptr": [
+   4268
+  ],
+  "jp": "あ、ありがと…^L",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49952_01450",
+  "ptr": [
+   5164
+  ],
+  "jp": "まこと",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49952_0146c",
+  "ptr": [
+   5216
+  ],
+  "jp": "それにさ！^m",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49952_01490",
+  "ptr": [
+   5252
+  ],
+  "jp": "会長は好きだけど、^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49952_014bc",
+  "ptr": [
+   5296
+  ],
+  "jp": "今回組んだヤツが気に入らないんだ^L",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49952_01570",
+  "ptr": [
+   5476
+  ],
+  "jp": "バカっぽくて、スケベな顔した、^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49952_015a8",
+  "ptr": [
+   5532
+  ],
+  "jp": "でかい男なんだもん^L",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49952_0554c",
+  "ptr": [
+   1492,
+   1612,
+   1644,
+   1876,
+   2296,
+   2516,
+   3348,
+   3536,
+   3972,
+   4212,
+   5160
+  ],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 40,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49952_05574",
+  "ptr": [
+   1032,
+   1108,
+   1136,
+   1696,
+   1740,
+   1784,
+   1928,
+   1960,
+   2348,
+   2384,
+   2420,
+   2568,
+   3400,
+   3436,
+   3588,
+   3632,
+   4024,
+   4068,
+   4124,
+   4264,
+   5212,
+   5248,
+   5292,
+   5472,
+   5528
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 2040,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ }
+]

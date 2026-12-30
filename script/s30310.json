@@ -1,0 +1,3551 @@
+[
+ {
+  "id": "s30310_002a4",
+  "ptr": [
+   688
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30310_004d0",
+  "ptr": [
+   1196
+  ],
+  "jp": "しおり",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_004ec",
+  "ptr": [
+   1248
+  ],
+  "jp": "ねっ…？^m",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0050c",
+  "ptr": [
+   1280
+  ],
+  "jp": "可哀相だけど、^m",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_00534",
+  "ptr": [
+   1320
+  ],
+  "jp": "愚かな恋人達でしょう？^L",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_005a8",
+  "ptr": [
+   1412
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_005c4",
+  "ptr": [
+   1464
+  ],
+  "jp": "ちょ、ちょっと聞きたいんですけど、^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_00600",
+  "ptr": [
+   1524
+  ],
+  "jp": "その塚って…今もあるんですよね？^L",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0067c",
+  "ptr": [
+   1624
+  ],
+  "jp": "しおり",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_00698",
+  "ptr": [
+   1676
+  ],
+  "jp": "……ええ、そのはずよ。^M",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_006c8",
+  "ptr": [
+   1724
+  ],
+  "jp": "この事件があってから、^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_006f8",
+  "ptr": [
+   1772
+  ],
+  "jp": "わたしは近寄っていないから、^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0072c",
+  "ptr": [
+   1824
+  ],
+  "jp": "詳しいことはわからないけれど…^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_007a8",
+  "ptr": [
+   1924
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_007c4",
+  "ptr": [
+   1976
+  ],
+  "jp": "ちょっと…怖いですよね^L",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_00838",
+  "ptr": [
+   2068
+  ],
+  "jp": "しおり",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_00854",
+  "ptr": [
+   2120
+  ],
+  "jp": "怖い…？^m",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_00874",
+  "ptr": [
+   2152
+  ],
+  "jp": "…そうね、^m",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_00898",
+  "ptr": [
+   2188
+  ],
+  "jp": "現実って怖いくらい残酷よね。^M",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_008cc",
+  "ptr": [
+   2240
+  ],
+  "jp": "土の中から美しい姫が現れたのなら、^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_00908",
+  "ptr": [
+   2300
+  ],
+  "jp": "耽美で、幻想的な^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_00930",
+  "ptr": [
+   2340
+  ],
+  "jp": "ストーリーになるけど、^M",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_00960",
+  "ptr": [
+   2388
+  ],
+  "jp": "あんな不気味な現実を見せられたら、^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0099c",
+  "ptr": [
+   2448
+  ],
+  "jp": "せっかくのイメージが^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_009c8",
+  "ptr": [
+   2492
+  ],
+  "jp": "ぶち壊しだもの…^L",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_00a34",
+  "ptr": [
+   2576
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_00a50",
+  "ptr": [
+   2628
+  ],
+  "jp": "（う～ん…何か違うかも……^C00ffff◇^Cffffff）^L",
+  "en": "",
+  "max": 48,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_00adc",
+  "ptr": [
+   2744
+  ],
+  "jp": "しおり",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_00af8",
+  "ptr": [
+   2796
+  ],
+  "jp": "うふふふ…^Cff70ff♥^Cffffff^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_00b2c",
+  "ptr": [
+   2848
+  ],
+  "jp": "これで、わたしの話は終わりよ^L",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_010c4",
+  "ptr": [
+   4304
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30310_012f0",
+  "ptr": [
+   4812
+  ],
+  "jp": "金髪の少年",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_01310",
+  "ptr": [
+   4868
+  ],
+  "jp": "フッ……！^m",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_01334",
+  "ptr": [
+   4904
+  ],
+  "jp": "化け物を見て怖がるかと思えば、^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0136c",
+  "ptr": [
+   4960
+  ],
+  "jp": "その姿に文句をつけるとは…。^M",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_013a0",
+  "ptr": [
+   5012
+  ],
+  "jp": "…女ってわかんねーな。^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_013d0",
+  "ptr": [
+   5060
+  ],
+  "jp": "お前も、そう思うだろ…？^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_01444",
+  "ptr": [
+   5152
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_01460",
+  "ptr": [
+   5204
+  ],
+  "jp": "え、ええ…まあ………。^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_01490",
+  "ptr": [
+   5252
+  ],
+  "jp": "ところで、あなたは……？^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0191c",
+  "ptr": [
+   6440
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30310_01b48",
+  "ptr": [
+   6948
+  ],
+  "jp": "佐倉老人",
+  "en": "",
+  "max": 8,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_01b68",
+  "ptr": [
+   7004
+  ],
+  "jp": "確か…^Cffff00滝沢零人^Cffffffさんでしたね？^L",
+  "en": "",
+  "max": 46,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_01bf0",
+  "ptr": [
+   7116
+  ],
+  "jp": "滝沢",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_01c0c",
+  "ptr": [
+   7168
+  ],
+  "jp": "ああ、よく知ってるな。^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_01c3c",
+  "ptr": [
+   7216
+  ],
+  "jp": "さすが、主催者だな^L",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_01cac",
+  "ptr": [
+   7304
+  ],
+  "jp": "佐倉老人",
+  "en": "",
+  "max": 8,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_01ccc",
+  "ptr": [
+   7360
+  ],
+  "jp": "では…滝沢さん。^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_01cf4",
+  "ptr": [
+   7400
+  ],
+  "jp": "次のお話は、^m",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_01d18",
+  "ptr": [
+   7436
+  ],
+  "jp": "あなたにお願いしましょう^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_01d8c",
+  "ptr": [
+   7528
+  ],
+  "jp": "滝沢",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_01da8",
+  "ptr": [
+   7580
+  ],
+  "jp": "…おう、いいぜ。^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_01dd0",
+  "ptr": [
+   7620
+  ],
+  "jp": "それじゃ…しばらく、^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_01dfc",
+  "ptr": [
+   7664
+  ],
+  "jp": "オレの話につきあってもらおうか。^M",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_01e34",
+  "ptr": [
+   7720
+  ],
+  "jp": "オレが出会った^m",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_01e5c",
+  "ptr": [
+   7760
+  ],
+  "jp": "不思議な女の子の話にな^L",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_02414",
+  "ptr": [
+   9256
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30310_02638",
+  "ptr": [
+   9772
+  ],
+  "jp": "…どこから話せばいいんだろうな。^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_02670",
+  "ptr": [
+   9828
+  ],
+  "jp": "あれは…オレが、^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_02698",
+  "ptr": [
+   9868
+  ],
+  "jp": "まだ小さいガキだった頃のことだ^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_02854",
+  "ptr": [
+   10344
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30310_02a78",
+  "ptr": [
+   10860
+  ],
+  "jp": "この館に、^Cffff00みどり^Cffffffちゃんていう名前の^m",
+  "en": "",
+  "max": 52,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_02ac4",
+  "ptr": [
+   10936
+  ],
+  "jp": "女の子が住んでいたんだ。^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_02af4",
+  "ptr": [
+   10984
+  ],
+  "jp": "オレより少し年上の女の子でさ、^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_02b2c",
+  "ptr": [
+   11040
+  ],
+  "jp": "オレは、よくその子と一緒に遊んでた。^m",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_02b68",
+  "ptr": [
+   11100
+  ],
+  "jp": "俗にいう『幼なじみ』ってやつだな^L",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_02e78",
+  "ptr": [
+   11916
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0309c",
+  "ptr": [
+   12432
+  ],
+  "jp": "いつも、みどりちゃんは、^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_030cc",
+  "ptr": [
+   12480
+  ],
+  "jp": "腕に大きな人形を抱いていた。^M",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_03100",
+  "ptr": [
+   12532
+  ],
+  "jp": "…なんでも、お父さんからもらった^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_03138",
+  "ptr": [
+   12588
+  ],
+  "jp": "大切な人形だったらしい。^M",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_03168",
+  "ptr": [
+   12636
+  ],
+  "jp": "確か、名前もあったと思うんだが、^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_031a0",
+  "ptr": [
+   12692
+  ],
+  "jp": "もう思い出せねーや^L",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_033c8",
+  "ptr": [
+   13276
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30310_035ec",
+  "ptr": [
+   13792
+  ],
+  "jp": "ここに遊びに来るたびに、オレは、^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_03624",
+  "ptr": [
+   13848
+  ],
+  "jp": "おままごとの^m",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_03648",
+  "ptr": [
+   13884
+  ],
+  "jp": "相手をさせられたもんさ。^M",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_03678",
+  "ptr": [
+   13932
+  ],
+  "jp": "女の子と人形遊びしてたなんて、^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_036b0",
+  "ptr": [
+   13988
+  ],
+  "jp": "今のオレからじゃ、^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_036dc",
+  "ptr": [
+   14032
+  ],
+  "jp": "想像もつかねーだろうけどよ。^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_03710",
+  "ptr": [
+   14084
+  ],
+  "jp": "あの頃は、^m",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_03734",
+  "ptr": [
+   14120
+  ],
+  "jp": "一緒に遊ぶのが楽しかったし、^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_03768",
+  "ptr": [
+   14172
+  ],
+  "jp": "それが当たり前だと思ってたんだ^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_03a58",
+  "ptr": [
+   14956
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30310_03c7c",
+  "ptr": [
+   15472
+  ],
+  "jp": "……けどよ、^m",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_03ca0",
+  "ptr": [
+   15508
+  ],
+  "jp": "そんな時代は長くは続かなかった^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_03cd8",
+  "ptr": [
+   15564
+  ],
+  "jp": "ある日、突然、みどりちゃんが^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_03d0c",
+  "ptr": [
+   15616
+  ],
+  "jp": "いなくなっちまったんだ。^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_03d3c",
+  "ptr": [
+   15664
+  ],
+  "jp": "なんでも、^m",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_03d60",
+  "ptr": [
+   15700
+  ],
+  "jp": "急に両親が亡くなったとかで、^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_03d94",
+  "ptr": [
+   15752
+  ],
+  "jp": "親戚の家に引き取られて^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_03dc4",
+  "ptr": [
+   15800
+  ],
+  "jp": "いったらしい。^M",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_03dec",
+  "ptr": [
+   15840
+  ],
+  "jp": "あんまり急の出来事で、^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_03e1c",
+  "ptr": [
+   15888
+  ],
+  "jp": "オレはさよならもいえなかった^L",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_03e50",
+  "ptr": [
+   15940
+  ],
+  "jp": "最初はショックだったぜ。^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_03e80",
+  "ptr": [
+   15988
+  ],
+  "jp": "今まで、絶対だと信じてたものに、^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_03eb8",
+  "ptr": [
+   16044
+  ],
+  "jp": "裏切られたような気がしてさ。^M",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_03eec",
+  "ptr": [
+   16096
+  ],
+  "jp": "……って、引っ越しは、^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_03f1c",
+  "ptr": [
+   16144
+  ],
+  "jp": "みどりちゃんの^m",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_03f44",
+  "ptr": [
+   16184
+  ],
+  "jp": "せいじゃねーんだけどな^L",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_03f74",
+  "ptr": [
+   16232
+  ],
+  "jp": "でもさ…ガキの頃って、^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_03fa4",
+  "ptr": [
+   16280
+  ],
+  "jp": "いろいろ忙しいだろ…？^M",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_03fd4",
+  "ptr": [
+   16328
+  ],
+  "jp": "学校に通いだしたあたりから、^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_04008",
+  "ptr": [
+   16380
+  ],
+  "jp": "急に世界が広がって、^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_04034",
+  "ptr": [
+   16424
+  ],
+  "jp": "新しい友達なんかも増えたりしてさ…。^M",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_04070",
+  "ptr": [
+   16484
+  ],
+  "jp": "……オレも同じさ。^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0409c",
+  "ptr": [
+   16528
+  ],
+  "jp": "それで…すっかり、^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_040c8",
+  "ptr": [
+   16572
+  ],
+  "jp": "みどりちゃんのことは^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_040f4",
+  "ptr": [
+   16616
+  ],
+  "jp": "忘れちまったんだ^L",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0411c",
+  "ptr": [
+   16656
+  ],
+  "jp": "それから、^m",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_04140",
+  "ptr": [
+   16692
+  ],
+  "jp": "どのくらいの時が過ぎたか…。^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_04174",
+  "ptr": [
+   16744
+  ],
+  "jp": "オレは、思いがけない場所で、^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_041a8",
+  "ptr": [
+   16796
+  ],
+  "jp": "みどりちゃんと再会したんだ^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_04360",
+  "ptr": [
+   17268
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30310_04584",
+  "ptr": [
+   17784
+  ],
+  "jp": "天気のいい日だった。^M",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_045b0",
+  "ptr": [
+   17828
+  ],
+  "jp": "オレは、公園のベンチに座って、^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_045e8",
+  "ptr": [
+   17884
+  ],
+  "jp": "小説を読んでいた。^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_04614",
+  "ptr": [
+   17928
+  ],
+  "jp": "すると…？^L",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_04744",
+  "ptr": [
+   18256
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30310_04970",
+  "ptr": [
+   18764
+  ],
+  "jp": "？？？",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0498c",
+  "ptr": [
+   18816
+  ],
+  "jp": "…遊ぼう^L",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_04c80",
+  "ptr": [
+   19604
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30310_04ea4",
+  "ptr": [
+   20120
+  ],
+  "jp": "ふと気がつくと、^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_04ecc",
+  "ptr": [
+   20160
+  ],
+  "jp": "オレの目の前にひとりの^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_04efc",
+  "ptr": [
+   20208
+  ],
+  "jp": "女の子が立っていたんだ。^M",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_04f2c",
+  "ptr": [
+   20256
+  ],
+  "jp": "小学生くらいだろうか…？^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_04f5c",
+  "ptr": [
+   20304
+  ],
+  "jp": "おかっぱ頭に、赤いスカート……。^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_04f94",
+  "ptr": [
+   20360
+  ],
+  "jp": "その姿は間違いなく、ガキの頃^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_04fc8",
+  "ptr": [
+   20412
+  ],
+  "jp": "一緒に遊んだみどりちゃんだった^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_05144",
+  "ptr": [
+   20816
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30310_05370",
+  "ptr": [
+   21324
+  ],
+  "jp": "女の子",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0538c",
+  "ptr": [
+   21376
+  ],
+  "jp": "どうしたの、お兄ちゃん？^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_053bc",
+  "ptr": [
+   21424
+  ],
+  "jp": "変な顔して……^L",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_05428",
+  "ptr": [
+   21508
+  ],
+  "jp": "滝沢",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_05444",
+  "ptr": [
+   21560
+  ],
+  "jp": "えっ…？^L",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_054a8",
+  "ptr": [
+   21636
+  ],
+  "jp": "女の子",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_054c4",
+  "ptr": [
+   21688
+  ],
+  "jp": "オバケでも見てるみたいな顔^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0553c",
+  "ptr": [
+   21784
+  ],
+  "jp": "滝沢",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_05558",
+  "ptr": [
+   21836
+  ],
+  "jp": "そう…か…な？^L",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_055c4",
+  "ptr": [
+   21920
+  ],
+  "jp": "女の子",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_055e0",
+  "ptr": [
+   21972
+  ],
+  "jp": "おかしなお兄ちゃん！^L",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_05a10",
+  "ptr": [
+   23076
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30310_05c34",
+  "ptr": [
+   23592
+  ],
+  "jp": "そういって、^m",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_05c58",
+  "ptr": [
+   23628
+  ],
+  "jp": "女の子は走り去っていった。^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_05c8c",
+  "ptr": [
+   23680
+  ],
+  "jp": "オレは、狐につままれたような気分で、^m",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_05cc8",
+  "ptr": [
+   23740
+  ],
+  "jp": "その背中を見送ったよ^L",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_05e9c",
+  "ptr": [
+   24240
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30310_060c0",
+  "ptr": [
+   24756
+  ],
+  "jp": "あの子は…みどりちゃん？^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_060f0",
+  "ptr": [
+   24804
+  ],
+  "jp": "…まさか、そんなことあるはずない。^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0612c",
+  "ptr": [
+   24864
+  ],
+  "jp": "あれから何年も経つのに、^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0615c",
+  "ptr": [
+   24912
+  ],
+  "jp": "全然、年を取ってないなんて……。^M",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_06194",
+  "ptr": [
+   24968
+  ],
+  "jp": "きっと…他人の空似に違いない。^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_061cc",
+  "ptr": [
+   25024
+  ],
+  "jp": "……そうだ。^m",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_061f0",
+  "ptr": [
+   25060
+  ],
+  "jp": "きっと、そうに決まってるさ。^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_06224",
+  "ptr": [
+   25112
+  ],
+  "jp": "でも……^L",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_06244",
+  "ptr": [
+   25144
+  ],
+  "jp": "なんか、頭の片隅にひっかかる。^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0627c",
+  "ptr": [
+   25200
+  ],
+  "jp": "…それが、^m",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_062a0",
+  "ptr": [
+   25236
+  ],
+  "jp": "あんまりにも気になって仕方ねーから、^m",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_062dc",
+  "ptr": [
+   25296
+  ],
+  "jp": "オレは昔の記憶を頼りに、^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0630c",
+  "ptr": [
+   25344
+  ],
+  "jp": "みどりちゃんの^m",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_06334",
+  "ptr": [
+   25384
+  ],
+  "jp": "家へ行ってみることにしたんだ^L",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_06550",
+  "ptr": [
+   25956
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30310_06774",
+  "ptr": [
+   26472
+  ],
+  "jp": "ようやく辿り着いた^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_067a0",
+  "ptr": [
+   26516
+  ],
+  "jp": "みどりちゃんの家は、^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_067cc",
+  "ptr": [
+   26560
+  ],
+  "jp": "森の中にひっそりと佇んでいた。^M",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_06804",
+  "ptr": [
+   26616
+  ],
+  "jp": "昔は毎日のように^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0682c",
+  "ptr": [
+   26656
+  ],
+  "jp": "通った場所だというのに、^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0685c",
+  "ptr": [
+   26704
+  ],
+  "jp": "なぜか、よそよそしい感じがする^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_06a50",
+  "ptr": [
+   27236
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30310_06c74",
+  "ptr": [
+   27752
+  ],
+  "jp": "奇妙な居心地の悪さを感じながら、^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_06cac",
+  "ptr": [
+   27808
+  ],
+  "jp": "オレは、館の扉をノックしたんだ^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_06e20",
+  "ptr": [
+   28180
+  ],
+  "jp": "……だけど、^m",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_06e44",
+  "ptr": [
+   28216
+  ],
+  "jp": "中からは何の反応も返ってこない^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_06e7c",
+  "ptr": [
+   28272
+  ],
+  "jp": "誰も住んでいないのか…？^M",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_06eac",
+  "ptr": [
+   28320
+  ],
+  "jp": "そんなことを考えながら、^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_06edc",
+  "ptr": [
+   28368
+  ],
+  "jp": "オレは恐る恐る扉を開けてみた。^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_06f14",
+  "ptr": [
+   28424
+  ],
+  "jp": "すると…^L",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_071a0",
+  "ptr": [
+   29108
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30310_073c4",
+  "ptr": [
+   29624
+  ],
+  "jp": "鈍く軋んだ音をたてて、^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_073f4",
+  "ptr": [
+   29672
+  ],
+  "jp": "扉がゆっくりと開いたんだ^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_07530",
+  "ptr": [
+   30012
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0775c",
+  "ptr": [
+   30520
+  ],
+  "jp": "滝沢",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_07778",
+  "ptr": [
+   30572
+  ],
+  "jp": "あ、開いた…^L",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_078cc",
+  "ptr": [
+   30944
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30310_07af0",
+  "ptr": [
+   31460
+  ],
+  "jp": "オレは、^m",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_07b10",
+  "ptr": [
+   31492
+  ],
+  "jp": "ドキドキしながら館の中へ入った^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_07da4",
+  "ptr": [
+   32184
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30310_07fc8",
+  "ptr": [
+   32700
+  ],
+  "jp": "数年ぶりに入った館の中は、^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_07ffc",
+  "ptr": [
+   32752
+  ],
+  "jp": "多少埃っぽかったけれど、^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0802c",
+  "ptr": [
+   32800
+  ],
+  "jp": "意外と綺麗に片付いていた。^M",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_08060",
+  "ptr": [
+   32852
+  ],
+  "jp": "みどりちゃんが住んでいた頃と、^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_08098",
+  "ptr": [
+   32908
+  ],
+  "jp": "大きく変わった様子はなかったな^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_081dc",
+  "ptr": [
+   33256
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30310_08408",
+  "ptr": [
+   33764
+  ],
+  "jp": "滝沢",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_08424",
+  "ptr": [
+   33816
+  ],
+  "jp": "そうだ…あの部屋へ行ってみよう^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0858c",
+  "ptr": [
+   34208
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30310_087b0",
+  "ptr": [
+   34724
+  ],
+  "jp": "オレは、ホールを横切ると、^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_087e4",
+  "ptr": [
+   34776
+  ],
+  "jp": "みどりちゃんの部屋へ向かった^L",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_08ad4",
+  "ptr": [
+   35560
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30310_08cf8",
+  "ptr": [
+   36076
+  ],
+  "jp": "みどりちゃんの部屋も、^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_08d28",
+  "ptr": [
+   36124
+  ],
+  "jp": "昔と少しも変わってなかった。^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_08d5c",
+  "ptr": [
+   36176
+  ],
+  "jp": "ただ、ひとつを除いて…な^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_09034",
+  "ptr": [
+   36936
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30310_09258",
+  "ptr": [
+   37452
+  ],
+  "jp": "それは…大きな人形だった。^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0928c",
+  "ptr": [
+   37504
+  ],
+  "jp": "マネキン…っていっても^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_092bc",
+  "ptr": [
+   37552
+  ],
+  "jp": "いいくらいにな^L",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_093f0",
+  "ptr": [
+   37884
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0961c",
+  "ptr": [
+   38392
+  ],
+  "jp": "？？？",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_09638",
+  "ptr": [
+   38444
+  ],
+  "jp": "おままごと…する？^L",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_09794",
+  "ptr": [
+   38824
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30310_099b8",
+  "ptr": [
+   39340
+  ],
+  "jp": "ふいに背後で声がした^L",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_09ea4",
+  "ptr": [
+   40632
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0a0c8",
+  "ptr": [
+   41148
+  ],
+  "jp": "振り返ると、そこには、^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0a0f8",
+  "ptr": [
+   41196
+  ],
+  "jp": "公園で会った女の子が立っていた^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0a23c",
+  "ptr": [
+   41544
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0a468",
+  "ptr": [
+   42052
+  ],
+  "jp": "滝沢",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0a484",
+  "ptr": [
+   42104
+  ],
+  "jp": "君は…みどりちゃんなのか？^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0a4fc",
+  "ptr": [
+   42200
+  ],
+  "jp": "女の子",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0a518",
+  "ptr": [
+   42252
+  ],
+  "jp": "…ううん、違うよ。^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0a544",
+  "ptr": [
+   42296
+  ],
+  "jp": "『みどり』は、^m",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0a56c",
+  "ptr": [
+   42336
+  ],
+  "jp": "そのお人形の名前だもん^L",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0a5e0",
+  "ptr": [
+   42428
+  ],
+  "jp": "滝沢",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0a5fc",
+  "ptr": [
+   42480
+  ],
+  "jp": "この人形が、みどり……？^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0a62c",
+  "ptr": [
+   42528
+  ],
+  "jp": "それじゃ、君の名前は……？^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0aa98",
+  "ptr": [
+   43636
+  ],
+  "jp": "女の子",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0aab4",
+  "ptr": [
+   43688
+  ],
+  "jp": "…教えてあげない^L",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0ab20",
+  "ptr": [
+   43772
+  ],
+  "jp": "滝沢",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0ab3c",
+  "ptr": [
+   43824
+  ],
+  "jp": "おい…！^L",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0aba0",
+  "ptr": [
+   43900
+  ],
+  "jp": "女の子",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0abbc",
+  "ptr": [
+   43952
+  ],
+  "jp": "わたしね、大きくなるのやめたの。^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0abf4",
+  "ptr": [
+   44008
+  ],
+  "jp": "大人って嫌なことばっかりなんだもん。^M",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0ac30",
+  "ptr": [
+   44068
+  ],
+  "jp": "だから、もう…わたしは、^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0ac60",
+  "ptr": [
+   44116
+  ],
+  "jp": "『みどりちゃん』じゃないんだよ^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0acdc",
+  "ptr": [
+   44216
+  ],
+  "jp": "滝沢",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0acf8",
+  "ptr": [
+   44268
+  ],
+  "jp": "そんな…嘘だろ？^L",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0ad64",
+  "ptr": [
+   44352
+  ],
+  "jp": "女の子",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0ad80",
+  "ptr": [
+   44404
+  ],
+  "jp": "……零人くんも、^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0ada8",
+  "ptr": [
+   44444
+  ],
+  "jp": "ちっちゃいままならよかったのにな。^M",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0ade4",
+  "ptr": [
+   44504
+  ],
+  "jp": "そしたら、^m",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0ae08",
+  "ptr": [
+   44540
+  ],
+  "jp": "ずっと遊んでいられたのに…。^M",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0ae3c",
+  "ptr": [
+   44592
+  ],
+  "jp": "でも…仕方ないね、バイバイ^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0b1a0",
+  "ptr": [
+   45436
+  ],
+  "jp": "滝沢",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0b1bc",
+  "ptr": [
+   45488
+  ],
+  "jp": "おい、待てよ…！^L",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0b314",
+  "ptr": [
+   45864
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0b538",
+  "ptr": [
+   46380
+  ],
+  "jp": "オレは、^m",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0b558",
+  "ptr": [
+   46412
+  ],
+  "jp": "弾かれたように駆け出していた^L",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0b86c",
+  "ptr": [
+   47232
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0ba90",
+  "ptr": [
+   47748
+  ],
+  "jp": "しかし、ホールに女の子の姿はなく、^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0bacc",
+  "ptr": [
+   47808
+  ],
+  "jp": "ただ、パタパタと走り去る足音が、^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0bb04",
+  "ptr": [
+   47864
+  ],
+  "jp": "辺りにこだましているだけだった^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0bc48",
+  "ptr": [
+   48212
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0be74",
+  "ptr": [
+   48720
+  ],
+  "jp": "滝沢",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0be90",
+  "ptr": [
+   48772
+  ],
+  "jp": "……みどりちゃん^L",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0c14c",
+  "ptr": [
+   49504
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0c370",
+  "ptr": [
+   50020
+  ],
+  "jp": "それ以来、^m",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0c394",
+  "ptr": [
+   50056
+  ],
+  "jp": "みどりちゃんには会ってない。^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0c3c8",
+  "ptr": [
+   50108
+  ],
+  "jp": "もう一度、日を改めて館を^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0c3f8",
+  "ptr": [
+   50156
+  ],
+  "jp": "訪れた時には、^m",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0c420",
+  "ptr": [
+   50196
+  ],
+  "jp": "あの大きな人形もなくなってたからな。^M",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0c45c",
+  "ptr": [
+   50256
+  ],
+  "jp": "昔と同じように、^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0c484",
+  "ptr": [
+   50296
+  ],
+  "jp": "遠くの町へ引っ越していったんだろうぜ^L",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0c4c0",
+  "ptr": [
+   50356
+  ],
+  "jp": "そして、今も…昔の姿のままで、^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0c4f8",
+  "ptr": [
+   50412
+  ],
+  "jp": "暮らしてるんじゃないか？^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0c528",
+  "ptr": [
+   50460
+  ],
+  "jp": "年を取る人形と一緒に…な^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0dc60",
+  "ptr": [
+   1040,
+   1160,
+   1192,
+   1408,
+   1620,
+   1920,
+   2064,
+   2572,
+   2740,
+   4656,
+   4776,
+   4808,
+   5148,
+   6792,
+   6912,
+   6944,
+   7112,
+   7300,
+   7524,
+   18608,
+   18728,
+   18760,
+   21168,
+   21288,
+   21320,
+   21504,
+   21632,
+   21780,
+   21916,
+   30364,
+   30484,
+   30516,
+   33608,
+   33728,
+   33760,
+   38236,
+   38356,
+   38388,
+   41896,
+   42016,
+   42048,
+   42196,
+   42424,
+   43632,
+   43768,
+   43896,
+   44212,
+   44348,
+   45432,
+   48564,
+   48684,
+   48716
+  ],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 40,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0dc88",
+  "ptr": [
+   580,
+   656,
+   684,
+   1244,
+   1276,
+   1316,
+   1460,
+   1520,
+   1672,
+   1720,
+   1768,
+   1820,
+   1972,
+   2116,
+   2148,
+   2184,
+   2236,
+   2296,
+   2336,
+   2384,
+   2444,
+   2488,
+   2624,
+   2792,
+   2844,
+   4196,
+   4272,
+   4300,
+   4864,
+   4900,
+   4956,
+   5008,
+   5056,
+   5200,
+   5248,
+   6332,
+   6408,
+   6436,
+   7000,
+   7164,
+   7212,
+   7356,
+   7396,
+   7432,
+   7576,
+   7616,
+   7660,
+   7716,
+   7756,
+   18148,
+   18224,
+   18252,
+   18812,
+   20708,
+   20784,
+   20812,
+   21372,
+   21420,
+   21556,
+   21684,
+   21832,
+   21968,
+   29904,
+   29980,
+   30008,
+   30568,
+   33148,
+   33224,
+   33252,
+   33812,
+   37776,
+   37852,
+   37880,
+   38440,
+   41436,
+   41512,
+   41540,
+   42100,
+   42248,
+   42292,
+   42332,
+   42476,
+   42524,
+   43684,
+   43820,
+   43948,
+   44004,
+   44064,
+   44112,
+   44264,
+   44400,
+   44440,
+   44500,
+   44536,
+   44588,
+   45484,
+   48104,
+   48180,
+   48208,
+   48768
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 2720,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30310_0e728",
+  "ptr": [
+   9148,
+   9216,
+   9252,
+   9768,
+   9824,
+   9864,
+   10236,
+   10304,
+   10340,
+   10856,
+   10932,
+   10980,
+   11036,
+   11096,
+   11808,
+   11876,
+   11912,
+   12428,
+   12476,
+   12528,
+   12584,
+   12632,
+   12688,
+   13168,
+   13236,
+   13272,
+   13788,
+   13844,
+   13880,
+   13928,
+   13984,
+   14028,
+   14080,
+   14116,
+   14168,
+   14848,
+   14916,
+   14952,
+   15468,
+   15504,
+   15560,
+   15612,
+   15660,
+   15696,
+   15748,
+   15796,
+   15836,
+   15884,
+   15936,
+   15984,
+   16040,
+   16092,
+   16140,
+   16180,
+   16228,
+   16276,
+   16324,
+   16376,
+   16420,
+   16480,
+   16524,
+   16568,
+   16612,
+   16652,
+   16688,
+   16740,
+   16792,
+   17160,
+   17228,
+   17264,
+   17780,
+   17824,
+   17880,
+   17924,
+   19496,
+   19564,
+   19600,
+   20116,
+   20156,
+   20204,
+   20252,
+   20300,
+   20356,
+   20408,
+   22968,
+   23036,
+   23072,
+   23588,
+   23624,
+   23676,
+   23736,
+   24132,
+   24200,
+   24236,
+   24752,
+   24800,
+   24860,
+   24908,
+   24964,
+   25020,
+   25056,
+   25108,
+   25140,
+   25196,
+   25232,
+   25292,
+   25340,
+   25380,
+   25848,
+   25916,
+   25952,
+   26468,
+   26512,
+   26556,
+   26612,
+   26652,
+   26700,
+   27128,
+   27196,
+   27232,
+   27748,
+   27804,
+   28176,
+   28212,
+   28268,
+   28316,
+   28364,
+   28420,
+   29000,
+   29068,
+   29104,
+   29620,
+   29668,
+   30836,
+   30904,
+   30940,
+   31456,
+   31488,
+   32076,
+   32144,
+   32180,
+   32696,
+   32748,
+   32796,
+   32848,
+   32904,
+   34100,
+   34168,
+   34204,
+   34720,
+   34772,
+   35452,
+   35520,
+   35556,
+   36072,
+   36120,
+   36172,
+   36828,
+   36896,
+   36932,
+   37448,
+   37500,
+   37548,
+   38716,
+   38784,
+   38820,
+   39336,
+   40524,
+   40592,
+   40628,
+   41144,
+   41192,
+   45756,
+   45824,
+   45860,
+   46376,
+   46408,
+   47124,
+   47192,
+   47228,
+   47744,
+   47804,
+   47860,
+   49396,
+   49464,
+   49500,
+   50016,
+   50052,
+   50104,
+   50152,
+   50192,
+   50252,
+   50292,
+   50352,
+   50408,
+   50456
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 2056,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ }
+]

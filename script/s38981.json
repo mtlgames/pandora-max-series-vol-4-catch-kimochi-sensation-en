@@ -1,0 +1,3028 @@
+[
+ {
+  "id": "s38981_009fc",
+  "ptr": [
+   1736,
+   1936,
+   2136,
+   2336,
+   2528
+  ],
+  "jp": "^l^C555555",
+  "en": "",
+  "max": 10,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s38981_00a08",
+  "ptr": [],
+  "jp": "^S",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s38981_00df4",
+  "ptr": [
+   2572
+  ],
+  "jp": "サッカーの試合中、ボールを手で持て^mるポジションは？",
+  "en": "",
+  "max": 52,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_00e2c",
+  "ptr": [
+   2772
+  ],
+  "jp": "ゴールキーパー",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_00e3c",
+  "ptr": [
+   2776
+  ],
+  "jp": "ミッドフィルダー",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_00e50",
+  "ptr": [
+   2780
+  ],
+  "jp": "ディフェンス",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_00e60",
+  "ptr": [
+   2784
+  ],
+  "jp": "フォワード",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_00e6c",
+  "ptr": [
+   2576
+  ],
+  "jp": "次の中でボールを使わないのは？",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_00e8c",
+  "ptr": [
+   2788
+  ],
+  "jp": "バドミントン",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_00e9c",
+  "ptr": [
+   2792
+  ],
+  "jp": "テニス",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_00ea4",
+  "ptr": [
+   2796
+  ],
+  "jp": "サッカー",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_00eb0",
+  "ptr": [
+   2800
+  ],
+  "jp": "ゴルフ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_00eb8",
+  "ptr": [
+   2580
+  ],
+  "jp": "元ＮＢＡ選手マイケル・ジョーダンが^m１回目の引退後にやった^mプロスポーツは？",
+  "en": "",
+  "max": 76,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_00f08",
+  "ptr": [
+   2804
+  ],
+  "jp": "野球",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_00f10",
+  "ptr": [
+   2808
+  ],
+  "jp": "ゴルフ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_00f18",
+  "ptr": [
+   2812
+  ],
+  "jp": "テニス",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_00f20",
+  "ptr": [
+   2816
+  ],
+  "jp": "バレーボール",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_00f30",
+  "ptr": [
+   2584
+  ],
+  "jp": "巨人の大砲、松井選手の背番号は？",
+  "en": "",
+  "max": 32,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_00f54",
+  "ptr": [
+   2820
+  ],
+  "jp": "５５番",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_00f5c",
+  "ptr": [
+   2824
+  ],
+  "jp": "２３番",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_00f64",
+  "ptr": [
+   2828
+  ],
+  "jp": "４番",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_00f6c",
+  "ptr": [
+   2832
+  ],
+  "jp": "１番",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_00f74",
+  "ptr": [
+   2588
+  ],
+  "jp": "中田英寿選手以外に、イタリアの^mセリエＡで活躍したことのある^m選手は？",
+  "en": "",
+  "max": 70,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_00fbc",
+  "ptr": [
+   2836
+  ],
+  "jp": "名波浩",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_00fc4",
+  "ptr": [
+   2840
+  ],
+  "jp": "城彰二 ",
+  "en": "",
+  "max": 7,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_00fcc",
+  "ptr": [
+   2844
+  ],
+  "jp": "ラモス瑠偉",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_00fd8",
+  "ptr": [
+   2848
+  ],
+  "jp": "木梨憲武",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_00fe4",
+  "ptr": [
+   2592
+  ],
+  "jp": "ボウリングで、３回連続でストライク^mを出すことを何と言う？",
+  "en": "",
+  "max": 58,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01020",
+  "ptr": [
+   2852
+  ],
+  "jp": "ターキー",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_0102c",
+  "ptr": [
+   2856
+  ],
+  "jp": "トリプル",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01038",
+  "ptr": [
+   2860
+  ],
+  "jp": "サード",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01040",
+  "ptr": [
+   2864
+  ],
+  "jp": "スリーアタック",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01050",
+  "ptr": [
+   2596
+  ],
+  "jp": "タイの得意とする競技で、バレーボー^mルを足で行うような競技は？",
+  "en": "",
+  "max": 62,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01090",
+  "ptr": [
+   2868
+  ],
+  "jp": "セパタクロー",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_010a0",
+  "ptr": [
+   2872
+  ],
+  "jp": "カバディ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_010ac",
+  "ptr": [
+   2876
+  ],
+  "jp": "クリケット",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_010b8",
+  "ptr": [
+   2880
+  ],
+  "jp": "モンゴル相撲",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_010c8",
+  "ptr": [
+   2600
+  ],
+  "jp": "ボクシングは、通常１ラウンド何分で^m行われる？",
+  "en": "",
+  "max": 46,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_010f8",
+  "ptr": [
+   2884
+  ],
+  "jp": "３分",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01100",
+  "ptr": [
+   2888
+  ],
+  "jp": "５分",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01108",
+  "ptr": [
+   2892
+  ],
+  "jp": "２分",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01110",
+  "ptr": [
+   2896
+  ],
+  "jp": "４分",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01118",
+  "ptr": [
+   2604
+  ],
+  "jp": "巨人長嶋監督が、現役選手を引退する^m時に残した名言は？",
+  "en": "",
+  "max": 54,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01150",
+  "ptr": [
+   2900
+  ],
+  "jp": "巨人軍は永遠に不滅です",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01168",
+  "ptr": [
+   2904
+  ],
+  "jp": "行けばわかるさ！　ありがとう‼",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01188",
+  "ptr": [
+   2908
+  ],
+  "jp": "あきた",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01190",
+  "ptr": [
+   2912
+  ],
+  "jp": "お客様は、神様です",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_011a4",
+  "ptr": [
+   2608
+  ],
+  "jp": "次のうち、トライアスロンに含まれて^mいない種目はどれか？",
+  "en": "",
+  "max": 56,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_011e0",
+  "ptr": [
+   2916
+  ],
+  "jp": "競歩",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_011e8",
+  "ptr": [
+   2920
+  ],
+  "jp": "水泳",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_011f0",
+  "ptr": [
+   2924
+  ],
+  "jp": "自転車",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_011f8",
+  "ptr": [
+   2928
+  ],
+  "jp": "マラソン",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01204",
+  "ptr": [
+   2612
+  ],
+  "jp": "ボウリングで立っているピンの数は？",
+  "en": "",
+  "max": 34,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01228",
+  "ptr": [
+   2932
+  ],
+  "jp": "１０本",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01230",
+  "ptr": [
+   2936
+  ],
+  "jp": "１１本",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01238",
+  "ptr": [
+   2940
+  ],
+  "jp": "１２本",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01240",
+  "ptr": [
+   2944
+  ],
+  "jp": "１３本",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01248",
+  "ptr": [
+   2616
+  ],
+  "jp": "野球で『グランドスラム』といえば^m何のこと？",
+  "en": "",
+  "max": 44,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01278",
+  "ptr": [
+   2948
+  ],
+  "jp": "満塁ホームラン",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01288",
+  "ptr": [
+   2952
+  ],
+  "jp": "ノーヒットノーラン",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_0129c",
+  "ptr": [
+   2956
+  ],
+  "jp": "ホームラン",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_012a8",
+  "ptr": [
+   2960
+  ],
+  "jp": "トリプルプレー",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_012b8",
+  "ptr": [
+   2620
+  ],
+  "jp": "ゴルフで、各ホールでの第１打のこと^mを何ショットという？",
+  "en": "",
+  "max": 56,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_012f4",
+  "ptr": [
+   2964
+  ],
+  "jp": "ティー・ショット",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01308",
+  "ptr": [
+   2968
+  ],
+  "jp": "ファースト・ショット",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01320",
+  "ptr": [
+   2972
+  ],
+  "jp": "オープニング・ショット",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01338",
+  "ptr": [
+   2976
+  ],
+  "jp": "パー・パット",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01348",
+  "ptr": [
+   2624
+  ],
+  "jp": "カヌーを漕ぐ櫂のことを何という？",
+  "en": "",
+  "max": 32,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_0136c",
+  "ptr": [
+   2980
+  ],
+  "jp": "パドル",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01374",
+  "ptr": [
+   2984
+  ],
+  "jp": "オール",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_0137c",
+  "ptr": [
+   2988
+  ],
+  "jp": "あやつり竿",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01388",
+  "ptr": [
+   2992
+  ],
+  "jp": "水漕ぎ棒",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01394",
+  "ptr": [
+   2628
+  ],
+  "jp": "マイケル・ジョーダンが引退する時^m付けていた背番号は？",
+  "en": "",
+  "max": 54,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_013cc",
+  "ptr": [
+   2996
+  ],
+  "jp": "２３番",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_013d4",
+  "ptr": [
+   3000
+  ],
+  "jp": "４５番",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_013dc",
+  "ptr": [
+   3004
+  ],
+  "jp": "２３番と４５番",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_013ec",
+  "ptr": [
+   3008
+  ],
+  "jp": "５５番",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_013f4",
+  "ptr": [
+   2632
+  ],
+  "jp": "ＮＢＡ史上最も身長が低い選手は？",
+  "en": "",
+  "max": 32,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01418",
+  "ptr": [
+   3012
+  ],
+  "jp": "マグジー・ボーグス",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_0142c",
+  "ptr": [
+   3016
+  ],
+  "jp": "マイケル・ジョーダン",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01444",
+  "ptr": [
+   3020
+  ],
+  "jp": "ヌワンコ・カヌー",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01458",
+  "ptr": [
+   3024
+  ],
+  "jp": "アレン・アイバーソン",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01470",
+  "ptr": [
+   2636
+  ],
+  "jp": "日本サッカーの指令塔中田英寿選手。^mイタリアに来て最初に所属した^mチームは？",
+  "en": "",
+  "max": 76,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_014c0",
+  "ptr": [
+   3028
+  ],
+  "jp": "ペルージャ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_014cc",
+  "ptr": [
+   3032
+  ],
+  "jp": "ローマ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_014d4",
+  "ptr": [
+   3036
+  ],
+  "jp": "ミラン",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_014dc",
+  "ptr": [
+   3040
+  ],
+  "jp": "ベルマーレ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_014e8",
+  "ptr": [
+   2640
+  ],
+  "jp": "サッカーの中田英寿選手が、イタリア^mで２番目に所属したチームは？",
+  "en": "",
+  "max": 64,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_0152c",
+  "ptr": [
+   3044
+  ],
+  "jp": "ローマ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01534",
+  "ptr": [
+   3048
+  ],
+  "jp": "ペルージャ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01540",
+  "ptr": [
+   3052
+  ],
+  "jp": "ミラン",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01548",
+  "ptr": [
+   3056
+  ],
+  "jp": "ベルマーレ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01554",
+  "ptr": [
+   2644
+  ],
+  "jp": "スポーツなどの得点で、ダブルスコア^mとは何をさす？",
+  "en": "",
+  "max": 50,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01588",
+  "ptr": [
+   3060
+  ],
+  "jp": "得点に２倍の差が付いている状態",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_015a8",
+  "ptr": [
+   3064
+  ],
+  "jp": "得点が２桁を超えた時の状態",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_015c4",
+  "ptr": [
+   3068
+  ],
+  "jp": "両チームが得点を取っている状態",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_015e4",
+  "ptr": [
+   3072
+  ],
+  "jp": "両チームが同点の場合",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_015fc",
+  "ptr": [
+   2648
+  ],
+  "jp": "日米初の対抗野球。^m何対何でどっちが勝った？",
+  "en": "",
+  "max": 44,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_0162c",
+  "ptr": [
+   3076
+  ],
+  "jp": "２９対４で日本",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_0163c",
+  "ptr": [
+   3080
+  ],
+  "jp": "６対６で引き分け",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01650",
+  "ptr": [
+   3084
+  ],
+  "jp": "４７対８でアメリカ",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01664",
+  "ptr": [
+   3088
+  ],
+  "jp": "１６対０でアメリカ",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01678",
+  "ptr": [
+   2652
+  ],
+  "jp": "ラグビーでトライを取ると何点入る？",
+  "en": "",
+  "max": 34,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_0169c",
+  "ptr": [
+   3092
+  ],
+  "jp": "５点",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_016a4",
+  "ptr": [
+   3096
+  ],
+  "jp": "７点",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_016ac",
+  "ptr": [
+   3100
+  ],
+  "jp": "９点",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_016b4",
+  "ptr": [
+   3104
+  ],
+  "jp": "１１点",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_016bc",
+  "ptr": [
+   2656
+  ],
+  "jp": "ラグビーでボールを持っている選手に^m体当たりするプレイをなんという？",
+  "en": "",
+  "max": 68,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01704",
+  "ptr": [
+   3108
+  ],
+  "jp": "タックル",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01710",
+  "ptr": [
+   3112
+  ],
+  "jp": "チャージ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_0171c",
+  "ptr": [
+   3116
+  ],
+  "jp": "インターセプト",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_0172c",
+  "ptr": [
+   3120
+  ],
+  "jp": "スライディング",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_0173c",
+  "ptr": [
+   2660
+  ],
+  "jp": "バレーボールでジャンプして相手の^m陣地にボールを叩きつけるプレイは？",
+  "en": "",
+  "max": 68,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01784",
+  "ptr": [
+   3124
+  ],
+  "jp": "アタック",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01790",
+  "ptr": [
+   3128
+  ],
+  "jp": "ディフェンス",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_017a0",
+  "ptr": [
+   3132
+  ],
+  "jp": "ショット",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_017ac",
+  "ptr": [
+   3136
+  ],
+  "jp": "叩き打ち",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_017b8",
+  "ptr": [
+   2664
+  ],
+  "jp": "全国高校ラグビー選手権大会は^mどこで行われる？",
+  "en": "",
+  "max": 46,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_017e8",
+  "ptr": [
+   3140
+  ],
+  "jp": "近鉄花園ラグビー場",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_017fc",
+  "ptr": [
+   3144
+  ],
+  "jp": "秩父宮ラグビー場",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01810",
+  "ptr": [
+   3148
+  ],
+  "jp": "国立競技場",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_0181c",
+  "ptr": [
+   3152
+  ],
+  "jp": "甲子園",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01824",
+  "ptr": [
+   2668
+  ],
+  "jp": "全国高校野球選手権大会は^mどこで行われる？",
+  "en": "",
+  "max": 42,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01850",
+  "ptr": [
+   3156
+  ],
+  "jp": "甲子園",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01858",
+  "ptr": [
+   3160
+  ],
+  "jp": "大阪ドーム",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01864",
+  "ptr": [
+   3164
+  ],
+  "jp": "東京ドーム",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01870",
+  "ptr": [
+   3168
+  ],
+  "jp": "国立競技場",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_0187c",
+  "ptr": [
+   2672
+  ],
+  "jp": "サッカーのＰＫ戦は、通常１チーム^m何本ずつシュートを行う？",
+  "en": "",
+  "max": 58,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_018b8",
+  "ptr": [
+   3172
+  ],
+  "jp": "５本",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_018c0",
+  "ptr": [
+   3176
+  ],
+  "jp": "７本",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_018c8",
+  "ptr": [
+   3180
+  ],
+  "jp": "９本",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_018d0",
+  "ptr": [
+   3184
+  ],
+  "jp": "１１本",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_018d8",
+  "ptr": [
+   2676
+  ],
+  "jp": "ハンドボールは１チーム何人で^mプレイするもの？",
+  "en": "",
+  "max": 46,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01908",
+  "ptr": [
+   3188
+  ],
+  "jp": "７人",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01910",
+  "ptr": [
+   3192
+  ],
+  "jp": "１１人",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01918",
+  "ptr": [
+   3196
+  ],
+  "jp": "１５人",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01920",
+  "ptr": [
+   3200
+  ],
+  "jp": "１７人",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01928",
+  "ptr": [
+   2680
+  ],
+  "jp": "サッカーは１チーム何人で^mプレイするもの？",
+  "en": "",
+  "max": 42,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01954",
+  "ptr": [
+   3204
+  ],
+  "jp": "１１人",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_0195c",
+  "ptr": [
+   3208
+  ],
+  "jp": "１２人",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01964",
+  "ptr": [
+   3212
+  ],
+  "jp": "１３人",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_0196c",
+  "ptr": [
+   3216
+  ],
+  "jp": "１４人",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01974",
+  "ptr": [
+   2684
+  ],
+  "jp": "ラグビーが日本に伝わった年は？",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01994",
+  "ptr": [
+   3220
+  ],
+  "jp": "１８９９年",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_019a0",
+  "ptr": [
+   3224
+  ],
+  "jp": "１９００年",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_019ac",
+  "ptr": [
+   3228
+  ],
+  "jp": "１９１０年",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_019b8",
+  "ptr": [
+   3232
+  ],
+  "jp": "１９２０年",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_019c4",
+  "ptr": [
+   2688
+  ],
+  "jp": "サッカーで得点を取ることが^m役目の人を何と呼ぶ？",
+  "en": "",
+  "max": 48,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_019f8",
+  "ptr": [
+   3236
+  ],
+  "jp": "ストライカー",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01a08",
+  "ptr": [
+   3240
+  ],
+  "jp": "ストライク",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01a14",
+  "ptr": [
+   3244
+  ],
+  "jp": "ストリッパー",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01a24",
+  "ptr": [
+   3248
+  ],
+  "jp": "ストーカー",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01a30",
+  "ptr": [
+   2692
+  ],
+  "jp": "ラグビーで得点を取ることが役目の^m人を何と呼ぶ？",
+  "en": "",
+  "max": 48,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01a64",
+  "ptr": [
+   3252
+  ],
+  "jp": "トライゲッター",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01a74",
+  "ptr": [
+   3256
+  ],
+  "jp": "トライアタッカー",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01a88",
+  "ptr": [
+   3260
+  ],
+  "jp": "トライプレイヤー",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01a9c",
+  "ptr": [
+   3264
+  ],
+  "jp": "トライチャレンジャー",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01ab4",
+  "ptr": [
+   2696
+  ],
+  "jp": "ボーリングで左右どちらかの溝に^mボールを落とすことをなんというか？",
+  "en": "",
+  "max": 66,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01af8",
+  "ptr": [
+   3268
+  ],
+  "jp": "ガーター",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01b04",
+  "ptr": [
+   3272
+  ],
+  "jp": "データー",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01b10",
+  "ptr": [
+   3276
+  ],
+  "jp": "ガーダー",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01b1c",
+  "ptr": [
+   3280
+  ],
+  "jp": "ガルーダ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01b28",
+  "ptr": [
+   2700
+  ],
+  "jp": "ラグビーボールの形状は？",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01b44",
+  "ptr": [
+   3284
+  ],
+  "jp": "楕円形",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01b4c",
+  "ptr": [
+   3288
+  ],
+  "jp": "三角形",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01b54",
+  "ptr": [
+   3292
+  ],
+  "jp": "円形",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01b5c",
+  "ptr": [
+   3296
+  ],
+  "jp": "四角形",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01b64",
+  "ptr": [
+   2704
+  ],
+  "jp": "各球団の代表による、新人選手の^m入団先を決定する会議をなんと^mいうか？",
+  "en": "",
+  "max": 70,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01bac",
+  "ptr": [
+   3300
+  ],
+  "jp": "ドラフト会議",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01bbc",
+  "ptr": [
+   3304
+  ],
+  "jp": "ボラフト会議",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01bcc",
+  "ptr": [
+   3308
+  ],
+  "jp": "ドラドラ会議",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01bdc",
+  "ptr": [
+   3312
+  ],
+  "jp": "ドリフト会議",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01bec",
+  "ptr": [
+   2708
+  ],
+  "jp": "横浜ベイスターズからアメリカの^mマリナーズへ移った『ハマの大魔神』^mの異名を持つ選手の名前は？",
+  "en": "",
+  "max": 94,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01c4c",
+  "ptr": [
+   3316
+  ],
+  "jp": "佐々木主浩",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01c58",
+  "ptr": [
+   3320
+  ],
+  "jp": "佐々木浩",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01c64",
+  "ptr": [
+   3324
+  ],
+  "jp": "佐々木浩一郎",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01c74",
+  "ptr": [
+   3328
+  ],
+  "jp": "佐々木浩人",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01c80",
+  "ptr": [
+   2712
+  ],
+  "jp": "巨人軍の清原和博選手の背番号は？",
+  "en": "",
+  "max": 32,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01ca4",
+  "ptr": [
+   3332
+  ],
+  "jp": "５番",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01cac",
+  "ptr": [
+   3336
+  ],
+  "jp": "７番",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01cb4",
+  "ptr": [
+   3340
+  ],
+  "jp": "１番",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01cbc",
+  "ptr": [
+   3344
+  ],
+  "jp": "１２番",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01cc4",
+  "ptr": [
+   2716
+  ],
+  "jp": "福岡ダイエーホークスの王貞治監督が^m現役選手時代に呼ばれていた異名は？",
+  "en": "",
+  "max": 70,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01d0c",
+  "ptr": [
+   3348
+  ],
+  "jp": "ホームラン王",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01d1c",
+  "ptr": [
+   3352
+  ],
+  "jp": "ホームラン皇帝",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01d2c",
+  "ptr": [
+   3356
+  ],
+  "jp": "ホームラン帝王",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01d3c",
+  "ptr": [
+   3360
+  ],
+  "jp": "ホームラン大将",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01d4c",
+  "ptr": [
+   2720
+  ],
+  "jp": "西武ライオンズの松坂大輔投手の^m背番号は？",
+  "en": "",
+  "max": 42,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01d78",
+  "ptr": [
+   3364
+  ],
+  "jp": "１８番",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01d80",
+  "ptr": [
+   3368
+  ],
+  "jp": "２３番",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01d88",
+  "ptr": [
+   3372
+  ],
+  "jp": "２７番",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01d90",
+  "ptr": [
+   3376
+  ],
+  "jp": "２９番",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01d98",
+  "ptr": [
+   2724
+  ],
+  "jp": "オリックスブルーウェイブの^m鈴木一郎選手の背番号は？",
+  "en": "",
+  "max": 52,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01dd0",
+  "ptr": [
+   3380
+  ],
+  "jp": "５１番",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01dd8",
+  "ptr": [
+   3384
+  ],
+  "jp": "２５番",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01de0",
+  "ptr": [
+   3388
+  ],
+  "jp": "３２番",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01de8",
+  "ptr": [
+   3392
+  ],
+  "jp": "１０番",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01df0",
+  "ptr": [
+   2728
+  ],
+  "jp": "ゴルフコースに設置されている、^m砂地の障害物を何という？",
+  "en": "",
+  "max": 56,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01e2c",
+  "ptr": [
+   3396
+  ],
+  "jp": "バンカー",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01e38",
+  "ptr": [
+   3400
+  ],
+  "jp": "パンカー",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01e44",
+  "ptr": [
+   3404
+  ],
+  "jp": "ショッカー",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01e50",
+  "ptr": [
+   3408
+  ],
+  "jp": "イヤンバンカー",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01e60",
+  "ptr": [
+   2732
+  ],
+  "jp": "ゴルフでコースに設置してある池など^mにボールが落ちることをなんという？",
+  "en": "",
+  "max": 70,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01ea8",
+  "ptr": [
+   3412
+  ],
+  "jp": "ウォーターハザード",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01ebc",
+  "ptr": [
+   3416
+  ],
+  "jp": "ウォーターアクシデント",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01ed4",
+  "ptr": [
+   3420
+  ],
+  "jp": "ウォータートラップ",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01ee8",
+  "ptr": [
+   3424
+  ],
+  "jp": "バイオハザード",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01ef8",
+  "ptr": [
+   2736
+  ],
+  "jp": "９７年マスターズの１８アンダー優勝^mで一躍全世界の注目を浴びた、^m天才若手ゴルフ選手は？",
+  "en": "",
+  "max": 88,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01f54",
+  "ptr": [
+   3428
+  ],
+  "jp": "タイガー・ウッズ",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01f68",
+  "ptr": [
+   3432
+  ],
+  "jp": "タイガー・ウィーッス",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01f80",
+  "ptr": [
+   3436
+  ],
+  "jp": "タイガー・ウッチョ",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01f94",
+  "ptr": [
+   3440
+  ],
+  "jp": "タイガー・アッパーカット",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01fb0",
+  "ptr": [
+   2740
+  ],
+  "jp": "ニュージーランドで、最もメジャーな^mスポーツは、次のうちどれ？",
+  "en": "",
+  "max": 62,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01ff0",
+  "ptr": [
+   3444
+  ],
+  "jp": "ラグビー",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_01ffc",
+  "ptr": [
+   3448
+  ],
+  "jp": "サッカー",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_02008",
+  "ptr": [
+   3452
+  ],
+  "jp": "野球",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_02010",
+  "ptr": [
+   3456
+  ],
+  "jp": "少林寺",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_02018",
+  "ptr": [
+   2744
+  ],
+  "jp": "『ラクロス』とはもともと^mどこの国の競技？",
+  "en": "",
+  "max": 42,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_02044",
+  "ptr": [
+   3460
+  ],
+  "jp": "カナダ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_0204c",
+  "ptr": [
+   3464
+  ],
+  "jp": "イギリス",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_02058",
+  "ptr": [
+   3468
+  ],
+  "jp": "アメリカ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_02064",
+  "ptr": [
+   3472
+  ],
+  "jp": "オーストリア",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_02074",
+  "ptr": [
+   2748
+  ],
+  "jp": "オーストラリア生まれのスポーツで^mパンチあり、キックありの^m『ケンカラグビー』の正式名称は？",
+  "en": "",
+  "max": 92,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_020d4",
+  "ptr": [
+   3476
+  ],
+  "jp": "オージーフットボール",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_020ec",
+  "ptr": [
+   3480
+  ],
+  "jp": "ファイティングフットボール",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_02108",
+  "ptr": [
+   3484
+  ],
+  "jp": "ジェノサイドフットボール",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_02124",
+  "ptr": [
+   3488
+  ],
+  "jp": "ブラッディフットボール",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_0213c",
+  "ptr": [
+   2752
+  ],
+  "jp": "ブラジルで最もメジャーなスポーツは^m次のうちどれ？",
+  "en": "",
+  "max": 50,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_02170",
+  "ptr": [
+   3492
+  ],
+  "jp": "サッカー",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_0217c",
+  "ptr": [
+   3496
+  ],
+  "jp": "野球",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_02184",
+  "ptr": [
+   3500
+  ],
+  "jp": "ラグビー",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_02190",
+  "ptr": [
+   3504
+  ],
+  "jp": "テニス",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_02198",
+  "ptr": [
+   2756
+  ],
+  "jp": "水泳・自転車・長距離走の３競技を^m同時に行う、過酷な競技の名前は？",
+  "en": "",
+  "max": 66,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_021dc",
+  "ptr": [
+   3508
+  ],
+  "jp": "トライアスロン",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_021ec",
+  "ptr": [
+   3512
+  ],
+  "jp": "トライアイスノン",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_02200",
+  "ptr": [
+   3516
+  ],
+  "jp": "ドライアスロン",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_02210",
+  "ptr": [
+   3520
+  ],
+  "jp": "地獄の殺人競争",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_02220",
+  "ptr": [
+   2760
+  ],
+  "jp": "水上で１個のボールを取り合い^m相手のゴールに入れる競技は？",
+  "en": "",
+  "max": 58,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_0225c",
+  "ptr": [
+   3524
+  ],
+  "jp": "水球",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_02264",
+  "ptr": [
+   3528
+  ],
+  "jp": "水サッカー",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_02270",
+  "ptr": [
+   3532
+  ],
+  "jp": "水ドッジボール",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_02280",
+  "ptr": [
+   3536
+  ],
+  "jp": "水ラグビー",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_0228c",
+  "ptr": [
+   2764
+  ],
+  "jp": "ゲートボールは１チーム何人で行われるか？",
+  "en": "",
+  "max": 40,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_022b8",
+  "ptr": [
+   3540
+  ],
+  "jp": "５人",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_022c0",
+  "ptr": [
+   3544
+  ],
+  "jp": "６人",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_022c8",
+  "ptr": [
+   3548
+  ],
+  "jp": "４人",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_022d0",
+  "ptr": [
+   3552
+  ],
+  "jp": "８人",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_022d8",
+  "ptr": [
+   2768
+  ],
+  "jp": "野球でキャッチャーがはめる^mグローブをなんというか？",
+  "en": "",
+  "max": 52,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_02310",
+  "ptr": [
+   3556
+  ],
+  "jp": "キャッチャーミット",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_02324",
+  "ptr": [
+   3560
+  ],
+  "jp": "キャッチャーマット",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_02338",
+  "ptr": [
+   3564
+  ],
+  "jp": "キャッチャーパンチ",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38981_0234c",
+  "ptr": [
+   3568
+  ],
+  "jp": "キャッチャーアーム",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ }
+]

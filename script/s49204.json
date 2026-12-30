@@ -1,0 +1,578 @@
+[
+ {
+  "id": "s49204_003c4",
+  "ptr": [
+   976
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49204_005f0",
+  "ptr": [
+   1484
+  ],
+  "jp": "？？？",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49204_0060c",
+  "ptr": [
+   1536
+  ],
+  "jp": "こんにちは。^m",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49204_00630",
+  "ptr": [
+   1572
+  ],
+  "jp": "何か本を借りに来たのかしら？^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49204_00664",
+  "ptr": [
+   1624
+  ],
+  "jp": "感心なことだわ^L",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49204_006d0",
+  "ptr": [
+   1708
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49204_006ec",
+  "ptr": [
+   1760
+  ],
+  "jp": "い、いや…その^C00ffff；^C808080^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49204_00724",
+  "ptr": [
+   1816
+  ],
+  "jp": "そうじゃないんです^L",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49204_007ec",
+  "ptr": [
+   1992
+  ],
+  "jp": "？？？",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49204_00808",
+  "ptr": [
+   2044
+  ],
+  "jp": "あら、それじゃあ何のご用かしら？^L",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49204_00884",
+  "ptr": [
+   2144
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49204_008a0",
+  "ptr": [
+   2196
+  ],
+  "jp": "あの…オレ達、^m",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49204_008c8",
+  "ptr": [
+   2236
+  ],
+  "jp": "どこかで会いませんでしたか…？^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49204_0099c",
+  "ptr": [
+   2424
+  ],
+  "jp": "？？？",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49204_009b8",
+  "ptr": [
+   2476
+  ],
+  "jp": "…なんだ、そんなことだったの？^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49204_009f0",
+  "ptr": [
+   2532
+  ],
+  "jp": "ええ、そうよ。^m",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49204_00a18",
+  "ptr": [
+   2572
+  ],
+  "jp": "わたし達は、どこかで会っているわ^L",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49204_00a94",
+  "ptr": [
+   2672
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49204_00ab0",
+  "ptr": [
+   2724
+  ],
+  "jp": "やっぱり…^L",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49204_00b70",
+  "ptr": [
+   2892
+  ],
+  "jp": "？？？",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49204_00b8c",
+  "ptr": [
+   2944
+  ],
+  "jp": "現世とは、限らないけれどね^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49204_00c50",
+  "ptr": [
+   3116
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49204_00c6c",
+  "ptr": [
+   3168
+  ],
+  "jp": "は…？^L",
+  "en": "",
+  "max": 8,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49204_00dbc",
+  "ptr": [
+   3480
+  ],
+  "jp": "？？？",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49204_00dd8",
+  "ptr": [
+   3532
+  ],
+  "jp": "前世で会っているかもしれないって、^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49204_00e14",
+  "ptr": [
+   3592
+  ],
+  "jp": "いっているのよ^L",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49204_0108c",
+  "ptr": [
+   4224
+  ],
+  "jp": "その時、わたし達は敵同士だった^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49204_010c4",
+  "ptr": [
+   4280
+  ],
+  "jp": "のかしら？　恋人同士だったのかも^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49204_010fc",
+  "ptr": [
+   4336
+  ],
+  "jp": "しれないわねえ^Cff70ff♥^C808080^L",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49204_01278",
+  "ptr": [
+   4748
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49204_013b0",
+  "ptr": [
+   5028
+  ],
+  "jp": "……なんだ、この人は^C00ffff◇^C808080^L",
+  "en": "",
+  "max": 40,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49204_01790",
+  "ptr": [
+   6044
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49204_019bc",
+  "ptr": [
+   6552
+  ],
+  "jp": "しおり",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49204_019d8",
+  "ptr": [
+   6604
+  ],
+  "jp": "どうしたの、ソワソワして…？^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49204_01a0c",
+  "ptr": [
+   6656
+  ],
+  "jp": "あまり時間がないのかしら？^M",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49204_01abc",
+  "ptr": [
+   6832
+  ],
+  "jp": "それじゃ、またお話しましょう。^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49204_01af4",
+  "ptr": [
+   6888
+  ],
+  "jp": "^Cffff00澤しおり^C808080よ、よろしくね^Cff70ff♥^C808080^L",
+  "en": "",
+  "max": 58,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49204_01e90",
+  "ptr": [
+   7844
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49204_020b4",
+  "ptr": [
+   8360
+  ],
+  "jp": "少女はそういって微笑むと、^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49204_020e8",
+  "ptr": [
+   8412
+  ],
+  "jp": "^N01の前から去っていった^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49204_05d90",
+  "ptr": [
+   1328,
+   1448,
+   1480,
+   1704,
+   1988,
+   2140,
+   2420,
+   2668,
+   2888,
+   3112,
+   3476,
+   6396,
+   6516,
+   6548
+  ],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 40,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49204_05db8",
+  "ptr": [
+   868,
+   944,
+   972,
+   1532,
+   1568,
+   1620,
+   1756,
+   1812,
+   2040,
+   2192,
+   2232,
+   2472,
+   2528,
+   2568,
+   2720,
+   2940,
+   3164,
+   3528,
+   3588,
+   4220,
+   4276,
+   4332,
+   5936,
+   6012,
+   6040,
+   6600,
+   6652,
+   6828,
+   6884
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 680,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49204_06060",
+  "ptr": [
+   4632,
+   4708,
+   4744,
+   5024
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 680,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49204_06308",
+  "ptr": [
+   7736,
+   7804,
+   7840,
+   8356,
+   8408
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 680,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ }
+]

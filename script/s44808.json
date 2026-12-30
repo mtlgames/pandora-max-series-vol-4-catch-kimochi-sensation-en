@@ -1,0 +1,561 @@
+[
+ {
+  "id": "s44808_0021c",
+  "ptr": [
+   552
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44808_00448",
+  "ptr": [
+   1060
+  ],
+  "jp": "やよい",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44808_00464",
+  "ptr": [
+   1112
+  ],
+  "jp": "…先生をデートに誘うつもり？^L",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44808_004dc",
+  "ptr": [
+   1208
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44808_004f8",
+  "ptr": [
+   1260
+  ],
+  "jp": "…あ、あの^C00ffff；^C808080^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44808_0052c",
+  "ptr": [
+   1312
+  ],
+  "jp": "ダメだったらいいんです。^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44808_0055c",
+  "ptr": [
+   1360
+  ],
+  "jp": "無理にとはいいませんから…^C00ffff；^C808080^L",
+  "en": "",
+  "max": 46,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44808_006d0",
+  "ptr": [
+   1708
+  ],
+  "jp": "やよい",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44808_006ec",
+  "ptr": [
+   1760
+  ],
+  "jp": "うふふ…^Cff70ff♥^C808080^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44808_00720",
+  "ptr": [
+   1812
+  ],
+  "jp": "だ～れが、ダメだっていったかな？^L",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44808_0079c",
+  "ptr": [
+   1912
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44808_007b8",
+  "ptr": [
+   1964
+  ],
+  "jp": "えっ…⁉^L",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44808_00a48",
+  "ptr": [
+   2596
+  ],
+  "jp": "やよい",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44808_00a64",
+  "ptr": [
+   2648
+  ],
+  "jp": "…いいわ。^m",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44808_00a88",
+  "ptr": [
+   2684
+  ],
+  "jp": "今日の放課後、デートしましょう。^M",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44808_00b3c",
+  "ptr": [
+   2864
+  ],
+  "jp": "うふふ…生徒に口説かれるなんて、^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44808_00b74",
+  "ptr": [
+   2920
+  ],
+  "jp": "ちょっと刺激的で、ステキだわ^Cff70ff♥^C808080^L",
+  "en": "",
+  "max": 48,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44808_00c00",
+  "ptr": [
+   3036
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44808_00c1c",
+  "ptr": [
+   3088
+  ],
+  "jp": "ホントですかっ⁉^S^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44808_00c48",
+  "ptr": [
+   3132
+  ],
+  "jp": "…あっ、でも、^m",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44808_00c70",
+  "ptr": [
+   3172
+  ],
+  "jp": "オレ、少し遅くなるかも……^C00ffff◇^C808080^L",
+  "en": "",
+  "max": 46,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44808_00f70",
+  "ptr": [
+   3916
+  ],
+  "jp": "やよい",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44808_00f8c",
+  "ptr": [
+   3968
+  ],
+  "jp": "なあに？^m",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44808_00fac",
+  "ptr": [
+   4000
+  ],
+  "jp": "このあたしを待たせるっていうの？^L",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44808_01028",
+  "ptr": [
+   4100
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44808_01044",
+  "ptr": [
+   4152
+  ],
+  "jp": "あ、あの…^C00ffff；^C808080^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44808_01078",
+  "ptr": [
+   4204
+  ],
+  "jp": "どうしても外せない用事があって…^C00ffff；^C808080^m",
+  "en": "",
+  "max": 52,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44808_010c4",
+  "ptr": [
+   4280
+  ],
+  "jp": "そん時は、先に帰っててもいいですから^L",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44808_0119c",
+  "ptr": [
+   4472
+  ],
+  "jp": "やよい",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44808_011b8",
+  "ptr": [
+   4524
+  ],
+  "jp": "用事なんて、さっさと片づければいいの^Cff70ff♥^C808080^m",
+  "en": "",
+  "max": 56,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44808_01208",
+  "ptr": [
+   4604
+  ],
+  "jp": "そうでしょう…？^L",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44808_01274",
+  "ptr": [
+   4688
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44808_01290",
+  "ptr": [
+   4740
+  ],
+  "jp": "は、はい…！^m",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44808_012b4",
+  "ptr": [
+   4776
+  ],
+  "jp": "それじゃあ、オレ、^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44808_012e0",
+  "ptr": [
+   4820
+  ],
+  "jp": "ちゃっちゃと用事を片づけて来ます！^L",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44808_013b8",
+  "ptr": [
+   5012
+  ],
+  "jp": "やよい",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44808_013d4",
+  "ptr": [
+   5064
+  ],
+  "jp": "それじゃ、あたしは保健室で待ってるわ^L",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44808_01454",
+  "ptr": [
+   5168
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44808_01470",
+  "ptr": [
+   5220
+  ],
+  "jp": "わかりました！^L",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44808_01658",
+  "ptr": [
+   5684
+  ],
+  "jp": "やよい",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44808_01674",
+  "ptr": [
+   5736
+  ],
+  "jp": "…遅くなっちゃ、ダメよ^Cff70ff♥^C808080^L",
+  "en": "",
+  "max": 42,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44808_05668",
+  "ptr": [
+   904,
+   1024,
+   1056,
+   1204,
+   1704,
+   1908,
+   2592,
+   3032,
+   3912,
+   4096,
+   4468,
+   4684,
+   5008,
+   5164,
+   5680
+  ],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 40,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44808_05690",
+  "ptr": [
+   444,
+   520,
+   548,
+   1108,
+   1256,
+   1308,
+   1356,
+   1756,
+   1808,
+   1960,
+   2644,
+   2680,
+   2860,
+   2916,
+   3084,
+   3128,
+   3168,
+   3964,
+   3996,
+   4148,
+   4200,
+   4276,
+   4520,
+   4600,
+   4736,
+   4772,
+   4816,
+   5060,
+   5216,
+   5732
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 2040,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ }
+]

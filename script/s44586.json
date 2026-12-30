@@ -1,0 +1,353 @@
+[
+ {
+  "id": "s44586_003c4",
+  "ptr": [
+   976
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44586_005f0",
+  "ptr": [
+   1484
+  ],
+  "jp": "やよい",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44586_0060c",
+  "ptr": [
+   1536
+  ],
+  "jp": "あら、また来たの？^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44586_00638",
+  "ptr": [
+   1580
+  ],
+  "jp": "１－Ｃの保健委員サンなら来てないわ。^m",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44586_00674",
+  "ptr": [
+   1640
+  ],
+  "jp": "残念だけど、他を探してくれる？^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44586_006f0",
+  "ptr": [
+   1740
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44586_0070c",
+  "ptr": [
+   1792
+  ],
+  "jp": "……はい^L",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44586_007c8",
+  "ptr": [
+   1956
+  ],
+  "jp": "やよい",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44586_007e4",
+  "ptr": [
+   2008
+  ],
+  "jp": "そんなに必死に探してるなんて、^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44586_0081c",
+  "ptr": [
+   2064
+  ],
+  "jp": "よっぽどその子のことが気になるのね。^m",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44586_00858",
+  "ptr": [
+   2124
+  ],
+  "jp": "……ちょっとヤケルわね^Cff70ff♥^C808080^L",
+  "en": "",
+  "max": 42,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44586_00ad0",
+  "ptr": [
+   2732
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44586_00aec",
+  "ptr": [
+   2784
+  ],
+  "jp": "えっ…？^m",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44586_00b0c",
+  "ptr": [
+   2816
+  ],
+  "jp": "あ、あの…オレは別に…^C00ffff；^C808080^L",
+  "en": "",
+  "max": 42,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44586_00be8",
+  "ptr": [
+   3012
+  ],
+  "jp": "やよい",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44586_00c04",
+  "ptr": [
+   3064
+  ],
+  "jp": "うふふ…^Cff70ff♥^C808080^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44586_00c38",
+  "ptr": [
+   3116
+  ],
+  "jp": "真っ赤になっちゃって、かわいい^Cff70ff♥^C808080^L",
+  "en": "",
+  "max": 50,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44586_00cc4",
+  "ptr": [
+   3232
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44586_00ce0",
+  "ptr": [
+   3284
+  ],
+  "jp": "あ、オレ…もう行かないと^C00ffff；^C808080^m",
+  "en": "",
+  "max": 44,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44586_00d24",
+  "ptr": [
+   3352
+  ],
+  "jp": "それじゃ、おじゃましました！^L",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44586_01334",
+  "ptr": [
+   4936
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44586_01558",
+  "ptr": [
+   5452
+  ],
+  "jp": "^Cffff00やよい^C808080の微笑みに見送られながら、^m",
+  "en": "",
+  "max": 50,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44586_015a0",
+  "ptr": [
+   5524
+  ],
+  "jp": "^N01はそそくさと^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44586_015c8",
+  "ptr": [
+   5564
+  ],
+  "jp": "保健室を後にした^L",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44586_05310",
+  "ptr": [
+   1328,
+   1448,
+   1480,
+   1736,
+   1952,
+   2728,
+   3008,
+   3228
+  ],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 40,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44586_05338",
+  "ptr": [
+   868,
+   944,
+   972,
+   1532,
+   1576,
+   1636,
+   1788,
+   2004,
+   2060,
+   2120,
+   2780,
+   2812,
+   3060,
+   3112,
+   3280,
+   3348
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 1360,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44586_05888",
+  "ptr": [
+   4828,
+   4896,
+   4932,
+   5448,
+   5520,
+   5560
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 680,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ }
+]

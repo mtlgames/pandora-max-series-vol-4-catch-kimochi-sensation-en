@@ -1,0 +1,896 @@
+[
+ {
+  "id": "s53301_00134",
+  "ptr": [
+   328
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s53301_0026c",
+  "ptr": [
+   608
+  ],
+  "jp": "…あれ？　入口のところに誰かいる。^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_002a8",
+  "ptr": [
+   668
+  ],
+  "jp": "あの後ろ姿は………^L",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_00a84",
+  "ptr": [
+   2704
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s53301_00cf8",
+  "ptr": [
+   3284
+  ],
+  "jp": "ちづる",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_00d14",
+  "ptr": [
+   3336
+  ],
+  "jp": "あ…………^L",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_00d7c",
+  "ptr": [
+   3416
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_00d98",
+  "ptr": [
+   3468
+  ],
+  "jp": "^Cffff00市松^C808080センパイ…？^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_00dd0",
+  "ptr": [
+   3524
+  ],
+  "jp": "こんなトコで会うなんて、^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_00e00",
+  "ptr": [
+   3572
+  ],
+  "jp": "偶然ですね^L",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_00f98",
+  "ptr": [
+   3956
+  ],
+  "jp": "ちづる",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_00fb4",
+  "ptr": [
+   4008
+  ],
+  "jp": "…………ええ^L",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_0101c",
+  "ptr": [
+   4088
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_01038",
+  "ptr": [
+   4140
+  ],
+  "jp": "どうかしたんですか？^L",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_011d8",
+  "ptr": [
+   4532
+  ],
+  "jp": "ちづる",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_011f4",
+  "ptr": [
+   4584
+  ],
+  "jp": "…………何が、ですの？^L",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_01268",
+  "ptr": [
+   4676
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_01284",
+  "ptr": [
+   4728
+  ],
+  "jp": "い、いや^C00ffff；^C808080　なんかオレに^m",
+  "en": "",
+  "max": 42,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_012c4",
+  "ptr": [
+   4792
+  ],
+  "jp": "用があるのかと思って…^L",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_01380",
+  "ptr": [
+   4956
+  ],
+  "jp": "ちづる",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_0139c",
+  "ptr": [
+   5008
+  ],
+  "jp": "…いいえ、何もありませんわ^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_01414",
+  "ptr": [
+   5104
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_01430",
+  "ptr": [
+   5156
+  ],
+  "jp": "はあ……^C00ffff◇^C808080^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_015d8",
+  "ptr": [
+   5556
+  ],
+  "jp": "ちづる",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_015f4",
+  "ptr": [
+   5608
+  ],
+  "jp": "………では、さようなら^L",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_01668",
+  "ptr": [
+   5700
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_01684",
+  "ptr": [
+   5752
+  ],
+  "jp": "あ、さよなら…^L",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_019cc",
+  "ptr": [
+   6624
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s53301_01b04",
+  "ptr": [
+   6904
+  ],
+  "jp": "…どうしたんだろう？^L",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_02080",
+  "ptr": [
+   8332
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s53301_022f4",
+  "ptr": [
+   8912
+  ],
+  "jp": "？？？",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_02310",
+  "ptr": [
+   8964
+  ],
+  "jp": "あ…………^L",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_02378",
+  "ptr": [
+   9044
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_02394",
+  "ptr": [
+   9096
+  ],
+  "jp": "……え？^m",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_023b4",
+  "ptr": [
+   9128
+  ],
+  "jp": "え～と、どちら様でしたっけ？^L",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_0252c",
+  "ptr": [
+   9480
+  ],
+  "jp": "？？？",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_02548",
+  "ptr": [
+   9532
+  ],
+  "jp": "………………^L",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_025b0",
+  "ptr": [
+   9612
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_025cc",
+  "ptr": [
+   9664
+  ],
+  "jp": "…すみません、どこかで会ったような^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_02608",
+  "ptr": [
+   9724
+  ],
+  "jp": "気はするんですけど、^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_02634",
+  "ptr": [
+   9768
+  ],
+  "jp": "はっきりと思い出せなくて………^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_026f8",
+  "ptr": [
+   9940
+  ],
+  "jp": "ちづる",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_02714",
+  "ptr": [
+   9992
+  ],
+  "jp": "わたくしは^Cffff00市松ちづる^C808080、^m",
+  "en": "",
+  "max": 40,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_02754",
+  "ptr": [
+   10056
+  ],
+  "jp": "３年生ですわ^L",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_027c4",
+  "ptr": [
+   10144
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_027e0",
+  "ptr": [
+   10196
+  ],
+  "jp": "あ、オレは^Cffff00^N00^N01^C808080です^L",
+  "en": "",
+  "max": 40,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_028ac",
+  "ptr": [
+   10376
+  ],
+  "jp": "ちづる",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_028c8",
+  "ptr": [
+   10428
+  ],
+  "jp": "ええ…存じ上げておりますわ^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_02940",
+  "ptr": [
+   10524
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_0295c",
+  "ptr": [
+   10576
+  ],
+  "jp": "えっ？　なんでですか？^L",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_02b00",
+  "ptr": [
+   10972
+  ],
+  "jp": "ちづる",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_02b1c",
+  "ptr": [
+   11024
+  ],
+  "jp": "それは……………^L",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_02b88",
+  "ptr": [
+   11108
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_02ba4",
+  "ptr": [
+   11160
+  ],
+  "jp": "あの…どうかしましたか？^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_02bd4",
+  "ptr": [
+   11208
+  ],
+  "jp": "元気ないみたいですけど^L",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_02e48",
+  "ptr": [
+   11812
+  ],
+  "jp": "ちづる",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_02e64",
+  "ptr": [
+   11864
+  ],
+  "jp": "…いいえ。^m",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_02e88",
+  "ptr": [
+   11900
+  ],
+  "jp": "わたくし、用事を思い出しましたので、^m",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_02ec4",
+  "ptr": [
+   11960
+  ],
+  "jp": "これで失礼しますわ^L",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_03238",
+  "ptr": [
+   12868
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s53301_03464",
+  "ptr": [
+   13376
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_03480",
+  "ptr": [
+   13428
+  ],
+  "jp": "…オレも行くか^L",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_0375c",
+  "ptr": [
+   14136
+  ],
+  "jp": "ちづる",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_03778",
+  "ptr": [
+   14188
+  ],
+  "jp": "わたくしは^Cffff00市松ちづる^C808080、^m",
+  "en": "",
+  "max": 40,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_037b8",
+  "ptr": [
+   14252
+  ],
+  "jp": "３年生ですわ^L",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s53301_072a0",
+  "ptr": [
+   3056,
+   3176,
+   3280,
+   3412,
+   3952,
+   4084,
+   4528,
+   4672,
+   4952,
+   5100,
+   5552,
+   5696,
+   8684,
+   8804,
+   8908,
+   9040,
+   9476,
+   9608,
+   9936,
+   10140,
+   10372,
+   10520,
+   10968,
+   11104,
+   11808,
+   13220,
+   13340,
+   13372,
+   14132
+  ],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 40,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s53301_072c8",
+  "ptr": [
+   2596,
+   2672,
+   2700,
+   3332,
+   3464,
+   3520,
+   3568,
+   4004,
+   4136,
+   4580,
+   4724,
+   4788,
+   5004,
+   5152,
+   5604,
+   5748,
+   8224,
+   8300,
+   8328,
+   8960,
+   9092,
+   9124,
+   9528,
+   9660,
+   9720,
+   9764,
+   9988,
+   10052,
+   10192,
+   10424,
+   10572,
+   11020,
+   11156,
+   11204,
+   11860,
+   11896,
+   11956,
+   12760,
+   12836,
+   12864,
+   13424,
+   14184,
+   14248
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 1360,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s53301_07818",
+  "ptr": [
+   212,
+   288,
+   324,
+   604,
+   664,
+   6508,
+   6584,
+   6620,
+   6900
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 3416,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ }
+]

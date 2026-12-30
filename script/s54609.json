@@ -1,0 +1,1514 @@
+[
+ {
+  "id": "s54609_030d0",
+  "ptr": [
+   12460
+  ],
+  "jp": "^WFFFF？？？",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_030e0",
+  "ptr": [
+   12464
+  ],
+  "jp": "^WFFFF主人公",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_030f0",
+  "ptr": [
+   12468
+  ],
+  "jp": "^WFFFFひなた",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03100",
+  "ptr": [
+   12472
+  ],
+  "jp": "^WFFFFちづる",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03110",
+  "ptr": [
+   12476
+  ],
+  "jp": "^WFFFFしおり",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03120",
+  "ptr": [
+   12480
+  ],
+  "jp": "^WFFFF中辻",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_0312c",
+  "ptr": [
+   12484
+  ],
+  "jp": "^WFFFF滝沢",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03138",
+  "ptr": [
+   12488
+  ],
+  "jp": "^WFFFF倉田",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03144",
+  "ptr": [
+   12492
+  ],
+  "jp": "^WFFFF女子生徒",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03328",
+  "ptr": [
+   12628
+  ],
+  "jp": "「おう、なんだ新入生だな？^m部活の申し込みか？^m男なら運動部だろ、運動部」^L",
+  "en": "",
+  "max": 76,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03378",
+  "ptr": [
+   12632
+  ],
+  "jp": "１、まだ、決めてません^m２、オレ、身体が弱いので…^m３、前にも、ここで会いましたよね？^L",
+  "en": "",
+  "max": 88,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_033d4",
+  "ptr": [
+   12636
+  ],
+  "jp": "「そうか、まあ大切なことだからな。^mまあ、とにかく^m部活は何かやっとけよ。^w10^L",
+  "en": "",
+  "max": 80,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03428",
+  "ptr": [
+   12640
+  ],
+  "jp": "せっかくの機会だし、^m自分の才能を^m発見できるかもしれねえしよ」^L",
+  "en": "",
+  "max": 66,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_0346c",
+  "ptr": [
+   12644
+  ],
+  "jp": "「は、はあ…」^L",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03480",
+  "ptr": [
+   12648
+  ],
+  "jp": "「迷ったら相談に乗ってやるぜ。^mオレは、^Cffff00岩清水ひなた^Cffffffってんだ」^L",
+  "en": "",
+  "max": 80,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_034d4",
+  "ptr": [
+   12652
+  ],
+  "jp": "「あっ、オレは主人公です」^L",
+  "en": "",
+  "max": 28,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_034f4",
+  "ptr": [
+   12656
+  ],
+  "jp": "「おう、じゃあな…」^L",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_0350c",
+  "ptr": [
+   12660
+  ],
+  "jp": "「なんだよ、^mそういうことは早くいえよ。^m……悪かったな」^L",
+  "en": "",
+  "max": 60,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_0354c",
+  "ptr": [
+   12664
+  ],
+  "jp": "「い、いえ…別に気にしてませんから」^L",
+  "en": "",
+  "max": 38,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03574",
+  "ptr": [
+   12668
+  ],
+  "jp": "「まあ、とにかく^m部活は何かやっとけよ。^w20^mせっかくの機会だし、^w20^m自分の才能を^m発見できるかもしれねえしよ」^L",
+  "en": "",
+  "max": 116,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_035ec",
+  "ptr": [
+   12672
+  ],
+  "jp": "「は、はあ…」^L",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03600",
+  "ptr": [
+   12676
+  ],
+  "jp": "「迷ったら相談に乗ってやるぜ。^mオレは、^Cffff00岩清水ひなた^Cffffffってんだ」^L",
+  "en": "",
+  "max": 80,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03654",
+  "ptr": [
+   12680
+  ],
+  "jp": "「あっ、オレは主人公です」^L",
+  "en": "",
+  "max": 28,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03674",
+  "ptr": [
+   12684
+  ],
+  "jp": "「おう！じゃあな…」^L",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_0368c",
+  "ptr": [
+   12688
+  ],
+  "jp": "「そうだったか？^m……う～ん。^m悪いな、思い出せねえや」^L",
+  "en": "",
+  "max": 58,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_036c8",
+  "ptr": [
+   12692
+  ],
+  "jp": "「い、いえ…気にしないでください」^L",
+  "en": "",
+  "max": 36,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_036f0",
+  "ptr": [
+   12696
+  ],
+  "jp": "「まあ、とにかく^m部活は何かやっとけよ。^mせっかくの機会だし、^w20^m自分の才能を発見できる^mかもしれねえしよ」^L",
+  "en": "",
+  "max": 112,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03764",
+  "ptr": [
+   12700
+  ],
+  "jp": "「は、はあ…」^L",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03778",
+  "ptr": [
+   12704
+  ],
+  "jp": "「迷ったら相談に乗ってやるぜ。^mオレは、^Cffff00岩清水ひなた^Cffffffってんだ」^L",
+  "en": "",
+  "max": 80,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_037cc",
+  "ptr": [
+   12708
+  ],
+  "jp": "「あっ、オレは主人公です」^L",
+  "en": "",
+  "max": 28,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_037ec",
+  "ptr": [
+   12712
+  ],
+  "jp": "「おう！じゃあな…」^L",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03804",
+  "ptr": [
+   12716
+  ],
+  "jp": "「おう、また来たな！^m見学か…？」^L",
+  "en": "",
+  "max": 36,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_0382c",
+  "ptr": [
+   12720
+  ],
+  "jp": "「まあ、そんなトコです」^L",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03848",
+  "ptr": [
+   12724
+  ],
+  "jp": "「いいぜ！好きなだけ見学しろよ！^mスポーツっていうのは、^w20^m興味を持つことから^m始まるんだからな！」^L",
+  "en": "",
+  "max": 104,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_038b4",
+  "ptr": [
+   12728
+  ],
+  "jp": "「はい！」^L",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_038c4",
+  "ptr": [
+   12732
+  ],
+  "jp": "「おう、いい返事じゃねえか！^mお前…なかなか見込みあるぞ！^mじゃあな…」^L",
+  "en": "",
+  "max": 74,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03910",
+  "ptr": [
+   12736
+  ],
+  "jp": "「…ああ、お前か」^L",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03928",
+  "ptr": [
+   12740
+  ],
+  "jp": "「先生、^mこんな所で何してるんですか？」^L",
+  "en": "",
+  "max": 42,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03954",
+  "ptr": [
+   12744
+  ],
+  "jp": "「ああ…いや、別に…」^L",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03970",
+  "ptr": [
+   12748
+  ],
+  "jp": "「先生…？」^L",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03980",
+  "ptr": [
+   12752
+  ],
+  "jp": "「ああ…その、用事が……」^L",
+  "en": "",
+  "max": 28,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_039a0",
+  "ptr": [
+   12756
+  ],
+  "jp": "中辻は行ってしまった。^L結局、主人公の質問は、^mはぐらかされてしまった^mことになる。^L",
+  "en": "",
+  "max": 86,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_039f8",
+  "ptr": [
+   12760
+  ],
+  "jp": "（誰もいない…か。^w40^m……そういえば、^L",
+  "en": "",
+  "max": 42,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03a24",
+  "ptr": [
+   12764
+  ],
+  "jp": "さっき、^mここで会った時の中辻先生は、^mなんか様子が変だったな。^w40^L",
+  "en": "",
+  "max": 70,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03a6c",
+  "ptr": [
+   12768
+  ],
+  "jp": "いったい、^mどうしたっていうんだろう…？^w40^m……ま、オレには関係ないことだけど）^L",
+  "en": "",
+  "max": 84,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03ac4",
+  "ptr": [
+   12772
+  ],
+  "jp": "（…誰もいないな、他へ行こう……）^L",
+  "en": "",
+  "max": 36,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03aec",
+  "ptr": [
+   12776
+  ],
+  "jp": "（…誰もいないな、他へ行こう……）^L",
+  "en": "",
+  "max": 36,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03b14",
+  "ptr": [
+   12780
+  ],
+  "jp": "（…誰もいないな、他へ行こう……）^L",
+  "en": "",
+  "max": 36,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03b3c",
+  "ptr": [
+   12784
+  ],
+  "jp": "「あら、新入生ね。^m何か本を借りに来たのかしら？」^L",
+  "en": "",
+  "max": 52,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03b74",
+  "ptr": [
+   12788
+  ],
+  "jp": "１、ここに置いてある本なら、^mもう読んでしまいました^m２、オレ、本は読まない主義ですから^m３、どこかで、会いませんでした？^L",
+  "en": "",
+  "max": 124,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03bf4",
+  "ptr": [
+   12792
+  ],
+  "jp": "「まあ、すばらしいわ！^mあなたって、すごいのねえ」^L",
+  "en": "",
+  "max": 52,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03c2c",
+  "ptr": [
+   12796
+  ],
+  "jp": "「は、はあ…」^L",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03c40",
+  "ptr": [
+   12800
+  ],
+  "jp": "驚いたことに少女は、^m主人公のハッタリを、^mすんなり信じてしまったようだった。^L",
+  "en": "",
+  "max": 80,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03c94",
+  "ptr": [
+   12804
+  ],
+  "jp": "「うふふ…わたしも頑張って追いつくわ。^m^Cffff00澤しおり^Cffffffよ、よろしくね^Cff0000♥^Cffffff」^L",
+  "en": "",
+  "max": 100,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03cfc",
+  "ptr": [
+   12808
+  ],
+  "jp": "少女は不適な笑みを浮かべ、^m主人公の前から去っていった。^L",
+  "en": "",
+  "max": 58,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03d38",
+  "ptr": [
+   12812
+  ],
+  "jp": "「あなたって、変わった人ねえ」^L",
+  "en": "",
+  "max": 32,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03d5c",
+  "ptr": [
+   12816
+  ],
+  "jp": "「そうですか？」^L",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03d70",
+  "ptr": [
+   12820
+  ],
+  "jp": "「うふふ…わたし、^m変わった人って好きだわ。^m^Cffff00澤しおり^Cffffffよ、よろしくね^Cff0000♥^Cffffff」^L",
+  "en": "",
+  "max": 106,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03ddc",
+  "ptr": [
+   12824
+  ],
+  "jp": "少女はそういって微笑むと、^m主人公の前から去っていった。^L",
+  "en": "",
+  "max": 58,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03e18",
+  "ptr": [
+   12828
+  ],
+  "jp": "「ええ、そうよ^mわたし達は、どこかで会っているわ」^L",
+  "en": "",
+  "max": 52,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03e50",
+  "ptr": [
+   12832
+  ],
+  "jp": "「やっぱり…」^L",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03e64",
+  "ptr": [
+   12836
+  ],
+  "jp": "「現世とは、限らないけれどね」^L",
+  "en": "",
+  "max": 32,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03e88",
+  "ptr": [
+   12840
+  ],
+  "jp": "「は…？」^L",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03e98",
+  "ptr": [
+   12844
+  ],
+  "jp": "「前世で会っているかもしれないって、^mいっているのよ。^w10^L",
+  "en": "",
+  "max": 60,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03ed8",
+  "ptr": [
+   12848
+  ],
+  "jp": "その時、^mわたし達は敵同士だったのかしら？^L恋人同士だったのかも^mしれないわねえ^Cff0000♥^Cffffff」^L",
+  "en": "",
+  "max": 102,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03f40",
+  "ptr": [
+   12852
+  ],
+  "jp": "（……なんだ、この人は^mとにかく、^mここを離れた方がよさそうだ）^L主人公は、^mそっと後ずさりを始めた。^mすると…？^L",
+  "en": "",
+  "max": 116,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_03fb8",
+  "ptr": [
+   12856
+  ],
+  "jp": "「あら、もう行ってしまうのね。^mそれじゃ、またお話しましょう。^m^Cffff00澤しおり^Cffffffよ、よろしくね^Cff0000♥^Cffffff」^L",
+  "en": "",
+  "max": 124,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_04038",
+  "ptr": [
+   12860
+  ],
+  "jp": "少女はそういって微笑むと、^m主人公の前から去っていった。^L",
+  "en": "",
+  "max": 58,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_04074",
+  "ptr": [
+   12864
+  ],
+  "jp": "（…誰もいないな、他へ行こう……）^L",
+  "en": "",
+  "max": 36,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_0409c",
+  "ptr": [
+   12868
+  ],
+  "jp": "（…誰もいないな、他へ行こう……）^L",
+  "en": "",
+  "max": 36,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_040c4",
+  "ptr": [
+   12872
+  ],
+  "jp": "「おう！こっちだ、こっち」^L",
+  "en": "",
+  "max": 28,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_040e4",
+  "ptr": [
+   12876
+  ],
+  "jp": "滝沢が手招きをしている。^m彼の隣りには、ひとりの男子生徒がいた。^w10^m無表情な眼鏡が、主人公を見返している。^L",
+  "en": "",
+  "max": 110,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_04154",
+  "ptr": [
+   12880
+  ],
+  "jp": "「二年の^Cffff00倉田^Cffffffサン。^mオレの貴重な情報源さ」^L",
+  "en": "",
+  "max": 60,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_04194",
+  "ptr": [
+   12884
+  ],
+  "jp": "「ど、どうも…」^L",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_041a8",
+  "ptr": [
+   12888
+  ],
+  "jp": "「この人、^m中学からの先輩なんだけどさ、^mなんていうか、データオタクなんだ。^L",
+  "en": "",
+  "max": 78,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_041f8",
+  "ptr": [
+   12892
+  ],
+  "jp": "政府が発表する統計なんかから、^m今年の新入生の個人データまで、^w20^m手に入るものは、^mすべて手に入れるんだと。^L",
+  "en": "",
+  "max": 112,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_0426c",
+  "ptr": [
+   12896
+  ],
+  "jp": "だから、知りたいことがある時は、^mとりあえず^m声をかけるようにしてるのさ」^L",
+  "en": "",
+  "max": 76,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_042bc",
+  "ptr": [
+   12900
+  ],
+  "jp": "（なんか、ヤバそうな感じだぞ。^m個人データまで収集しているなんて、^m犯罪スレスレなんじゃないか？^L",
+  "en": "",
+  "max": 98,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_04320",
+  "ptr": [
+   12904
+  ],
+  "jp": "…いや、^mもうすでに犯罪なのかもしれない。^Lその証拠に、滝沢は声を潜めている。^m公にできない話には違いないな。^m……それにしても）^L",
+  "en": "",
+  "max": 132,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_043a8",
+  "ptr": [
+   12908
+  ],
+  "jp": "「お前って…顔広いんだな」^L",
+  "en": "",
+  "max": 28,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_043c8",
+  "ptr": [
+   12912
+  ],
+  "jp": "「情報は財産だからな。^m…って、コレは^m倉田サンの受け売りだけど」^L",
+  "en": "",
+  "max": 68,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_04410",
+  "ptr": [
+   12916
+  ],
+  "jp": "「現代社会において、^m情報は充分に財産たり得る。^L",
+  "en": "",
+  "max": 50,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_04444",
+  "ptr": [
+   12920
+  ],
+  "jp": "すべての富を宝石に変え、^m身につけて運んだ^m流浪の民を見ればわかるように、^w20^m財産はかさばらないモノが^m一番なのだ」^L",
+  "en": "",
+  "max": 120,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_044c0",
+  "ptr": [
+   12924
+  ],
+  "jp": "「…ま、そういうこと。^m倉田サンなら、瀬戸サンの情報も^m持ってると踏んだワケよ」^L",
+  "en": "",
+  "max": 82,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_04514",
+  "ptr": [
+   12928
+  ],
+  "jp": "「あ…そういうことかあ」^L",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_04530",
+  "ptr": [
+   12932
+  ],
+  "jp": "主人公は、思わず声をあげる。^w10^m倉田は無表情のまま、^m手元のラップトップパソコンのキーを、^mいくつか叩いた。^L",
+  "en": "",
+  "max": 112,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_045a4",
+  "ptr": [
+   12936
+  ],
+  "jp": "「１－Ｃ出席番号１０番、瀬戸えりか。^m入学試験をトップの成績で通り、^mクラス委員に任命される。^L",
+  "en": "",
+  "max": 96,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_04608",
+  "ptr": [
+   12940
+  ],
+  "jp": "生徒会長である香林聖悟にあこがれて、^mこの学園を志望……^w40^mもっと知りたい？」^L",
+  "en": "",
+  "max": 82,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_0465c",
+  "ptr": [
+   12944
+  ],
+  "jp": "「は…はい！」^L",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_04670",
+  "ptr": [
+   12948
+  ],
+  "jp": "主人公は、^m『えりかの情報』を手に入れた！^L入学したばかりの、^mえりかの情報まで持っているとは、^m侮れない男だ。^w10^mだが、とりあえず今は感謝しておこう。^L",
+  "en": "",
+  "max": 156,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_04710",
+  "ptr": [
+   12952
+  ],
+  "jp": "「じゃあな、がんばれよ！^mなんかあったら、^mまた倉田サンに聞くといいぜ」^L",
+  "en": "",
+  "max": 74,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_0475c",
+  "ptr": [
+   12956
+  ],
+  "jp": "「うん…サンキュ」^L",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_04774",
+  "ptr": [
+   12960
+  ],
+  "jp": "主人公は、２－Ａの教室を後にした。^L",
+  "en": "",
+  "max": 36,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_0479c",
+  "ptr": [
+   12964
+  ],
+  "jp": "「あら、ここは３年生の教室ですわ。^m何かご用かしら？」^L",
+  "en": "",
+  "max": 56,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_047d8",
+  "ptr": [
+   12968
+  ],
+  "jp": "１、自分の教室と間違えました^m２、校内探検です！^m３、…どこかで、^m会ったことありませんか…？^L",
+  "en": "",
+  "max": 96,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_0483c",
+  "ptr": [
+   12972
+  ],
+  "jp": "「……まあ。^mおもしろい新入生ですこと。^mわたくしは、^Cffff00市松ちづる^Cffffffですわ」^L",
+  "en": "",
+  "max": 90,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_04898",
+  "ptr": [
+   12976
+  ],
+  "jp": "「あ、どーも…。^mオレ……いや、^m僕は主人公といいます」^L",
+  "en": "",
+  "max": 58,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_048d4",
+  "ptr": [
+   12980
+  ],
+  "jp": "「では、学園生活を楽しんでくださいね」^L",
+  "en": "",
+  "max": 40,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_04900",
+  "ptr": [
+   12984
+  ],
+  "jp": "「は、はい…！」^L",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_04914",
+  "ptr": [
+   12988
+  ],
+  "jp": "^Cffff00ちづる^Cffffffの微笑みに見送られながら、^mは３－Ｂの教室を後にした。^L",
+  "en": "",
+  "max": 78,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_04964",
+  "ptr": [
+   12992
+  ],
+  "jp": "「…ヒマを持て余しているようですね。^m積極的に自分の生活を充実させなければ^mいけませんわよ」^L",
+  "en": "",
+  "max": 94,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_049c4",
+  "ptr": [
+   12996
+  ],
+  "jp": "「は、はい、えーと…」^L",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_049e0",
+  "ptr": [
+   13000
+  ],
+  "jp": "「わたくしは^Cffff00市松ちづる^Cffffff、^m３年生ですわ」^L",
+  "en": "",
+  "max": 58,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_04a1c",
+  "ptr": [
+   13004
+  ],
+  "jp": "「あ、どーも…。^mオレ……いや、^m僕は主人公といいます」^L",
+  "en": "",
+  "max": 58,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_04a58",
+  "ptr": [
+   13008
+  ],
+  "jp": "「では…学園生活を、^m積極的に楽しんでくださいね」^L",
+  "en": "",
+  "max": 52,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_04a90",
+  "ptr": [
+   13012
+  ],
+  "jp": "「は、はい…！」^L",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_04aa4",
+  "ptr": [
+   13016
+  ],
+  "jp": "^Cffff00ちづる^Cffffffの微笑みに見送られながら、^mは３－Ｂの教室を後にした。^L",
+  "en": "",
+  "max": 78,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_04af4",
+  "ptr": [
+   13020
+  ],
+  "jp": "「まあ…噂には聞いたことがありますわ。^m軽薄な男性の中には、^mそういって女性を誘う方もおられるとか」^L",
+  "en": "",
+  "max": 102,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_04b5c",
+  "ptr": [
+   13024
+  ],
+  "jp": "「ち、違いますよっ！^mオレは、そんなんじゃっ」^L",
+  "en": "",
+  "max": 48,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_04b90",
+  "ptr": [
+   13028
+  ],
+  "jp": "「そうですか、安心しました。^L",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_04bb0",
+  "ptr": [
+   13032
+  ],
+  "jp": "学生の本分は勉学ですものね。^m新入生のあなたが、^m良き生徒で嬉しいですわ」^L",
+  "en": "",
+  "max": 76,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_04c00",
+  "ptr": [
+   13036
+  ],
+  "jp": "「……はあ^mあの、センパイは…？」^L",
+  "en": "",
+  "max": 36,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_04c28",
+  "ptr": [
+   13040
+  ],
+  "jp": "「わたくしは^Cffff00市松ちづる^Cffffff、^m３年生ですわ」^L",
+  "en": "",
+  "max": 58,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_04c64",
+  "ptr": [
+   13044
+  ],
+  "jp": "「あ、どーも…。^mオレ……いや、^m僕は主人公といいます」^L",
+  "en": "",
+  "max": 58,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_04ca0",
+  "ptr": [
+   13048
+  ],
+  "jp": "「では、学園生活を楽しんでくださいね」^L",
+  "en": "",
+  "max": 40,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_04ccc",
+  "ptr": [
+   13052
+  ],
+  "jp": "「は、はい…！」^L",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_04ce0",
+  "ptr": [
+   13056
+  ],
+  "jp": "^Cffff00ちづる^Cffffffの微笑みに見送られながら、^mは３－Ｂの教室を後にした。^L",
+  "en": "",
+  "max": 78,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_04d30",
+  "ptr": [
+   13060
+  ],
+  "jp": "「…あら？^m君、下級生ね。^m誰かに用があるのかしら？」^L",
+  "en": "",
+  "max": 56,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_04d6c",
+  "ptr": [
+   13064
+  ],
+  "jp": "「えっ？^mえ～と、あのう…その、^mい、市松センパイは……？」^L",
+  "en": "",
+  "max": 62,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_04dac",
+  "ptr": [
+   13068
+  ],
+  "jp": "「ちづるさん？^m彼女なら、もういないわよ。^mこの時間なら、たぶん……」^L",
+  "en": "",
+  "max": 72,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_04df8",
+  "ptr": [
+   13072
+  ],
+  "jp": "「あっ、いいんです^mたいした用じゃありませんから^mそれじゃあ失礼します！」^L",
+  "en": "",
+  "max": 76,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_04e48",
+  "ptr": [
+   13076
+  ],
+  "jp": "主人公は、^m慌てて３－Ｂの教室を後にした。^L",
+  "en": "",
+  "max": 44,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_04e78",
+  "ptr": [
+   13080
+  ],
+  "jp": "（…誰もいないな、他へ行こう……）^L",
+  "en": "",
+  "max": 36,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_04ea0",
+  "ptr": [
+   13084
+  ],
+  "jp": "まだ、決めてません^L",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_04eb8",
+  "ptr": [
+   13088
+  ],
+  "jp": "ここに置いてある本なら、^mもう読んでしまいました^L",
+  "en": "",
+  "max": 50,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s54609_04eec",
+  "ptr": [
+   13092
+  ],
+  "jp": "自分の教室と間違えました^L",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": "cut script"
+ }
+]

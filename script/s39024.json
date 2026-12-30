@@ -1,0 +1,3028 @@
+[
+ {
+  "id": "s39024_009fc",
+  "ptr": [
+   1736,
+   1936,
+   2136,
+   2336,
+   2528
+  ],
+  "jp": "^l^C555555",
+  "en": "",
+  "max": 10,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s39024_00a08",
+  "ptr": [],
+  "jp": "^S",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s39024_00df4",
+  "ptr": [
+   2572
+  ],
+  "jp": "クマが目印のＰｏｓｔＰｅｔ。ほかに^m飼える動物はウサギ、ネコ、カメ、^mイヌ、ペンギン、ロボットと何？",
+  "en": "",
+  "max": 100,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_00e5c",
+  "ptr": [
+   2772
+  ],
+  "jp": "ハムスター",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_00e68",
+  "ptr": [
+   2776
+  ],
+  "jp": "リス",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_00e70",
+  "ptr": [
+   2780
+  ],
+  "jp": "インコ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_00e78",
+  "ptr": [
+   2784
+  ],
+  "jp": "タッチおじさん",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_00e88",
+  "ptr": [
+   2576
+  ],
+  "jp": "５色のｉＭａｃが出る以前に発売され^mていた、初期型のｉＭａｃの色は何色^mだった？",
+  "en": "",
+  "max": 80,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_00edc",
+  "ptr": [
+   2788
+  ],
+  "jp": "ボンダイブルー",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_00eec",
+  "ptr": [
+   2792
+  ],
+  "jp": "ブルーベリー",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_00efc",
+  "ptr": [
+   2796
+  ],
+  "jp": "ブルーグリーン",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_00f0c",
+  "ptr": [
+   2800
+  ],
+  "jp": "バンダイブルー",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_00f1c",
+  "ptr": [
+   2580
+  ],
+  "jp": "ｐｅｎｔｉｕｍ、ｃｅｌｒｏｎ等の^mＣＰＵを出しているメーカーは？",
+  "en": "",
+  "max": 64,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_00f60",
+  "ptr": [
+   2804
+  ],
+  "jp": "インテル",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_00f6c",
+  "ptr": [
+   2808
+  ],
+  "jp": "ＡＭＤ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_00f74",
+  "ptr": [
+   2812
+  ],
+  "jp": "ＮＥＣ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_00f7c",
+  "ptr": [
+   2816
+  ],
+  "jp": "富士通",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_00f84",
+  "ptr": [
+   2584
+  ],
+  "jp": "標準規格ＣＤ－ＲＯＭのデータ転送速^m度は、何ＫＢ／秒？",
+  "en": "",
+  "max": 54,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_00fbc",
+  "ptr": [
+   2820
+  ],
+  "jp": "１５０",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_00fc4",
+  "ptr": [
+   2824
+  ],
+  "jp": "２００",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_00fcc",
+  "ptr": [
+   2828
+  ],
+  "jp": "２５０",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_00fd4",
+  "ptr": [
+   2832
+  ],
+  "jp": "３００",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_00fdc",
+  "ptr": [
+   2588
+  ],
+  "jp": "デジタル衛星放送やＤＶＤで用いられ^mている映像圧縮技術の規格を何と^mいう？",
+  "en": "",
+  "max": 74,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01028",
+  "ptr": [
+   2836
+  ],
+  "jp": "ＭＰＥＧ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01034",
+  "ptr": [
+   2840
+  ],
+  "jp": "ＪＰＥＧ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01040",
+  "ptr": [
+   2844
+  ],
+  "jp": "ＡＶＩ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01048",
+  "ptr": [
+   2848
+  ],
+  "jp": "ＳＴＲ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01050",
+  "ptr": [
+   2592
+  ],
+  "jp": "次の画像データ方式の中で、劣化する^m圧縮方式は？",
+  "en": "",
+  "max": 48,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01084",
+  "ptr": [
+   2852
+  ],
+  "jp": "ＪＰＥＧ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01090",
+  "ptr": [
+   2856
+  ],
+  "jp": "ＧＩＦ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01098",
+  "ptr": [
+   2860
+  ],
+  "jp": "ＴＩＦＦ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_010a4",
+  "ptr": [
+   2864
+  ],
+  "jp": "ＢＭＰ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_010ac",
+  "ptr": [
+   2596
+  ],
+  "jp": "フロッピーディスクを発明した^m人物は？",
+  "en": "",
+  "max": 38,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_010d4",
+  "ptr": [
+   2868
+  ],
+  "jp": "ドクター中松",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_010e4",
+  "ptr": [
+   2872
+  ],
+  "jp": "ドクター北野",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_010f4",
+  "ptr": [
+   2876
+  ],
+  "jp": "ドクター御粗松",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01104",
+  "ptr": [
+   2880
+  ],
+  "jp": "ドクター伊集院",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01114",
+  "ptr": [
+   2600
+  ],
+  "jp": "インターネットを開発した団体は？",
+  "en": "",
+  "max": 32,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01138",
+  "ptr": [
+   2884
+  ],
+  "jp": "アメリカ軍",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01144",
+  "ptr": [
+   2888
+  ],
+  "jp": "Ｋ・Ｇ・Ｂ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01150",
+  "ptr": [
+   2892
+  ],
+  "jp": "中南米の麻薬組織",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01164",
+  "ptr": [
+   2896
+  ],
+  "jp": "ドイツ政府",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01170",
+  "ptr": [
+   2604
+  ],
+  "jp": "○の中に入る言葉は？^m『○プリケーション』",
+  "en": "",
+  "max": 42,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_0119c",
+  "ptr": [
+   2900
+  ],
+  "jp": "ア",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_011a0",
+  "ptr": [
+   2904
+  ],
+  "jp": "レ",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_011a4",
+  "ptr": [
+   2908
+  ],
+  "jp": "ガ",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_011a8",
+  "ptr": [
+   2912
+  ],
+  "jp": "プ",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_011ac",
+  "ptr": [
+   2608
+  ],
+  "jp": "容量の数値でキロ→メガ→その次に^mくる単位は？",
+  "en": "",
+  "max": 46,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_011dc",
+  "ptr": [
+   2916
+  ],
+  "jp": "ギガ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_011e4",
+  "ptr": [
+   2920
+  ],
+  "jp": "キカ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_011ec",
+  "ptr": [
+   2924
+  ],
+  "jp": "メカ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_011f4",
+  "ptr": [
+   2928
+  ],
+  "jp": "ギド",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_011fc",
+  "ptr": [
+   2612
+  ],
+  "jp": "インターネットを始める前に、まず^m何と契約しなくてはいけない？",
+  "en": "",
+  "max": 62,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_0123c",
+  "ptr": [
+   2932
+  ],
+  "jp": "プロバイダー",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_0124c",
+  "ptr": [
+   2936
+  ],
+  "jp": "警察",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01254",
+  "ptr": [
+   2940
+  ],
+  "jp": "政府",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_0125c",
+  "ptr": [
+   2944
+  ],
+  "jp": "市役所（区役所）",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01270",
+  "ptr": [
+   2616
+  ],
+  "jp": "パソコンに標準搭載されている^mスペックで、大量の情報を記憶^mできるものとは？",
+  "en": "",
+  "max": 76,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_012c0",
+  "ptr": [
+   2948
+  ],
+  "jp": "ハードディスク",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_012d0",
+  "ptr": [
+   2952
+  ],
+  "jp": "ハードブレイン",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_012e0",
+  "ptr": [
+   2956
+  ],
+  "jp": "ハードノート",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_012f0",
+  "ptr": [
+   2960
+  ],
+  "jp": "ハードスタディ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01300",
+  "ptr": [
+   2620
+  ],
+  "jp": "ワープロの正確な名称は？",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_0131c",
+  "ptr": [
+   2964
+  ],
+  "jp": "ワードプロセッサー",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01330",
+  "ptr": [
+   2968
+  ],
+  "jp": "ワードプログラム",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01344",
+  "ptr": [
+   2972
+  ],
+  "jp": "ワードプロセス",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01354",
+  "ptr": [
+   2976
+  ],
+  "jp": "ワープロダネシステム",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_0136c",
+  "ptr": [
+   2624
+  ],
+  "jp": "他人のコンピュータに忍び込み、^mデータを盗むことをなんという？",
+  "en": "",
+  "max": 62,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_013ac",
+  "ptr": [
+   2980
+  ],
+  "jp": "ハッキング",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_013b8",
+  "ptr": [
+   2984
+  ],
+  "jp": "バッキング",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_013c4",
+  "ptr": [
+   2988
+  ],
+  "jp": "ハッケング",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_013d0",
+  "ptr": [
+   2992
+  ],
+  "jp": "ハッコング",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_013dc",
+  "ptr": [
+   2628
+  ],
+  "jp": "『ＲＯＭ』とは何の略？",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_013f4",
+  "ptr": [
+   2996
+  ],
+  "jp": "リード・オンリー・メモリー",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01410",
+  "ptr": [
+   3000
+  ],
+  "jp": "リーグ・オンリー・メモリー",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_0142c",
+  "ptr": [
+   3004
+  ],
+  "jp": "リンチ・オブ・マザー",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01444",
+  "ptr": [
+   3008
+  ],
+  "jp": "リング・オブ・メモリー",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_0145c",
+  "ptr": [
+   2632
+  ],
+  "jp": "パソコンとは何の略？",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01474",
+  "ptr": [
+   3012
+  ],
+  "jp": "パーソナル・コンピュータ",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01490",
+  "ptr": [
+   3016
+  ],
+  "jp": "パーソナル・コマンド",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_014a8",
+  "ptr": [
+   3020
+  ],
+  "jp": "パーシャル・コンピュータ",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_014c4",
+  "ptr": [
+   3024
+  ],
+  "jp": "パッパラ・コンピュータ",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_014dc",
+  "ptr": [
+   2636
+  ],
+  "jp": "コンピュータの頭脳的役割を果たす^m『ＣＰＵ』を日本語でいうと？",
+  "en": "",
+  "max": 62,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_0151c",
+  "ptr": [
+   3028
+  ],
+  "jp": "中央演算処理装置",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01530",
+  "ptr": [
+   3032
+  ],
+  "jp": "中央塩酸処理装置",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01544",
+  "ptr": [
+   3036
+  ],
+  "jp": "中央演算まかせてシステム",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01560",
+  "ptr": [
+   3040
+  ],
+  "jp": "中央管理装置",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01570",
+  "ptr": [
+   2640
+  ],
+  "jp": "コンピュータ用語で、データを^m記録する事をなんという？",
+  "en": "",
+  "max": 54,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_015a8",
+  "ptr": [
+   3044
+  ],
+  "jp": "ＳＡＶＥ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_015b4",
+  "ptr": [
+   3048
+  ],
+  "jp": "ＳＥＶＡ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_015c0",
+  "ptr": [
+   3052
+  ],
+  "jp": "ＳＡＶＵ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_015cc",
+  "ptr": [
+   3056
+  ],
+  "jp": "ＳＶＡＥ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_015d8",
+  "ptr": [
+   2644
+  ],
+  "jp": "記録したデータを読み込む事を^mなんという？",
+  "en": "",
+  "max": 42,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01604",
+  "ptr": [
+   3060
+  ],
+  "jp": "ＬＯＡＤ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01610",
+  "ptr": [
+   3064
+  ],
+  "jp": "ＬＡＲＤ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_0161c",
+  "ptr": [
+   3068
+  ],
+  "jp": "ＬＡＤＥ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01628",
+  "ptr": [
+   3072
+  ],
+  "jp": "ＬＯＲＤ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01634",
+  "ptr": [
+   2648
+  ],
+  "jp": "パソコン用ソフトをハードディスクに^mコピーし、動作できる状態にする事を^mなんという？",
+  "en": "",
+  "max": 84,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_0168c",
+  "ptr": [
+   3076
+  ],
+  "jp": "インストール",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_0169c",
+  "ptr": [
+   3080
+  ],
+  "jp": "インターネット",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_016ac",
+  "ptr": [
+   3084
+  ],
+  "jp": "インストンネル",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_016bc",
+  "ptr": [
+   3088
+  ],
+  "jp": "ぶっこんでホイ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_016cc",
+  "ptr": [
+   2652
+  ],
+  "jp": "インターネット利用者同士が^mリアルタイムで会話することを^mなんという？",
+  "en": "",
+  "max": 70,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01714",
+  "ptr": [
+   3092
+  ],
+  "jp": "チャット",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01720",
+  "ptr": [
+   3096
+  ],
+  "jp": "チョット",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_0172c",
+  "ptr": [
+   3100
+  ],
+  "jp": "チョッチュ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01738",
+  "ptr": [
+   3104
+  ],
+  "jp": "キャット",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01744",
+  "ptr": [
+   2656
+  ],
+  "jp": "『ＯＳ』とはなんの略？",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_0175c",
+  "ptr": [
+   3108
+  ],
+  "jp": "オペレーティングシステム",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01778",
+  "ptr": [
+   3112
+  ],
+  "jp": "オペレーションスター",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01790",
+  "ptr": [
+   3116
+  ],
+  "jp": "オフシャルソフト",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_017a4",
+  "ptr": [
+   3120
+  ],
+  "jp": "オオスゲエシステム",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_017b8",
+  "ptr": [
+   2660
+  ],
+  "jp": "音声データをデジタル圧縮する^m方式のうち、実在するものは？",
+  "en": "",
+  "max": 58,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_017f4",
+  "ptr": [
+   3124
+  ],
+  "jp": "ＭＰ３",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_017fc",
+  "ptr": [
+   3128
+  ],
+  "jp": "３ＰＭ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01804",
+  "ptr": [
+   3132
+  ],
+  "jp": "ＰＭ３",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_0180c",
+  "ptr": [
+   3136
+  ],
+  "jp": "Ｍ３Ｐ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01814",
+  "ptr": [
+   2664
+  ],
+  "jp": "ＩＢＭ社の依頼でマイクロソフト社が^m開発したＯＳの名前は？",
+  "en": "",
+  "max": 58,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01850",
+  "ptr": [
+   3140
+  ],
+  "jp": "ＭＳ－ＤＯＳ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01860",
+  "ptr": [
+   3144
+  ],
+  "jp": "ＭＳ－ＤＯＭ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01870",
+  "ptr": [
+   3148
+  ],
+  "jp": "ＭＳ－ＢＯＭ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01880",
+  "ptr": [
+   3152
+  ],
+  "jp": "ＳＭ－ＤＯＳ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01890",
+  "ptr": [
+   2668
+  ],
+  "jp": "『ＦＤ』とは、何を略したもの？",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_018b0",
+  "ptr": [
+   3156
+  ],
+  "jp": "フロッピーディスク",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_018c4",
+  "ptr": [
+   3160
+  ],
+  "jp": "フロップーディスク",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_018d8",
+  "ptr": [
+   3164
+  ],
+  "jp": "フロッピーディクス",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_018ec",
+  "ptr": [
+   3168
+  ],
+  "jp": "グロッキーディスク",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01900",
+  "ptr": [
+   2672
+  ],
+  "jp": "『バーチャルリアリティ』を^m日本語にすると？",
+  "en": "",
+  "max": 44,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01930",
+  "ptr": [
+   3172
+  ],
+  "jp": "仮想現実感",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_0193c",
+  "ptr": [
+   3176
+  ],
+  "jp": "仮想妄想感",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01948",
+  "ptr": [
+   3180
+  ],
+  "jp": "仮想満足感",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01954",
+  "ptr": [
+   3184
+  ],
+  "jp": "仮想電脳感",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01960",
+  "ptr": [
+   2676
+  ],
+  "jp": "絵や写真などの画像データを^mコンピュータに取り込む装置の^m名前は？",
+  "en": "",
+  "max": 66,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_019a4",
+  "ptr": [
+   3188
+  ],
+  "jp": "イメージスキャナ",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_019b8",
+  "ptr": [
+   3192
+  ],
+  "jp": "ビジョンスキャナ",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_019cc",
+  "ptr": [
+   3196
+  ],
+  "jp": "パーソナルスキャナ",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_019e0",
+  "ptr": [
+   3200
+  ],
+  "jp": "ベラボウスキャナ",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_019f4",
+  "ptr": [
+   2680
+  ],
+  "jp": "パソコンやゲーム機など、特定の^mハード専用のソフトを開発する企業を^mなんというか？",
+  "en": "",
+  "max": 82,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01a48",
+  "ptr": [
+   3204
+  ],
+  "jp": "サードパーティ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01a58",
+  "ptr": [
+   3208
+  ],
+  "jp": "バードパーティ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01a68",
+  "ptr": [
+   3212
+  ],
+  "jp": "ハードパーティ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01a78",
+  "ptr": [
+   3216
+  ],
+  "jp": "ホームパーティ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01a88",
+  "ptr": [
+   2684
+  ],
+  "jp": "『ＡＩ』を日本語で言うと？",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01aa4",
+  "ptr": [
+   3220
+  ],
+  "jp": "人工知能",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01ab0",
+  "ptr": [
+   3224
+  ],
+  "jp": "人工神経",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01abc",
+  "ptr": [
+   3228
+  ],
+  "jp": "人工生命",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01ac8",
+  "ptr": [
+   3232
+  ],
+  "jp": "人工感覚",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01ad4",
+  "ptr": [
+   2688
+  ],
+  "jp": "フロッピーディスクを挿入し、操作^mする装置をなんという？",
+  "en": "",
+  "max": 56,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01b10",
+  "ptr": [
+   3236
+  ],
+  "jp": "フロッピードライブ",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01b24",
+  "ptr": [
+   3240
+  ],
+  "jp": "フロッピーイン",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01b34",
+  "ptr": [
+   3244
+  ],
+  "jp": "フロッピー入れ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01b44",
+  "ptr": [
+   3248
+  ],
+  "jp": "フロッピーシステム",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01b58",
+  "ptr": [
+   2692
+  ],
+  "jp": "パソコンで使用するモニター画面を^mなんというか？",
+  "en": "",
+  "max": 48,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01b8c",
+  "ptr": [
+   3252
+  ],
+  "jp": "ディスプレイ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01b9c",
+  "ptr": [
+   3256
+  ],
+  "jp": "ディスプリ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01ba8",
+  "ptr": [
+   3260
+  ],
+  "jp": "デスプレ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01bb4",
+  "ptr": [
+   3264
+  ],
+  "jp": "デスプト",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01bc0",
+  "ptr": [
+   2696
+  ],
+  "jp": "世界的に有名なＡｐｐｌｅ社の^mパソコン『Ｍａｃｉｎｔｏｓｈ』が^m最初に発売された年は？",
+  "en": "",
+  "max": 86,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01c18",
+  "ptr": [
+   3268
+  ],
+  "jp": "１９８４年",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01c24",
+  "ptr": [
+   3272
+  ],
+  "jp": "１９７４年",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01c30",
+  "ptr": [
+   3276
+  ],
+  "jp": "１９９９年",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01c3c",
+  "ptr": [
+   3280
+  ],
+  "jp": "１８８４年",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01c48",
+  "ptr": [
+   2700
+  ],
+  "jp": "世界最大のパソコンソフト会社である^mマイクロソフト社が設立された年は？",
+  "en": "",
+  "max": 70,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01c90",
+  "ptr": [
+   3284
+  ],
+  "jp": "１９７５年",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01c9c",
+  "ptr": [
+   3288
+  ],
+  "jp": "１９８０年",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01ca8",
+  "ptr": [
+   3292
+  ],
+  "jp": "１９８５年",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01cb4",
+  "ptr": [
+   3296
+  ],
+  "jp": "１９９５年",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01cc0",
+  "ptr": [
+   2704
+  ],
+  "jp": "１９９９年、ＳＯＮＹから発売された^m『ＡＩＢＯ』とは？",
+  "en": "",
+  "max": 54,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01cf8",
+  "ptr": [
+   3300
+  ],
+  "jp": "犬型人工知能ロボット",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01d10",
+  "ptr": [
+   3304
+  ],
+  "jp": "猫型ロボット",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01d20",
+  "ptr": [
+   3308
+  ],
+  "jp": "ワニ型友達ロボット",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01d34",
+  "ptr": [
+   3312
+  ],
+  "jp": "美少女ロボット",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01d44",
+  "ptr": [
+   2708
+  ],
+  "jp": "人工衛星を利用することで世界中^mどこでもかけられる携帯電話の^m名前は？",
+  "en": "",
+  "max": 70,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01d8c",
+  "ptr": [
+   3316
+  ],
+  "jp": "イリジウム",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01d98",
+  "ptr": [
+   3320
+  ],
+  "jp": "イリジャウム",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01da8",
+  "ptr": [
+   3324
+  ],
+  "jp": "イリコウム",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01db4",
+  "ptr": [
+   3328
+  ],
+  "jp": "イリジョリウム",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01dc4",
+  "ptr": [
+   2712
+  ],
+  "jp": "データを白黒の模様の読み取り式に^mしたものをなんというか？",
+  "en": "",
+  "max": 58,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01e00",
+  "ptr": [
+   3332
+  ],
+  "jp": "バーコード",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01e0c",
+  "ptr": [
+   3336
+  ],
+  "jp": "ダーコード",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01e18",
+  "ptr": [
+   3340
+  ],
+  "jp": "ベーコード",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01e24",
+  "ptr": [
+   3344
+  ],
+  "jp": "ガーコード",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01e30",
+  "ptr": [
+   2716
+  ],
+  "jp": "国際ＥＡＮ協会とは、どんな団体？",
+  "en": "",
+  "max": 32,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01e54",
+  "ptr": [
+   3348
+  ],
+  "jp": "世界的なバーコード管理団体",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01e70",
+  "ptr": [
+   3352
+  ],
+  "jp": "世界的なＲＯＭ管理団体",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01e88",
+  "ptr": [
+   3356
+  ],
+  "jp": "世界的な盗聴団体",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01e9c",
+  "ptr": [
+   3360
+  ],
+  "jp": "世界的ハード分解団体",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01eb4",
+  "ptr": [
+   2720
+  ],
+  "jp": "コンピュータで使用される^m字体・文字を総称してなんというか？",
+  "en": "",
+  "max": 60,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01ef4",
+  "ptr": [
+   3364
+  ],
+  "jp": "フォント",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01f00",
+  "ptr": [
+   3368
+  ],
+  "jp": "ボンド",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01f08",
+  "ptr": [
+   3372
+  ],
+  "jp": "フォトン",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01f14",
+  "ptr": [
+   3376
+  ],
+  "jp": "ボトン",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01f1c",
+  "ptr": [
+   2724
+  ],
+  "jp": "インターネットに接続する^mサービス業者を総称してなんという？",
+  "en": "",
+  "max": 60,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01f5c",
+  "ptr": [
+   3380
+  ],
+  "jp": "プロバイダー",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01f6c",
+  "ptr": [
+   3384
+  ],
+  "jp": "プロバンド",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01f78",
+  "ptr": [
+   3388
+  ],
+  "jp": "プロバイド",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01f84",
+  "ptr": [
+   3392
+  ],
+  "jp": "フロバイダー",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01f94",
+  "ptr": [
+   2728
+  ],
+  "jp": "パソコンの周辺機器である、マウスの^mボタンを押す事をなんというか？",
+  "en": "",
+  "max": 66,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01fd8",
+  "ptr": [
+   3396
+  ],
+  "jp": "クリック",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01fe4",
+  "ptr": [
+   3400
+  ],
+  "jp": "グリップ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01ff0",
+  "ptr": [
+   3404
+  ],
+  "jp": "グリック",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_01ffc",
+  "ptr": [
+   3408
+  ],
+  "jp": "クリット",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_02008",
+  "ptr": [
+   2732
+  ],
+  "jp": "ＣＧとは何の略称？",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_0201c",
+  "ptr": [
+   3412
+  ],
+  "jp": "コンピュータグラフィックス",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_02038",
+  "ptr": [
+   3416
+  ],
+  "jp": "コンピュータグレード",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_02050",
+  "ptr": [
+   3420
+  ],
+  "jp": "コンピュータクラフィックス",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_0206c",
+  "ptr": [
+   3424
+  ],
+  "jp": "コンピュータグラフ",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_02080",
+  "ptr": [
+   2736
+  ],
+  "jp": "パソコンこと^mパーソナルコンピュータの原型は？",
+  "en": "",
+  "max": 46,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_020b0",
+  "ptr": [
+   3428
+  ],
+  "jp": "電子計算機",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_020bc",
+  "ptr": [
+   3432
+  ],
+  "jp": "電子時計",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_020c8",
+  "ptr": [
+   3436
+  ],
+  "jp": "電子レンジ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_020d4",
+  "ptr": [
+   3440
+  ],
+  "jp": "電子チップ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_020e0",
+  "ptr": [
+   2740
+  ],
+  "jp": "『プログラム内蔵式^mコンピュータ』を開発した国は？",
+  "en": "",
+  "max": 50,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_02114",
+  "ptr": [
+   3444
+  ],
+  "jp": "イギリス",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_02120",
+  "ptr": [
+   3448
+  ],
+  "jp": "ドイツ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_02128",
+  "ptr": [
+   3452
+  ],
+  "jp": "アメリカ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_02134",
+  "ptr": [
+   3456
+  ],
+  "jp": "フランス",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_02140",
+  "ptr": [
+   2744
+  ],
+  "jp": "パソコンに侵入し、プログラムや^mハードに害を及ぼすものを^mなんというか？",
+  "en": "",
+  "max": 72,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_0218c",
+  "ptr": [
+   3460
+  ],
+  "jp": "コンピュータウィルス",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_021a4",
+  "ptr": [
+   3464
+  ],
+  "jp": "コンピュータコレラ",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_021b8",
+  "ptr": [
+   3468
+  ],
+  "jp": "コンピュータシック",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_021cc",
+  "ptr": [
+   3472
+  ],
+  "jp": "コンピュータショック",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_021e4",
+  "ptr": [
+   2748
+  ],
+  "jp": "多角形を利用した描画で、特に立体の^m表現に使われる技術をなんというか？",
+  "en": "",
+  "max": 70,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_0222c",
+  "ptr": [
+   3476
+  ],
+  "jp": "ポリゴン",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_02238",
+  "ptr": [
+   3480
+  ],
+  "jp": "オリゴン",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_02244",
+  "ptr": [
+   3484
+  ],
+  "jp": "オレゴン",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_02250",
+  "ptr": [
+   3488
+  ],
+  "jp": "ポリコン",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_0225c",
+  "ptr": [
+   2752
+  ],
+  "jp": "○の中に入る文字は？^m『ハング○ップ』",
+  "en": "",
+  "max": 38,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_02284",
+  "ptr": [
+   3492
+  ],
+  "jp": "ア",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_02288",
+  "ptr": [
+   3496
+  ],
+  "jp": "マ",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_0228c",
+  "ptr": [
+   3500
+  ],
+  "jp": "ト",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_02290",
+  "ptr": [
+   3504
+  ],
+  "jp": "ゲ",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_02294",
+  "ptr": [
+   2756
+  ],
+  "jp": "○の中に入る文字は？^m『○○ーマット』",
+  "en": "",
+  "max": 38,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_022bc",
+  "ptr": [
+   3508
+  ],
+  "jp": "フォ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_022c4",
+  "ptr": [
+   3512
+  ],
+  "jp": "スリ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_022cc",
+  "ptr": [
+   3516
+  ],
+  "jp": "ハニ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_022d4",
+  "ptr": [
+   3520
+  ],
+  "jp": "ブル",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_022dc",
+  "ptr": [
+   2760
+  ],
+  "jp": "○の中に入る言葉は？^m『アセン○ラ』",
+  "en": "",
+  "max": 36,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_02304",
+  "ptr": [
+   3524
+  ],
+  "jp": "ブ",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_02308",
+  "ptr": [
+   3528
+  ],
+  "jp": "ニ",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_0230c",
+  "ptr": [
+   3532
+  ],
+  "jp": "ベ",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_02310",
+  "ptr": [
+   3536
+  ],
+  "jp": "ボ",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_02314",
+  "ptr": [
+   2764
+  ],
+  "jp": "○の中に入る言葉は？^m『○ウンロード』",
+  "en": "",
+  "max": 38,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_0233c",
+  "ptr": [
+   3540
+  ],
+  "jp": "ダ",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_02340",
+  "ptr": [
+   3544
+  ],
+  "jp": "タ",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_02344",
+  "ptr": [
+   3548
+  ],
+  "jp": "ア",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_02348",
+  "ptr": [
+   3552
+  ],
+  "jp": "キ",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_0234c",
+  "ptr": [
+   2768
+  ],
+  "jp": "○の中に入る言葉は？^m『ダイアロ○』",
+  "en": "",
+  "max": 36,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_02374",
+  "ptr": [
+   3556
+  ],
+  "jp": "グ",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_02378",
+  "ptr": [
+   3560
+  ],
+  "jp": "ム",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_0237c",
+  "ptr": [
+   3564
+  ],
+  "jp": "ン",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39024_02380",
+  "ptr": [
+   3568
+  ],
+  "jp": "ボ",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ }
+]

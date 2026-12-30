@@ -1,0 +1,366 @@
+[
+ {
+  "id": "s49573_003b4",
+  "ptr": [
+   960
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49573_005e0",
+  "ptr": [
+   1468
+  ],
+  "jp": "倉田",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49573_005fc",
+  "ptr": [
+   1520
+  ],
+  "jp": "ああ、おたくか。^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49573_00624",
+  "ptr": [
+   1560
+  ],
+  "jp": "^Cffff00岩清水ひなた^C808080の情報は^m",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49573_00660",
+  "ptr": [
+   1620
+  ],
+  "jp": "役に立ったかい？^L",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49573_006cc",
+  "ptr": [
+   1704
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49573_006e8",
+  "ptr": [
+   1756
+  ],
+  "jp": "あっ、いえ^C00ffff；^C808080　まだ……です^L",
+  "en": "",
+  "max": 44,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49573_007c8",
+  "ptr": [
+   1956
+  ],
+  "jp": "倉田",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49573_007e4",
+  "ptr": [
+   2008
+  ],
+  "jp": "いいかい…？^m",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49573_00808",
+  "ptr": [
+   2044
+  ],
+  "jp": "情報っていうのは新鮮な内が華なんだ。^M",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49573_008c0",
+  "ptr": [
+   2228
+  ],
+  "jp": "『古くなった情報には価値がない』^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49573_008f8",
+  "ptr": [
+   2284
+  ],
+  "jp": "…といっても過言ではない。^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49573_0092c",
+  "ptr": [
+   2336
+  ],
+  "jp": "このことを覚えておくんだね。^M",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49573_009dc",
+  "ptr": [
+   2512
+  ],
+  "jp": "まあ…でも、僕の情報は、^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49573_00a0c",
+  "ptr": [
+   2560
+  ],
+  "jp": "どこよりも新鮮で確実だから、^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49573_00a40",
+  "ptr": [
+   2612
+  ],
+  "jp": "心配しなくていいよ。^M",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49573_00ae8",
+  "ptr": [
+   2780
+  ],
+  "jp": "おたくと^Cffff00岩清水^C808080の勝負が終る頃には、^m",
+  "en": "",
+  "max": 52,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49573_00b34",
+  "ptr": [
+   2856
+  ],
+  "jp": "最新の情報に更新しておくし……^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49573_00bb0",
+  "ptr": [
+   2956
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49573_00bcc",
+  "ptr": [
+   3008
+  ],
+  "jp": "あ、ありがとうございます^C00ffff；^C808080^m",
+  "en": "",
+  "max": 44,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49573_00c10",
+  "ptr": [
+   3076
+  ],
+  "jp": "センパイにいただいた情報は、^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49573_00c44",
+  "ptr": [
+   3128
+  ],
+  "jp": "バッチリ役立てますから…^C00ffff；^C808080^L",
+  "en": "",
+  "max": 44,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49573_01264",
+  "ptr": [
+   4728
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49573_01488",
+  "ptr": [
+   5244
+  ],
+  "jp": "倉田に礼をいうと、^N01は、^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49573_014bc",
+  "ptr": [
+   5296
+  ],
+  "jp": "２－Ａの教室を後にした^L",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49573_05154",
+  "ptr": [
+   1312,
+   1432,
+   1464,
+   1700,
+   1952,
+   2952
+  ],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 40,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49573_0517c",
+  "ptr": [
+   852,
+   928,
+   956,
+   1516,
+   1556,
+   1616,
+   1752,
+   2004,
+   2040,
+   2224,
+   2280,
+   2332,
+   2508,
+   2556,
+   2608,
+   2776,
+   2852,
+   3004,
+   3072,
+   3124
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 1360,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49573_056cc",
+  "ptr": [
+   4620,
+   4688,
+   4724,
+   5240,
+   5292
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 680,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ }
+]

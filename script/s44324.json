@@ -1,0 +1,548 @@
+[
+ {
+  "id": "s44324_004c4",
+  "ptr": [
+   1232
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44324_006f0",
+  "ptr": [
+   1740
+  ],
+  "jp": "？？？",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44324_0070c",
+  "ptr": [
+   1792
+  ],
+  "jp": "ここは、一般生徒の立ち入りを^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44324_00740",
+  "ptr": [
+   1844
+  ],
+  "jp": "禁止しています。^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44324_00768",
+  "ptr": [
+   1884
+  ],
+  "jp": "何をしにいらしたのですか^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44324_007dc",
+  "ptr": [
+   1976
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44324_007f8",
+  "ptr": [
+   2028
+  ],
+  "jp": "……あ、いや^C00ffff；^C808080^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44324_00830",
+  "ptr": [
+   2084
+  ],
+  "jp": "ブラブラしてるだけなんですけど…。^S^m",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44324_0086c",
+  "ptr": [
+   2144
+  ],
+  "jp": "あなたも生徒でしょ？^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44324_00898",
+  "ptr": [
+   2188
+  ],
+  "jp": "ここにいていいんですか？^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44324_009f8",
+  "ptr": [
+   2516
+  ],
+  "jp": "？？？",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44324_00a14",
+  "ptr": [
+   2568
+  ],
+  "jp": "わたくしは、生徒会副会長ですから^L",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44324_00a90",
+  "ptr": [
+   2668
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44324_00aac",
+  "ptr": [
+   2720
+  ],
+  "jp": "…副会長？^m",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44324_00ad0",
+  "ptr": [
+   2756
+  ],
+  "jp": "それじゃ…あんたが、^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44324_00afc",
+  "ptr": [
+   2800
+  ],
+  "jp": "噂に聞く『^Cffff00市松ちづる^C808080』センパイ？^L",
+  "en": "",
+  "max": 50,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44324_00c74",
+  "ptr": [
+   3152
+  ],
+  "jp": "ちづる",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44324_00c90",
+  "ptr": [
+   3204
+  ],
+  "jp": "ええ、そうですが…噂とは？^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44324_00d08",
+  "ptr": [
+   3300
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44324_00d24",
+  "ptr": [
+   3352
+  ],
+  "jp": "えっ⁉　あ、いや…^C00ffff；^C808080^L",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44324_00e90",
+  "ptr": [
+   3692
+  ],
+  "jp": "ちづる",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44324_00eac",
+  "ptr": [
+   3744
+  ],
+  "jp": "その慌てようから考慮すると、^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44324_00ee0",
+  "ptr": [
+   3796
+  ],
+  "jp": "あまり…よい噂ではないようですね^L",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44324_00f5c",
+  "ptr": [
+   3896
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44324_00f78",
+  "ptr": [
+   3948
+  ],
+  "jp": "い、いや^C00ffff；^C808080^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44324_00fac",
+  "ptr": [
+   4000
+  ],
+  "jp": "そんなことはっ…‼^L",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44324_01074",
+  "ptr": [
+   4176
+  ],
+  "jp": "ちづる",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44324_01090",
+  "ptr": [
+   4228
+  ],
+  "jp": "いいわけは見苦しいですよ。^S^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44324_011d4",
+  "ptr": [
+   4552
+  ],
+  "jp": "…よいのです。^m",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44324_011fc",
+  "ptr": [
+   4592
+  ],
+  "jp": "一般生徒の噂など、^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44324_01228",
+  "ptr": [
+   4636
+  ],
+  "jp": "わたくしは気にしておりませんから^L",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44324_012a4",
+  "ptr": [
+   4736
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44324_012c0",
+  "ptr": [
+   4788
+  ],
+  "jp": "あ…そうですか^C00ffff◇^C808080^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44324_012f8",
+  "ptr": [
+   4844
+  ],
+  "jp": "それじゃ、お邪魔しました^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44324_01400",
+  "ptr": [
+   5084
+  ],
+  "jp": "ちづる",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44324_0141c",
+  "ptr": [
+   5136
+  ],
+  "jp": "………………^L",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44324_01a1c",
+  "ptr": [
+   6704
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44324_01c40",
+  "ptr": [
+   7220
+  ],
+  "jp": "少々複雑な思いを抱きながら、^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44324_01c74",
+  "ptr": [
+   7272
+  ],
+  "jp": "^N01は、生徒指導室を後にした^L",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44324_059c0",
+  "ptr": [
+   1584,
+   1704,
+   1736,
+   1972,
+   2512,
+   2664,
+   3148,
+   3296,
+   3688,
+   3892,
+   4172,
+   4732,
+   5080
+  ],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 40,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44324_059e8",
+  "ptr": [
+   1124,
+   1200,
+   1228,
+   1788,
+   1840,
+   1880,
+   2024,
+   2080,
+   2140,
+   2184,
+   2564,
+   2716,
+   2752,
+   2796,
+   3200,
+   3348,
+   3740,
+   3792,
+   3944,
+   3996,
+   4224,
+   4548,
+   4588,
+   4632,
+   4784,
+   4840,
+   5132
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 1360,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44324_05f38",
+  "ptr": [
+   6596,
+   6664,
+   6700,
+   7216,
+   7268
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 680,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ }
+]

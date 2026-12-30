@@ -1,0 +1,627 @@
+[
+ {
+  "id": "s62390_02564",
+  "ptr": [
+   6636
+  ],
+  "jp": "^Cff70ffミニキャラ劇　メニュー",
+  "en": "",
+  "max": 30,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_02584",
+  "ptr": [
+   6692
+  ],
+  "jp": "Ｌａ６２０１",
+  "en": "",
+  "max": 12,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_02594",
+  "ptr": [
+   6748
+  ],
+  "jp": "Ｌａ６２０２",
+  "en": "",
+  "max": 12,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_025a4",
+  "ptr": [
+   6804
+  ],
+  "jp": "Ｌａ６２０３",
+  "en": "",
+  "max": 12,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_025b4",
+  "ptr": [
+   6860
+  ],
+  "jp": "Ｌａ６２０４",
+  "en": "",
+  "max": 12,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_025c4",
+  "ptr": [
+   6916
+  ],
+  "jp": "Ｌａ６２０５",
+  "en": "",
+  "max": 12,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_025d4",
+  "ptr": [
+   7028
+  ],
+  "jp": "Ｌａ６２０１Ａ",
+  "en": "",
+  "max": 14,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_025e4",
+  "ptr": [
+   7084
+  ],
+  "jp": "Ｌａ６２０１Ｂ",
+  "en": "",
+  "max": 14,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_025f4",
+  "ptr": [
+   7140
+  ],
+  "jp": "Ｌａ６２０１Ｃ",
+  "en": "",
+  "max": 14,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_02604",
+  "ptr": [
+   7196
+  ],
+  "jp": "Ｌａ６２０１Ｄ",
+  "en": "",
+  "max": 14,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_02614",
+  "ptr": [
+   7252
+  ],
+  "jp": "Ｌａ６２０１Ｅ",
+  "en": "",
+  "max": 14,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_02624",
+  "ptr": [
+   7308
+  ],
+  "jp": "Ｌａ６２０２Ａ",
+  "en": "",
+  "max": 14,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_02634",
+  "ptr": [
+   7364
+  ],
+  "jp": "Ｌａ６２０２Ｂ",
+  "en": "",
+  "max": 14,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_02644",
+  "ptr": [
+   7420
+  ],
+  "jp": "Ｌａ６２０２Ｃ",
+  "en": "",
+  "max": 14,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_02654",
+  "ptr": [
+   7476
+  ],
+  "jp": "Ｌａ６２０２Ｄ",
+  "en": "",
+  "max": 14,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_02664",
+  "ptr": [
+   7532
+  ],
+  "jp": "Ｌａ６２０２Ｅ",
+  "en": "",
+  "max": 14,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_02674",
+  "ptr": [
+   7588
+  ],
+  "jp": "Ｌａ６２０３Ａ",
+  "en": "",
+  "max": 14,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_02684",
+  "ptr": [
+   7644
+  ],
+  "jp": "Ｌａ６２０３Ｂ",
+  "en": "",
+  "max": 14,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_02694",
+  "ptr": [
+   7700
+  ],
+  "jp": "Ｌａ６２０３Ｃ",
+  "en": "",
+  "max": 14,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_026a4",
+  "ptr": [
+   7756
+  ],
+  "jp": "Ｌａ６２０３Ｄ",
+  "en": "",
+  "max": 14,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_026b4",
+  "ptr": [
+   7812
+  ],
+  "jp": "Ｌａ６２０３Ｅ",
+  "en": "",
+  "max": 14,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_026c4",
+  "ptr": [
+   7868
+  ],
+  "jp": "Ｌａ６２０４Ｃ１",
+  "en": "",
+  "max": 16,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_026d8",
+  "ptr": [
+   7924
+  ],
+  "jp": "Ｌａ６２０４Ｃ２",
+  "en": "",
+  "max": 16,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_026ec",
+  "ptr": [
+   7980
+  ],
+  "jp": "Ｌａ６２０４Ｃ３",
+  "en": "",
+  "max": 16,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_02700",
+  "ptr": [
+   8036
+  ],
+  "jp": "Ｌａ６２０４Ｃ４",
+  "en": "",
+  "max": 16,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_02714",
+  "ptr": [
+   8092
+  ],
+  "jp": "Ｌａ６２０４Ｃ５",
+  "en": "",
+  "max": 16,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_02728",
+  "ptr": [
+   8148
+  ],
+  "jp": "Ｌａ６２０４Ｃ６",
+  "en": "",
+  "max": 16,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_0273c",
+  "ptr": [
+   8204
+  ],
+  "jp": "Ｌａ６２０４Ｃ７",
+  "en": "",
+  "max": 16,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_02750",
+  "ptr": [
+   8260
+  ],
+  "jp": "Ｌａ６２０４Ｃ８",
+  "en": "",
+  "max": 16,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_02764",
+  "ptr": [
+   8316
+  ],
+  "jp": "Ｌａ６２０５Ａ",
+  "en": "",
+  "max": 14,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_02774",
+  "ptr": [
+   8372
+  ],
+  "jp": "Ｌａ６２０５Ｂ",
+  "en": "",
+  "max": 14,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_02784",
+  "ptr": [
+   8428
+  ],
+  "jp": "Ｌａ６２０５Ｃ",
+  "en": "",
+  "max": 14,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_02794",
+  "ptr": [
+   8484
+  ],
+  "jp": "Ｌａ６２０５Ｄ",
+  "en": "",
+  "max": 14,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_027a4",
+  "ptr": [
+   8540
+  ],
+  "jp": "Ｌａ６２０５Ｅ",
+  "en": "",
+  "max": 14,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_027b4",
+  "ptr": [
+   6972,
+   8596
+  ],
+  "jp": "^Cffff00ごちゃちる　でばっく^C808080",
+  "en": "",
+  "max": 36,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_027dc",
+  "ptr": [
+   8652
+  ],
+  "jp": "Ｌｂ１０００１",
+  "en": "",
+  "max": 14,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_027ec",
+  "ptr": [
+   8708
+  ],
+  "jp": "Ｌｂ１０００２",
+  "en": "",
+  "max": 14,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_027fc",
+  "ptr": [
+   8764
+  ],
+  "jp": "Ｌｂ１０００３",
+  "en": "",
+  "max": 14,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_0280c",
+  "ptr": [
+   8820
+  ],
+  "jp": "Ｌｂ１０００４",
+  "en": "",
+  "max": 14,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_0281c",
+  "ptr": [
+   8876
+  ],
+  "jp": "Ｌｂ１０００５",
+  "en": "",
+  "max": 14,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_0282c",
+  "ptr": [
+   8932
+  ],
+  "jp": "Ｌｂ１０００６",
+  "en": "",
+  "max": 14,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_0283c",
+  "ptr": [
+   8988
+  ],
+  "jp": "Ｌｂ１０００７",
+  "en": "",
+  "max": 14,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_0284c",
+  "ptr": [
+   9044
+  ],
+  "jp": "Ｌｂ１０００８",
+  "en": "",
+  "max": 14,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_0285c",
+  "ptr": [
+   9100
+  ],
+  "jp": "Ｌｂ１０００９",
+  "en": "",
+  "max": 14,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_0286c",
+  "ptr": [
+   9156
+  ],
+  "jp": "Ｌｂ１００１０",
+  "en": "",
+  "max": 14,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_0287c",
+  "ptr": [
+   9212
+  ],
+  "jp": "Ｌｂ１００１１",
+  "en": "",
+  "max": 14,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_0288c",
+  "ptr": [
+   9268
+  ],
+  "jp": "Ｌｂ１００１２",
+  "en": "",
+  "max": 14,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_0289c",
+  "ptr": [
+   9324
+  ],
+  "jp": "Ｌｂ１００１３",
+  "en": "",
+  "max": 14,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_028ac",
+  "ptr": [
+   9380
+  ],
+  "jp": "Ｌｂ１００１４",
+  "en": "",
+  "max": 14,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_028bc",
+  "ptr": [
+   9436
+  ],
+  "jp": "Ｌｂ１００１５",
+  "en": "",
+  "max": 14,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_028cc",
+  "ptr": [
+   9548
+  ],
+  "jp": "ＢＧＭ　ＰＬＡＹ",
+  "en": "",
+  "max": 16,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ },
+ {
+  "id": "s62390_028e0",
+  "ptr": [
+   9492
+  ],
+  "jp": "ごちゃちるおーぷにんぐ",
+  "en": "",
+  "max": 22,
+  "box": "direct",
+  "status": "todo",
+  "notes": "cut script"
+ }
+]

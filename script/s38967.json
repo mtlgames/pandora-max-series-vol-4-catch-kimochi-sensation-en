@@ -1,0 +1,3028 @@
+[
+ {
+  "id": "s38967_009fc",
+  "ptr": [
+   1736,
+   1936,
+   2136,
+   2336,
+   2528
+  ],
+  "jp": "^l^C555555",
+  "en": "",
+  "max": 10,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s38967_00a08",
+  "ptr": [],
+  "jp": "^S",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s38967_00df4",
+  "ptr": [
+   2572
+  ],
+  "jp": "マレーシア原産の『果物の王様』と^m呼ばれる、独特のにおいのする果物^mの名前は？",
+  "en": "",
+  "max": 78,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_00e44",
+  "ptr": [
+   2772
+  ],
+  "jp": "ドリアン",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_00e50",
+  "ptr": [
+   2776
+  ],
+  "jp": "キンカン",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_00e5c",
+  "ptr": [
+   2780
+  ],
+  "jp": "バナナ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_00e64",
+  "ptr": [
+   2784
+  ],
+  "jp": "マンゴー",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_00e70",
+  "ptr": [
+   2576
+  ],
+  "jp": "食用の部分が根ではないものはどれ？",
+  "en": "",
+  "max": 34,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_00e94",
+  "ptr": [
+   2788
+  ],
+  "jp": "ジャガイモ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_00ea0",
+  "ptr": [
+   2792
+  ],
+  "jp": "大根",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_00ea8",
+  "ptr": [
+   2796
+  ],
+  "jp": "ニンジン",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_00eb4",
+  "ptr": [
+   2800
+  ],
+  "jp": "サツマイモ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_00ec0",
+  "ptr": [
+   2580
+  ],
+  "jp": "桜は何科の植物？",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_00ed4",
+  "ptr": [
+   2804
+  ],
+  "jp": "バラ科",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_00edc",
+  "ptr": [
+   2808
+  ],
+  "jp": "キンポウゲ科",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_00eec",
+  "ptr": [
+   2812
+  ],
+  "jp": "ユリ科",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_00ef4",
+  "ptr": [
+   2816
+  ],
+  "jp": "サクラ科",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_00f00",
+  "ptr": [
+   2584
+  ],
+  "jp": "桜の品種で実在しない品種は？",
+  "en": "",
+  "max": 28,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_00f20",
+  "ptr": [
+   2820
+  ],
+  "jp": "ウミザクラ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_00f2c",
+  "ptr": [
+   2824
+  ],
+  "jp": "そめいよしの",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_00f3c",
+  "ptr": [
+   2828
+  ],
+  "jp": "シダレザクラ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_00f4c",
+  "ptr": [
+   2832
+  ],
+  "jp": "ヒガンザクラ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_00f5c",
+  "ptr": [
+   2588
+  ],
+  "jp": "肉桂の別名は？",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_00f6c",
+  "ptr": [
+   2836
+  ],
+  "jp": "シナモン",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_00f78",
+  "ptr": [
+   2840
+  ],
+  "jp": "月桂樹",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_00f80",
+  "ptr": [
+   2844
+  ],
+  "jp": "レモンバーム",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_00f90",
+  "ptr": [
+   2848
+  ],
+  "jp": "セージ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_00f98",
+  "ptr": [
+   2592
+  ],
+  "jp": "一般的にアボガドは森の何と呼ばれて^mいる？",
+  "en": "",
+  "max": 42,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_00fc4",
+  "ptr": [
+   2852
+  ],
+  "jp": "バター",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_00fcc",
+  "ptr": [
+   2856
+  ],
+  "jp": "王様",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_00fd4",
+  "ptr": [
+   2860
+  ],
+  "jp": "チーズ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_00fdc",
+  "ptr": [
+   2864
+  ],
+  "jp": "宝石",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_00fe4",
+  "ptr": [
+   2596
+  ],
+  "jp": "チューリップは何科の植物？",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01000",
+  "ptr": [
+   2868
+  ],
+  "jp": "ユリ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01008",
+  "ptr": [
+   2872
+  ],
+  "jp": "バラ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01010",
+  "ptr": [
+   2876
+  ],
+  "jp": "キク",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01018",
+  "ptr": [
+   2880
+  ],
+  "jp": "フジ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01020",
+  "ptr": [
+   2600
+  ],
+  "jp": "花が咲く時期、枝に葉がついている^m植物は次のうちどれ？",
+  "en": "",
+  "max": 54,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01058",
+  "ptr": [
+   2884
+  ],
+  "jp": "つばき",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01060",
+  "ptr": [
+   2888
+  ],
+  "jp": "うめ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01068",
+  "ptr": [
+   2892
+  ],
+  "jp": "こぶし",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01070",
+  "ptr": [
+   2896
+  ],
+  "jp": "さくら",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01078",
+  "ptr": [
+   2604
+  ],
+  "jp": "防虫剤に使われる『しょうのう』の^mもとになる植物は何？",
+  "en": "",
+  "max": 54,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_010b0",
+  "ptr": [
+   2900
+  ],
+  "jp": "クスノキ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_010bc",
+  "ptr": [
+   2904
+  ],
+  "jp": "カエデ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_010c4",
+  "ptr": [
+   2908
+  ],
+  "jp": "シラカバ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_010d0",
+  "ptr": [
+   2912
+  ],
+  "jp": "イチョウ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_010dc",
+  "ptr": [
+   2608
+  ],
+  "jp": "アサガオやツツジのように花びらが筒^mのようになっているグループを何植物^mという？",
+  "en": "",
+  "max": 80,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01130",
+  "ptr": [
+   2916
+  ],
+  "jp": "合弁花植物",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_0113c",
+  "ptr": [
+   2920
+  ],
+  "jp": "同弁花植物",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01148",
+  "ptr": [
+   2924
+  ],
+  "jp": "筒弁花植物",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01154",
+  "ptr": [
+   2928
+  ],
+  "jp": "離弁花植物",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01160",
+  "ptr": [
+   2612
+  ],
+  "jp": "臭くて有名なのはどの花？",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_0117c",
+  "ptr": [
+   2932
+  ],
+  "jp": "ラフレシア",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01188",
+  "ptr": [
+   2936
+  ],
+  "jp": "ブタクサ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01194",
+  "ptr": [
+   2940
+  ],
+  "jp": "チューリップ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_011a4",
+  "ptr": [
+   2944
+  ],
+  "jp": "ヒマワリ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_011b0",
+  "ptr": [
+   2616
+  ],
+  "jp": "次のうち、土の中で出来るものは？",
+  "en": "",
+  "max": 32,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_011d4",
+  "ptr": [
+   2948
+  ],
+  "jp": "ピーナッツ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_011e0",
+  "ptr": [
+   2952
+  ],
+  "jp": "ココナッツ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_011ec",
+  "ptr": [
+   2956
+  ],
+  "jp": "クルミ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_011f4",
+  "ptr": [
+   2960
+  ],
+  "jp": "アーモンド",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01200",
+  "ptr": [
+   2620
+  ],
+  "jp": "トンボの幼虫のことをなんて呼ぶ？",
+  "en": "",
+  "max": 32,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01224",
+  "ptr": [
+   2964
+  ],
+  "jp": "ヤゴ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_0122c",
+  "ptr": [
+   2968
+  ],
+  "jp": "ベゴ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01234",
+  "ptr": [
+   2972
+  ],
+  "jp": "マゴ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_0123c",
+  "ptr": [
+   2976
+  ],
+  "jp": "ルゴ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01244",
+  "ptr": [
+   2624
+  ],
+  "jp": "ポケットが無いのはどれ？",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01260",
+  "ptr": [
+   2980
+  ],
+  "jp": "こうもり",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_0126c",
+  "ptr": [
+   2984
+  ],
+  "jp": "カンガルー",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01278",
+  "ptr": [
+   2988
+  ],
+  "jp": "モモンガ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01284",
+  "ptr": [
+   2992
+  ],
+  "jp": "ドラえもん",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01290",
+  "ptr": [
+   2628
+  ],
+  "jp": "次の中で本当にある筋肉はどれ？",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_012b0",
+  "ptr": [
+   2996
+  ],
+  "jp": "ヒラメ筋",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_012bc",
+  "ptr": [
+   3000
+  ],
+  "jp": "イワシ筋",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_012c8",
+  "ptr": [
+   3004
+  ],
+  "jp": "タコ筋",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_012d0",
+  "ptr": [
+   3008
+  ],
+  "jp": "デメ筋",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_012d8",
+  "ptr": [
+   2632
+  ],
+  "jp": "『アメショー』って何の略？",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_012f4",
+  "ptr": [
+   3012
+  ],
+  "jp": "アメリカンショートヘア",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_0130c",
+  "ptr": [
+   3016
+  ],
+  "jp": "アメ横商売",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01318",
+  "ptr": [
+   3020
+  ],
+  "jp": "アメリカのショーダンサー",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01334",
+  "ptr": [
+   3024
+  ],
+  "jp": "アメリカンジョークの誤植",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01350",
+  "ptr": [
+   2636
+  ],
+  "jp": "海で暮らす動物ラッコは分類上は何の^m仲間か？",
+  "en": "",
+  "max": 44,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01380",
+  "ptr": [
+   3028
+  ],
+  "jp": "イタチ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01388",
+  "ptr": [
+   3032
+  ],
+  "jp": "クマ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01390",
+  "ptr": [
+   3036
+  ],
+  "jp": "アザラシ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_0139c",
+  "ptr": [
+   3040
+  ],
+  "jp": "ネコ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_013a4",
+  "ptr": [
+   2640
+  ],
+  "jp": "仲の良い夫婦のたとえにつかわれる鳥^mの名前は？",
+  "en": "",
+  "max": 46,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_013d4",
+  "ptr": [
+   3044
+  ],
+  "jp": "オシドリ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_013e0",
+  "ptr": [
+   3048
+  ],
+  "jp": "コマドリ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_013ec",
+  "ptr": [
+   3052
+  ],
+  "jp": "ニワトリ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_013f8",
+  "ptr": [
+   3056
+  ],
+  "jp": "アホウドリ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01404",
+  "ptr": [
+   2644
+  ],
+  "jp": "昆虫に分類されないものは？",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01420",
+  "ptr": [
+   3060
+  ],
+  "jp": "クモ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01428",
+  "ptr": [
+   3064
+  ],
+  "jp": "セミ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01430",
+  "ptr": [
+   3068
+  ],
+  "jp": "カブトムシ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_0143c",
+  "ptr": [
+   3072
+  ],
+  "jp": "ハチ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01444",
+  "ptr": [
+   2648
+  ],
+  "jp": "現存している地球上の生物で世界最大^mの物は？",
+  "en": "",
+  "max": 44,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01474",
+  "ptr": [
+   3076
+  ],
+  "jp": "シロナガスクジラ",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01488",
+  "ptr": [
+   3080
+  ],
+  "jp": "アフリカゾウ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01498",
+  "ptr": [
+   3084
+  ],
+  "jp": "ブラキオサウルス",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_014ac",
+  "ptr": [
+   3088
+  ],
+  "jp": "セミクジラ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_014b8",
+  "ptr": [
+   2652
+  ],
+  "jp": "世界で一番足の速い生き物は？",
+  "en": "",
+  "max": 28,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_014d8",
+  "ptr": [
+   3092
+  ],
+  "jp": "チーター",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_014e4",
+  "ptr": [
+   3096
+  ],
+  "jp": "馬",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_014e8",
+  "ptr": [
+   3100
+  ],
+  "jp": "ライオン",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_014f4",
+  "ptr": [
+   3104
+  ],
+  "jp": "ダチョウ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01500",
+  "ptr": [
+   2656
+  ],
+  "jp": "次のうちパンダの和名はどれ？",
+  "en": "",
+  "max": 28,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01520",
+  "ptr": [
+   3108
+  ],
+  "jp": "シロクログマ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01530",
+  "ptr": [
+   3112
+  ],
+  "jp": "オオクマネコ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01540",
+  "ptr": [
+   3116
+  ],
+  "jp": "ササグマ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_0154c",
+  "ptr": [
+   3120
+  ],
+  "jp": "オセロクマネコ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_0155c",
+  "ptr": [
+   2660
+  ],
+  "jp": "海面で子どもを抱く姿が人魚に見誤ら^mれたといわれる動物は？",
+  "en": "",
+  "max": 58,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01598",
+  "ptr": [
+   3124
+  ],
+  "jp": "ジュゴン",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_015a4",
+  "ptr": [
+   3128
+  ],
+  "jp": "ラッコ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_015ac",
+  "ptr": [
+   3132
+  ],
+  "jp": "クジラ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_015b4",
+  "ptr": [
+   3136
+  ],
+  "jp": "イルカ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_015bc",
+  "ptr": [
+   2664
+  ],
+  "jp": "次のうち、毒をもつ種が存在しないの^mは？",
+  "en": "",
+  "max": 40,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_015e8",
+  "ptr": [
+   3140
+  ],
+  "jp": "クジラ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_015f0",
+  "ptr": [
+   3144
+  ],
+  "jp": "クモ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_015f8",
+  "ptr": [
+   3148
+  ],
+  "jp": "サソリ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01600",
+  "ptr": [
+   3152
+  ],
+  "jp": "フグ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01608",
+  "ptr": [
+   2668
+  ],
+  "jp": "次の内、遺伝学的に最も人間に近い動^m物はどれ？",
+  "en": "",
+  "max": 46,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01638",
+  "ptr": [
+   3156
+  ],
+  "jp": "サル",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01640",
+  "ptr": [
+   3160
+  ],
+  "jp": "ネコ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01648",
+  "ptr": [
+   3164
+  ],
+  "jp": "トリ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01650",
+  "ptr": [
+   3168
+  ],
+  "jp": "イカ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01658",
+  "ptr": [
+   2672
+  ],
+  "jp": "足の数が一番多いのは？",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01670",
+  "ptr": [
+   3172
+  ],
+  "jp": "ムカデ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01678",
+  "ptr": [
+   3176
+  ],
+  "jp": "クモ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01680",
+  "ptr": [
+   3180
+  ],
+  "jp": "ウマ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01688",
+  "ptr": [
+   3184
+  ],
+  "jp": "カブトムシ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01694",
+  "ptr": [
+   2676
+  ],
+  "jp": "夜、わずかな時間しか咲かない^mメキシコ原産の花の名前は？",
+  "en": "",
+  "max": 56,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_016d0",
+  "ptr": [
+   3188
+  ],
+  "jp": "月下美人",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_016dc",
+  "ptr": [
+   3192
+  ],
+  "jp": "日光美人",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_016e8",
+  "ptr": [
+   3196
+  ],
+  "jp": "月下夫人",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_016f4",
+  "ptr": [
+   3200
+  ],
+  "jp": "月下貴婦人",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01700",
+  "ptr": [
+   2680
+  ],
+  "jp": "ネコ科じゃないのは？",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01718",
+  "ptr": [
+   3204
+  ],
+  "jp": "オオカミ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01724",
+  "ptr": [
+   3208
+  ],
+  "jp": "ライオン",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01730",
+  "ptr": [
+   3212
+  ],
+  "jp": "ヒョウ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01738",
+  "ptr": [
+   3216
+  ],
+  "jp": "トラ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01740",
+  "ptr": [
+   2684
+  ],
+  "jp": "次のうち、哺乳類でないのはどれか？",
+  "en": "",
+  "max": 34,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01764",
+  "ptr": [
+   3220
+  ],
+  "jp": "かもめ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_0176c",
+  "ptr": [
+   3224
+  ],
+  "jp": "かものはし",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01778",
+  "ptr": [
+   3228
+  ],
+  "jp": "こうもり",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01784",
+  "ptr": [
+   3232
+  ],
+  "jp": "くじら",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_0178c",
+  "ptr": [
+   2688
+  ],
+  "jp": "学名『ニッポ二ア・ニッポン』。^mこの名のついた鳥は？",
+  "en": "",
+  "max": 52,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_017c4",
+  "ptr": [
+   3236
+  ],
+  "jp": "トキ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_017cc",
+  "ptr": [
+   3240
+  ],
+  "jp": "アミバ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_017d4",
+  "ptr": [
+   3244
+  ],
+  "jp": "ラオウ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_017dc",
+  "ptr": [
+   3248
+  ],
+  "jp": "ケンシロウ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_017e8",
+  "ptr": [
+   2692
+  ],
+  "jp": "現存している魚類の中で^m最大のものは？",
+  "en": "",
+  "max": 38,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01810",
+  "ptr": [
+   3252
+  ],
+  "jp": "ジンベイザメ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01820",
+  "ptr": [
+   3256
+  ],
+  "jp": "マグロ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01828",
+  "ptr": [
+   3260
+  ],
+  "jp": "サンマ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01830",
+  "ptr": [
+   3264
+  ],
+  "jp": "シロナガスクジラ",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01844",
+  "ptr": [
+   2696
+  ],
+  "jp": "オランウータンとは、その原産地の^m言葉で、なんという意味？",
+  "en": "",
+  "max": 58,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01880",
+  "ptr": [
+   3268
+  ],
+  "jp": "森の人",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01888",
+  "ptr": [
+   3272
+  ],
+  "jp": "神の化身",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01894",
+  "ptr": [
+   3276
+  ],
+  "jp": "人の鏡",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_0189c",
+  "ptr": [
+   3280
+  ],
+  "jp": "お父さん",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_018a8",
+  "ptr": [
+   2700
+  ],
+  "jp": "英語で『ヒポポタマス』と言ったら、^mなんという動物？",
+  "en": "",
+  "max": 52,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_018e0",
+  "ptr": [
+   3284
+  ],
+  "jp": "カバ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_018e8",
+  "ptr": [
+   3288
+  ],
+  "jp": "サイ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_018f0",
+  "ptr": [
+   3292
+  ],
+  "jp": "ゾウ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_018f8",
+  "ptr": [
+   3296
+  ],
+  "jp": "クマ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01900",
+  "ptr": [
+   2704
+  ],
+  "jp": "次の内、遺伝学的に最も人間に近い動^m物はどれ？",
+  "en": "",
+  "max": 46,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01930",
+  "ptr": [
+   3300
+  ],
+  "jp": "チンパンジー",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01940",
+  "ptr": [
+   3304
+  ],
+  "jp": "ロリス",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01948",
+  "ptr": [
+   3308
+  ],
+  "jp": "アカゲザル",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01954",
+  "ptr": [
+   3312
+  ],
+  "jp": "タマリン",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01960",
+  "ptr": [
+   2708
+  ],
+  "jp": "次の内、最も知能が高いとされている^mのはどれ？",
+  "en": "",
+  "max": 46,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01990",
+  "ptr": [
+   3316
+  ],
+  "jp": "タコ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01998",
+  "ptr": [
+   3320
+  ],
+  "jp": "イカ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_019a0",
+  "ptr": [
+   3324
+  ],
+  "jp": "カイ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_019a8",
+  "ptr": [
+   3328
+  ],
+  "jp": "クラゲ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_019b0",
+  "ptr": [
+   2712
+  ],
+  "jp": "うきぶくろがないのはどれ？",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_019cc",
+  "ptr": [
+   3332
+  ],
+  "jp": "サメ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_019d4",
+  "ptr": [
+   3336
+  ],
+  "jp": "タイ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_019dc",
+  "ptr": [
+   3340
+  ],
+  "jp": "コイ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_019e4",
+  "ptr": [
+   3344
+  ],
+  "jp": "アユ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_019ec",
+  "ptr": [
+   2716
+  ],
+  "jp": "ブラキオサウルスが生息していた時代^mは？",
+  "en": "",
+  "max": 40,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01a18",
+  "ptr": [
+   3348
+  ],
+  "jp": "ジュラ期後期",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01a28",
+  "ptr": [
+   3352
+  ],
+  "jp": "ジュラ期前期",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01a38",
+  "ptr": [
+   3356
+  ],
+  "jp": "三畳紀後期",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01a44",
+  "ptr": [
+   3360
+  ],
+  "jp": "白亜紀後期",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01a50",
+  "ptr": [
+   2720
+  ],
+  "jp": "アノマロカリスが出現した時代は？",
+  "en": "",
+  "max": 32,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01a74",
+  "ptr": [
+   3364
+  ],
+  "jp": "カンブリア紀",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01a84",
+  "ptr": [
+   3368
+  ],
+  "jp": "シルル紀",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01a90",
+  "ptr": [
+   3372
+  ],
+  "jp": "デボン紀",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01a9c",
+  "ptr": [
+   3376
+  ],
+  "jp": "ペルム紀",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01aa8",
+  "ptr": [
+   2724
+  ],
+  "jp": "次のうち、熱帯魚でないのは？",
+  "en": "",
+  "max": 28,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01ac8",
+  "ptr": [
+   3380
+  ],
+  "jp": "チョウザメ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01ad4",
+  "ptr": [
+   3384
+  ],
+  "jp": "アロワナ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01ae0",
+  "ptr": [
+   3388
+  ],
+  "jp": "ディスカス",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01aec",
+  "ptr": [
+   3392
+  ],
+  "jp": "エンゼルフィッシュ",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01b00",
+  "ptr": [
+   2728
+  ],
+  "jp": "夏の朝に咲く花の名前は？",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01b1c",
+  "ptr": [
+   3396
+  ],
+  "jp": "アサガオ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01b28",
+  "ptr": [
+   3400
+  ],
+  "jp": "ヒルガオ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01b34",
+  "ptr": [
+   3404
+  ],
+  "jp": "ユウガオ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01b40",
+  "ptr": [
+   3408
+  ],
+  "jp": "ワライガオ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01b4c",
+  "ptr": [
+   2732
+  ],
+  "jp": "『秋桜』とはなんの花？",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01b64",
+  "ptr": [
+   3412
+  ],
+  "jp": "コスモス",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01b70",
+  "ptr": [
+   3416
+  ],
+  "jp": "ひまわり",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01b7c",
+  "ptr": [
+   3420
+  ],
+  "jp": "鈴蘭",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01b84",
+  "ptr": [
+   3424
+  ],
+  "jp": "パンジー",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01b90",
+  "ptr": [
+   2736
+  ],
+  "jp": "日本で１番体長の大きい^mトンボの名前は？",
+  "en": "",
+  "max": 40,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01bbc",
+  "ptr": [
+   3428
+  ],
+  "jp": "オニヤンマ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01bc8",
+  "ptr": [
+   3432
+  ],
+  "jp": "ギンヤンマ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01bd4",
+  "ptr": [
+   3436
+  ],
+  "jp": "エドヤンマ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01be0",
+  "ptr": [
+   3440
+  ],
+  "jp": "エチゴヤンマ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01bf0",
+  "ptr": [
+   2740
+  ],
+  "jp": "頭部に３本の角がある恐竜の名前は？",
+  "en": "",
+  "max": 34,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01c14",
+  "ptr": [
+   3444
+  ],
+  "jp": "トリケラトプス",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01c24",
+  "ptr": [
+   3448
+  ],
+  "jp": "ティラノザウルス",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01c38",
+  "ptr": [
+   3452
+  ],
+  "jp": "プロントザウルス",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01c4c",
+  "ptr": [
+   3456
+  ],
+  "jp": "オニババザウルス",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01c60",
+  "ptr": [
+   2744
+  ],
+  "jp": "カマキリのメスが交尾後に^mとる行動は？",
+  "en": "",
+  "max": 38,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01c88",
+  "ptr": [
+   3460
+  ],
+  "jp": "オスを食べる",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01c98",
+  "ptr": [
+   3464
+  ],
+  "jp": "他のオスを探す",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01ca8",
+  "ptr": [
+   3468
+  ],
+  "jp": "自分を食べる",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01cb8",
+  "ptr": [
+   3472
+  ],
+  "jp": "切腹する",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01cc4",
+  "ptr": [
+   2748
+  ],
+  "jp": "最近、共食いすることが確認された^mサルの種類は？",
+  "en": "",
+  "max": 48,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01cf8",
+  "ptr": [
+   3476
+  ],
+  "jp": "チンパンジー",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01d08",
+  "ptr": [
+   3480
+  ],
+  "jp": "オランウータン",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01d18",
+  "ptr": [
+   3484
+  ],
+  "jp": "リスザル",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01d24",
+  "ptr": [
+   3488
+  ],
+  "jp": "ニホンザル",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01d30",
+  "ptr": [
+   2752
+  ],
+  "jp": "カブトムシが好んで食するものは？",
+  "en": "",
+  "max": 32,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01d54",
+  "ptr": [
+   3492
+  ],
+  "jp": "クヌギの樹液",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01d64",
+  "ptr": [
+   3496
+  ],
+  "jp": "杉の樹液",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01d70",
+  "ptr": [
+   3500
+  ],
+  "jp": "銀杏の樹液",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01d7c",
+  "ptr": [
+   3504
+  ],
+  "jp": "桜の樹液",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01d88",
+  "ptr": [
+   2756
+  ],
+  "jp": "セキセイインコなどのオウム科は^mなぜ人間の言葉をマネできるのか？",
+  "en": "",
+  "max": 64,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01dcc",
+  "ptr": [
+   3508
+  ],
+  "jp": "舌の形が人間と同じ為",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01de4",
+  "ptr": [
+   3512
+  ],
+  "jp": "ＩＱが高いから",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01df4",
+  "ptr": [
+   3516
+  ],
+  "jp": "人間の言葉を理解しているから",
+  "en": "",
+  "max": 28,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01e14",
+  "ptr": [
+   3520
+  ],
+  "jp": "不明",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01e1c",
+  "ptr": [
+   2760
+  ],
+  "jp": "背中の吸盤で自分より大きな魚に^m張り付くサメの名前は？",
+  "en": "",
+  "max": 54,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01e54",
+  "ptr": [
+   3524
+  ],
+  "jp": "コバンザメ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01e60",
+  "ptr": [
+   3528
+  ],
+  "jp": "ドッキングシャーク",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01e74",
+  "ptr": [
+   3532
+  ],
+  "jp": "ハリツキザメ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01e84",
+  "ptr": [
+   3536
+  ],
+  "jp": "ストーカーシャーク",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01e98",
+  "ptr": [
+   2764
+  ],
+  "jp": "キャベツ畑に巣食うアオムシは^mなんの幼虫？",
+  "en": "",
+  "max": 42,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01ec4",
+  "ptr": [
+   3540
+  ],
+  "jp": "モンシロチョウ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01ed4",
+  "ptr": [
+   3544
+  ],
+  "jp": "アゲハチョウ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01ee4",
+  "ptr": [
+   3548
+  ],
+  "jp": "オオムラサキ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01ef4",
+  "ptr": [
+   3552
+  ],
+  "jp": "カラスアゲハ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01f04",
+  "ptr": [
+   2768
+  ],
+  "jp": "世界最大といわれている蛇は？",
+  "en": "",
+  "max": 28,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01f24",
+  "ptr": [
+   3556
+  ],
+  "jp": "アナコンダ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01f30",
+  "ptr": [
+   3560
+  ],
+  "jp": "バイソン",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01f3c",
+  "ptr": [
+   3564
+  ],
+  "jp": "アオダイショウ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38967_01f4c",
+  "ptr": [
+   3568
+  ],
+  "jp": "ニシキヘビ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ }
+]

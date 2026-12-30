@@ -1,0 +1,3280 @@
+[
+ {
+  "id": "s54644_00f50",
+  "ptr": [
+   3880
+  ],
+  "jp": "里見　　",
+  "en": "",
+  "max": 8,
+  "box": "name",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s54644_00f5c",
+  "ptr": [
+   3884
+  ],
+  "jp": "英彦　　",
+  "en": "",
+  "max": 8,
+  "box": "name",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s54644_06ab8",
+  "ptr": [
+   4948
+  ],
+  "jp": "　　　　　　　　",
+  "en": "",
+  "max": 16,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_06acc",
+  "ptr": [
+   5024
+  ],
+  "jp": "　　　　　　　　",
+  "en": "",
+  "max": 16,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_06ae0",
+  "ptr": [],
+  "jp": "里見　　　　　　",
+  "en": "",
+  "max": 16,
+  "box": "name",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s54644_06af4",
+  "ptr": [],
+  "jp": "英彦　　　　　　",
+  "en": "",
+  "max": 16,
+  "box": "name",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s54644_06b08",
+  "ptr": [
+   5752
+  ],
+  "jp": "^PC000^PL000あいうえお^mかきくけこ^mさしすせそ^mたちつてと^mなにぬねの^mはひふへほ^m",
+  "en": "",
+  "max": 84,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_06b60",
+  "ptr": [
+   2692
+  ],
+  "jp": "あいうえおまみむめもがぎぐげごかきくけこやゆよ　　ざじずぜぞさしすせそらりるれろだぢづでどたちつてとわをん　　ばびぶべぼなにぬねのぁぃぅぇぉぱぴぷぺぽはひふへほっゃゅょ　　　　　　",
+  "en": "",
+  "max": 180,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_06c18",
+  "ptr": [
+   2704
+  ],
+  "jp": "アイウエオマミムメモガギグゲゴカキクケコヤユヨ　　ザジズゼゾサシスセソラリルレロダヂヅデドタチツテトワヲンヴ　バビブベボナニヌネノァィゥェォパピプペポハヒフヘホッャュョヵヶ　　　　",
+  "en": "",
+  "max": 180,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_06cd0",
+  "ptr": [
+   2724
+  ],
+  "jp": "ＡＢＣＤＥＦＧＨＩＪＫＬＭＮＯＰＱＲＳＴＵＶＷＸＹＺａｂｃｄｅｆｇｈｉｊｋｌｍｎｏｐｑｒｓｔｕｖｗｘｙｚ０１２３４５６７８９、。．：　　？！＿〃々〆ー・／～…　　　　　　",
+  "en": "",
+  "max": 170,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_06d7c",
+  "ptr": [
+   5800
+  ],
+  "jp": "^PC000^PL000まみむめも^mやゆよ　　^mらりるれろ^mわをん　　^mぁぃぅぇぉ^mっゃゅょ　^m",
+  "en": "",
+  "max": 84,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_06dd4",
+  "ptr": [
+   5848
+  ],
+  "jp": "^PC000^PL000がぎぐげご^mざじずぜぞ^mだぢづでど^mばびぶべぼ^mぱぴぷぺぽ^m",
+  "en": "",
+  "max": 72,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_06e20",
+  "ptr": [
+   5896
+  ],
+  "jp": "^PC000^PL000アイウエオ^mカキクケコ^mサシスセソ^mタチツテト^mナニヌネノ^mハヒフヘホ^m",
+  "en": "",
+  "max": 84,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_06e78",
+  "ptr": [
+   5944
+  ],
+  "jp": "^PC000^PL000マミムメモ^mヤユヨ　　^mラリルレロ^mワヲンヴ　^mァィゥェォ^mッャュョヵ^m",
+  "en": "",
+  "max": 84,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_06ed0",
+  "ptr": [
+   5992
+  ],
+  "jp": "^PC000^PL000ガギグゲゴ^mザジズゼゾ^mダヂヅデド^mバビブベボ^mパピプペポ^mヶ　　　　",
+  "en": "",
+  "max": 82,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_06f24",
+  "ptr": [
+   6040
+  ],
+  "jp": "^PC001^PL001ＡＢＣＤＥＦＧＨＩＪＫＬＭＮＯＰＱ^mＲＳＴＵＶＷＸＹＺａｂｃｄｅｆｇｈ^mｉｊｋｌｍｎｏｐｑｒｓｔｕｖｗｘｙ^mｚ０１２３４５６７８９、。．：　　^m？！＿〃々〆ー・／～…　",
+  "en": "",
+  "max": 180,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_06fdc",
+  "ptr": [
+   7380
+  ],
+  "jp": "○：入力　×：削除　△：変換　□無変換^m{L1}{R1}：カーソル移動{L1}{R1}：文字種変更^mＳＴＡＲＴ：決定　ＳＥＬＥＣＴ：デフォルト^m",
+  "en": "",
+  "max": 120,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07058",
+  "ptr": [],
+  "jp": "かな",
+  "en": "",
+  "max": 4,
+  "box": "literal",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07060",
+  "ptr": [],
+  "jp": "カナ",
+  "en": "",
+  "max": 4,
+  "box": "literal",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07068",
+  "ptr": [],
+  "jp": "英数",
+  "en": "",
+  "max": 4,
+  "box": "literal",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s54644_0748c",
+  "ptr": [
+   28784
+  ],
+  "jp": "あ　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_074b0",
+  "ptr": [
+   28788
+  ],
+  "jp": "　亜唖娃阿哀愛挨姶逢葵茜穐悪握渥旭",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_074d4",
+  "ptr": [
+   28792
+  ],
+  "jp": "　葦芦鯵梓圧斡扱宛姐虻飴絢綾鮎　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_074f8",
+  "ptr": [
+   28796
+  ],
+  "jp": "　或粟袷安庵按暗案闇鞍杏　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_0751c",
+  "ptr": [
+   28800
+  ],
+  "jp": "い　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07540",
+  "ptr": [
+   28804
+  ],
+  "jp": "　以伊位依偉囲夷委威尉惟意慰易椅為",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07564",
+  "ptr": [
+   28808
+  ],
+  "jp": "　畏異移維緯胃萎衣謂違遺医井亥域育",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07588",
+  "ptr": [
+   28812
+  ],
+  "jp": "　郁磯一壱溢逸稲茨芋鰯允印咽員　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_075ac",
+  "ptr": [
+   28816
+  ],
+  "jp": "　因姻引飲淫胤蔭院陰隠韻吋　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_075d0",
+  "ptr": [
+   28820
+  ],
+  "jp": "う　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_075f4",
+  "ptr": [
+   28824
+  ],
+  "jp": "　右宇烏羽迂雨卯鵜窺丑碓臼渦嘘唄欝",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07618",
+  "ptr": [
+   28828
+  ],
+  "jp": "　蔚鰻姥厩浦瓜閏噂云運雲荏　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_0763c",
+  "ptr": [
+   28832
+  ],
+  "jp": "え　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07660",
+  "ptr": [
+   28836
+  ],
+  "jp": "　餌叡営嬰影映曳栄永泳洩瑛盈穎頴英",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07684",
+  "ptr": [
+   28840
+  ],
+  "jp": "　衛詠鋭液疫益駅悦謁越閲榎厭円園　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_076a8",
+  "ptr": [
+   28844
+  ],
+  "jp": "　堰奄宴延怨掩援沿演炎焔煙燕猿縁艶",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_076cc",
+  "ptr": [
+   28848
+  ],
+  "jp": "　苑薗遠鉛鴛塩　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_076f0",
+  "ptr": [
+   28852
+  ],
+  "jp": "お　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07714",
+  "ptr": [
+   28856
+  ],
+  "jp": "　汚甥凹央奥往応押旺横欧殴王翁　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07738",
+  "ptr": [
+   28860
+  ],
+  "jp": "　襖鴬鴎黄岡沖荻億屋憶臆桶牡乙　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_0775c",
+  "ptr": [
+   28864
+  ],
+  "jp": "　俺卸恩温穏音　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07780",
+  "ptr": [
+   28868
+  ],
+  "jp": "か　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_077a4",
+  "ptr": [
+   28872
+  ],
+  "jp": "　下化仮何伽価佳加可嘉夏嫁家寡科暇",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_077c8",
+  "ptr": [
+   28876
+  ],
+  "jp": "　果架歌河火珂禍禾稼箇花苛茄荷華菓",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_077ec",
+  "ptr": [
+   28880
+  ],
+  "jp": "　蝦課嘩貨迦過霞蚊俄峨我牙画臥芽蛾",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07810",
+  "ptr": [
+   28884
+  ],
+  "jp": "　賀雅餓駕介会解回塊壊廻快怪悔恢懐",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07834",
+  "ptr": [
+   28888
+  ],
+  "jp": "　戒拐改魁晦械海灰界皆絵芥蟹開階堺",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07858",
+  "ptr": [
+   28892
+  ],
+  "jp": "　貝凱劾外咳害崖慨概涯碍蓋街該鎧骸",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_0787c",
+  "ptr": [
+   28896
+  ],
+  "jp": "　浬馨蛙垣柿蛎鈎劃嚇各廓拡撹格核殻",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_078a0",
+  "ptr": [
+   28900
+  ],
+  "jp": "　獲確穫覚角赫較郭閣隔革学岳楽額　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_078c4",
+  "ptr": [
+   28904
+  ],
+  "jp": "　顎掛笠樫橿梶鰍潟割喝恰括活渇滑葛",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_078e8",
+  "ptr": [
+   28908
+  ],
+  "jp": "　褐轄且鰹叶椛樺鞄株兜竃蒲釜鎌噛鴨",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_0790c",
+  "ptr": [
+   28912
+  ],
+  "jp": "　栢茅萱粥刈苅瓦乾侃冠寒刊勘勧巻喚",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07930",
+  "ptr": [
+   28916
+  ],
+  "jp": "　堪姦完官寛干幹患感慣憾換敢柑桓棺",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07954",
+  "ptr": [
+   28920
+  ],
+  "jp": "　款歓汗漢澗潅環甘監看竿管簡緩缶翰",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07978",
+  "ptr": [
+   28924
+  ],
+  "jp": "　肝艦莞観諌貫還鑑間閑関陥韓館舘丸",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_0799c",
+  "ptr": [
+   28928
+  ],
+  "jp": "　含岸巌玩癌眼岩翫贋雁頑顔願　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_079c0",
+  "ptr": [
+   28932
+  ],
+  "jp": "き　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_079e4",
+  "ptr": [
+   28936
+  ],
+  "jp": "　崎企伎危喜器基奇嬉寄岐希幾忌揮机",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07a08",
+  "ptr": [
+   28940
+  ],
+  "jp": "　旗記貴起軌輝飢騎鬼亀偽儀妓宜戯技",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07a2c",
+  "ptr": [
+   28944
+  ],
+  "jp": "　埼碕擬欺犠疑祇義蟻誼議掬菊鞠吉吃",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07a50",
+  "ptr": [
+   28948
+  ],
+  "jp": "　喫桔橘詰砧杵黍却客脚虐逆丘久仇休",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07a74",
+  "ptr": [
+   28952
+  ],
+  "jp": "　及吸宮弓急救朽求汲泣灸球究窮笈級",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07a98",
+  "ptr": [
+   28956
+  ],
+  "jp": "　糾給旧牛去居巨拒拠挙渠虚許距鋸漁",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07abc",
+  "ptr": [
+   28960
+  ],
+  "jp": "　禦魚亨享京供侠僑兇競共凶協匡卿叫",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07ae0",
+  "ptr": [
+   28964
+  ],
+  "jp": "　喬境峡強彊怯恐恭挟教橋況狂狭矯胸",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07b04",
+  "ptr": [
+   28968
+  ],
+  "jp": "　脅興蕎郷鏡響饗驚仰凝尭暁業局曲極",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07b28",
+  "ptr": [
+   28972
+  ],
+  "jp": "　玉桐粁僅勤均巾錦斤欣欽琴禁禽筋緊",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07b4c",
+  "ptr": [
+   28976
+  ],
+  "jp": "　芹菌衿襟謹近金吟銀　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07b70",
+  "ptr": [
+   28980
+  ],
+  "jp": "く　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07b94",
+  "ptr": [
+   28984
+  ],
+  "jp": "　九倶句区狗玖矩苦躯駆駈駒具愚虞喰",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07bb8",
+  "ptr": [
+   28988
+  ],
+  "jp": "　空偶寓遇隅串櫛釧屑屈掘窟沓靴轡窪",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07bdc",
+  "ptr": [
+   28992
+  ],
+  "jp": "　熊隈粂栗繰桑鍬勲君薫訓群軍郡　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07c00",
+  "ptr": [
+   28996
+  ],
+  "jp": "け　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07c24",
+  "ptr": [
+   29000
+  ],
+  "jp": "　卦袈祁係傾刑兄啓圭珪型契形径恵慶",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07c48",
+  "ptr": [
+   29004
+  ],
+  "jp": "　慧憩掲携敬景桂渓畦稽系経継繋罫　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07c6c",
+  "ptr": [
+   29008
+  ],
+  "jp": "　茎桁傑欠決潔穴結血訣月件倹倦健兼",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07c90",
+  "ptr": [
+   29012
+  ],
+  "jp": "　券剣喧圏堅嫌建憲懸拳捲検権牽犬献",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07cb4",
+  "ptr": [
+   29016
+  ],
+  "jp": "　研硯絹県肩見謙賢軒遣鍵険顕験鹸元",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07cd8",
+  "ptr": [
+   29020
+  ],
+  "jp": "　原厳幻弦減源玄現絃舷言諺限　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07cfc",
+  "ptr": [
+   29024
+  ],
+  "jp": "こ　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07d20",
+  "ptr": [
+   29028
+  ],
+  "jp": "　乎個古呼固姑孤己庫弧戸故枯湖狐糊",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07d44",
+  "ptr": [
+   29032
+  ],
+  "jp": "　袴股胡菰虎誇跨鈷雇顧鼓五互伍午呉",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07d68",
+  "ptr": [
+   29036
+  ],
+  "jp": "　吾娯後御悟梧檎瑚碁語誤護醐乞鯉交",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07d8c",
+  "ptr": [
+   29040
+  ],
+  "jp": "　肴佼侯候倖光公功効勾厚口向后喉　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07db0",
+  "ptr": [
+   29044
+  ],
+  "jp": "　坑垢好孔孝宏工巧巷幸広庚康弘恒慌",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07dd4",
+  "ptr": [
+   29048
+  ],
+  "jp": "　抗拘控攻昂晃更杭校梗構江洪浩港溝",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07df8",
+  "ptr": [
+   29052
+  ],
+  "jp": "　甲皇硬稿糠紅紘絞綱耕考肯肱腔膏航",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07e1c",
+  "ptr": [
+   29056
+  ],
+  "jp": "　荒行衡講貢購郊酵鉱砿鋼閤降項香高",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07e40",
+  "ptr": [
+   29060
+  ],
+  "jp": "　鴻剛劫号合壕拷濠豪轟麹克刻告国穀",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07e64",
+  "ptr": [
+   29064
+  ],
+  "jp": "　酷鵠黒獄漉腰甑忽惚骨狛込此頃今困",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07e88",
+  "ptr": [
+   29068
+  ],
+  "jp": "　坤墾婚恨懇昏昆根梱混痕紺艮魂　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07eac",
+  "ptr": [
+   29072
+  ],
+  "jp": "さ　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07ed0",
+  "ptr": [
+   29076
+  ],
+  "jp": "　些佐叉唆嵯左差査沙瑳砂詐鎖裟坐座",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07ef4",
+  "ptr": [
+   29080
+  ],
+  "jp": "　挫債催再最哉塞妻宰彩才採栽歳済榊",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07f18",
+  "ptr": [
+   29084
+  ],
+  "jp": "　災采犀砕砦祭斎細菜裁載際剤在材罪",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07f3c",
+  "ptr": [
+   29088
+  ],
+  "jp": "　財冴作削咋　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07f60",
+  "ptr": [
+   29092
+  ],
+  "jp": "　搾昨朔柵窄策索錯桜鮭笹匙冊刷察拶",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07f84",
+  "ptr": [
+   29096
+  ],
+  "jp": "　撮擦札殺薩雑皐鯖捌錆鮫皿晒　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07fa8",
+  "ptr": [
+   29100
+  ],
+  "jp": "　三傘参山惨撒散桟燦珊産算纂蚕讃賛",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07fcc",
+  "ptr": [
+   29104
+  ],
+  "jp": "　酸餐斬暫　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_07ff0",
+  "ptr": [
+   29108
+  ],
+  "jp": "し　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08014",
+  "ptr": [
+   29112
+  ],
+  "jp": "　仕仔伺使刺司史嗣四士始姉姿子屍市",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08038",
+  "ptr": [
+   29116
+  ],
+  "jp": "　師志思指支孜斯施旨枝止死氏獅祉私",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_0805c",
+  "ptr": [
+   29120
+  ],
+  "jp": "　糸紙紫肢脂至視詞詩試誌諮資賜雌飼",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08080",
+  "ptr": [
+   29124
+  ],
+  "jp": "　歯事似侍児字寺慈持時次滋治爾璽痔",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_080a4",
+  "ptr": [
+   29128
+  ],
+  "jp": "　磁示而耳自蒔辞汐鹿式識鴫竺軸宍雫",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_080c8",
+  "ptr": [
+   29132
+  ],
+  "jp": "　七叱執失嫉室悉湿漆疾質実蔀篠偲柴",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_080ec",
+  "ptr": [
+   29136
+  ],
+  "jp": "　芝屡蕊縞舎写射捨赦斜煮社紗者謝車",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08110",
+  "ptr": [
+   29140
+  ],
+  "jp": "　遮蛇邪借勺尺杓灼爵酌釈錫若寂弱惹",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08134",
+  "ptr": [
+   29144
+  ],
+  "jp": "　主取守手朱殊狩珠種腫趣酒首儒受呪",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08158",
+  "ptr": [
+   29148
+  ],
+  "jp": "　寿授樹綬需囚収周宗就州修愁拾洲秀",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_0817c",
+  "ptr": [
+   29152
+  ],
+  "jp": "　秋終繍習臭舟蒐衆襲讐蹴輯週酋酬集",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_081a0",
+  "ptr": [
+   29156
+  ],
+  "jp": "　醜什住充十従戎柔汁渋獣縦重銃叔　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_081c4",
+  "ptr": [
+   29160
+  ],
+  "jp": "　夙宿淑祝縮粛塾熟出術述俊峻春瞬竣",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_081e8",
+  "ptr": [
+   29164
+  ],
+  "jp": "　舜駿准循旬楯殉淳準潤盾純巡遵醇順",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_0820c",
+  "ptr": [
+   29168
+  ],
+  "jp": "　処初所暑曙渚庶緒署書薯藷諸助叙女",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08230",
+  "ptr": [
+   29172
+  ],
+  "jp": "　序徐恕鋤除傷償勝匠升召哨商唱嘗奨",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08254",
+  "ptr": [
+   29176
+  ],
+  "jp": "　娼宵将小少尚庄床廠彰承抄招掌捷昇",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08278",
+  "ptr": [
+   29180
+  ],
+  "jp": "　妾昌昭晶松梢樟樵沼消渉湘焼焦照　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_0829c",
+  "ptr": [
+   29184
+  ],
+  "jp": "　症省硝礁祥称章笑粧紹肖菖蒋蕉衝裳",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_082c0",
+  "ptr": [
+   29188
+  ],
+  "jp": "　咲訟証詔詳象賞醤鉦鍾鐘障鞘上丈丞",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_082e4",
+  "ptr": [
+   29192
+  ],
+  "jp": "　乗冗剰城場壌嬢常情擾条杖浄状畳穣",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08308",
+  "ptr": [
+   29196
+  ],
+  "jp": "　蒸譲醸錠嘱埴飾拭植殖燭織職色触食",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_0832c",
+  "ptr": [
+   29200
+  ],
+  "jp": "　蝕辱尻伸信侵唇娠寝審心慎振新　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08350",
+  "ptr": [
+   29204
+  ],
+  "jp": "　晋森榛浸深申疹真神秦紳臣芯薪親診",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08374",
+  "ptr": [
+   29208
+  ],
+  "jp": "　身辛進針震人仁刃塵壬尋甚尽腎訊迅",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08398",
+  "ptr": [
+   29212
+  ],
+  "jp": "　陣靭　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_083bc",
+  "ptr": [
+   29216
+  ],
+  "jp": "す　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_083e0",
+  "ptr": [
+   29220
+  ],
+  "jp": "　笥諏須酢図厨逗吹垂帥推水炊睡粋翠",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08404",
+  "ptr": [
+   29224
+  ],
+  "jp": "　衰遂酔錐錘随瑞髄崇嵩数枢趨雛据杉",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08428",
+  "ptr": [
+   29228
+  ],
+  "jp": "　椙菅頗雀裾澄摺寸　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_0844c",
+  "ptr": [
+   29232
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08470",
+  "ptr": [
+   29236
+  ],
+  "jp": "せ　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08494",
+  "ptr": [
+   29240
+  ],
+  "jp": "　世瀬畝是凄制勢姓征性成政整星晴棲",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_084b8",
+  "ptr": [
+   29244
+  ],
+  "jp": "　栖正清牲生盛精聖声製西誠誓請逝醒",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_084dc",
+  "ptr": [
+   29248
+  ],
+  "jp": "　青静斉税脆隻席惜戚斥昔析石積籍　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08500",
+  "ptr": [
+   29252
+  ],
+  "jp": "　績脊責赤跡蹟碩切拙接摂折設窃節　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08524",
+  "ptr": [
+   29256
+  ],
+  "jp": "　説雪絶舌蝉仙先千占宣専尖川戦扇撰",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08548",
+  "ptr": [
+   29260
+  ],
+  "jp": "　栓栴泉浅洗染潜煎煽旋穿箭線繊羨腺",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_0856c",
+  "ptr": [
+   29264
+  ],
+  "jp": "　舛船薦詮賎践選遷銭銑閃鮮前善漸　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08590",
+  "ptr": [
+   29268
+  ],
+  "jp": "　然全禅繕膳　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_085b4",
+  "ptr": [
+   29272
+  ],
+  "jp": "そ　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_085d8",
+  "ptr": [
+   29276
+  ],
+  "jp": "　糎噌塑岨措曾曽楚狙疏疎礎祖租粗　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_085fc",
+  "ptr": [
+   29280
+  ],
+  "jp": "　素組蘇訴阻遡鼠僧創双叢倉喪壮奏爽",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08620",
+  "ptr": [
+   29284
+  ],
+  "jp": "　宋層匝惣想捜掃挿掻操早曹巣槍槽　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08644",
+  "ptr": [
+   29288
+  ],
+  "jp": "　漕燥争痩相窓糟総綜聡草荘葬蚤蒼藻",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08668",
+  "ptr": [
+   29292
+  ],
+  "jp": "　装走送遭鎗霜騒像増憎臓蔵贈造促側",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_0868c",
+  "ptr": [
+   29296
+  ],
+  "jp": "　則即息捉束測足速俗属賊族続卒袖其",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_086b0",
+  "ptr": [
+   29300
+  ],
+  "jp": "　揃存孫尊損村遜　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_086d4",
+  "ptr": [
+   29304
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_086f8",
+  "ptr": [
+   29308
+  ],
+  "jp": "た　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_0871c",
+  "ptr": [
+   29312
+  ],
+  "jp": "　他多太汰詑唾堕妥惰打柁舵楕陀駄騨",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08740",
+  "ptr": [
+   29316
+  ],
+  "jp": "　体堆対耐岱帯待怠態戴替泰滞胎腿苔",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08764",
+  "ptr": [
+   29320
+  ],
+  "jp": "　袋貸退逮隊黛鯛代台大第醍題鷹滝　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08788",
+  "ptr": [
+   29324
+  ],
+  "jp": "　瀧卓啄宅托択拓沢濯琢託鐸濁諾茸凧",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_087ac",
+  "ptr": [
+   29328
+  ],
+  "jp": "　蛸只叩但達辰奪脱巽竪辿棚谷狸　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_087d0",
+  "ptr": [
+   29332
+  ],
+  "jp": "　鱈樽誰丹単嘆坦担探旦歎淡湛炭短　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_087f4",
+  "ptr": [
+   29336
+  ],
+  "jp": "　端箪綻耽胆蛋誕鍛団壇弾断暖檀段男",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08818",
+  "ptr": [
+   29340
+  ],
+  "jp": "　談　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_0883c",
+  "ptr": [
+   29344
+  ],
+  "jp": "ち　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08860",
+  "ptr": [
+   29348
+  ],
+  "jp": "　値知地弛恥智池痴稚置致蜘遅馳築畜",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08884",
+  "ptr": [
+   29352
+  ],
+  "jp": "　竹筑蓄逐秩窒茶嫡着中仲宙忠抽昼柱",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_088a8",
+  "ptr": [
+   29356
+  ],
+  "jp": "　注虫衷註酎鋳駐樗瀦猪苧著貯丁　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_088cc",
+  "ptr": [
+   29360
+  ],
+  "jp": "　兆凋喋寵帖帳庁弔張彫徴懲挑暢朝潮",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_088f0",
+  "ptr": [
+   29364
+  ],
+  "jp": "　牒町眺聴脹腸蝶調諜超跳銚長頂鳥勅",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08914",
+  "ptr": [
+   29368
+  ],
+  "jp": "　捗直朕沈珍賃鎮陳　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08938",
+  "ptr": [
+   29372
+  ],
+  "jp": "つ　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_0895c",
+  "ptr": [
+   29376
+  ],
+  "jp": "　津墜椎槌追鎚痛通塚栂掴槻佃漬柘辻",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08980",
+  "ptr": [
+   29380
+  ],
+  "jp": "　蔦綴鍔椿潰坪壷嬬紬爪吊釣鶴　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_089a4",
+  "ptr": [
+   29384
+  ],
+  "jp": "て　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_089c8",
+  "ptr": [
+   29388
+  ],
+  "jp": "　亭低停偵剃貞呈堤定帝底庭廷弟悌抵",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_089ec",
+  "ptr": [
+   29392
+  ],
+  "jp": "　挺提梯汀碇禎程締艇訂諦蹄逓邸鄭釘",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08a10",
+  "ptr": [
+   29396
+  ],
+  "jp": "　鼎泥摘擢敵滴的笛適鏑溺哲徹撤轍　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08a34",
+  "ptr": [
+   29400
+  ],
+  "jp": "　迭鉄典填天展店添纏甜貼転顛点伝　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08a58",
+  "ptr": [
+   29404
+  ],
+  "jp": "　殿澱田電　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08a7c",
+  "ptr": [
+   29408
+  ],
+  "jp": "と　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08aa0",
+  "ptr": [
+   29412
+  ],
+  "jp": "　兎吐堵塗妬屠徒斗杜渡登菟賭途都鍍",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08ac4",
+  "ptr": [
+   29416
+  ],
+  "jp": "　砥砺努度土奴怒倒党冬凍刀唐塔塘套",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08ae8",
+  "ptr": [
+   29420
+  ],
+  "jp": "　宕島嶋悼投搭東桃梼棟盗淘湯涛灯　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08b0c",
+  "ptr": [
+   29424
+  ],
+  "jp": "　燈当痘祷等答筒糖統到董蕩藤討謄豆",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08b30",
+  "ptr": [
+   29428
+  ],
+  "jp": "　踏逃透鐙陶頭騰闘働動同堂導憧撞　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08b54",
+  "ptr": [
+   29432
+  ],
+  "jp": "　洞瞳童胴萄道銅峠鴇匿得徳涜特督禿",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08b78",
+  "ptr": [
+   29436
+  ],
+  "jp": "　篤毒独読栃橡凸突椴届鳶苫寅酉瀞　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08b9c",
+  "ptr": [
+   29440
+  ],
+  "jp": "　噸屯惇沌豚遁頓呑曇鈍　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08bc0",
+  "ptr": [
+   29444
+  ],
+  "jp": "な　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08be4",
+  "ptr": [
+   29448
+  ],
+  "jp": "　奈那内乍凪薙謎灘捺鍋楢馴縄　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08c08",
+  "ptr": [
+   29452
+  ],
+  "jp": "　南楠軟難汝畷　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08c2c",
+  "ptr": [
+   29456
+  ],
+  "jp": "に　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08c50",
+  "ptr": [
+   29460
+  ],
+  "jp": "　二尼弐迩匂賑肉虹廿日乳入如尿韮任",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08c74",
+  "ptr": [
+   29464
+  ],
+  "jp": "　妊忍認　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08c98",
+  "ptr": [
+   29468
+  ],
+  "jp": "ぬ　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08cbc",
+  "ptr": [
+   29472
+  ],
+  "jp": "　濡　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08ce0",
+  "ptr": [
+   29476
+  ],
+  "jp": "ね　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08d04",
+  "ptr": [
+   29480
+  ],
+  "jp": "　禰祢寧葱猫熱年念捻撚燃粘　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08d28",
+  "ptr": [
+   29484
+  ],
+  "jp": "の　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08d4c",
+  "ptr": [
+   29488
+  ],
+  "jp": "　乃廼之埜嚢悩濃納能脳膿農覗蚤　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08d70",
+  "ptr": [
+   29492
+  ],
+  "jp": "は　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08d94",
+  "ptr": [
+   29496
+  ],
+  "jp": "　巴把播覇杷波派琶破婆罵芭馬俳廃拝",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08db8",
+  "ptr": [
+   29500
+  ],
+  "jp": "　梅肇筈櫨幡肌畑畠八鉢溌発醗髪　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08ddc",
+  "ptr": [
+   29504
+  ],
+  "jp": "　伐罰抜筏閥鳩噺塙蛤隼坂阪伴判半反",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08e00",
+  "ptr": [
+   29508
+  ],
+  "jp": "　叛帆搬斑板氾汎版犯班畔繁般藩販範",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08e24",
+  "ptr": [
+   29512
+  ],
+  "jp": "　釆煩頒飯挽晩番盤磐蕃蛮　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08e48",
+  "ptr": [
+   29516
+  ],
+  "jp": "ひ　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08e6c",
+  "ptr": [
+   29520
+  ],
+  "jp": "　匪卑否妃庇彼悲扉批披斐比泌疲皮碑",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08e90",
+  "ptr": [
+   29524
+  ],
+  "jp": "　秘緋罷肥被誹費避非飛樋簸備尾微　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08eb4",
+  "ptr": [
+   29528
+  ],
+  "jp": "　枇毘琵眉美鼻柊稗匹疋髭彦膝菱肘弼",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08ed8",
+  "ptr": [
+   29532
+  ],
+  "jp": "　必畢筆逼桧姫媛紐百謬俵彪標氷漂　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08efc",
+  "ptr": [
+   29536
+  ],
+  "jp": "　瓢票表評豹廟描病秒苗錨鋲蒜蛭鰭品",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08f20",
+  "ptr": [
+   29540
+  ],
+  "jp": "　彬斌浜瀕貧賓頻敏瓶　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08f44",
+  "ptr": [
+   29544
+  ],
+  "jp": "ふ　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08f68",
+  "ptr": [
+   29548
+  ],
+  "jp": "　不付埠夫婦富冨布府怖扶敷斧普浮父",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08f8c",
+  "ptr": [
+   29552
+  ],
+  "jp": "　符腐膚芙譜負賦赴阜附侮撫武舞葡蕪",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08fb0",
+  "ptr": [
+   29556
+  ],
+  "jp": "　部封楓風葺蕗伏副復幅服福腹複覆淵",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08fd4",
+  "ptr": [
+   29560
+  ],
+  "jp": "　弗払沸仏物鮒分吻噴墳憤扮焚奮粉　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_08ff8",
+  "ptr": [
+   29564
+  ],
+  "jp": "　糞紛雰文聞　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_0901c",
+  "ptr": [
+   29568
+  ],
+  "jp": "へ　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_09040",
+  "ptr": [
+   29572
+  ],
+  "jp": "　丙併兵塀幣平弊柄並蔽閉陛米頁僻　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_09064",
+  "ptr": [
+   29576
+  ],
+  "jp": "　壁癖碧別瞥蔑箆偏変片篇編辺返遍便",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_09088",
+  "ptr": [
+   29580
+  ],
+  "jp": "　勉娩弁鞭　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_090ac",
+  "ptr": [
+   29584
+  ],
+  "jp": "ほ　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_090d0",
+  "ptr": [
+   29588
+  ],
+  "jp": "　保舗鋪圃捕歩甫補輔穂募墓慕戊暮母",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_090f4",
+  "ptr": [
+   29592
+  ],
+  "jp": "　簿菩倣俸包呆報奉宝峰峯崩庖抱捧　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_09118",
+  "ptr": [
+   29596
+  ],
+  "jp": "　放方朋法泡烹砲縫胞芳萌蓬蜂褒訪豊",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_0913c",
+  "ptr": [
+   29600
+  ],
+  "jp": "　邦鋒飽鳳鵬乏亡傍剖坊妨帽忘忙房暴",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_09160",
+  "ptr": [
+   29604
+  ],
+  "jp": "　望某棒冒紡肪膨謀貌貿鉾防吠頬北僕",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_09184",
+  "ptr": [
+   29608
+  ],
+  "jp": "　卜墨撲朴牧睦穆釦勃没殆堀幌　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_091a8",
+  "ptr": [
+   29612
+  ],
+  "jp": "　奔本翻凡盆　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_091cc",
+  "ptr": [
+   29616
+  ],
+  "jp": "ま　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_091f0",
+  "ptr": [
+   29620
+  ],
+  "jp": "　摩磨魔麻埋妹昧枚毎哩槙幕膜枕鮪柾",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_09214",
+  "ptr": [
+   29624
+  ],
+  "jp": "　鱒桝亦俣又抹末沫迄侭繭麿万慢満　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_09238",
+  "ptr": [
+   29628
+  ],
+  "jp": "　漫蔓味　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_0925c",
+  "ptr": [
+   29632
+  ],
+  "jp": "み　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_09280",
+  "ptr": [
+   29636
+  ],
+  "jp": "　未魅巳箕岬瑞密蜜湊蓑稔脈妙粍民　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_092a4",
+  "ptr": [
+   29640
+  ],
+  "jp": "　眠　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_092c8",
+  "ptr": [
+   29644
+  ],
+  "jp": "む　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_092ec",
+  "ptr": [
+   29648
+  ],
+  "jp": "　務夢無牟矛霧鵡椋婿娘　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_09310",
+  "ptr": [
+   29652
+  ],
+  "jp": "め　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_09334",
+  "ptr": [
+   29656
+  ],
+  "jp": "　冥名命明盟迷銘鳴姪牝滅免棉綿緬面",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_09358",
+  "ptr": [
+   29660
+  ],
+  "jp": "　麺　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_0937c",
+  "ptr": [
+   29664
+  ],
+  "jp": "も　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_093a0",
+  "ptr": [
+   29668
+  ],
+  "jp": "　摸模茂妄孟毛猛盲網耗蒙儲木黙目　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_093c4",
+  "ptr": [
+   29672
+  ],
+  "jp": "　杢勿餅尤戻籾貰問悶紋門匁　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_093e8",
+  "ptr": [
+   29676
+  ],
+  "jp": "や　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_0940c",
+  "ptr": [
+   29680
+  ],
+  "jp": "　也冶夜爺耶野弥矢厄役約薬訳躍靖柳",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_09430",
+  "ptr": [
+   29684
+  ],
+  "jp": "　薮鑓　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_09454",
+  "ptr": [
+   29688
+  ],
+  "jp": "ゆ　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_09478",
+  "ptr": [
+   29692
+  ],
+  "jp": "　愉愈油癒諭輸唯佑優勇友宥幽悠憂揖",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_0949c",
+  "ptr": [
+   29696
+  ],
+  "jp": "　有柚湧涌猶猷由祐裕誘遊邑郵雄融夕",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_094c0",
+  "ptr": [
+   29700
+  ],
+  "jp": "よ　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_094e4",
+  "ptr": [
+   29704
+  ],
+  "jp": "　予余与誉輿預傭幼妖容庸揚揺擁曜楊",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_09508",
+  "ptr": [
+   29708
+  ],
+  "jp": "　様洋溶熔用窯羊耀葉蓉要謡踊遥陽　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_0952c",
+  "ptr": [
+   29712
+  ],
+  "jp": "　養慾抑欲沃浴翌翼淀　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_09550",
+  "ptr": [
+   29716
+  ],
+  "jp": "ら　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_09574",
+  "ptr": [
+   29720
+  ],
+  "jp": "　羅螺裸来莱頼雷洛絡落酪乱卵嵐　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_09598",
+  "ptr": [
+   29724
+  ],
+  "jp": "　欄濫藍蘭覧　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_095bc",
+  "ptr": [
+   29728
+  ],
+  "jp": "り　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_095e0",
+  "ptr": [
+   29732
+  ],
+  "jp": "　利吏履李梨理璃痢裏裡里離陸律率立",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_09604",
+  "ptr": [
+   29736
+  ],
+  "jp": "　葎掠略劉流溜琉留硫粒隆竜龍侶慮旅",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_09628",
+  "ptr": [
+   29740
+  ],
+  "jp": "　虜了亮僚両凌寮料梁涼猟療瞭稜糧良",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_0964c",
+  "ptr": [
+   29744
+  ],
+  "jp": "　諒遼量陵領力緑倫厘林淋燐琳臨輪隣",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_09670",
+  "ptr": [
+   29748
+  ],
+  "jp": "　鱗麟　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_09694",
+  "ptr": [
+   29752
+  ],
+  "jp": "る　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_096b8",
+  "ptr": [
+   29756
+  ],
+  "jp": "　瑠塁涙累類　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_096dc",
+  "ptr": [
+   29760
+  ],
+  "jp": "れ　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_09700",
+  "ptr": [
+   29764
+  ],
+  "jp": "　令伶例冷励嶺怜玲礼苓鈴隷零霊麗齢",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_09724",
+  "ptr": [
+   29768
+  ],
+  "jp": "　暦歴列劣烈裂廉恋憐漣煉簾練聯蓮連",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_09748",
+  "ptr": [
+   29772
+  ],
+  "jp": "　錬　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_0976c",
+  "ptr": [
+   29776
+  ],
+  "jp": "ろ　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_09790",
+  "ptr": [
+   29780
+  ],
+  "jp": "　呂魯櫓炉賂路露鷺労婁廊弄朗楼榔　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_097b4",
+  "ptr": [
+   29784
+  ],
+  "jp": "　浪漏牢狼篭老聾蝋郎六麓禄肋録論　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_097d8",
+  "ptr": [
+   29788
+  ],
+  "jp": "わ　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_097fc",
+  "ptr": [
+   29792
+  ],
+  "jp": "　和話歪賄脇惑枠鷲亙亘鰐詫藁蕨椀　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s54644_09820",
+  "ptr": [
+   29796
+  ],
+  "jp": "　湾碗腕　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "keyboard",
+  "status": "data",
+  "notes": ""
+ }
+]

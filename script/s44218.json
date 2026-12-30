@@ -1,0 +1,578 @@
+[
+ {
+  "id": "s44218_004e4",
+  "ptr": [
+   1264
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44218_00710",
+  "ptr": [
+   1772
+  ],
+  "jp": "ひなた",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44218_0072c",
+  "ptr": [
+   1824
+  ],
+  "jp": "よう、やっぱり来たな！^L",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44218_0082c",
+  "ptr": [
+   2056
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44218_00848",
+  "ptr": [
+   2108
+  ],
+  "jp": "ひ、^Cffff00ひなた^C808080センパイ⁉^L",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44218_00920",
+  "ptr": [
+   2300
+  ],
+  "jp": "ひなた",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44218_0093c",
+  "ptr": [
+   2352
+  ],
+  "jp": "生徒会長の動きが、^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44218_00968",
+  "ptr": [
+   2396
+  ],
+  "jp": "なんだか怪しいと思ってな。^M",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44218_00a18",
+  "ptr": [
+   2572
+  ],
+  "jp": "どうせお前絡みだろうから、^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44218_00a4c",
+  "ptr": [
+   2624
+  ],
+  "jp": "ここで待ってたのさ^L",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44218_00bd4",
+  "ptr": [
+   3048
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44218_00df8",
+  "ptr": [
+   3564
+  ],
+  "jp": "^N01は、^m",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44218_00e18",
+  "ptr": [
+   3596
+  ],
+  "jp": "『^Cff00ff聖悟の情報Ｂ^C808080』を手に入れた！^L",
+  "en": "",
+  "max": 48,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44218_00f70",
+  "ptr": [
+   3964
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44218_0119c",
+  "ptr": [
+   4472
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44218_011b8",
+  "ptr": [
+   4524
+  ],
+  "jp": "これを、オレに渡すためにわざわざ？^L",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44218_01464",
+  "ptr": [
+   5184
+  ],
+  "jp": "ひなた",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44218_01480",
+  "ptr": [
+   5236
+  ],
+  "jp": "いいから、よけいな心配すんなって。^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44218_014bc",
+  "ptr": [
+   5296
+  ],
+  "jp": "別に頼まれてやってるワケじゃねえんだ。^m",
+  "en": "",
+  "max": 40,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44218_014fc",
+  "ptr": [
+   5360
+  ],
+  "jp": "お前が気にすることじゃねえよ！^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44218_01578",
+  "ptr": [
+   5460
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44218_01594",
+  "ptr": [
+   5512
+  ],
+  "jp": "…センパイ。^m",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44218_015b8",
+  "ptr": [
+   5548
+  ],
+  "jp": "ありがとうございます！^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44218_015e8",
+  "ptr": [
+   5596
+  ],
+  "jp": "心して使わせてもらいます‼^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44218_016b8",
+  "ptr": [
+   5780
+  ],
+  "jp": "ひなた",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44218_016d4",
+  "ptr": [
+   5832
+  ],
+  "jp": "よっしゃ、よくいった‼^L",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44218_01878",
+  "ptr": [
+   6228
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44218_01894",
+  "ptr": [
+   6280
+  ],
+  "jp": "いてぇっ^C00ffff；^C808080^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44218_018c8",
+  "ptr": [
+   6332
+  ],
+  "jp": "…セ、センパイ、^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44218_018f0",
+  "ptr": [
+   6372
+  ],
+  "jp": "お手やわらかに頼みます…^C00ffff▽^C808080^L",
+  "en": "",
+  "max": 44,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44218_01ca4",
+  "ptr": [
+   7296
+  ],
+  "jp": "ひなた",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44218_01cc0",
+  "ptr": [
+   7348
+  ],
+  "jp": "なんだ、大げさなヤツだなあ。^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44218_01cf4",
+  "ptr": [
+   7400
+  ],
+  "jp": "そんな強く叩いてないぜ^L",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44218_01d68",
+  "ptr": [
+   7492
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44218_01d84",
+  "ptr": [
+   7544
+  ],
+  "jp": "それでも…充分、痛いです^C00ffff▽^C808080^L",
+  "en": "",
+  "max": 44,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44218_01ef8",
+  "ptr": [
+   7892
+  ],
+  "jp": "ひなた",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44218_01f14",
+  "ptr": [
+   7944
+  ],
+  "jp": "ちぇっ！^m",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44218_01f34",
+  "ptr": [
+   7976
+  ],
+  "jp": "…まあいいや、オレ帰るからさ。^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44218_01f6c",
+  "ptr": [
+   8032
+  ],
+  "jp": "あとは任せたぜ、がんばれよっ！^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44218_01fe8",
+  "ptr": [
+   8132
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44218_02004",
+  "ptr": [
+   8184
+  ],
+  "jp": "はい…‼^L",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44218_05f9c",
+  "ptr": [
+   1616,
+   1736,
+   1768,
+   2052,
+   2296,
+   4316,
+   4436,
+   4468,
+   5180,
+   5456,
+   5776,
+   6224,
+   7292,
+   7488,
+   7888,
+   8128
+  ],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 40,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44218_05fc4",
+  "ptr": [
+   1156,
+   1232,
+   1260,
+   1820,
+   2104,
+   2348,
+   2392,
+   2568,
+   2620,
+   3856,
+   3932,
+   3960,
+   4520,
+   5232,
+   5292,
+   5356,
+   5508,
+   5544,
+   5592,
+   5828,
+   6276,
+   6328,
+   6368,
+   7344,
+   7396,
+   7540,
+   7940,
+   7972,
+   8028,
+   8180
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 1360,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44218_06514",
+  "ptr": [
+   2940,
+   3008,
+   3044,
+   3560,
+   3592
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 680,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ }
+]

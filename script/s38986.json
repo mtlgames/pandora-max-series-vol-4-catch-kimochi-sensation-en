@@ -1,0 +1,3028 @@
+[
+ {
+  "id": "s38986_009fc",
+  "ptr": [
+   1736,
+   1936,
+   2136,
+   2336,
+   2528
+  ],
+  "jp": "^l^C555555",
+  "en": "",
+  "max": 10,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s38986_00a08",
+  "ptr": [],
+  "jp": "^S",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s38986_00df4",
+  "ptr": [
+   2572
+  ],
+  "jp": "メープルシロップの原料は？",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_00e10",
+  "ptr": [
+   2772
+  ],
+  "jp": "カエデ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_00e18",
+  "ptr": [
+   2776
+  ],
+  "jp": "カエル",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_00e20",
+  "ptr": [
+   2780
+  ],
+  "jp": "ヒトデ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_00e28",
+  "ptr": [
+   2784
+  ],
+  "jp": "イチョウ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_00e34",
+  "ptr": [
+   2576
+  ],
+  "jp": "次のうちシフォンケーキの材料ではな^mいものは？",
+  "en": "",
+  "max": 46,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_00e64",
+  "ptr": [
+   2788
+  ],
+  "jp": "ゼラチン",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_00e70",
+  "ptr": [
+   2792
+  ],
+  "jp": "サラダ油",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_00e7c",
+  "ptr": [
+   2796
+  ],
+  "jp": "薄力粉",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_00e84",
+  "ptr": [
+   2800
+  ],
+  "jp": "卵",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_00e88",
+  "ptr": [
+   2580
+  ],
+  "jp": "和食の料理手順で、「さしすせそ」^mの「せ」って何の事？",
+  "en": "",
+  "max": 54,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_00ec0",
+  "ptr": [
+   2804
+  ],
+  "jp": "醤油",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_00ec8",
+  "ptr": [
+   2808
+  ],
+  "jp": "千切り",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_00ed0",
+  "ptr": [
+   2812
+  ],
+  "jp": "セージ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_00ed8",
+  "ptr": [
+   2816
+  ],
+  "jp": "千枚漬け",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_00ee4",
+  "ptr": [
+   2584
+  ],
+  "jp": "中国でスープに入れられる^m岩ツバメの巣の材料は？",
+  "en": "",
+  "max": 48,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_00f18",
+  "ptr": [
+   2820
+  ],
+  "jp": "海草",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_00f20",
+  "ptr": [
+   2824
+  ],
+  "jp": "ドロ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_00f28",
+  "ptr": [
+   2828
+  ],
+  "jp": "牛肉",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_00f30",
+  "ptr": [
+   2832
+  ],
+  "jp": "魚の骨",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_00f38",
+  "ptr": [
+   2588
+  ],
+  "jp": "蒸留酒でないのはどれ？",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_00f50",
+  "ptr": [
+   2836
+  ],
+  "jp": "ビール",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_00f58",
+  "ptr": [
+   2840
+  ],
+  "jp": "テキーラ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_00f64",
+  "ptr": [
+   2844
+  ],
+  "jp": "泡盛",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_00f6c",
+  "ptr": [
+   2848
+  ],
+  "jp": "ウォッカ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_00f78",
+  "ptr": [
+   2592
+  ],
+  "jp": "一緒に食べるとメロンの味がすると言^mわれる組み合わせはどれ？",
+  "en": "",
+  "max": 60,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_00fb8",
+  "ptr": [
+   2852
+  ],
+  "jp": "きゅうり＋はちみつ",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_00fcc",
+  "ptr": [
+   2856
+  ],
+  "jp": "アイスクリーム＋ソース",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_00fe4",
+  "ptr": [
+   2860
+  ],
+  "jp": "トマト＋水あめ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_00ff4",
+  "ptr": [
+   2864
+  ],
+  "jp": "プリン＋しょうゆ",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01008",
+  "ptr": [
+   2596
+  ],
+  "jp": "「ぜいご」を持つ魚はどれ？",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01024",
+  "ptr": [
+   2868
+  ],
+  "jp": "あじ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_0102c",
+  "ptr": [
+   2872
+  ],
+  "jp": "かつお",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01034",
+  "ptr": [
+   2876
+  ],
+  "jp": "さんま",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_0103c",
+  "ptr": [
+   2880
+  ],
+  "jp": "いわし",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01044",
+  "ptr": [
+   2600
+  ],
+  "jp": "主に炒めたりするのに使うのは？",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01064",
+  "ptr": [
+   2884
+  ],
+  "jp": "フライパン",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01070",
+  "ptr": [
+   2888
+  ],
+  "jp": "包丁",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01078",
+  "ptr": [
+   2892
+  ],
+  "jp": "すりばち",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01084",
+  "ptr": [
+   2896
+  ],
+  "jp": "やかん",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_0108c",
+  "ptr": [
+   2604
+  ],
+  "jp": "ポーチドエッグ（西洋風温泉卵）を作^mる時、お湯に何を入れると固まりやす^mい？",
+  "en": "",
+  "max": 76,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_010dc",
+  "ptr": [
+   2900
+  ],
+  "jp": "酢",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_010e0",
+  "ptr": [
+   2904
+  ],
+  "jp": "砂糖",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_010e8",
+  "ptr": [
+   2908
+  ],
+  "jp": "ブランデー",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_010f4",
+  "ptr": [
+   2912
+  ],
+  "jp": "牛乳",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_010fc",
+  "ptr": [
+   2608
+  ],
+  "jp": "次のうち、実在しない野菜は？",
+  "en": "",
+  "max": 28,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_0111c",
+  "ptr": [
+   2916
+  ],
+  "jp": "トマケ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01124",
+  "ptr": [
+   2920
+  ],
+  "jp": "トマト",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_0112c",
+  "ptr": [
+   2924
+  ],
+  "jp": "トマピ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01134",
+  "ptr": [
+   2928
+  ],
+  "jp": "ポマト",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_0113c",
+  "ptr": [
+   2612
+  ],
+  "jp": "「シャンパン」の語源は？",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01158",
+  "ptr": [
+   2932
+  ],
+  "jp": "生産地",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01160",
+  "ptr": [
+   2936
+  ],
+  "jp": "発泡",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01168",
+  "ptr": [
+   2940
+  ],
+  "jp": "金色",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01170",
+  "ptr": [
+   2944
+  ],
+  "jp": "祝祭",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01178",
+  "ptr": [
+   2616
+  ],
+  "jp": "ポートワインとは、本来どこで生産^mされたワインのことを呼ぶ？",
+  "en": "",
+  "max": 60,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_011b8",
+  "ptr": [
+   2948
+  ],
+  "jp": "ポルトガル",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_011c4",
+  "ptr": [
+   2952
+  ],
+  "jp": "アメリカ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_011d0",
+  "ptr": [
+   2956
+  ],
+  "jp": "甲府",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_011d8",
+  "ptr": [
+   2960
+  ],
+  "jp": "イギリス",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_011e4",
+  "ptr": [
+   2620
+  ],
+  "jp": "鯛の体にある「鯛のタイ」って^mなに？",
+  "en": "",
+  "max": 36,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_0120c",
+  "ptr": [
+   2964
+  ],
+  "jp": "骨",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01210",
+  "ptr": [
+   2968
+  ],
+  "jp": "うろこ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01218",
+  "ptr": [
+   2972
+  ],
+  "jp": "心臓",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01220",
+  "ptr": [
+   2976
+  ],
+  "jp": "胃",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01224",
+  "ptr": [
+   2624
+  ],
+  "jp": "この中で東京下町の味といったら？",
+  "en": "",
+  "max": 32,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01248",
+  "ptr": [
+   2980
+  ],
+  "jp": "もんじゃ焼き",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01258",
+  "ptr": [
+   2984
+  ],
+  "jp": "ほうとう",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01264",
+  "ptr": [
+   2988
+  ],
+  "jp": "豚の角煮",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01270",
+  "ptr": [
+   2992
+  ],
+  "jp": "タコ焼き",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_0127c",
+  "ptr": [
+   2628
+  ],
+  "jp": "泡立てすぎて固くなった生クリームを^m柔らかいクリームにするにはどうした^mらいい？",
+  "en": "",
+  "max": 80,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_012d0",
+  "ptr": [
+   2996
+  ],
+  "jp": "生クリームを注ぎ足す",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_012e8",
+  "ptr": [
+   3000
+  ],
+  "jp": "砂糖を加える",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_012f8",
+  "ptr": [
+   3004
+  ],
+  "jp": "冷やす",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01300",
+  "ptr": [
+   3008
+  ],
+  "jp": "あきらめる",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_0130c",
+  "ptr": [
+   2632
+  ],
+  "jp": "牛乳にお酢を加えるとどうなる？",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_0132c",
+  "ptr": [
+   3012
+  ],
+  "jp": "凝固する",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01338",
+  "ptr": [
+   3016
+  ],
+  "jp": "何も変わらない",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01348",
+  "ptr": [
+   3020
+  ],
+  "jp": "甘くなる",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01354",
+  "ptr": [
+   3024
+  ],
+  "jp": "発火する",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01360",
+  "ptr": [
+   2636
+  ],
+  "jp": "次のうち、冬が旬といわれる野菜で^mないのは？",
+  "en": "",
+  "max": 44,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01390",
+  "ptr": [
+   3028
+  ],
+  "jp": "冬瓜",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01398",
+  "ptr": [
+   3032
+  ],
+  "jp": "白菜",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_013a0",
+  "ptr": [
+   3036
+  ],
+  "jp": "大根",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_013a8",
+  "ptr": [
+   3040
+  ],
+  "jp": "小松菜",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_013b0",
+  "ptr": [
+   2640
+  ],
+  "jp": "円形に伸ばして焼いたトルティーヤに^m挽肉や野菜、チーズをくるんだ食べ物^mの名前は？",
+  "en": "",
+  "max": 82,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01404",
+  "ptr": [
+   3044
+  ],
+  "jp": "タコス",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_0140c",
+  "ptr": [
+   3048
+  ],
+  "jp": "ダゴス",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01414",
+  "ptr": [
+   3052
+  ],
+  "jp": "チコス",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_0141c",
+  "ptr": [
+   3056
+  ],
+  "jp": "デコス",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01424",
+  "ptr": [
+   2644
+  ],
+  "jp": "牛の内臓と韮を、鍋に入れて食べる^m料理の名前は？",
+  "en": "",
+  "max": 48,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01458",
+  "ptr": [
+   3060
+  ],
+  "jp": "もつ鍋",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01460",
+  "ptr": [
+   3064
+  ],
+  "jp": "内臓鍋",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01468",
+  "ptr": [
+   3068
+  ],
+  "jp": "はらわた鍋",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01474",
+  "ptr": [
+   3072
+  ],
+  "jp": "ぼつ鍋",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_0147c",
+  "ptr": [
+   2648
+  ],
+  "jp": "こんにゃくの原料は？",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01494",
+  "ptr": [
+   3076
+  ],
+  "jp": "こんにゃく芋",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_014a4",
+  "ptr": [
+   3080
+  ],
+  "jp": "ジャガイモ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_014b0",
+  "ptr": [
+   3084
+  ],
+  "jp": "サツマイモ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_014bc",
+  "ptr": [
+   3088
+  ],
+  "jp": "山芋",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_014c4",
+  "ptr": [
+   2652
+  ],
+  "jp": "鹿児島県にある芋焼酎の原料は？",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_014e4",
+  "ptr": [
+   3092
+  ],
+  "jp": "サツマイモ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_014f0",
+  "ptr": [
+   3096
+  ],
+  "jp": "ジャガイモ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_014fc",
+  "ptr": [
+   3100
+  ],
+  "jp": "こんにゃく芋",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_0150c",
+  "ptr": [
+   3104
+  ],
+  "jp": "山芋",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01514",
+  "ptr": [
+   2656
+  ],
+  "jp": "『美少年』という銘柄の日本酒を^m製造している県は？",
+  "en": "",
+  "max": 50,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01548",
+  "ptr": [
+   3108
+  ],
+  "jp": "熊本県",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01550",
+  "ptr": [
+   3112
+  ],
+  "jp": "福岡県",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01558",
+  "ptr": [
+   3116
+  ],
+  "jp": "山口県",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01560",
+  "ptr": [
+   3120
+  ],
+  "jp": "広島県",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01568",
+  "ptr": [
+   2660
+  ],
+  "jp": "世界の３大珍味である「キャビア」。^mこのキャビアはなんの魚の卵？",
+  "en": "",
+  "max": 64,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_015ac",
+  "ptr": [
+   3124
+  ],
+  "jp": "チョウザメ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_015b8",
+  "ptr": [
+   3128
+  ],
+  "jp": "アカザメ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_015c4",
+  "ptr": [
+   3132
+  ],
+  "jp": "ノコギリザメ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_015d4",
+  "ptr": [
+   3136
+  ],
+  "jp": "パックンザメ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_015e4",
+  "ptr": [
+   2664
+  ],
+  "jp": "瀬戸、豊予海峡の海域で取れる有名な^m食材は？",
+  "en": "",
+  "max": 44,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01614",
+  "ptr": [
+   3140
+  ],
+  "jp": "関サバ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_0161c",
+  "ptr": [
+   3144
+  ],
+  "jp": "関マグロ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01628",
+  "ptr": [
+   3148
+  ],
+  "jp": "関ししゃも",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01634",
+  "ptr": [
+   3152
+  ],
+  "jp": "関メバル",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01640",
+  "ptr": [
+   2668
+  ],
+  "jp": "ビタミンＣが豊富でカリブ海周辺が^m主産地の果物の名前は？",
+  "en": "",
+  "max": 56,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_0167c",
+  "ptr": [
+   3156
+  ],
+  "jp": "アセロラ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01688",
+  "ptr": [
+   3160
+  ],
+  "jp": "マセロラ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01694",
+  "ptr": [
+   3164
+  ],
+  "jp": "マスカット",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_016a0",
+  "ptr": [
+   3168
+  ],
+  "jp": "アップル",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_016ac",
+  "ptr": [
+   2672
+  ],
+  "jp": "「トム・ヤム・クン」とは^mどこの国の料理？",
+  "en": "",
+  "max": 42,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_016d8",
+  "ptr": [
+   3172
+  ],
+  "jp": "タイ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_016e0",
+  "ptr": [
+   3176
+  ],
+  "jp": "インド",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_016e8",
+  "ptr": [
+   3180
+  ],
+  "jp": "インドネシア",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_016f8",
+  "ptr": [
+   3184
+  ],
+  "jp": "マレーシア",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01704",
+  "ptr": [
+   2676
+  ],
+  "jp": "新鮮な魚介類と肉と野菜を^mふんだんに入れてオリーブ油で^m味付けした炊き込み御飯の名前は？",
+  "en": "",
+  "max": 88,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01760",
+  "ptr": [
+   3188
+  ],
+  "jp": "パエリア",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_0176c",
+  "ptr": [
+   3192
+  ],
+  "jp": "バエリア",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01778",
+  "ptr": [
+   3196
+  ],
+  "jp": "モエリア",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01784",
+  "ptr": [
+   3200
+  ],
+  "jp": "ガエリア",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01790",
+  "ptr": [
+   2680
+  ],
+  "jp": "サンドイッチの一つとして知られる^mベーグルの形は？",
+  "en": "",
+  "max": 50,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_017c4",
+  "ptr": [
+   3204
+  ],
+  "jp": "ドーナツ状",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_017d0",
+  "ptr": [
+   3208
+  ],
+  "jp": "三角状",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_017d8",
+  "ptr": [
+   3212
+  ],
+  "jp": "四角状",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_017e0",
+  "ptr": [
+   3216
+  ],
+  "jp": "円形状",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_017e8",
+  "ptr": [
+   2684
+  ],
+  "jp": "サバの押し寿しのことをバッテラ^mというが、その語源は？",
+  "en": "",
+  "max": 54,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01820",
+  "ptr": [
+   3220
+  ],
+  "jp": "ポルトガル語で小船の意味",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_0183c",
+  "ptr": [
+   3224
+  ],
+  "jp": "ばてた時に食べるから",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01854",
+  "ptr": [
+   3228
+  ],
+  "jp": "昔は鱈の押し寿しだった",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_0186c",
+  "ptr": [
+   3232
+  ],
+  "jp": "カステラと似ていたから",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01884",
+  "ptr": [
+   2688
+  ],
+  "jp": "人気デザートとして定着している^m「ナタ・デ・ココ」はどこの国の^m食べ物？",
+  "en": "",
+  "max": 72,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_018d0",
+  "ptr": [
+   3236
+  ],
+  "jp": "フィリピン",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_018dc",
+  "ptr": [
+   3240
+  ],
+  "jp": "韓国",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_018e4",
+  "ptr": [
+   3244
+  ],
+  "jp": "モンゴル",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_018f0",
+  "ptr": [
+   3248
+  ],
+  "jp": "インド",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_018f8",
+  "ptr": [
+   2692
+  ],
+  "jp": "イタリアのお菓子「パンナ・コッタ」^mのパンナを日本語にすると？",
+  "en": "",
+  "max": 62,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01938",
+  "ptr": [
+   3252
+  ],
+  "jp": "生クリーム",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01944",
+  "ptr": [
+   3256
+  ],
+  "jp": "バニラクリーム",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01954",
+  "ptr": [
+   3260
+  ],
+  "jp": "カスタードクリーム",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01968",
+  "ptr": [
+   3264
+  ],
+  "jp": "ソフトクリーム",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01978",
+  "ptr": [
+   2696
+  ],
+  "jp": "デザートとして有名な「ティラミス」^mの言葉の意味は？",
+  "en": "",
+  "max": 52,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_019b0",
+  "ptr": [
+   3268
+  ],
+  "jp": "私を元気付けて",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_019c0",
+  "ptr": [
+   3272
+  ],
+  "jp": "私をさらって",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_019d0",
+  "ptr": [
+   3276
+  ],
+  "jp": "私を夢中にさせて",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_019e4",
+  "ptr": [
+   3280
+  ],
+  "jp": "私とプロレスして",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_019f8",
+  "ptr": [
+   2700
+  ],
+  "jp": "この中で中国野菜はどれ？",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01a14",
+  "ptr": [
+   3284
+  ],
+  "jp": "チンゲンサイ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01a24",
+  "ptr": [
+   3288
+  ],
+  "jp": "ハクサイ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01a30",
+  "ptr": [
+   3292
+  ],
+  "jp": "キャベツ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01a3c",
+  "ptr": [
+   3296
+  ],
+  "jp": "サルノコシカケ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01a4c",
+  "ptr": [
+   2704
+  ],
+  "jp": "イタリア語の「プロシュート」を^m日本語にすると？",
+  "en": "",
+  "max": 48,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01a80",
+  "ptr": [
+   3300
+  ],
+  "jp": "生ハム",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01a88",
+  "ptr": [
+   3304
+  ],
+  "jp": "ソーセージ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01a94",
+  "ptr": [
+   3308
+  ],
+  "jp": "サーモン",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01aa0",
+  "ptr": [
+   3312
+  ],
+  "jp": "ロースハム",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01aac",
+  "ptr": [
+   2708
+  ],
+  "jp": "梅干しとの食べ合わせが大変悪く^m一緒に食べると中毒を起こす食品は？",
+  "en": "",
+  "max": 66,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01af0",
+  "ptr": [
+   3316
+  ],
+  "jp": "牛乳",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01af8",
+  "ptr": [
+   3320
+  ],
+  "jp": "ゼリー",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01b00",
+  "ptr": [
+   3324
+  ],
+  "jp": "チョコレート",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01b10",
+  "ptr": [
+   3328
+  ],
+  "jp": "カレーライス",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01b20",
+  "ptr": [
+   2712
+  ],
+  "jp": "ホットドッグの『ドッグ』はどの犬の^m品種をさしている？",
+  "en": "",
+  "max": 54,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01b58",
+  "ptr": [
+   3332
+  ],
+  "jp": "ダックスフンド",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01b68",
+  "ptr": [
+   3336
+  ],
+  "jp": "アフガンハウンド",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01b7c",
+  "ptr": [
+   3340
+  ],
+  "jp": "ハスキー",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01b88",
+  "ptr": [
+   3344
+  ],
+  "jp": "シェパード",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01b94",
+  "ptr": [
+   2716
+  ],
+  "jp": "鮭の卵を醤油漬けにしたのをゴハンに^mたっぷりのせた丼物をなんというか？",
+  "en": "",
+  "max": 70,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01bdc",
+  "ptr": [
+   3348
+  ],
+  "jp": "イクラ丼",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01be8",
+  "ptr": [
+   3352
+  ],
+  "jp": "赤プチ丼",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01bf4",
+  "ptr": [
+   3356
+  ],
+  "jp": "ハウマッチ丼",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01c04",
+  "ptr": [
+   3360
+  ],
+  "jp": "イグラ丼",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01c10",
+  "ptr": [
+   2720
+  ],
+  "jp": "カレーをつけて食べる『ナン』は^mどこの国の食べ物？",
+  "en": "",
+  "max": 50,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01c44",
+  "ptr": [
+   3364
+  ],
+  "jp": "インド",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01c4c",
+  "ptr": [
+   3368
+  ],
+  "jp": "日本",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01c54",
+  "ptr": [
+   3372
+  ],
+  "jp": "タイ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01c5c",
+  "ptr": [
+   3376
+  ],
+  "jp": "ベトナム",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01c68",
+  "ptr": [
+   2724
+  ],
+  "jp": "動物の脳を使って煮込むカレーも^mメニューにあるインド料理。^mさて、何の脳がポピュラー？",
+  "en": "",
+  "max": 86,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01cc0",
+  "ptr": [
+   3380
+  ],
+  "jp": "羊",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01cc4",
+  "ptr": [
+   3384
+  ],
+  "jp": "象",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01cc8",
+  "ptr": [
+   3388
+  ],
+  "jp": "虎",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01ccc",
+  "ptr": [
+   3392
+  ],
+  "jp": "蛇",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01cd0",
+  "ptr": [
+   2728
+  ],
+  "jp": "中華料理の１つである^m『ホイコーロー』を漢字で書くと？",
+  "en": "",
+  "max": 54,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01d08",
+  "ptr": [
+   3396
+  ],
+  "jp": "回鍋肉",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01d10",
+  "ptr": [
+   3400
+  ],
+  "jp": "回鍋豚",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01d18",
+  "ptr": [
+   3404
+  ],
+  "jp": "回鍋牛",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01d20",
+  "ptr": [
+   3408
+  ],
+  "jp": "回鍋廊",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01d28",
+  "ptr": [
+   2732
+  ],
+  "jp": "中華料理に使用する調味料の一つ^mである「トウバンジャン」を漢字で^m書くと？",
+  "en": "",
+  "max": 74,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01d74",
+  "ptr": [
+   3412
+  ],
+  "jp": "豆板醤",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01d7c",
+  "ptr": [
+   3416
+  ],
+  "jp": "当番醤",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01d84",
+  "ptr": [
+   3420
+  ],
+  "jp": "豆番醤",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01d8c",
+  "ptr": [
+   3424
+  ],
+  "jp": "豆板湯",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01d94",
+  "ptr": [
+   2736
+  ],
+  "jp": "トルコの「チャイ」と呼ばれる^m飲み物は？",
+  "en": "",
+  "max": 40,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01dc0",
+  "ptr": [
+   3428
+  ],
+  "jp": "紅茶",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01dc8",
+  "ptr": [
+   3432
+  ],
+  "jp": "緑茶",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01dd0",
+  "ptr": [
+   3436
+  ],
+  "jp": "ほうじ茶",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01ddc",
+  "ptr": [
+   3440
+  ],
+  "jp": "ジャスミン茶",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01dec",
+  "ptr": [
+   2740
+  ],
+  "jp": "スペイン語で「ソパ・デ・アホ」^mとはどんな料理？",
+  "en": "",
+  "max": 48,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01e20",
+  "ptr": [
+   3444
+  ],
+  "jp": "にんにくスープ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01e30",
+  "ptr": [
+   3448
+  ],
+  "jp": "にんじん炒め",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01e40",
+  "ptr": [
+   3452
+  ],
+  "jp": "野菜炒め",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01e4c",
+  "ptr": [
+   3456
+  ],
+  "jp": "肉野菜炒め",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01e58",
+  "ptr": [
+   2744
+  ],
+  "jp": "スペイン語で「パン・コン・トマテ」^mとはどんな料理？",
+  "en": "",
+  "max": 52,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01e90",
+  "ptr": [
+   3460
+  ],
+  "jp": "トマトトースト",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01ea0",
+  "ptr": [
+   3464
+  ],
+  "jp": "セロリステーキ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01eb0",
+  "ptr": [
+   3468
+  ],
+  "jp": "サボテンドリンク",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01ec4",
+  "ptr": [
+   3472
+  ],
+  "jp": "キャベツゼリー",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01ed4",
+  "ptr": [
+   2748
+  ],
+  "jp": "水にレモン果汁と蜂蜜等の甘味料を^m混ぜた飲み物をなんというか？",
+  "en": "",
+  "max": 62,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01f14",
+  "ptr": [
+   3476
+  ],
+  "jp": "レモネード",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01f20",
+  "ptr": [
+   3480
+  ],
+  "jp": "ネモネード",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01f2c",
+  "ptr": [
+   3484
+  ],
+  "jp": "レスカ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01f34",
+  "ptr": [
+   3488
+  ],
+  "jp": "ホットビタミン",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01f44",
+  "ptr": [
+   2752
+  ],
+  "jp": "中華料理の１つである「ヤムチャ」を^m漢字で書くと？",
+  "en": "",
+  "max": 50,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01f78",
+  "ptr": [
+   3492
+  ],
+  "jp": "飲茶",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01f80",
+  "ptr": [
+   3496
+  ],
+  "jp": "病茶",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01f88",
+  "ptr": [
+   3500
+  ],
+  "jp": "飲著",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01f90",
+  "ptr": [
+   3504
+  ],
+  "jp": "飲食",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01f98",
+  "ptr": [
+   2756
+  ],
+  "jp": "アイスクリームを作るのに必要な^m材料は牛乳、卵の黄身、香料と^mあともう１つは？",
+  "en": "",
+  "max": 78,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01fe8",
+  "ptr": [
+   3508
+  ],
+  "jp": "砂糖",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01ff0",
+  "ptr": [
+   3512
+  ],
+  "jp": "塩",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_01ff4",
+  "ptr": [
+   3516
+  ],
+  "jp": "コショウ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_02000",
+  "ptr": [
+   3520
+  ],
+  "jp": "味噌",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_02008",
+  "ptr": [
+   2760
+  ],
+  "jp": "日本の代表的食べ物「うどん」の^m本場といえばどこの県？",
+  "en": "",
+  "max": 54,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_02040",
+  "ptr": [
+   3524
+  ],
+  "jp": "香川県",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_02048",
+  "ptr": [
+   3528
+  ],
+  "jp": "高知県",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_02050",
+  "ptr": [
+   3532
+  ],
+  "jp": "広島県",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_02058",
+  "ptr": [
+   3536
+  ],
+  "jp": "山口県",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_02060",
+  "ptr": [
+   2764
+  ],
+  "jp": "夏の名物「冷やし中華」の発祥地は^mどこ？",
+  "en": "",
+  "max": 40,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_0208c",
+  "ptr": [
+   3540
+  ],
+  "jp": "仙台",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_02094",
+  "ptr": [
+   3544
+  ],
+  "jp": "福島",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_0209c",
+  "ptr": [
+   3548
+  ],
+  "jp": "盛岡",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_020a4",
+  "ptr": [
+   3552
+  ],
+  "jp": "青森",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_020ac",
+  "ptr": [
+   2768
+  ],
+  "jp": "この中でシチューに入れて煮込むと^m相性のあうものは？",
+  "en": "",
+  "max": 52,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_020e4",
+  "ptr": [
+   3556
+  ],
+  "jp": "ワイン",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_020ec",
+  "ptr": [
+   3560
+  ],
+  "jp": "オレンジジュース",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_02100",
+  "ptr": [
+   3564
+  ],
+  "jp": "栄養ドリンク",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38986_02110",
+  "ptr": [
+   3568
+  ],
+  "jp": "カレー粉",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ }
+]

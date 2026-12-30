@@ -1,0 +1,3028 @@
+[
+ {
+  "id": "s39029_009fc",
+  "ptr": [
+   1736,
+   1936,
+   2136,
+   2336,
+   2528
+  ],
+  "jp": "^l^C555555",
+  "en": "",
+  "max": 10,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s39029_00a08",
+  "ptr": [],
+  "jp": "^S",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s39029_00df4",
+  "ptr": [
+   2572
+  ],
+  "jp": "地球の海と陸の割合は？",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_00e0c",
+  "ptr": [
+   2772
+  ],
+  "jp": "７対３",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_00e14",
+  "ptr": [
+   2776
+  ],
+  "jp": "９対１",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_00e1c",
+  "ptr": [
+   2780
+  ],
+  "jp": "４対６",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_00e24",
+  "ptr": [
+   2784
+  ],
+  "jp": "３対７",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_00e2c",
+  "ptr": [
+   2576
+  ],
+  "jp": "絹は何という虫の繭からつくる？",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_00e4c",
+  "ptr": [
+   2788
+  ],
+  "jp": "カイコ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_00e54",
+  "ptr": [
+   2792
+  ],
+  "jp": "アゲハチョウ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_00e64",
+  "ptr": [
+   2796
+  ],
+  "jp": "カナブン",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_00e70",
+  "ptr": [
+   2800
+  ],
+  "jp": "ハチ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_00e78",
+  "ptr": [
+   2580
+  ],
+  "jp": "昔話の『うさぎとかめ』、駆け^mくらべでうさぎがかめに負けた^m理由は？",
+  "en": "",
+  "max": 68,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_00ec0",
+  "ptr": [
+   2804
+  ],
+  "jp": "寝過ごした",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_00ecc",
+  "ptr": [
+   2808
+  ],
+  "jp": "腹痛",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_00ed4",
+  "ptr": [
+   2812
+  ],
+  "jp": "つかれた",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_00ee0",
+  "ptr": [
+   2816
+  ],
+  "jp": "途中で帰宅",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_00eec",
+  "ptr": [
+   2584
+  ],
+  "jp": "童謡『小さい秋みつけた』に出てくる^m遊びは？",
+  "en": "",
+  "max": 44,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_00f1c",
+  "ptr": [
+   2820
+  ],
+  "jp": "めかくし鬼",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_00f28",
+  "ptr": [
+   2824
+  ],
+  "jp": "かくれんぼ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_00f34",
+  "ptr": [
+   2828
+  ],
+  "jp": "しゃぼん玉",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_00f40",
+  "ptr": [
+   2832
+  ],
+  "jp": "めんこ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_00f48",
+  "ptr": [
+   2588
+  ],
+  "jp": "童謡『シャボン玉』の中で、シャボン^m玉の飛んだ高さは？",
+  "en": "",
+  "max": 54,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_00f80",
+  "ptr": [
+   2836
+  ],
+  "jp": "屋根",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_00f88",
+  "ptr": [
+   2840
+  ],
+  "jp": "塀",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_00f8c",
+  "ptr": [
+   2844
+  ],
+  "jp": "鯉のぼり",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_00f98",
+  "ptr": [
+   2848
+  ],
+  "jp": "父親",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_00fa0",
+  "ptr": [
+   2592
+  ],
+  "jp": "『○○はのんでも　のまれるな』。^m○○に入る言葉とは何か？",
+  "en": "",
+  "max": 58,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_00fdc",
+  "ptr": [
+   2852
+  ],
+  "jp": "酒",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_00fe0",
+  "ptr": [
+   2856
+  ],
+  "jp": "酢",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_00fe4",
+  "ptr": [
+   2860
+  ],
+  "jp": "薬",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_00fe8",
+  "ptr": [
+   2864
+  ],
+  "jp": "虫",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_00fec",
+  "ptr": [
+   2596
+  ],
+  "jp": "次の動物園のうち、パンダがいるのは^mどこ？",
+  "en": "",
+  "max": 42,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01018",
+  "ptr": [
+   2868
+  ],
+  "jp": "上野動物園",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01024",
+  "ptr": [
+   2872
+  ],
+  "jp": "羽田市動物公園",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01034",
+  "ptr": [
+   2876
+  ],
+  "jp": "富士サファリパーク",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01048",
+  "ptr": [
+   2880
+  ],
+  "jp": "ねこたまキャッツピア",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01060",
+  "ptr": [
+   2600
+  ],
+  "jp": "次のうち、紙幣の図案として^m使われていない人は？",
+  "en": "",
+  "max": 48,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01094",
+  "ptr": [
+   2884
+  ],
+  "jp": "近松門左衛門",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_010a4",
+  "ptr": [
+   2888
+  ],
+  "jp": "夏目漱石",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_010b0",
+  "ptr": [
+   2892
+  ],
+  "jp": "新渡戸稲造",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_010bc",
+  "ptr": [
+   2896
+  ],
+  "jp": "聖徳太子",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_010c8",
+  "ptr": [
+   2604
+  ],
+  "jp": "キティちゃんグッズを集めている人を^mなんて呼んでる？",
+  "en": "",
+  "max": 52,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01100",
+  "ptr": [
+   2900
+  ],
+  "jp": "キティラー",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_0110c",
+  "ptr": [
+   2904
+  ],
+  "jp": "キティっ娘",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01118",
+  "ptr": [
+   2908
+  ],
+  "jp": "キティマニア",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01128",
+  "ptr": [
+   2912
+  ],
+  "jp": "キティダー",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01134",
+  "ptr": [
+   2608
+  ],
+  "jp": "次のうち、干支に入っていない動物^mは？",
+  "en": "",
+  "max": 38,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_0115c",
+  "ptr": [
+   2916
+  ],
+  "jp": "亀",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01160",
+  "ptr": [
+   2920
+  ],
+  "jp": "蛇",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01164",
+  "ptr": [
+   2924
+  ],
+  "jp": "虎",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01168",
+  "ptr": [
+   2928
+  ],
+  "jp": "龍",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_0116c",
+  "ptr": [
+   2612
+  ],
+  "jp": "一時期流行になりかけた^m１３星座占い。^m加わった星座は？",
+  "en": "",
+  "max": 56,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_011a8",
+  "ptr": [
+   2932
+  ],
+  "jp": "へびつかい座",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_011b8",
+  "ptr": [
+   2936
+  ],
+  "jp": "へび座",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_011c0",
+  "ptr": [
+   2940
+  ],
+  "jp": "おおぐま座",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_011cc",
+  "ptr": [
+   2944
+  ],
+  "jp": "うさぎ座",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_011d8",
+  "ptr": [
+   2616
+  ],
+  "jp": "１９９９年の流行語大賞に選ばれた^m言葉はどれ？",
+  "en": "",
+  "max": 46,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01208",
+  "ptr": [
+   2948
+  ],
+  "jp": "リベンジ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01214",
+  "ptr": [
+   2952
+  ],
+  "jp": "ミレニアム",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01220",
+  "ptr": [
+   2956
+  ],
+  "jp": "カリスマ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_0122c",
+  "ptr": [
+   2960
+  ],
+  "jp": "癒し系",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01234",
+  "ptr": [
+   2620
+  ],
+  "jp": "２０００年１月１日は何曜日？",
+  "en": "",
+  "max": 28,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01254",
+  "ptr": [
+   2964
+  ],
+  "jp": "土曜日",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_0125c",
+  "ptr": [
+   2968
+  ],
+  "jp": "日曜日",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01264",
+  "ptr": [
+   2972
+  ],
+  "jp": "月曜日",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_0126c",
+  "ptr": [
+   2976
+  ],
+  "jp": "水曜日",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01274",
+  "ptr": [
+   2624
+  ],
+  "jp": "フィリピンの貨幣の単位は？",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01290",
+  "ptr": [
+   2980
+  ],
+  "jp": "ペソ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01298",
+  "ptr": [
+   2984
+  ],
+  "jp": "パーツ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_012a0",
+  "ptr": [
+   2988
+  ],
+  "jp": "ルビア",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_012a8",
+  "ptr": [
+   2992
+  ],
+  "jp": "ウォン",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_012b0",
+  "ptr": [
+   2628
+  ],
+  "jp": "イタリアの貨幣の単位は？",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_012cc",
+  "ptr": [
+   2996
+  ],
+  "jp": "リラ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_012d4",
+  "ptr": [
+   3000
+  ],
+  "jp": "ペソ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_012dc",
+  "ptr": [
+   3004
+  ],
+  "jp": "パーツ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_012e4",
+  "ptr": [
+   3008
+  ],
+  "jp": "ルビア",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_012ec",
+  "ptr": [
+   2632
+  ],
+  "jp": "インドのお金の単位はどれ？",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01308",
+  "ptr": [
+   3012
+  ],
+  "jp": "ルピー",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01310",
+  "ptr": [
+   3016
+  ],
+  "jp": "ペソ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01318",
+  "ptr": [
+   3020
+  ],
+  "jp": "パーツ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01320",
+  "ptr": [
+   3024
+  ],
+  "jp": "ドル",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01328",
+  "ptr": [
+   2636
+  ],
+  "jp": "レコード針は何で出来ている？",
+  "en": "",
+  "max": 28,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01348",
+  "ptr": [
+   3028
+  ],
+  "jp": "ダイヤモンド",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01358",
+  "ptr": [
+   3032
+  ],
+  "jp": "合金",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01360",
+  "ptr": [
+   3036
+  ],
+  "jp": "鉛",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01364",
+  "ptr": [
+   3040
+  ],
+  "jp": "硬質ガラス",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01370",
+  "ptr": [
+   2640
+  ],
+  "jp": "神社にある鳥居は、鳥のとまり木^mを表わしたもの。ではこの鳥は何？",
+  "en": "",
+  "max": 64,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_013b4",
+  "ptr": [
+   3044
+  ],
+  "jp": "ニワトリ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_013c0",
+  "ptr": [
+   3048
+  ],
+  "jp": "ハト",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_013c8",
+  "ptr": [
+   3052
+  ],
+  "jp": "クジャク",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_013d4",
+  "ptr": [
+   3056
+  ],
+  "jp": "スズメ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_013dc",
+  "ptr": [
+   2644
+  ],
+  "jp": "日本人に一番多い血液型は？",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_013f8",
+  "ptr": [
+   3060
+  ],
+  "jp": "Ａ型",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01400",
+  "ptr": [
+   3064
+  ],
+  "jp": "Ｂ型",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01408",
+  "ptr": [
+   3068
+  ],
+  "jp": "ＡＢ型",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01410",
+  "ptr": [
+   3072
+  ],
+  "jp": "Ｏ型",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01418",
+  "ptr": [
+   2648
+  ],
+  "jp": "一日の時間は何時間？",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01430",
+  "ptr": [
+   3076
+  ],
+  "jp": "２４時間",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_0143c",
+  "ptr": [
+   3080
+  ],
+  "jp": "１２時間",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01448",
+  "ptr": [
+   3084
+  ],
+  "jp": "３０時間",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01454",
+  "ptr": [
+   3088
+  ],
+  "jp": "３６５時間",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01460",
+  "ptr": [
+   2652
+  ],
+  "jp": "エルメスはもともと何を作っていた^m会社？",
+  "en": "",
+  "max": 40,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_0148c",
+  "ptr": [
+   3092
+  ],
+  "jp": "馬具",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01494",
+  "ptr": [
+   3096
+  ],
+  "jp": "アクセサリー",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_014a4",
+  "ptr": [
+   3100
+  ],
+  "jp": "化粧品",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_014ac",
+  "ptr": [
+   3104
+  ],
+  "jp": "靴",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_014b0",
+  "ptr": [
+   2656
+  ],
+  "jp": "『ホッチキス』は商品名。正式名称^mは？",
+  "en": "",
+  "max": 38,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_014d8",
+  "ptr": [
+   3108
+  ],
+  "jp": "ステイプラー",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_014e8",
+  "ptr": [
+   3112
+  ],
+  "jp": "ステイトメント",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_014f8",
+  "ptr": [
+   3116
+  ],
+  "jp": "スリッカー",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01504",
+  "ptr": [
+   3120
+  ],
+  "jp": "スラッガー",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01510",
+  "ptr": [
+   2660
+  ],
+  "jp": "次のうち、食べられるものは？",
+  "en": "",
+  "max": 28,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01530",
+  "ptr": [
+   3124
+  ],
+  "jp": "バゲット",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_0153c",
+  "ptr": [
+   3128
+  ],
+  "jp": "ソケット",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01548",
+  "ptr": [
+   3132
+  ],
+  "jp": "チケット",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01554",
+  "ptr": [
+   3136
+  ],
+  "jp": "ジャケット",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01560",
+  "ptr": [
+   2664
+  ],
+  "jp": "実在の人物がモデルになっている日本^mの昔話は？",
+  "en": "",
+  "max": 46,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01590",
+  "ptr": [
+   3140
+  ],
+  "jp": "金太郎",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01598",
+  "ptr": [
+   3144
+  ],
+  "jp": "桃太郎",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_015a0",
+  "ptr": [
+   3148
+  ],
+  "jp": "かぐや姫",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_015ac",
+  "ptr": [
+   3152
+  ],
+  "jp": "浦島太郎",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_015b8",
+  "ptr": [
+   2668
+  ],
+  "jp": "二月が二十九日になる『うるう年』。^m何年に一度くるの？",
+  "en": "",
+  "max": 54,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_015f0",
+  "ptr": [
+   3156
+  ],
+  "jp": "４年",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_015f8",
+  "ptr": [
+   3160
+  ],
+  "jp": "３年",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01600",
+  "ptr": [
+   3164
+  ],
+  "jp": "７年",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01608",
+  "ptr": [
+   3168
+  ],
+  "jp": "適当な年に",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01614",
+  "ptr": [
+   2672
+  ],
+  "jp": "次の中で、食べ物じゃない物は？",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01634",
+  "ptr": [
+   3172
+  ],
+  "jp": "備前焼",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_0163c",
+  "ptr": [
+   3176
+  ],
+  "jp": "明石焼",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01644",
+  "ptr": [
+   3180
+  ],
+  "jp": "広島焼",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_0164c",
+  "ptr": [
+   3184
+  ],
+  "jp": "大阪焼",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01654",
+  "ptr": [
+   2676
+  ],
+  "jp": "『スケルトン』、本来の意味は？",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01674",
+  "ptr": [
+   3188
+  ],
+  "jp": "骨格",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_0167c",
+  "ptr": [
+   3192
+  ],
+  "jp": "構成",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01684",
+  "ptr": [
+   3196
+  ],
+  "jp": "透明",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_0168c",
+  "ptr": [
+   3200
+  ],
+  "jp": "中身が透けている",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_016a0",
+  "ptr": [
+   2680
+  ],
+  "jp": "新人の詩集を対象に与えられる賞は？",
+  "en": "",
+  "max": 34,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_016c4",
+  "ptr": [
+   3204
+  ],
+  "jp": "Ｈ氏賞",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_016cc",
+  "ptr": [
+   3208
+  ],
+  "jp": "芥川賞",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_016d4",
+  "ptr": [
+   3212
+  ],
+  "jp": "直木賞",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_016dc",
+  "ptr": [
+   3216
+  ],
+  "jp": "田村俊子賞",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_016e8",
+  "ptr": [
+   2684
+  ],
+  "jp": "ファーストフードでおなじみの^mテリヤキバーガー。最初に始め^mたハンバーガー屋は？",
+  "en": "",
+  "max": 80,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_0173c",
+  "ptr": [
+   3220
+  ],
+  "jp": "モスバーガー",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_0174c",
+  "ptr": [
+   3224
+  ],
+  "jp": "ロッテリア",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01758",
+  "ptr": [
+   3228
+  ],
+  "jp": "マクドナルド",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01768",
+  "ptr": [
+   3232
+  ],
+  "jp": "ファーストキッチン",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_0177c",
+  "ptr": [
+   2688
+  ],
+  "jp": "上野公園で西郷隆盛と共に銅像になっ^mている犬の名は？",
+  "en": "",
+  "max": 52,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_017b4",
+  "ptr": [
+   3236
+  ],
+  "jp": "ツン",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_017bc",
+  "ptr": [
+   3240
+  ],
+  "jp": "カン",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_017c4",
+  "ptr": [
+   3244
+  ],
+  "jp": "テン",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_017cc",
+  "ptr": [
+   3248
+  ],
+  "jp": "パン",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_017d4",
+  "ptr": [
+   2692
+  ],
+  "jp": "『年寄りの冷や水』の冷や水とはどこ^mの水？",
+  "en": "",
+  "max": 42,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01800",
+  "ptr": [
+   3252
+  ],
+  "jp": "隅田川",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01808",
+  "ptr": [
+   3256
+  ],
+  "jp": "石狩川",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01810",
+  "ptr": [
+   3260
+  ],
+  "jp": "琵琶湖",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01818",
+  "ptr": [
+   3264
+  ],
+  "jp": "信濃川",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01820",
+  "ptr": [
+   2696
+  ],
+  "jp": "ヴィヴィアンウエストウッドのマーク^mは通称何と呼ばれている？",
+  "en": "",
+  "max": 60,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01860",
+  "ptr": [
+   3268
+  ],
+  "jp": "オーブ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01868",
+  "ptr": [
+   3272
+  ],
+  "jp": "クロス",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01870",
+  "ptr": [
+   3276
+  ],
+  "jp": "ジャイロ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_0187c",
+  "ptr": [
+   3280
+  ],
+  "jp": "リング",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01884",
+  "ptr": [
+   2700
+  ],
+  "jp": "通常郵便物の第２種郵便物の事を、^m一般に何という？",
+  "en": "",
+  "max": 50,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_018b8",
+  "ptr": [
+   3284
+  ],
+  "jp": "はがき",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_018c0",
+  "ptr": [
+   3288
+  ],
+  "jp": "封書",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_018c8",
+  "ptr": [
+   3292
+  ],
+  "jp": "切手",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_018d0",
+  "ptr": [
+   3296
+  ],
+  "jp": "小包",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_018d8",
+  "ptr": [
+   2704
+  ],
+  "jp": "次のうち、従業員のために会社が加入^mする保険でないものは？",
+  "en": "",
+  "max": 58,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01914",
+  "ptr": [
+   3300
+  ],
+  "jp": "生命保険",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01920",
+  "ptr": [
+   3304
+  ],
+  "jp": "健康保険",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_0192c",
+  "ptr": [
+   3308
+  ],
+  "jp": "厚生年金保険",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_0193c",
+  "ptr": [
+   3312
+  ],
+  "jp": "雇用保険",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01948",
+  "ptr": [
+   2708
+  ],
+  "jp": "次のうち、石でないのはどれか？",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01968",
+  "ptr": [
+   3316
+  ],
+  "jp": "カメオ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01970",
+  "ptr": [
+   3320
+  ],
+  "jp": "ルビー",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01978",
+  "ptr": [
+   3324
+  ],
+  "jp": "ダイアモンド",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01988",
+  "ptr": [
+   3328
+  ],
+  "jp": "キャッツアイ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01998",
+  "ptr": [
+   2712
+  ],
+  "jp": "次のうち国家資格ではない^mものはどれ？",
+  "en": "",
+  "max": 38,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_019c0",
+  "ptr": [
+   3332
+  ],
+  "jp": "トリマー",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_019cc",
+  "ptr": [
+   3336
+  ],
+  "jp": "潜水士",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_019d4",
+  "ptr": [
+   3340
+  ],
+  "jp": "船舶料理士",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_019e0",
+  "ptr": [
+   3344
+  ],
+  "jp": "危険物取扱者",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_019f0",
+  "ptr": [
+   2716
+  ],
+  "jp": "ドイツの貨幣の単位は？",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01a08",
+  "ptr": [
+   3348
+  ],
+  "jp": "マルク",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01a10",
+  "ptr": [
+   3352
+  ],
+  "jp": "ポンド",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01a18",
+  "ptr": [
+   3356
+  ],
+  "jp": "ドル",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01a20",
+  "ptr": [
+   3360
+  ],
+  "jp": "リラ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01a28",
+  "ptr": [
+   2720
+  ],
+  "jp": "イギリスのお金の単位はどれ？",
+  "en": "",
+  "max": 28,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01a48",
+  "ptr": [
+   3364
+  ],
+  "jp": "ポンド",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01a50",
+  "ptr": [
+   3368
+  ],
+  "jp": "ドル",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01a58",
+  "ptr": [
+   3372
+  ],
+  "jp": "フラン",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01a60",
+  "ptr": [
+   3376
+  ],
+  "jp": "ダワ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01a68",
+  "ptr": [
+   2724
+  ],
+  "jp": "人類で初めて、飛行機の動力飛行に^m成功したのは誰？",
+  "en": "",
+  "max": 50,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01a9c",
+  "ptr": [
+   3380
+  ],
+  "jp": "ライト兄弟",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01aa8",
+  "ptr": [
+   3384
+  ],
+  "jp": "ダーク兄弟",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01ab4",
+  "ptr": [
+   3388
+  ],
+  "jp": "ベンツ兄弟",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01ac0",
+  "ptr": [
+   3392
+  ],
+  "jp": "フライ兄弟",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01acc",
+  "ptr": [
+   2728
+  ],
+  "jp": "絶滅の危機に瀕している動物たちの^mデータを集めた資料のことを何と^m呼ぶか？",
+  "en": "",
+  "max": 74,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01b18",
+  "ptr": [
+   3396
+  ],
+  "jp": "レッド・データ・ブック",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01b30",
+  "ptr": [
+   3400
+  ],
+  "jp": "ブルー・ブック",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01b40",
+  "ptr": [
+   3404
+  ],
+  "jp": "エターナル",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01b4c",
+  "ptr": [
+   3408
+  ],
+  "jp": "ミッシング・ファイル",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01b64",
+  "ptr": [
+   2732
+  ],
+  "jp": "野鳥の生態を観察したりするのを^mなんというか？",
+  "en": "",
+  "max": 46,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01b94",
+  "ptr": [
+   3412
+  ],
+  "jp": "バードウォッチング",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01ba8",
+  "ptr": [
+   3416
+  ],
+  "jp": "バードスコープ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01bb8",
+  "ptr": [
+   3420
+  ],
+  "jp": "バードフレンド",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01bc8",
+  "ptr": [
+   3424
+  ],
+  "jp": "バードフィーリング",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01bdc",
+  "ptr": [
+   2736
+  ],
+  "jp": "お正月、無病息災を祝う行事として^mお粥の中に入れるものは？",
+  "en": "",
+  "max": 58,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01c18",
+  "ptr": [
+   3428
+  ],
+  "jp": "七草",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01c20",
+  "ptr": [
+   3432
+  ],
+  "jp": "ダイコン",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01c2c",
+  "ptr": [
+   3436
+  ],
+  "jp": "にんじん",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01c38",
+  "ptr": [
+   3440
+  ],
+  "jp": "桜の花",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01c40",
+  "ptr": [
+   2740
+  ],
+  "jp": "１年に１度、７月７日の夜だけ織女星^mと牽牛星が会う事を許された川の^m名前は？",
+  "en": "",
+  "max": 76,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01c90",
+  "ptr": [
+   3444
+  ],
+  "jp": "天の川",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01c98",
+  "ptr": [
+   3448
+  ],
+  "jp": "三途の川",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01ca4",
+  "ptr": [
+   3452
+  ],
+  "jp": "多摩川",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01cac",
+  "ptr": [
+   3456
+  ],
+  "jp": "レインボウブリッジ",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01cc0",
+  "ptr": [
+   2744
+  ],
+  "jp": "童話『あかずきんちゃん』で、狼に^m飲み込まれたのは、あかずきんちゃん^mと誰？",
+  "en": "",
+  "max": 76,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01d10",
+  "ptr": [
+   3460
+  ],
+  "jp": "おばあさん",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01d1c",
+  "ptr": [
+   3464
+  ],
+  "jp": "おじいさん",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01d28",
+  "ptr": [
+   3468
+  ],
+  "jp": "猟師",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01d30",
+  "ptr": [
+   3472
+  ],
+  "jp": "グリーンベレー",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01d40",
+  "ptr": [
+   2748
+  ],
+  "jp": "『桃太郎』が鬼退治に行くとき、^m連れていったお供はイヌとサルと^mもう１匹は？",
+  "en": "",
+  "max": 76,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01d90",
+  "ptr": [
+   3476
+  ],
+  "jp": "キジ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01d98",
+  "ptr": [
+   3480
+  ],
+  "jp": "インコ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01da0",
+  "ptr": [
+   3484
+  ],
+  "jp": "狼",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01da4",
+  "ptr": [
+   3488
+  ],
+  "jp": "ピラニア",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01db0",
+  "ptr": [
+   2752
+  ],
+  "jp": "浦島太郎は、子供にいじめられていた^m亀を助けて、どこに連れていって^mもらったか？",
+  "en": "",
+  "max": 80,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01e04",
+  "ptr": [
+   3492
+  ],
+  "jp": "竜宮城",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01e0c",
+  "ptr": [
+   3496
+  ],
+  "jp": "サンシャイン水族館",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01e20",
+  "ptr": [
+   3500
+  ],
+  "jp": "海の歓楽街",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01e2c",
+  "ptr": [
+   3504
+  ],
+  "jp": "シチリア島",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01e38",
+  "ptr": [
+   2756
+  ],
+  "jp": "我々が普段口にする「お茶」。^mこのお茶の生産地として最も有名な^m場所は？",
+  "en": "",
+  "max": 72,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01e84",
+  "ptr": [
+   3508
+  ],
+  "jp": "静岡県",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01e8c",
+  "ptr": [
+   3512
+  ],
+  "jp": "山梨県",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01e94",
+  "ptr": [
+   3516
+  ],
+  "jp": "群馬県",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01e9c",
+  "ptr": [
+   3520
+  ],
+  "jp": "神奈川県",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01ea8",
+  "ptr": [
+   2760
+  ],
+  "jp": "次のうち１番短い月は？",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01ec0",
+  "ptr": [
+   3524
+  ],
+  "jp": "２月",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01ec8",
+  "ptr": [
+   3528
+  ],
+  "jp": "３月",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01ed0",
+  "ptr": [
+   3532
+  ],
+  "jp": "４月",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01ed8",
+  "ptr": [
+   3536
+  ],
+  "jp": "５月",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01ee0",
+  "ptr": [
+   2764
+  ],
+  "jp": "次のうち１番祝祭日の多い月は？",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01f00",
+  "ptr": [
+   3540
+  ],
+  "jp": "５月",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01f08",
+  "ptr": [
+   3544
+  ],
+  "jp": "６月",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01f10",
+  "ptr": [
+   3548
+  ],
+  "jp": "９月",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01f18",
+  "ptr": [
+   3552
+  ],
+  "jp": "１０月",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01f20",
+  "ptr": [
+   2768
+  ],
+  "jp": "１年間は何日ある？",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01f34",
+  "ptr": [
+   3556
+  ],
+  "jp": "３６５日",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01f40",
+  "ptr": [
+   3560
+  ],
+  "jp": "３５７日",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01f4c",
+  "ptr": [
+   3564
+  ],
+  "jp": "３５８日",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39029_01f58",
+  "ptr": [
+   3568
+  ],
+  "jp": "３７７日",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,3028 @@
+[
+ {
+  "id": "s39019_009fc",
+  "ptr": [
+   1736,
+   1936,
+   2136,
+   2336,
+   2528
+  ],
+  "jp": "^l^C555555",
+  "en": "",
+  "max": 10,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s39019_00a08",
+  "ptr": [],
+  "jp": "^S",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s39019_00df4",
+  "ptr": [
+   2572
+  ],
+  "jp": "宮城県と隣接している県はどれ？",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_00e14",
+  "ptr": [
+   2772
+  ],
+  "jp": "福島県",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_00e1c",
+  "ptr": [
+   2776
+  ],
+  "jp": "長野県",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_00e24",
+  "ptr": [
+   2780
+  ],
+  "jp": "青森県",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_00e2c",
+  "ptr": [
+   2784
+  ],
+  "jp": "宮崎県",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_00e34",
+  "ptr": [
+   2576
+  ],
+  "jp": "地名『放出』の読み方は？",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_00e50",
+  "ptr": [
+   2788
+  ],
+  "jp": "はなてん",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_00e5c",
+  "ptr": [
+   2792
+  ],
+  "jp": "はやて",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_00e64",
+  "ptr": [
+   2796
+  ],
+  "jp": "ほむら",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_00e6c",
+  "ptr": [
+   2800
+  ],
+  "jp": "ほのか",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_00e74",
+  "ptr": [
+   2580
+  ],
+  "jp": "地名『杭全』の読み方は？",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_00e90",
+  "ptr": [
+   2804
+  ],
+  "jp": "くまた",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_00e98",
+  "ptr": [
+   2808
+  ],
+  "jp": "くない",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_00ea0",
+  "ptr": [
+   2812
+  ],
+  "jp": "くいな",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_00ea8",
+  "ptr": [
+   2816
+  ],
+  "jp": "くたま",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_00eb0",
+  "ptr": [
+   2584
+  ],
+  "jp": "日本で１番長い川は？",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_00ec8",
+  "ptr": [
+   2820
+  ],
+  "jp": "信濃川",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_00ed0",
+  "ptr": [
+   2824
+  ],
+  "jp": "利根川",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_00ed8",
+  "ptr": [
+   2828
+  ],
+  "jp": "石狩川",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_00ee0",
+  "ptr": [
+   2832
+  ],
+  "jp": "江戸川",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_00ee8",
+  "ptr": [
+   2588
+  ],
+  "jp": "アフリカ大陸東部の赤道直下にある^mケニアの首都は",
+  "en": "",
+  "max": 48,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_00f1c",
+  "ptr": [
+   2836
+  ],
+  "jp": "ナイロビ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_00f28",
+  "ptr": [
+   2840
+  ],
+  "jp": "カイロ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_00f30",
+  "ptr": [
+   2844
+  ],
+  "jp": "ブタベスト",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_00f3c",
+  "ptr": [
+   2848
+  ],
+  "jp": "ロンドン",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_00f48",
+  "ptr": [
+   2592
+  ],
+  "jp": "インドの南に位置する国^m『スリランカ』の首都はどこ？",
+  "en": "",
+  "max": 52,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_00f80",
+  "ptr": [
+   2852
+  ],
+  "jp": "スリジャヤワルダナプラコッテ",
+  "en": "",
+  "max": 28,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_00fa0",
+  "ptr": [
+   2856
+  ],
+  "jp": "スリジャヤワルナンテコッタ",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_00fbc",
+  "ptr": [
+   2860
+  ],
+  "jp": "スリジャヤワルハラヘッタ",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_00fd8",
+  "ptr": [
+   2864
+  ],
+  "jp": "スリジャヤワルヤキトリクッテ",
+  "en": "",
+  "max": 28,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_00ff8",
+  "ptr": [
+   2596
+  ],
+  "jp": "油絵用の、布を張った板をなんと^mいうか？",
+  "en": "",
+  "max": 40,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01024",
+  "ptr": [
+   2868
+  ],
+  "jp": "カンバス",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01030",
+  "ptr": [
+   2872
+  ],
+  "jp": "クレパス",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_0103c",
+  "ptr": [
+   2876
+  ],
+  "jp": "顔パス",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01044",
+  "ptr": [
+   2880
+  ],
+  "jp": "オクトパス",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01050",
+  "ptr": [
+   2600
+  ],
+  "jp": "サンドロ＝ボッティチェリの代表作^m『ビーナスの誕生』でビーナスは何^mの上に立っているか？",
+  "en": "",
+  "max": 88,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_010ac",
+  "ptr": [
+   2884
+  ],
+  "jp": "貝",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_010b0",
+  "ptr": [
+   2888
+  ],
+  "jp": "岩",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_010b4",
+  "ptr": [
+   2892
+  ],
+  "jp": "葉",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_010b8",
+  "ptr": [
+   2896
+  ],
+  "jp": "羽",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_010bc",
+  "ptr": [
+   2604
+  ],
+  "jp": "『モナ＝リザ』などで知られるルネ^mサンスの画家で、彫刻家、建築家、^m科学者としても有名な人物は？",
+  "en": "",
+  "max": 96,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01120",
+  "ptr": [
+   2900
+  ],
+  "jp": "レオナルド＝ダ＝ヴィンチ",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_0113c",
+  "ptr": [
+   2904
+  ],
+  "jp": "エル＝グレコ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_0114c",
+  "ptr": [
+   2908
+  ],
+  "jp": "ミケランジェロ＝ブォナローティ",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_0116c",
+  "ptr": [
+   2912
+  ],
+  "jp": "アルブレヒト＝デューラー",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01188",
+  "ptr": [
+   2608
+  ],
+  "jp": "ミケランジェロの彫刻作品の中で^mもっとも有名な『○○○像』^mといえば何？",
+  "en": "",
+  "max": 72,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_011d4",
+  "ptr": [
+   2916
+  ],
+  "jp": "ダビデ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_011dc",
+  "ptr": [
+   2920
+  ],
+  "jp": "ダブデ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_011e4",
+  "ptr": [
+   2924
+  ],
+  "jp": "ダビド",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_011ec",
+  "ptr": [
+   2928
+  ],
+  "jp": "デビド",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_011f4",
+  "ptr": [
+   2612
+  ],
+  "jp": "オランダの印象派の画家で、強烈な色^m彩とタッチによる独創的な画風を樹立^mしたのは誰？代表作『ひまわり』他。",
+  "en": "",
+  "max": 106,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01260",
+  "ptr": [
+   2932
+  ],
+  "jp": "ヴィンセント＝バン＝ゴッホ",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_0127c",
+  "ptr": [
+   2936
+  ],
+  "jp": "パブロ＝ピカソ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_0128c",
+  "ptr": [
+   2940
+  ],
+  "jp": "フランク＝ステラ",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_012a0",
+  "ptr": [
+   2944
+  ],
+  "jp": "ピエト＝モンドリアン",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_012b8",
+  "ptr": [
+   2616
+  ],
+  "jp": "ピカソの出身国は何処？",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_012d0",
+  "ptr": [
+   2948
+  ],
+  "jp": "スペイン",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_012dc",
+  "ptr": [
+   2952
+  ],
+  "jp": "フランス",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_012e8",
+  "ptr": [
+   2956
+  ],
+  "jp": "ドイツ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_012f0",
+  "ptr": [
+   2960
+  ],
+  "jp": "イタリア",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_012fc",
+  "ptr": [
+   2620
+  ],
+  "jp": "ピカソが、祖国で起きた小さな町の^m悲劇を自らの怒りと悲しみを込めて^m仕上げた作品名は？",
+  "en": "",
+  "max": 86,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01354",
+  "ptr": [
+   2964
+  ],
+  "jp": "ゲルニカ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01360",
+  "ptr": [
+   2968
+  ],
+  "jp": "ゲロニカ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_0136c",
+  "ptr": [
+   2972
+  ],
+  "jp": "ゲラニカ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01378",
+  "ptr": [
+   2976
+  ],
+  "jp": "グロニカ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01384",
+  "ptr": [
+   2624
+  ],
+  "jp": "『考える人』で知られるフランスの^m彫刻家といえば誰？",
+  "en": "",
+  "max": 52,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_013bc",
+  "ptr": [
+   2980
+  ],
+  "jp": "オーギュスト＝ロダン",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_013d4",
+  "ptr": [
+   2984
+  ],
+  "jp": "オーガスト＝ロビン",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_013e8",
+  "ptr": [
+   2988
+  ],
+  "jp": "オーマスト＝カダン",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_013fc",
+  "ptr": [
+   2992
+  ],
+  "jp": "オーダスト＝ローン",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01410",
+  "ptr": [
+   2628
+  ],
+  "jp": "カナダの首都は？",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01424",
+  "ptr": [
+   2996
+  ],
+  "jp": "オタワ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_0142c",
+  "ptr": [
+   3000
+  ],
+  "jp": "タワシ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01434",
+  "ptr": [
+   3004
+  ],
+  "jp": "オタマ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_0143c",
+  "ptr": [
+   3008
+  ],
+  "jp": "オタク",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01444",
+  "ptr": [
+   2632
+  ],
+  "jp": "ルネ＝マグリットの代表作『大家族』^mに描かれている動物は何？",
+  "en": "",
+  "max": 60,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01484",
+  "ptr": [
+   3012
+  ],
+  "jp": "鳩",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01488",
+  "ptr": [
+   3016
+  ],
+  "jp": "猫",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_0148c",
+  "ptr": [
+   3020
+  ],
+  "jp": "馬",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01490",
+  "ptr": [
+   3024
+  ],
+  "jp": "人間",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01498",
+  "ptr": [
+   2636
+  ],
+  "jp": "イタリアの画家、建築家。ルネサンス^m絵画の先駆者として写実性の感じられ^mる宗教画で広く影響を与えたのは誰？",
+  "en": "",
+  "max": 106,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01504",
+  "ptr": [
+   3028
+  ],
+  "jp": "ジョット＝ディ＝ボンドーネ",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01520",
+  "ptr": [
+   3032
+  ],
+  "jp": "アンゲラン＝カルトン",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01538",
+  "ptr": [
+   3036
+  ],
+  "jp": "レオナルド＝ダ＝ヴィンチ",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01554",
+  "ptr": [
+   3040
+  ],
+  "jp": "ヒエロニム＝ボス",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01568",
+  "ptr": [
+   2640
+  ],
+  "jp": "フランスのポール＝セザンヌは、^m『２０世紀絵画の○』と呼ばれて^mいた。さて、その○とは？",
+  "en": "",
+  "max": 88,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_015c4",
+  "ptr": [
+   3044
+  ],
+  "jp": "父",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_015c8",
+  "ptr": [
+   3048
+  ],
+  "jp": "母",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_015cc",
+  "ptr": [
+   3052
+  ],
+  "jp": "神",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_015d0",
+  "ptr": [
+   3056
+  ],
+  "jp": "巨匠",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_015d8",
+  "ptr": [
+   2644
+  ],
+  "jp": "『天国に行っても絵をかけることを^m心から願う』といって息を引き取った^m画家は？",
+  "en": "",
+  "max": 78,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01628",
+  "ptr": [
+   3060
+  ],
+  "jp": "コロー",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01630",
+  "ptr": [
+   3064
+  ],
+  "jp": "ゴーギャン",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_0163c",
+  "ptr": [
+   3068
+  ],
+  "jp": "ダリ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01644",
+  "ptr": [
+   3072
+  ],
+  "jp": "ゴッホ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_0164c",
+  "ptr": [
+   2648
+  ],
+  "jp": "世界的に有名な彫像ミロの^mヴィーナス。さて、発見されたのは？",
+  "en": "",
+  "max": 60,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_0168c",
+  "ptr": [
+   3076
+  ],
+  "jp": "ミロス島",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01698",
+  "ptr": [
+   3080
+  ],
+  "jp": "ヴィーナス島",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_016a8",
+  "ptr": [
+   3084
+  ],
+  "jp": "ローマの神殿跡",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_016b8",
+  "ptr": [
+   3088
+  ],
+  "jp": "名もない彫刻家の倉庫",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_016d0",
+  "ptr": [
+   2652
+  ],
+  "jp": "敬虔な信仰と愛情で農村生活を写実的^mに描いたフランスの画家は誰？",
+  "en": "",
+  "max": 64,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01714",
+  "ptr": [
+   3092
+  ],
+  "jp": "ジャン＝フランソワ＝ミレー",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01730",
+  "ptr": [
+   3096
+  ],
+  "jp": "エドゥワ－ル＝マネ",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01744",
+  "ptr": [
+   3100
+  ],
+  "jp": "ギブミ＝マネ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01754",
+  "ptr": [
+   3104
+  ],
+  "jp": "ジュース＝ノムスキー",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_0176c",
+  "ptr": [
+   2656
+  ],
+  "jp": "マルク＝シャガールの出身国は？",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_0178c",
+  "ptr": [
+   3108
+  ],
+  "jp": "ロシア",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01794",
+  "ptr": [
+   3112
+  ],
+  "jp": "イタリア",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_017a0",
+  "ptr": [
+   3116
+  ],
+  "jp": "フランス",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_017ac",
+  "ptr": [
+   3120
+  ],
+  "jp": "ドイツ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_017b4",
+  "ptr": [
+   2660
+  ],
+  "jp": "点描画法を創始したスーラの代表作^m『グランドジャット島の○曜日^mの午後』。○に入るのは？",
+  "en": "",
+  "max": 88,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01810",
+  "ptr": [
+   3124
+  ],
+  "jp": "日",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01814",
+  "ptr": [
+   3128
+  ],
+  "jp": "金",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01818",
+  "ptr": [
+   3132
+  ],
+  "jp": "土",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_0181c",
+  "ptr": [
+   3136
+  ],
+  "jp": "水",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01820",
+  "ptr": [
+   2664
+  ],
+  "jp": "世界で最も古い地図は^mどこで作られた？",
+  "en": "",
+  "max": 38,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01848",
+  "ptr": [
+   3140
+  ],
+  "jp": "エジプト",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01854",
+  "ptr": [
+   3144
+  ],
+  "jp": "日本",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_0185c",
+  "ptr": [
+   3148
+  ],
+  "jp": "ドイツ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01864",
+  "ptr": [
+   3152
+  ],
+  "jp": "インド",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_0186c",
+  "ptr": [
+   2668
+  ],
+  "jp": "『芸術は爆発だ』の名言を残した^m芸術家は？",
+  "en": "",
+  "max": 42,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01898",
+  "ptr": [
+   3156
+  ],
+  "jp": "岡本太郎",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_018a4",
+  "ptr": [
+   3160
+  ],
+  "jp": "池田満寿夫",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_018b0",
+  "ptr": [
+   3164
+  ],
+  "jp": "爆発五郎",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_018bc",
+  "ptr": [
+   3168
+  ],
+  "jp": "列火山金次郎",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_018cc",
+  "ptr": [
+   2672
+  ],
+  "jp": "地名『鉄輪』の読み方は？",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_018e8",
+  "ptr": [
+   3172
+  ],
+  "jp": "かんなわ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_018f4",
+  "ptr": [
+   3176
+  ],
+  "jp": "てつりん",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01900",
+  "ptr": [
+   3180
+  ],
+  "jp": "てつわ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01908",
+  "ptr": [
+   3184
+  ],
+  "jp": "かんじく",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01914",
+  "ptr": [
+   2676
+  ],
+  "jp": "日本の首都は？",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01924",
+  "ptr": [
+   3188
+  ],
+  "jp": "東京",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_0192c",
+  "ptr": [
+   3192
+  ],
+  "jp": "大阪",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01934",
+  "ptr": [
+   3196
+  ],
+  "jp": "名古屋",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_0193c",
+  "ptr": [
+   3200
+  ],
+  "jp": "広島",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01944",
+  "ptr": [
+   2680
+  ],
+  "jp": "日本３景の１つ『宮島』があるのは^m何県？",
+  "en": "",
+  "max": 40,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01970",
+  "ptr": [
+   3204
+  ],
+  "jp": "広島県",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01978",
+  "ptr": [
+   3208
+  ],
+  "jp": "山口県",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01980",
+  "ptr": [
+   3212
+  ],
+  "jp": "岡山県",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01988",
+  "ptr": [
+   3216
+  ],
+  "jp": "島根県",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01990",
+  "ptr": [
+   2684
+  ],
+  "jp": "富士五湖の１つ『山中湖』がある県は？",
+  "en": "",
+  "max": 36,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_019b8",
+  "ptr": [
+   3220
+  ],
+  "jp": "山梨県",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_019c0",
+  "ptr": [
+   3224
+  ],
+  "jp": "神奈川県",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_019cc",
+  "ptr": [
+   3228
+  ],
+  "jp": "静岡県",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_019d4",
+  "ptr": [
+   3232
+  ],
+  "jp": "群馬県",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_019dc",
+  "ptr": [
+   2688
+  ],
+  "jp": "紅茶が他の茶と違って赤いのはなぜ？",
+  "en": "",
+  "max": 34,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01a00",
+  "ptr": [
+   3236
+  ],
+  "jp": "発酵した結果",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01a10",
+  "ptr": [
+   3240
+  ],
+  "jp": "実は別の植物",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01a20",
+  "ptr": [
+   3244
+  ],
+  "jp": "染料が入っている",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01a34",
+  "ptr": [
+   3248
+  ],
+  "jp": "アルカリ性だから",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01a48",
+  "ptr": [
+   2692
+  ],
+  "jp": "日本で１番広い湖は？",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01a60",
+  "ptr": [
+   3252
+  ],
+  "jp": "琵琶湖",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01a68",
+  "ptr": [
+   3256
+  ],
+  "jp": "山中湖",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01a70",
+  "ptr": [
+   3260
+  ],
+  "jp": "河口湖",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01a78",
+  "ptr": [
+   3264
+  ],
+  "jp": "榛名湖",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01a80",
+  "ptr": [
+   2696
+  ],
+  "jp": "不定期に噴火を起こす鹿児島県に^mある火山の名前は？",
+  "en": "",
+  "max": 50,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01ab4",
+  "ptr": [
+   3268
+  ],
+  "jp": "桜島",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01abc",
+  "ptr": [
+   3272
+  ],
+  "jp": "桜島山",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01ac4",
+  "ptr": [
+   3276
+  ],
+  "jp": "桜島青山",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01ad0",
+  "ptr": [
+   3280
+  ],
+  "jp": "桜島薩摩山",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01adc",
+  "ptr": [
+   2700
+  ],
+  "jp": "『薩摩』と言えば今の何県？",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01af8",
+  "ptr": [
+   3284
+  ],
+  "jp": "鹿児島県",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01b04",
+  "ptr": [
+   3288
+  ],
+  "jp": "熊本県",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01b0c",
+  "ptr": [
+   3292
+  ],
+  "jp": "長崎県",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01b14",
+  "ptr": [
+   3296
+  ],
+  "jp": "福岡県",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01b1c",
+  "ptr": [
+   2704
+  ],
+  "jp": "明治時代以前の、東京の呼び名は？",
+  "en": "",
+  "max": 32,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01b40",
+  "ptr": [
+   3300
+  ],
+  "jp": "江戸",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01b48",
+  "ptr": [
+   3304
+  ],
+  "jp": "佐戸",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01b50",
+  "ptr": [
+   3308
+  ],
+  "jp": "加戸",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01b58",
+  "ptr": [
+   3312
+  ],
+  "jp": "風戸",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01b60",
+  "ptr": [
+   2708
+  ],
+  "jp": "ドイツの首都は？",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01b74",
+  "ptr": [
+   3316
+  ],
+  "jp": "ベルリン",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01b80",
+  "ptr": [
+   3320
+  ],
+  "jp": "ニューヨーク",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01b90",
+  "ptr": [
+   3324
+  ],
+  "jp": "ワシントン",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01b9c",
+  "ptr": [
+   3328
+  ],
+  "jp": "オーディン",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01ba8",
+  "ptr": [
+   2712
+  ],
+  "jp": "カナダの西部に広がる山脈の名前は？",
+  "en": "",
+  "max": 34,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01bcc",
+  "ptr": [
+   3332
+  ],
+  "jp": "ロッキー山脈",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01bdc",
+  "ptr": [
+   3336
+  ],
+  "jp": "モッキー山脈",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01bec",
+  "ptr": [
+   3340
+  ],
+  "jp": "ベロッキー山脈",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01bfc",
+  "ptr": [
+   3344
+  ],
+  "jp": "グロッキー山脈",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01c0c",
+  "ptr": [
+   2716
+  ],
+  "jp": "カナダの北部の人々は英語ではなく^m何語をしゃべる？",
+  "en": "",
+  "max": 50,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01c40",
+  "ptr": [
+   3348
+  ],
+  "jp": "フランス語",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01c4c",
+  "ptr": [
+   3352
+  ],
+  "jp": "ドイツ語",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01c58",
+  "ptr": [
+   3356
+  ],
+  "jp": "イタリア語",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01c64",
+  "ptr": [
+   3360
+  ],
+  "jp": "日本語",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01c6c",
+  "ptr": [
+   2720
+  ],
+  "jp": "ブラジルにあるアマゾン川の気候は？",
+  "en": "",
+  "max": 34,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01c90",
+  "ptr": [
+   3364
+  ],
+  "jp": "熱帯雨林気候",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01ca0",
+  "ptr": [
+   3368
+  ],
+  "jp": "亜熱帯雨林気候",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01cb0",
+  "ptr": [
+   3372
+  ],
+  "jp": "熱帯雨林気象",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01cc0",
+  "ptr": [
+   3376
+  ],
+  "jp": "熱帯雨林現象",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01cd0",
+  "ptr": [
+   2724
+  ],
+  "jp": "チリが世界一をほこる生産物は？",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01cf0",
+  "ptr": [
+   3380
+  ],
+  "jp": "銅",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01cf4",
+  "ptr": [
+   3384
+  ],
+  "jp": "金",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01cf8",
+  "ptr": [
+   3388
+  ],
+  "jp": "銀",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01cfc",
+  "ptr": [
+   3392
+  ],
+  "jp": "ダイヤモンド",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01d0c",
+  "ptr": [
+   2728
+  ],
+  "jp": "世界一のコーヒー生産国は？",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01d28",
+  "ptr": [
+   3396
+  ],
+  "jp": "ブラジル",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01d34",
+  "ptr": [
+   3400
+  ],
+  "jp": "アメリカ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01d40",
+  "ptr": [
+   3404
+  ],
+  "jp": "ドイツ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01d48",
+  "ptr": [
+   3408
+  ],
+  "jp": "イタリア",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01d54",
+  "ptr": [
+   2732
+  ],
+  "jp": "『蒙古』とはどこの国？",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01d6c",
+  "ptr": [
+   3412
+  ],
+  "jp": "モンゴル",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01d78",
+  "ptr": [
+   3416
+  ],
+  "jp": "ウイグル",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01d84",
+  "ptr": [
+   3420
+  ],
+  "jp": "ペルシャ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01d90",
+  "ptr": [
+   3424
+  ],
+  "jp": "ギリシャ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01d9c",
+  "ptr": [
+   2736
+  ],
+  "jp": "ベルギーの首都は？",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01db0",
+  "ptr": [
+   3428
+  ],
+  "jp": "ブリュッセル",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01dc0",
+  "ptr": [
+   3432
+  ],
+  "jp": "ワシントン",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01dcc",
+  "ptr": [
+   3436
+  ],
+  "jp": "ベルリン",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01dd8",
+  "ptr": [
+   3440
+  ],
+  "jp": "東京",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01de0",
+  "ptr": [
+   2740
+  ],
+  "jp": "アメリカ合衆国の南に位置する国は？",
+  "en": "",
+  "max": 34,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01e04",
+  "ptr": [
+   3444
+  ],
+  "jp": "メキシコ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01e10",
+  "ptr": [
+   3448
+  ],
+  "jp": "ブラジル",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01e1c",
+  "ptr": [
+   3452
+  ],
+  "jp": "コロンビア",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01e28",
+  "ptr": [
+   3456
+  ],
+  "jp": "ジャマイカ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01e34",
+  "ptr": [
+   2744
+  ],
+  "jp": "イギリスと、ドーバー海峡をはさんで^m対岸に位置する国は？",
+  "en": "",
+  "max": 56,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01e70",
+  "ptr": [
+   3460
+  ],
+  "jp": "フランス",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01e7c",
+  "ptr": [
+   3464
+  ],
+  "jp": "ドイツ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01e84",
+  "ptr": [
+   3468
+  ],
+  "jp": "イタリア",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01e90",
+  "ptr": [
+   3472
+  ],
+  "jp": "オーストリア",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01ea0",
+  "ptr": [
+   2748
+  ],
+  "jp": "東京湾に唯一存在する^m無人島の名前は？",
+  "en": "",
+  "max": 38,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01ec8",
+  "ptr": [
+   3476
+  ],
+  "jp": "猿島",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01ed0",
+  "ptr": [
+   3480
+  ],
+  "jp": "八丈島",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01ed8",
+  "ptr": [
+   3484
+  ],
+  "jp": "犬島",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01ee0",
+  "ptr": [
+   3488
+  ],
+  "jp": "猫島",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01ee8",
+  "ptr": [
+   2752
+  ],
+  "jp": "オーストラリアの国土面積は日本の^m何倍？",
+  "en": "",
+  "max": 40,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01f14",
+  "ptr": [
+   3492
+  ],
+  "jp": "２０倍",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01f1c",
+  "ptr": [
+   3496
+  ],
+  "jp": "３０倍",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01f24",
+  "ptr": [
+   3500
+  ],
+  "jp": "４０倍",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01f2c",
+  "ptr": [
+   3504
+  ],
+  "jp": "５０倍",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01f34",
+  "ptr": [
+   2756
+  ],
+  "jp": "２０００年４月現在、アメリカの^m全人口は？",
+  "en": "",
+  "max": 42,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01f60",
+  "ptr": [
+   3508
+  ],
+  "jp": "約２億７０００万人",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01f74",
+  "ptr": [
+   3512
+  ],
+  "jp": "約２億５０００万人",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01f88",
+  "ptr": [
+   3516
+  ],
+  "jp": "約３億人",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01f94",
+  "ptr": [
+   3520
+  ],
+  "jp": "約３億７０００万人",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01fa8",
+  "ptr": [
+   2760
+  ],
+  "jp": "オーストラリアの首都は？",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01fc4",
+  "ptr": [
+   3524
+  ],
+  "jp": "キャンベラ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01fd0",
+  "ptr": [
+   3528
+  ],
+  "jp": "キャンベル",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01fdc",
+  "ptr": [
+   3532
+  ],
+  "jp": "キョンベル",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01fe8",
+  "ptr": [
+   3536
+  ],
+  "jp": "キャンベロ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_01ff4",
+  "ptr": [
+   2764
+  ],
+  "jp": "ドイツのライン川流域にある工業地帯^mの名前は",
+  "en": "",
+  "max": 44,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_02024",
+  "ptr": [
+   3540
+  ],
+  "jp": "ルール工業地帯",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_02034",
+  "ptr": [
+   3544
+  ],
+  "jp": "レール工業地区",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_02044",
+  "ptr": [
+   3548
+  ],
+  "jp": "ミール工業地区",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_02054",
+  "ptr": [
+   3552
+  ],
+  "jp": "ウール工業地区",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_02064",
+  "ptr": [
+   2768
+  ],
+  "jp": "ヨーロッパ最大の港の名前は？",
+  "en": "",
+  "max": 28,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_02084",
+  "ptr": [
+   3556
+  ],
+  "jp": "ユーロポート",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_02094",
+  "ptr": [
+   3560
+  ],
+  "jp": "ヘブンポート",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_020a4",
+  "ptr": [
+   3564
+  ],
+  "jp": "ピースポート",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39019_020b4",
+  "ptr": [
+   3568
+  ],
+  "jp": "ユーロビート",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ }
+]

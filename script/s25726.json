@@ -1,0 +1,1086 @@
+[
+ {
+  "id": "s25726_00f38",
+  "ptr": [],
+  "jp": "　　　　　　　　",
+  "en": "",
+  "max": 16,
+  "box": "card_field",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s25726_00f48",
+  "ptr": [
+   3832
+  ],
+  "jp": "^l　　　　　　　　",
+  "en": "",
+  "max": 18,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s25726_00f5c",
+  "ptr": [
+   3836
+  ],
+  "jp": "^l　　　　　　　　",
+  "en": "",
+  "max": 18,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s25726_00f70",
+  "ptr": [
+   3840
+  ],
+  "jp": "^l　　　　　　　　",
+  "en": "",
+  "max": 18,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s25726_00f84",
+  "ptr": [
+   3844
+  ],
+  "jp": "^l　　　　　　　　",
+  "en": "",
+  "max": 18,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s25726_00f98",
+  "ptr": [
+   3848
+  ],
+  "jp": "^l　　　　　　　　",
+  "en": "",
+  "max": 18,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s25726_00fac",
+  "ptr": [
+   3852
+  ],
+  "jp": "^l　　　　　　　　",
+  "en": "",
+  "max": 18,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s25726_00fc0",
+  "ptr": [
+   3856
+  ],
+  "jp": "^l　　　　　　　　",
+  "en": "",
+  "max": 18,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s25726_00fd4",
+  "ptr": [
+   3860
+  ],
+  "jp": "^l　　　　　　　　",
+  "en": "",
+  "max": 18,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s25726_00fe8",
+  "ptr": [
+   3864
+  ],
+  "jp": "^l　　　　　　　　",
+  "en": "",
+  "max": 18,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s25726_00ffc",
+  "ptr": [
+   3868
+  ],
+  "jp": "^l　　　　　　　　",
+  "en": "",
+  "max": 18,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s25726_01010",
+  "ptr": [
+   3872
+  ],
+  "jp": "^l　　　　　　　　",
+  "en": "",
+  "max": 18,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s25726_01024",
+  "ptr": [
+   3876
+  ],
+  "jp": "^l　　　　　　　　",
+  "en": "",
+  "max": 18,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s25726_01038",
+  "ptr": [
+   3880
+  ],
+  "jp": "^l　　　　　　　　",
+  "en": "",
+  "max": 18,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s25726_0104c",
+  "ptr": [
+   3884
+  ],
+  "jp": "^l　　　　　　　　",
+  "en": "",
+  "max": 18,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s25726_01060",
+  "ptr": [
+   3888
+  ],
+  "jp": "^l　　　　　　　　",
+  "en": "",
+  "max": 18,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s25726_01074",
+  "ptr": [
+   3892
+  ],
+  "jp": "^l　　　　　　　　",
+  "en": "",
+  "max": 18,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s25726_0367c",
+  "ptr": [
+   13144
+  ],
+  "jp": "使用するメモリーカード差込口を選択し^mて下さい。",
+  "en": "",
+  "max": 48,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_036b0",
+  "ptr": [
+   13188
+  ],
+  "jp": "メモリーカードをチェック中です。^m絶対に抜かないで下さい。",
+  "en": "",
+  "max": 58,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_036ec",
+  "ptr": [
+   13232
+  ],
+  "jp": "メモリーカードから、データを読み込ん^mでいます。絶対に抜かないで下さい。",
+  "en": "",
+  "max": 72,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_03738",
+  "ptr": [
+   13276
+  ],
+  "jp": "フォーマットされていないメモリーカー^mドです。フォーマットしますか？",
+  "en": "",
+  "max": 68,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_03780",
+  "ptr": [
+   13320
+  ],
+  "jp": "メモリーカードをフォーマットしていま^mす。絶対に抜かないで下さい。",
+  "en": "",
+  "max": 66,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_037c4",
+  "ptr": [
+   13364
+  ],
+  "jp": "メモリーカードのフォーマットが終了し^mました。",
+  "en": "",
+  "max": 46,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_037f4",
+  "ptr": [
+   13408
+  ],
+  "jp": "メモリーカードのフォーマットに失敗し^mました。始めからやり直してください。",
+  "en": "",
+  "max": 74,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_03840",
+  "ptr": [
+   13452
+  ],
+  "jp": "メモリーカードを入れ替えて下さい。",
+  "en": "",
+  "max": 34,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_03864",
+  "ptr": [
+   13496
+  ],
+  "jp": "メモリーカードが差し込まれていません。",
+  "en": "",
+  "max": 38,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_0388c",
+  "ptr": [
+   13540
+  ],
+  "jp": "使用されているメモリーカードは正しく^m認識できませんでした。",
+  "en": "",
+  "max": 60,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_038cc",
+  "ptr": [
+   13584
+  ],
+  "jp": "メモリーカードに空きブロックがありま^mせん。",
+  "en": "",
+  "max": 44,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_038fc",
+  "ptr": [
+   13628
+  ],
+  "jp": "空きブロックが足りません。データを保^m存するには１ブロックの空きが必要です。",
+  "en": "",
+  "max": 76,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_0394c",
+  "ptr": [
+   13672
+  ],
+  "jp": "データの保存に失敗しました。",
+  "en": "",
+  "max": 28,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_0396c",
+  "ptr": [
+   13716
+  ],
+  "jp": "保存途中にメモリーカードが抜かれた為^mデータの保存に失敗しました。",
+  "en": "",
+  "max": 66,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_039b0",
+  "ptr": [
+   13760
+  ],
+  "jp": "指定のデータに上書き保存してもいいで^mすか？",
+  "en": "",
+  "max": 44,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_039e0",
+  "ptr": [
+   13804
+  ],
+  "jp": "空きブロックに新規で保存してもいいで^mすか？",
+  "en": "",
+  "max": 44,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_03a10",
+  "ptr": [
+   13848
+  ],
+  "jp": "データを保存中です。メモリーカードを^m絶対に抜かないで下さい。",
+  "en": "",
+  "max": 62,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_03a50",
+  "ptr": [
+   13892
+  ],
+  "jp": "メモリーカードへの保存が終了しました。",
+  "en": "",
+  "max": 38,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_03a78",
+  "ptr": [
+   13936
+  ],
+  "jp": "データを保存しないで終了します。^mよろしいですか？",
+  "en": "",
+  "max": 50,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_03aac",
+  "ptr": [
+   6872,
+   9412,
+   11952
+  ],
+  "jp": "^l空きブロック",
+  "en": "",
+  "max": 14,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_03abc",
+  "ptr": [
+   6892,
+   7092,
+   7436,
+   9432,
+   9632,
+   9824,
+   11972,
+   12172,
+   12364
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s25726_03ac0",
+  "ptr": [
+   15052
+  ],
+  "jp": "^lバグだ！",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_03b94",
+  "ptr": [
+   15192
+  ],
+  "jp": "０１",
+  "en": "",
+  "max": 4,
+  "box": "slot_number",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s25726_03b98",
+  "ptr": [
+   15196
+  ],
+  "jp": "０２",
+  "en": "",
+  "max": 4,
+  "box": "slot_number",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s25726_03b9c",
+  "ptr": [
+   15200
+  ],
+  "jp": "０３",
+  "en": "",
+  "max": 4,
+  "box": "slot_number",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s25726_03ba0",
+  "ptr": [
+   15204
+  ],
+  "jp": "０４",
+  "en": "",
+  "max": 4,
+  "box": "slot_number",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s25726_03ba4",
+  "ptr": [
+   15208
+  ],
+  "jp": "０５",
+  "en": "",
+  "max": 4,
+  "box": "slot_number",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s25726_03ba8",
+  "ptr": [
+   15212
+  ],
+  "jp": "０６",
+  "en": "",
+  "max": 4,
+  "box": "slot_number",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s25726_03bac",
+  "ptr": [
+   15216
+  ],
+  "jp": "０７",
+  "en": "",
+  "max": 4,
+  "box": "slot_number",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s25726_03bb0",
+  "ptr": [
+   15220
+  ],
+  "jp": "０８",
+  "en": "",
+  "max": 4,
+  "box": "slot_number",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s25726_03bb4",
+  "ptr": [
+   15224
+  ],
+  "jp": "０９",
+  "en": "",
+  "max": 4,
+  "box": "slot_number",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s25726_03bb8",
+  "ptr": [
+   15228
+  ],
+  "jp": "１０",
+  "en": "",
+  "max": 4,
+  "box": "slot_number",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s25726_03bbc",
+  "ptr": [
+   15232
+  ],
+  "jp": "１１",
+  "en": "",
+  "max": 4,
+  "box": "slot_number",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s25726_03bc0",
+  "ptr": [
+   15236
+  ],
+  "jp": "１２",
+  "en": "",
+  "max": 4,
+  "box": "slot_number",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s25726_03bc4",
+  "ptr": [
+   15240
+  ],
+  "jp": "１３",
+  "en": "",
+  "max": 4,
+  "box": "slot_number",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s25726_03bc8",
+  "ptr": [
+   15244
+  ],
+  "jp": "１４",
+  "en": "",
+  "max": 4,
+  "box": "slot_number",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s25726_03bcc",
+  "ptr": [
+   15248
+  ],
+  "jp": "１５",
+  "en": "",
+  "max": 4,
+  "box": "slot_number",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s25726_03be4",
+  "ptr": [],
+  "jp": "　　　　　　　　（　　）　Ｃａｔｃｈ！　～気持ちセンセーション～",
+  "en": "",
+  "max": 64,
+  "box": "card_title",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_03c64",
+  "ptr": [],
+  "jp": "　　　　　　　　（　　）　Ｃａｔｃｈ！　～気持ちセンセーション～",
+  "en": "",
+  "max": 64,
+  "box": "card_title",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_06a58",
+  "ptr": [
+   15056
+  ],
+  "jp": "^lプロローグ　　　　　",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_06a70",
+  "ptr": [
+   15060
+  ],
+  "jp": "^lえりか勝負前　　　　",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_06a88",
+  "ptr": [
+   15064
+  ],
+  "jp": "^l生徒会の野望　　　　",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_06aa0",
+  "ptr": [
+   15068
+  ],
+  "jp": "^lひなたの挑戦　　　　",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_06ab8",
+  "ptr": [
+   15072
+  ],
+  "jp": "^lひなたとの勝負直前　",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_06ad0",
+  "ptr": [
+   15076
+  ],
+  "jp": "^lひなたに勝利　　　　",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_06ae8",
+  "ptr": [
+   15080
+  ],
+  "jp": "^lしおりの挑戦　　　　",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_06b00",
+  "ptr": [
+   15084
+  ],
+  "jp": "^lしおり勝負直前　　　",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_06b18",
+  "ptr": [
+   15088
+  ],
+  "jp": "^lしおりに勝利　　　　",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_06b30",
+  "ptr": [
+   15092
+  ],
+  "jp": "^lちづるとの勝負直前　",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_06b48",
+  "ptr": [
+   15096
+  ],
+  "jp": "^lちづるに勝利　　　　",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_06b60",
+  "ptr": [
+   15100
+  ],
+  "jp": "^l生徒会からの呼び出し",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_06b78",
+  "ptr": [
+   15104
+  ],
+  "jp": "^l交渉決裂　　　　　　",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_06b90",
+  "ptr": [
+   15108
+  ],
+  "jp": "^lまこと勝負直前　　　",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_06ba8",
+  "ptr": [
+   15112
+  ],
+  "jp": "^lまことに勝利　　　　",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_06bc0",
+  "ptr": [
+   15116
+  ],
+  "jp": "^l不安　　　　　　　　",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_06bd8",
+  "ptr": [
+   15120
+  ],
+  "jp": "^l決戦前　　　　　　　",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_06bf0",
+  "ptr": [
+   15124
+  ],
+  "jp": "^lあゆりと・・・　　　",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_06c08",
+  "ptr": [
+   15128
+  ],
+  "jp": "^l勝負はこれから　　　",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_06c20",
+  "ptr": [
+   15132
+  ],
+  "jp": "^l親友・滝沢　　　　　",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_06c38",
+  "ptr": [
+   15136
+  ],
+  "jp": "^lひなた　　　　　　　",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_06c50",
+  "ptr": [
+   15140
+  ],
+  "jp": "^lうれしい涙　　　　　",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_06c68",
+  "ptr": [
+   15144
+  ],
+  "jp": "^lダーリン　　　　　　",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_06c80",
+  "ptr": [
+   15148
+  ],
+  "jp": "^lヒールを脱いで　　　",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_06c98",
+  "ptr": [
+   15152
+  ],
+  "jp": "^lいつでも一緒　　　　",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_06cb0",
+  "ptr": [
+   15156
+  ],
+  "jp": "^l膝枕　　　　　　　　",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_06cc8",
+  "ptr": [
+   15160
+  ],
+  "jp": "^l幸せな日常　　　　　",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_06ce0",
+  "ptr": [
+   15164
+  ],
+  "jp": "^l平穏な日々　　　　　",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_06cf8",
+  "ptr": [
+   15168
+  ],
+  "jp": "^lお前はおれの・・・　",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_06d10",
+  "ptr": [
+   15172
+  ],
+  "jp": "^lクリアー後　　　　　",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_06d28",
+  "ptr": [
+   15176
+  ],
+  "jp": "^l入学式　　　　　　　",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_06d40",
+  "ptr": [
+   15180
+  ],
+  "jp": "^l波乱の幕開け　　　　",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_06d58",
+  "ptr": [
+   15184
+  ],
+  "jp": "^lまことと勝負　　　　",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s25726_06d70",
+  "ptr": [
+   15188
+  ],
+  "jp": "^lおまけ　写真館　　　",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,110 @@
+[
+ {
+  "id": "s39217_004c0",
+  "ptr": [
+   744
+  ],
+  "jp": "^Cffffffデバック選択",
+  "en": "",
+  "max": 20,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39217_004d8",
+  "ptr": [
+   800
+  ],
+  "jp": "^Cffffffラベル００４０",
+  "en": "",
+  "max": 22,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39217_004f0",
+  "ptr": [
+   856
+  ],
+  "jp": "^Cffffffラベル１０００",
+  "en": "",
+  "max": 22,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39217_00508",
+  "ptr": [
+   912
+  ],
+  "jp": "^Cffffffあゆりエンディング",
+  "en": "",
+  "max": 26,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39217_00524",
+  "ptr": [
+   968
+  ],
+  "jp": "^Cffffffえりかエンディング",
+  "en": "",
+  "max": 26,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39217_00540",
+  "ptr": [
+   1024
+  ],
+  "jp": "^Cffffffひなたエンディング",
+  "en": "",
+  "max": 26,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39217_0055c",
+  "ptr": [
+   1080
+  ],
+  "jp": "^Cffffff滝沢エンディング",
+  "en": "",
+  "max": 24,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39217_00578",
+  "ptr": [
+   1136
+  ],
+  "jp": "^Cffffffしおりエンディング",
+  "en": "",
+  "max": 26,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39217_00594",
+  "ptr": [
+   1192
+  ],
+  "jp": "^Cffffff学園移動",
+  "en": "",
+  "max": 16,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,707 @@
+[
+ {
+  "id": "s45173_0032c",
+  "ptr": [
+   832
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s45173_00550",
+  "ptr": [
+   1348
+  ],
+  "jp": "^N01は、入り口のところで、^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s45173_00584",
+  "ptr": [
+   1400
+  ],
+  "jp": "書類を持ってきたらしい^Cffff00ちづる^C808080と、^m",
+  "en": "",
+  "max": 50,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s45173_005cc",
+  "ptr": [
+   1472
+  ],
+  "jp": "鉢合わせした^L",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s45173_007e8",
+  "ptr": [
+   2036
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s45173_00a14",
+  "ptr": [
+   2544
+  ],
+  "jp": "ちづる",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s45173_00a30",
+  "ptr": [
+   2596
+  ],
+  "jp": "あ…^L",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s45173_00a90",
+  "ptr": [
+   2668
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s45173_00aac",
+  "ptr": [
+   2720
+  ],
+  "jp": "や、やあ…^L",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s45173_00ba8",
+  "ptr": [
+   2948
+  ],
+  "jp": "ちづる",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s45173_00bc4",
+  "ptr": [
+   3000
+  ],
+  "jp": "………………^L",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s45173_00c2c",
+  "ptr": [
+   3080
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s45173_00c48",
+  "ptr": [
+   3132
+  ],
+  "jp": "…まだ、怒ってるんだ？^L",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s45173_00cbc",
+  "ptr": [
+   3224
+  ],
+  "jp": "ちづる",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s45173_00cd8",
+  "ptr": [
+   3276
+  ],
+  "jp": "………………^L",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s45173_00e40",
+  "ptr": [
+   3668
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s45173_00f78",
+  "ptr": [
+   3948
+  ],
+  "jp": "この人、一生オレのこと、^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s45173_00fa8",
+  "ptr": [
+   3996
+  ],
+  "jp": "許してくんねえのかな^C00ffff◇^C808080^L",
+  "en": "",
+  "max": 40,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s45173_01084",
+  "ptr": [
+   4192
+  ],
+  "jp": "ちづる",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s45173_01184",
+  "ptr": [
+   4496
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s45173_01390",
+  "ptr": [
+   4996
+  ],
+  "jp": "……怒ってなど、いません^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s45173_01504",
+  "ptr": [
+   5400
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s45173_0163c",
+  "ptr": [
+   5680
+  ],
+  "jp": "しゃ、しゃべったっ⁉^L",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s45173_017c8",
+  "ptr": [
+   6100
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s45173_019f4",
+  "ptr": [
+   6608
+  ],
+  "jp": "ちづる",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s45173_01a10",
+  "ptr": [
+   6660
+  ],
+  "jp": "あなたに、怒りなど感じてはいません。^m",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s45173_01a4c",
+  "ptr": [
+   6720
+  ],
+  "jp": "自分の力のなさが腹立たしいだけですわ^L",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s45173_01acc",
+  "ptr": [
+   6824
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s45173_01ae8",
+  "ptr": [
+   6876
+  ],
+  "jp": "………………^L",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s45173_01ba8",
+  "ptr": [
+   7044
+  ],
+  "jp": "ちづる",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s45173_01bc4",
+  "ptr": [
+   7096
+  ],
+  "jp": "わたくしは、^m",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s45173_01be8",
+  "ptr": [
+   7132
+  ],
+  "jp": "あなたのことを甘く見ていました。^M",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s45173_01d30",
+  "ptr": [
+   7460
+  ],
+  "jp": "自分なら負けるわけがない…。^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s45173_01d64",
+  "ptr": [
+   7512
+  ],
+  "jp": "そう、思っていたのです。^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s45173_01d94",
+  "ptr": [
+   7560
+  ],
+  "jp": "愚かしい話でしょう？^L",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s45173_01e04",
+  "ptr": [
+   7648
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s45173_01e20",
+  "ptr": [
+   7700
+  ],
+  "jp": "セ、センパイ…^C00ffff◇^C808080^L",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s45173_01ef4",
+  "ptr": [
+   7888
+  ],
+  "jp": "ちづる",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s45173_01f10",
+  "ptr": [
+   7940
+  ],
+  "jp": "だから、あなたは気になさらないで。^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s45173_01f4c",
+  "ptr": [
+   8000
+  ],
+  "jp": "わたくしのことなど、^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s45173_01f78",
+  "ptr": [
+   8044
+  ],
+  "jp": "もう放っておいてください^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s45173_022f4",
+  "ptr": [
+   8968
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s45173_02518",
+  "ptr": [
+   9484
+  ],
+  "jp": "それだけいうと、^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s45173_02540",
+  "ptr": [
+   9524
+  ],
+  "jp": "^Cffff00ちづる^C808080は背中を向けた^L",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s45173_02684",
+  "ptr": [
+   9872
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s45173_028b0",
+  "ptr": [
+   10380
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s45173_028cc",
+  "ptr": [
+   10432
+  ],
+  "jp": "ちょ、ちょっと…^C00ffff；^C808080^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s45173_02908",
+  "ptr": [
+   10492
+  ],
+  "jp": "女の子がそんな顔してんの、^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s45173_0293c",
+  "ptr": [
+   10544
+  ],
+  "jp": "放っとけって方が無理だろっ^C00ffff；^C808080^L",
+  "en": "",
+  "max": 46,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s45173_06660",
+  "ptr": [
+   2388,
+   2508,
+   2540,
+   2664,
+   2944,
+   3076,
+   3220,
+   4188,
+   4848,
+   4968,
+   6452,
+   6572,
+   6604,
+   6820,
+   7040,
+   7644,
+   7884,
+   10224,
+   10344,
+   10376
+  ],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 40,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s45173_06688",
+  "ptr": [
+   1928,
+   2004,
+   2032,
+   2592,
+   2716,
+   2996,
+   3128,
+   3272,
+   4388,
+   4464,
+   4492,
+   4992,
+   5992,
+   6068,
+   6096,
+   6656,
+   6716,
+   6872,
+   7092,
+   7128,
+   7456,
+   7508,
+   7556,
+   7696,
+   7936,
+   7996,
+   8040,
+   9764,
+   9840,
+   9868,
+   10428,
+   10488,
+   10540
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 680,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s45173_06930",
+  "ptr": [
+   3552,
+   3628,
+   3664,
+   3944,
+   3992,
+   5284,
+   5360,
+   5396,
+   5676
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 680,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s45173_06bd8",
+  "ptr": [
+   724,
+   792,
+   828,
+   1344,
+   1396,
+   1468,
+   8860,
+   8928,
+   8964,
+   9480,
+   9520
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 680,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ }
+]

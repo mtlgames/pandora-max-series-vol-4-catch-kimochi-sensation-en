@@ -1,0 +1,3044 @@
+[
+ {
+  "id": "s38995_009fc",
+  "ptr": [
+   1736,
+   1936,
+   2136,
+   2336,
+   2528
+  ],
+  "jp": "^l^C555555",
+  "en": "",
+  "max": 10,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s38995_00a08",
+  "ptr": [],
+  "jp": "^S",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s38995_00e34",
+  "ptr": [
+   2572
+  ],
+  "jp": "横隔膜の収縮によって空気が急に吸い^m込まれ特殊な音を発する現象は？",
+  "en": "",
+  "max": 66,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_00e78",
+  "ptr": [
+   2820
+  ],
+  "jp": "しゃっくり",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_00e84",
+  "ptr": [
+   2824
+  ],
+  "jp": "くしゃみ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_00e90",
+  "ptr": [
+   2828
+  ],
+  "jp": "せき",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_00e98",
+  "ptr": [
+   2832
+  ],
+  "jp": "げっぷ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_00ea0",
+  "ptr": [
+   2576
+  ],
+  "jp": "牛肉などが感染源とされた大腸菌の^m正式名称は？",
+  "en": "",
+  "max": 46,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_00ed0",
+  "ptr": [
+   2836
+  ],
+  "jp": "腸管出血性大腸菌Ｏ１５７",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_00eec",
+  "ptr": [
+   2840
+  ],
+  "jp": "腸管出血性大腸菌Ｏ１７７",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_00f08",
+  "ptr": [
+   2844
+  ],
+  "jp": "腸管出血性大腸菌Ｏ７７７",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_00f24",
+  "ptr": [
+   2848
+  ],
+  "jp": "腸管出血性大腸菌Ｏ８０８",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_00f40",
+  "ptr": [
+   2580
+  ],
+  "jp": "人間が皮膚から感じた感覚を、^m神経細胞が脳へ伝えるスピードは^mどれくらいか？",
+  "en": "",
+  "max": 76,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_00f90",
+  "ptr": [
+   2852
+  ],
+  "jp": "時速４００キロ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_00fa0",
+  "ptr": [
+   2856
+  ],
+  "jp": "時速８０キロ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_00fb0",
+  "ptr": [
+   2860
+  ],
+  "jp": "時速２００キロ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_00fc0",
+  "ptr": [
+   2864
+  ],
+  "jp": "時速８００キロ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_00fd0",
+  "ptr": [
+   2584
+  ],
+  "jp": "病院内で医療器具等を通じて^m他の患者に感染する事を^mなんというか？",
+  "en": "",
+  "max": 66,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01014",
+  "ptr": [
+   2868
+  ],
+  "jp": "院内感染",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01020",
+  "ptr": [
+   2872
+  ],
+  "jp": "院内病",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01028",
+  "ptr": [
+   2876
+  ],
+  "jp": "ホスピタルシック",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_0103c",
+  "ptr": [
+   2880
+  ],
+  "jp": "ブッチシンドローム",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01050",
+  "ptr": [
+   2588
+  ],
+  "jp": "最近、健康食品としても流行っている^mプロポリスとは何から出来ているか？",
+  "en": "",
+  "max": 70,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01098",
+  "ptr": [
+   2884
+  ],
+  "jp": "樹液とミツバチの唾液の混ぜもの",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_010b8",
+  "ptr": [
+   2888
+  ],
+  "jp": "蜂蜜をこして生成したもの",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_010d4",
+  "ptr": [
+   2892
+  ],
+  "jp": "蜂の子を擦って蜂蜜と混ぜたもの",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_010f4",
+  "ptr": [
+   2896
+  ],
+  "jp": "ロイヤルゼリーの品質の良いもの",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01114",
+  "ptr": [
+   2592
+  ],
+  "jp": "薬の錠剤やカプセルに色をつけて^mいるのはなぜ？",
+  "en": "",
+  "max": 46,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01144",
+  "ptr": [
+   2900
+  ],
+  "jp": "誤飲を防ぐため",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01154",
+  "ptr": [
+   2904
+  ],
+  "jp": "医薬協会の規定",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01164",
+  "ptr": [
+   2908
+  ],
+  "jp": "製薬会社の規定",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01174",
+  "ptr": [
+   2912
+  ],
+  "jp": "子供が飲みやすいように",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_0118c",
+  "ptr": [
+   2596
+  ],
+  "jp": "トローチに穴が開いているのはなぜ？",
+  "en": "",
+  "max": 34,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_011b0",
+  "ptr": [
+   2916
+  ],
+  "jp": "窒息死を防ぐため",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_011c4",
+  "ptr": [
+   2920
+  ],
+  "jp": "昔は５円だったため",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_011d8",
+  "ptr": [
+   2924
+  ],
+  "jp": "笛として遊べるから",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_011ec",
+  "ptr": [
+   2928
+  ],
+  "jp": "経費節減のため",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_011fc",
+  "ptr": [
+   2600
+  ],
+  "jp": "中世ヨーロッパで、医者をかねていた^m職業といえば？",
+  "en": "",
+  "max": 50,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01230",
+  "ptr": [
+   2932
+  ],
+  "jp": "床屋",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01238",
+  "ptr": [
+   2936
+  ],
+  "jp": "教師",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01240",
+  "ptr": [
+   2940
+  ],
+  "jp": "酒屋",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01248",
+  "ptr": [
+   2944
+  ],
+  "jp": "占師",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01250",
+  "ptr": [
+   2604
+  ],
+  "jp": "仕事だけが人生と考える病気を^m医療用語にすると？",
+  "en": "",
+  "max": 48,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01284",
+  "ptr": [
+   2948
+  ],
+  "jp": "ワーカホリック",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01294",
+  "ptr": [
+   2952
+  ],
+  "jp": "ワーカマリック",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_012a4",
+  "ptr": [
+   2956
+  ],
+  "jp": "ワーカマジック",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_012b4",
+  "ptr": [
+   2960
+  ],
+  "jp": "ワーカリュックサック",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_012cc",
+  "ptr": [
+   2608
+  ],
+  "jp": "大気中に飛び散っている花粉を^m吸い込んだ為、鼻炎やくしゃみ等を^m引き起こす病名は？",
+  "en": "",
+  "max": 82,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01320",
+  "ptr": [
+   2964
+  ],
+  "jp": "花粉症",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01328",
+  "ptr": [
+   2968
+  ],
+  "jp": "花粉病",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01330",
+  "ptr": [
+   2972
+  ],
+  "jp": "フラワーシンドローム",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01348",
+  "ptr": [
+   2976
+  ],
+  "jp": "花粉症候群",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01354",
+  "ptr": [
+   2612
+  ],
+  "jp": "動物と触れ合うことにより^m肉体的・精神的治癒を高める医療法を^mなんというか？",
+  "en": "",
+  "max": 76,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_013a4",
+  "ptr": [
+   2980
+  ],
+  "jp": "アニマルセラピー",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_013b8",
+  "ptr": [
+   2984
+  ],
+  "jp": "アニマルヒーリング",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_013cc",
+  "ptr": [
+   2988
+  ],
+  "jp": "アニマルフレンド",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_013e0",
+  "ptr": [
+   2992
+  ],
+  "jp": "ホットアニマル",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_013f0",
+  "ptr": [
+   2616
+  ],
+  "jp": "人間の睡眠には浅い睡眠と深い睡眠が^mあるが、深い睡眠のことを何という？",
+  "en": "",
+  "max": 70,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01438",
+  "ptr": [
+   2996
+  ],
+  "jp": "ノンレム睡眠",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01448",
+  "ptr": [
+   3000
+  ],
+  "jp": "レム睡眠",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01454",
+  "ptr": [
+   3004
+  ],
+  "jp": "ベム睡眠",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01460",
+  "ptr": [
+   3008
+  ],
+  "jp": "ノンベム睡眠",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01470",
+  "ptr": [
+   2620
+  ],
+  "jp": "大衆薬を別名でいうと？",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01488",
+  "ptr": [
+   3012
+  ],
+  "jp": "一般用医薬品",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01498",
+  "ptr": [
+   3016
+  ],
+  "jp": "一般用薬品",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_014a4",
+  "ptr": [
+   3020
+  ],
+  "jp": "一般用ワクチン",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_014b4",
+  "ptr": [
+   3024
+  ],
+  "jp": "一般用薬物品",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_014c4",
+  "ptr": [
+   2624
+  ],
+  "jp": "手術の前に痛覚神経を麻痺させ、^m無痛状態にする薬品は？",
+  "en": "",
+  "max": 54,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_014fc",
+  "ptr": [
+   3028
+  ],
+  "jp": "麻酔薬",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01504",
+  "ptr": [
+   3032
+  ],
+  "jp": "麻痺薬",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_0150c",
+  "ptr": [
+   3036
+  ],
+  "jp": "無痛薬",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01514",
+  "ptr": [
+   3040
+  ],
+  "jp": "ヤバイメディスン",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01528",
+  "ptr": [
+   2628
+  ],
+  "jp": "『トランキライザー』とは^mどんな薬品？",
+  "en": "",
+  "max": 38,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01550",
+  "ptr": [
+   3044
+  ],
+  "jp": "精神安定剤",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_0155c",
+  "ptr": [
+   3048
+  ],
+  "jp": "精神昂揚剤",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01568",
+  "ptr": [
+   3052
+  ],
+  "jp": "興奮剤",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01570",
+  "ptr": [
+   3056
+  ],
+  "jp": "睡眠薬",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01578",
+  "ptr": [
+   2632
+  ],
+  "jp": "近年発見された悪性インフルエンザの^m名称は？",
+  "en": "",
+  "max": 44,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_015a8",
+  "ptr": [
+   3060
+  ],
+  "jp": "香港Ａ型",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_015b4",
+  "ptr": [
+   3064
+  ],
+  "jp": "中国Ａ型",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_015c0",
+  "ptr": [
+   3068
+  ],
+  "jp": "日本Ａ型",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_015cc",
+  "ptr": [
+   3072
+  ],
+  "jp": "韓国Ａ型",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_015d8",
+  "ptr": [
+   2636
+  ],
+  "jp": "アルコール・タバコ・薬物など^m物質摂取がやめられない病気を^mなんという？",
+  "en": "",
+  "max": 72,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01624",
+  "ptr": [
+   3076
+  ],
+  "jp": "依存症",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_0162c",
+  "ptr": [
+   3080
+  ],
+  "jp": "依存菌",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01634",
+  "ptr": [
+   3084
+  ],
+  "jp": "依存障害",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01640",
+  "ptr": [
+   3088
+  ],
+  "jp": "依存僻",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01648",
+  "ptr": [
+   2640
+  ],
+  "jp": "『乳幼児突然死症候群』を指す略称は^m次の内どれ？",
+  "en": "",
+  "max": 48,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_0167c",
+  "ptr": [
+   3092
+  ],
+  "jp": "ＳＩＤＳ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01688",
+  "ptr": [
+   3096
+  ],
+  "jp": "ＡＩＤＳ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01694",
+  "ptr": [
+   3100
+  ],
+  "jp": "ＳＤＩ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_0169c",
+  "ptr": [
+   3104
+  ],
+  "jp": "ＳＡＤＩ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_016a8",
+  "ptr": [
+   2644,
+   2648
+  ],
+  "jp": "和名『黒死病』と呼ばれる^m病気はどれ？",
+  "en": "",
+  "max": 38,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_016d0",
+  "ptr": [
+   3108,
+   3124
+  ],
+  "jp": "ペスト",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_016d8",
+  "ptr": [
+   3112,
+   3128
+  ],
+  "jp": "マラリア",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_016e4",
+  "ptr": [
+   3116,
+   3132
+  ],
+  "jp": "チフス",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_016ec",
+  "ptr": [
+   3120,
+   3136
+  ],
+  "jp": "Ｑ熱リケッチア",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_016fc",
+  "ptr": [
+   2652
+  ],
+  "jp": "ある生き物が媒介することによって^m発生する熱帯病「マラリア」。^mその元凶となる生き物はどれ？",
+  "en": "",
+  "max": 92,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_0175c",
+  "ptr": [
+   3140
+  ],
+  "jp": "蚊",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01760",
+  "ptr": [
+   3144
+  ],
+  "jp": "蝿",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01764",
+  "ptr": [
+   3148
+  ],
+  "jp": "鼠",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01768",
+  "ptr": [
+   3152
+  ],
+  "jp": "犬",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_0176c",
+  "ptr": [
+   2656
+  ],
+  "jp": "災害・犯罪などのショック後に^m現れる、強烈な精神的後遺症のことを^m何という？",
+  "en": "",
+  "max": 76,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_017bc",
+  "ptr": [
+   3156
+  ],
+  "jp": "ＰＴＳＤ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_017c8",
+  "ptr": [
+   3160
+  ],
+  "jp": "ＡＩＤＳ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_017d4",
+  "ptr": [
+   3164
+  ],
+  "jp": "ＮＥＷＳ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_017e0",
+  "ptr": [
+   3168
+  ],
+  "jp": "ＴＣＧＡ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_017ec",
+  "ptr": [
+   2660
+  ],
+  "jp": "やけどをしたときに、通常まず行う^mべきなのは？",
+  "en": "",
+  "max": 46,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_0181c",
+  "ptr": [
+   3172
+  ],
+  "jp": "患部を冷やす",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_0182c",
+  "ptr": [
+   3176
+  ],
+  "jp": "油を塗る",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01838",
+  "ptr": [
+   3180
+  ],
+  "jp": "包帯を巻く",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01844",
+  "ptr": [
+   3184
+  ],
+  "jp": "長ネギを尻に刺す",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01858",
+  "ptr": [
+   2664
+  ],
+  "jp": "動脈硬化の原因といわれるのはどれ？",
+  "en": "",
+  "max": 34,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_0187c",
+  "ptr": [
+   3188
+  ],
+  "jp": "コレステロール",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_0188c",
+  "ptr": [
+   3192
+  ],
+  "jp": "テトロドトキシン",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_018a0",
+  "ptr": [
+   3196
+  ],
+  "jp": "ノルアドレナリン",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_018b4",
+  "ptr": [
+   3200
+  ],
+  "jp": "グアニン",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_018c0",
+  "ptr": [
+   2668
+  ],
+  "jp": "ごま油やマッサージなどで知られる^mインド古来の医学を何という？",
+  "en": "",
+  "max": 62,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01900",
+  "ptr": [
+   3204
+  ],
+  "jp": "アーユルヴェーダ",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01914",
+  "ptr": [
+   3208
+  ],
+  "jp": "サーターアンダギー",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01928",
+  "ptr": [
+   3212
+  ],
+  "jp": "スケヴェニンゲン",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_0193c",
+  "ptr": [
+   3216
+  ],
+  "jp": "スリジャワルダナプラコツテ",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01958",
+  "ptr": [
+   2672
+  ],
+  "jp": "消化器のレントゲンを撮るときに飲む^m白い液体を何という？",
+  "en": "",
+  "max": 56,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01994",
+  "ptr": [
+   3220
+  ],
+  "jp": "バリウム",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_019a0",
+  "ptr": [
+   3224
+  ],
+  "jp": "ベリリウム",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_019ac",
+  "ptr": [
+   3228
+  ],
+  "jp": "バリバリウム",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_019bc",
+  "ptr": [
+   3232
+  ],
+  "jp": "スペシウム",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_019c8",
+  "ptr": [
+   2676
+  ],
+  "jp": "アメリカにある、世界最高峰とされる^m伝染病研究施設の略称は？",
+  "en": "",
+  "max": 60,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01a08",
+  "ptr": [
+   3236
+  ],
+  "jp": "ＣＤＣ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01a10",
+  "ptr": [
+   3240
+  ],
+  "jp": "ＤＤＴ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01a18",
+  "ptr": [
+   3244
+  ],
+  "jp": "ＷＷＷＡ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01a24",
+  "ptr": [
+   3248
+  ],
+  "jp": "ＬＬＰＷ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01a30",
+  "ptr": [
+   2680
+  ],
+  "jp": "伝染病や寄生虫の蔓延を防ぐために^m空港、港などで行われる検査を^m何という？",
+  "en": "",
+  "max": 74,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01a7c",
+  "ptr": [
+   3252
+  ],
+  "jp": "検疫",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01a84",
+  "ptr": [
+   3256
+  ],
+  "jp": "免疫",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01a8c",
+  "ptr": [
+   3260
+  ],
+  "jp": "使役",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01a94",
+  "ptr": [
+   3264
+  ],
+  "jp": "無人駅",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01a9c",
+  "ptr": [
+   2684
+  ],
+  "jp": "根絶されたとされる病気はどれ？",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01abc",
+  "ptr": [
+   3268
+  ],
+  "jp": "天然痘",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01ac4",
+  "ptr": [
+   3272
+  ],
+  "jp": "結核",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01acc",
+  "ptr": [
+   3276
+  ],
+  "jp": "ハンセン氏病",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01adc",
+  "ptr": [
+   3280
+  ],
+  "jp": "水疱瘡",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01ae4",
+  "ptr": [
+   2688
+  ],
+  "jp": "アフリカの風土病『眠り病』を^m媒介する生き物はどれ？",
+  "en": "",
+  "max": 52,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01b1c",
+  "ptr": [
+   3284
+  ],
+  "jp": "ツェツェバエ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01b2c",
+  "ptr": [
+   3288
+  ],
+  "jp": "ホエザル",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01b38",
+  "ptr": [
+   3292
+  ],
+  "jp": "ドクガニ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01b44",
+  "ptr": [
+   3296
+  ],
+  "jp": "シロクログマ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01b54",
+  "ptr": [
+   2692
+  ],
+  "jp": "消化器内のガスが口から出る^m『おくび』とは何のこと？",
+  "en": "",
+  "max": 52,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01b8c",
+  "ptr": [
+   3300
+  ],
+  "jp": "げっぷ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01b94",
+  "ptr": [
+   3304
+  ],
+  "jp": "しゃっくり",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01ba0",
+  "ptr": [
+   3308
+  ],
+  "jp": "くしゃみ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01bac",
+  "ptr": [
+   3312
+  ],
+  "jp": "せき",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01bb4",
+  "ptr": [
+   2696
+  ],
+  "jp": "『へそ』はなぜある？",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01bcc",
+  "ptr": [
+   3316
+  ],
+  "jp": "母親とつながっていた跡",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01be4",
+  "ptr": [
+   3320
+  ],
+  "jp": "腸の中間地点",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01bf4",
+  "ptr": [
+   3324
+  ],
+  "jp": "ここから呼吸できる",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01c08",
+  "ptr": [
+   3328
+  ],
+  "jp": "ここから子供が産まれる",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01c20",
+  "ptr": [
+   2700
+  ],
+  "jp": "この中で精神的ストレスに対して^m敏感に反応する臓器は？",
+  "en": "",
+  "max": 54,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01c58",
+  "ptr": [
+   3332
+  ],
+  "jp": "胃",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01c5c",
+  "ptr": [
+   3336
+  ],
+  "jp": "肝臓",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01c64",
+  "ptr": [
+   3340
+  ],
+  "jp": "胆嚢",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01c6c",
+  "ptr": [
+   3344
+  ],
+  "jp": "盲腸",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01c74",
+  "ptr": [
+   2704
+  ],
+  "jp": "乳児に授乳した後、しなくてはならな^mいことは？",
+  "en": "",
+  "max": 46,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01ca4",
+  "ptr": [
+   3348
+  ],
+  "jp": "げっぷをさせる",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01cb4",
+  "ptr": [
+   3352
+  ],
+  "jp": "風呂に入れる",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01cc4",
+  "ptr": [
+   3356
+  ],
+  "jp": "おむつを換える",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01cd4",
+  "ptr": [
+   3360
+  ],
+  "jp": "つわりに備える",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01ce4",
+  "ptr": [
+   2708
+  ],
+  "jp": "『ＳＴＤ』という略称の病名を^m日本語にすると？",
+  "en": "",
+  "max": 46,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01d14",
+  "ptr": [
+   3364
+  ],
+  "jp": "性感染症",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01d20",
+  "ptr": [
+   3368
+  ],
+  "jp": "感染症",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01d28",
+  "ptr": [
+   3372
+  ],
+  "jp": "性重病",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01d30",
+  "ptr": [
+   3376
+  ],
+  "jp": "性疲労症",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01d3c",
+  "ptr": [
+   2712
+  ],
+  "jp": "『分析心理学』を提唱した人物は？",
+  "en": "",
+  "max": 32,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01d60",
+  "ptr": [
+   3380
+  ],
+  "jp": "ユング",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01d68",
+  "ptr": [
+   3384
+  ],
+  "jp": "ユンユン",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01d74",
+  "ptr": [
+   3388
+  ],
+  "jp": "ユンリー",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01d80",
+  "ptr": [
+   3392
+  ],
+  "jp": "ユンミン",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01d8c",
+  "ptr": [
+   2716
+  ],
+  "jp": "発熱と同時に体中に赤い斑点が無数に^m出来る病名は？",
+  "en": "",
+  "max": 50,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01dc0",
+  "ptr": [
+   3396
+  ],
+  "jp": "風疹",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01dc8",
+  "ptr": [
+   3400
+  ],
+  "jp": "風病",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01dd0",
+  "ptr": [
+   3404
+  ],
+  "jp": "赤風",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01dd8",
+  "ptr": [
+   3408
+  ],
+  "jp": "風熱",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01de0",
+  "ptr": [
+   2720
+  ],
+  "jp": "フグ中毒の原因である毒素の名前は？",
+  "en": "",
+  "max": 34,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01e04",
+  "ptr": [
+   3412
+  ],
+  "jp": "テトロドトキシン",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01e18",
+  "ptr": [
+   3416
+  ],
+  "jp": "テトロトコロテン",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01e2c",
+  "ptr": [
+   3420
+  ],
+  "jp": "テトロテトラ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01e3c",
+  "ptr": [
+   3424
+  ],
+  "jp": "テトロトロトロン",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01e50",
+  "ptr": [
+   2724
+  ],
+  "jp": "どんなささいな事でも敏感に^m反応しすぎてしまう症状をなんと^mいうか？",
+  "en": "",
+  "max": 68,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01e98",
+  "ptr": [
+   3428
+  ],
+  "jp": "過敏症",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01ea0",
+  "ptr": [
+   3432
+  ],
+  "jp": "土瓶症",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01ea8",
+  "ptr": [
+   3436
+  ],
+  "jp": "過激症",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01eb0",
+  "ptr": [
+   3440
+  ],
+  "jp": "機敏症",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01eb8",
+  "ptr": [
+   2728
+  ],
+  "jp": "今まで全力投球で仕事をしていた^m人間が突如、意欲を失う病気をなんと^mいう？",
+  "en": "",
+  "max": 74,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01f04",
+  "ptr": [
+   3444
+  ],
+  "jp": "燃えつき症候群",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01f14",
+  "ptr": [
+   3448
+  ],
+  "jp": "鎮火症候群",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01f20",
+  "ptr": [
+   3452
+  ],
+  "jp": "ヤーメタ症候群",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01f30",
+  "ptr": [
+   3456
+  ],
+  "jp": "投げ捨て症候群",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01f40",
+  "ptr": [
+   2732,
+   2776
+  ],
+  "jp": "母子関係が濃厚で、精神的成長が^mストップした青年をなんというか？",
+  "en": "",
+  "max": 64,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01f84",
+  "ptr": [
+   3460
+  ],
+  "jp": "青い鳥症候群",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01f94",
+  "ptr": [
+   3464
+  ],
+  "jp": "赤い鳥症候群",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01fa4",
+  "ptr": [
+   3468
+  ],
+  "jp": "アホウドリ症候群",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01fb8",
+  "ptr": [
+   3472
+  ],
+  "jp": "ママ症候群",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01fc4",
+  "ptr": [
+   2736,
+   2780
+  ],
+  "jp": "ギリシャ語で『ヒステリー』とは^mどんな意味を指す言葉？",
+  "en": "",
+  "max": 54,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_01ffc",
+  "ptr": [
+   3476
+  ],
+  "jp": "子宮",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_02004",
+  "ptr": [
+   3480
+  ],
+  "jp": "心臓",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_0200c",
+  "ptr": [
+   3484
+  ],
+  "jp": "お尻",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_02014",
+  "ptr": [
+   3488
+  ],
+  "jp": "盲腸",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_0201c",
+  "ptr": [
+   2740,
+   2784
+  ],
+  "jp": "丸山ワクチンとは、何の治療薬？",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_0203c",
+  "ptr": [
+   3492
+  ],
+  "jp": "癌",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_02040",
+  "ptr": [
+   3496
+  ],
+  "jp": "水虫",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_02048",
+  "ptr": [
+   3500
+  ],
+  "jp": "リンゴ病",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_02054",
+  "ptr": [
+   3504
+  ],
+  "jp": "風邪",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_0205c",
+  "ptr": [
+   2744,
+   2788
+  ],
+  "jp": "手術で切開する時に使用する器具は？",
+  "en": "",
+  "max": 34,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_02080",
+  "ptr": [
+   3508
+  ],
+  "jp": "メス",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_02088",
+  "ptr": [
+   3512
+  ],
+  "jp": "オス",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_02090",
+  "ptr": [
+   3516
+  ],
+  "jp": "包丁",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_02098",
+  "ptr": [
+   3520
+  ],
+  "jp": "チェーンソー",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_020a8",
+  "ptr": [
+   2748,
+   2792
+  ],
+  "jp": "手術で切開した患部を接合する^m一般的な方法は？",
+  "en": "",
+  "max": 46,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_020d8",
+  "ptr": [
+   3524
+  ],
+  "jp": "医療用の針と糸で縫合",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_020f0",
+  "ptr": [
+   3528
+  ],
+  "jp": "医療用はんだごてで溶接",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_02108",
+  "ptr": [
+   3532
+  ],
+  "jp": "包帯でぐるぐる巻にして固定",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_02124",
+  "ptr": [
+   3536
+  ],
+  "jp": "根性で強引にくっつける",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_0213c",
+  "ptr": [
+   2752,
+   2796
+  ],
+  "jp": "すり傷ときり傷、どちらの傷が先に^m止血する？",
+  "en": "",
+  "max": 44,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_0216c",
+  "ptr": [
+   3540
+  ],
+  "jp": "すり傷",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_02174",
+  "ptr": [
+   3544
+  ],
+  "jp": "きり傷",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_0217c",
+  "ptr": [
+   3548
+  ],
+  "jp": "両方",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_02184",
+  "ptr": [
+   3552
+  ],
+  "jp": "どっちも血が流れたまま",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_0219c",
+  "ptr": [
+   2756,
+   2800
+  ],
+  "jp": "夢を手がかりとして深層の自我を^m明らかにする精神分析の方法とは？",
+  "en": "",
+  "max": 64,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_021e0",
+  "ptr": [
+   3556
+  ],
+  "jp": "夢判断",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_021e8",
+  "ptr": [
+   3560
+  ],
+  "jp": "寝言判断",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_021f4",
+  "ptr": [
+   3564
+  ],
+  "jp": "いびき判断",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_02200",
+  "ptr": [
+   3568
+  ],
+  "jp": "歯ぎしり判断",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_02210",
+  "ptr": [
+   2760,
+   2804
+  ],
+  "jp": "心理療法を英語でいうとなんという？",
+  "en": "",
+  "max": 34,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_02234",
+  "ptr": [
+   3572
+  ],
+  "jp": "サイコ・セラピー",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_02248",
+  "ptr": [
+   3576
+  ],
+  "jp": "マインド・セラピー",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_0225c",
+  "ptr": [
+   3580
+  ],
+  "jp": "ハート・セラピー",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_02270",
+  "ptr": [
+   3584
+  ],
+  "jp": "サイコロ・セラピー",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_02284",
+  "ptr": [
+   2764,
+   2808
+  ],
+  "jp": "インフルエンザのワクチンを作るのに^m使用される原料は？",
+  "en": "",
+  "max": 54,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_022bc",
+  "ptr": [
+   3588
+  ],
+  "jp": "ニワトリの卵",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_022cc",
+  "ptr": [
+   3592
+  ],
+  "jp": "ニワトリの肉",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_022dc",
+  "ptr": [
+   3596
+  ],
+  "jp": "蛇の皮",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_022e4",
+  "ptr": [
+   3600
+  ],
+  "jp": "猫のしっぽ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_022f0",
+  "ptr": [
+   2768,
+   2772,
+   2812
+  ],
+  "jp": "盲腸は体のどの位置にある？",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_0230c",
+  "ptr": [
+   3604
+  ],
+  "jp": "右下腹部",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_02318",
+  "ptr": [
+   3608
+  ],
+  "jp": "胸部",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_02320",
+  "ptr": [
+   3612
+  ],
+  "jp": "下腹部中央",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_0232c",
+  "ptr": [
+   3616
+  ],
+  "jp": "左下腹部",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_02338",
+  "ptr": [
+   2816
+  ],
+  "jp": "乳歯が抜けると次に生えてくる歯は？",
+  "en": "",
+  "max": 34,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_0235c",
+  "ptr": [
+   3620
+  ],
+  "jp": "永久歯",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_02364",
+  "ptr": [
+   3624
+  ],
+  "jp": "頑丈歯",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_0236c",
+  "ptr": [
+   3628
+  ],
+  "jp": "成人歯",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38995_02374",
+  "ptr": [
+   3632
+  ],
+  "jp": "牙",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ }
+]

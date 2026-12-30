@@ -1,0 +1,2891 @@
+[
+ {
+  "id": "s59438_008f8",
+  "ptr": [
+   2308
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s59438_00b24",
+  "ptr": [
+   2816
+  ],
+  "jp": "しずく",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_00b40",
+  "ptr": [
+   2868
+  ],
+  "jp": "ご主人様のいう通りです！^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_00b70",
+  "ptr": [
+   2916
+  ],
+  "jp": "苦しいことや辛いことばかりではなく、^m",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_00bac",
+  "ptr": [
+   2976
+  ],
+  "jp": "もっと楽しいことを探して下さい。^S^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_00c64",
+  "ptr": [
+   3160
+  ],
+  "jp": "だいじょうぶ、^Cffff00滝沢^C808080様ならできます！^m",
+  "en": "",
+  "max": 52,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_00cb0",
+  "ptr": [
+   3236
+  ],
+  "jp": "人生あきらめるなんて、^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_00ce0",
+  "ptr": [
+   3284
+  ],
+  "jp": "悲しいことおっしゃらないでください！^L",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_00d60",
+  "ptr": [
+   3388
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_00d7c",
+  "ptr": [
+   3440
+  ],
+  "jp": "^Cffff00しずく^C808080…^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_00edc",
+  "ptr": [
+   3768
+  ],
+  "jp": "しずく",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_00ef8",
+  "ptr": [
+   3820
+  ],
+  "jp": "そうでしょう、ご主人様…？^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_00f80",
+  "ptr": [
+   3932
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_00f9c",
+  "ptr": [
+   3984
+  ],
+  "jp": "ああ…！^L",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0135c",
+  "ptr": [
+   4920
+  ],
+  "jp": "滝沢",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_01378",
+  "ptr": [
+   4972
+  ],
+  "jp": "どうやら、お前のそばには、^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_013ac",
+  "ptr": [
+   5024
+  ],
+  "jp": "退屈知らずのヤツらが^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_013d8",
+  "ptr": [
+   5068
+  ],
+  "jp": "そろってるようだな。^M",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_01764",
+  "ptr": [
+   5976
+  ],
+  "jp": "…ま、いいだろ。^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0178c",
+  "ptr": [
+   6016
+  ],
+  "jp": "オレも、お前らに感化されてやるよ^L",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_01808",
+  "ptr": [
+   6116
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_01824",
+  "ptr": [
+   6168
+  ],
+  "jp": "その言葉、忘れんなよ^L",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_01b2c",
+  "ptr": [
+   6920
+  ],
+  "jp": "滝沢",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_01b48",
+  "ptr": [
+   6972
+  ],
+  "jp": "バーカ！^m",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_01b68",
+  "ptr": [
+   7004
+  ],
+  "jp": "お前とは、頭のできが違うんだよ^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_01be4",
+  "ptr": [
+   7104
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_01c00",
+  "ptr": [
+   7156
+  ],
+  "jp": "いったな、コイツ～！^L",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_01ebc",
+  "ptr": [
+   7832
+  ],
+  "jp": "しずく",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_01ed8",
+  "ptr": [
+   7884
+  ],
+  "jp": "あ、あの…^C00ffff；^C808080^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_01f0c",
+  "ptr": [
+   7936
+  ],
+  "jp": "いつまでもここにいても仕方ないですし、^m",
+  "en": "",
+  "max": 40,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_01f4c",
+  "ptr": [
+   8000
+  ],
+  "jp": "そろそろ戻りませんか…？^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_02288",
+  "ptr": [
+   8804
+  ],
+  "jp": "滝沢",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_022a4",
+  "ptr": [
+   8856
+  ],
+  "jp": "……そうだな^L",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_02b78",
+  "ptr": [
+   11148
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s59438_02d9c",
+  "ptr": [
+   11664
+  ],
+  "jp": "そして、平和な学園生活が戻ってきた。^m",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_02dd8",
+  "ptr": [
+   11724
+  ],
+  "jp": "生徒会長・^Cffff00香林聖悟^C808080は、^m",
+  "en": "",
+  "max": 40,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_02e18",
+  "ptr": [
+   11788
+  ],
+  "jp": "約束通り、あの日以来姿を消した。^S^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_02e54",
+  "ptr": [
+   11848
+  ],
+  "jp": "なんと『アメリカ留学』のためだという^L",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_02fc0",
+  "ptr": [
+   12212
+  ],
+  "jp": "聞くところによると、^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_02fec",
+  "ptr": [
+   12256
+  ],
+  "jp": "アメリカの大学との交換留学で、^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_03024",
+  "ptr": [
+   12312
+  ],
+  "jp": "ずっと以前から決まっていたらしい^L",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_03108",
+  "ptr": [
+   12540
+  ],
+  "jp": "……つまり、^m",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0312c",
+  "ptr": [
+   12576
+  ],
+  "jp": "^N01との勝負に^m",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_03154",
+  "ptr": [
+   12616
+  ],
+  "jp": "勝とうが負けようが、^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_03180",
+  "ptr": [
+   12660
+  ],
+  "jp": "^Cffff00聖悟^C808080は学園を去るはずだった、^m",
+  "en": "",
+  "max": 46,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_031c4",
+  "ptr": [
+   12728
+  ],
+  "jp": "…ということだ。^M",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_031ec",
+  "ptr": [
+   12768
+  ],
+  "jp": "万が一負けても、^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_03214",
+  "ptr": [
+   12808
+  ],
+  "jp": "痛くもかゆくもないではないか。^M",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0324c",
+  "ptr": [
+   12864
+  ],
+  "jp": "見事に騙された^N01は、^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0327c",
+  "ptr": [
+   12912
+  ],
+  "jp": "しばらく立ち直れなかった^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_033f4",
+  "ptr": [
+   13288
+  ],
+  "jp": "むしろ、全員が驚いたのは、^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_03428",
+  "ptr": [
+   13340
+  ],
+  "jp": "中辻と^Cffff00やよい^C808080の一件だった。^S^m",
+  "en": "",
+  "max": 46,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0346c",
+  "ptr": [
+   13408
+  ],
+  "jp": "どうやら、後任が決まり次第、^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_034a0",
+  "ptr": [
+   13460
+  ],
+  "jp": "^Cffff00やよい^C808080は退職するつもりのようだ。^m",
+  "en": "",
+  "max": 50,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_034e8",
+  "ptr": [
+   13532
+  ],
+  "jp": "結婚の準備のために……^L",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_036d4",
+  "ptr": [
+   14024
+  ],
+  "jp": "……やがては、^m",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_036fc",
+  "ptr": [
+   14064
+  ],
+  "jp": "新しい生徒会も発足するのだろう^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_037f0",
+  "ptr": [
+   14308
+  ],
+  "jp": "しかし、さし当たっては、^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_03820",
+  "ptr": [
+   14356
+  ],
+  "jp": "^N01には関係のないことだ^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_03bf8",
+  "ptr": [
+   15364
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s59438_03e24",
+  "ptr": [
+   15872
+  ],
+  "jp": "生稲",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_03e40",
+  "ptr": [
+   15924
+  ],
+  "jp": "よお、一緒に帰ろうぜえっ！^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_03fa0",
+  "ptr": [
+   16308
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s59438_041c4",
+  "ptr": [
+   16824
+  ],
+  "jp": "^Cffff00生稲^C808080は相変わらずだ。^m",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_04200",
+  "ptr": [
+   16884
+  ],
+  "jp": "あれだけのことをしたにも関わらず、^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0423c",
+  "ptr": [
+   16944
+  ],
+  "jp": "まったく悪びれる様子もない。^S^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_04274",
+  "ptr": [
+   17000
+  ],
+  "jp": "怒っている方がバカバカしく^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_042a8",
+  "ptr": [
+   17052
+  ],
+  "jp": "思えてくる。^m",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_042cc",
+  "ptr": [
+   17088
+  ],
+  "jp": "あきれた性格というべきか、^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_04300",
+  "ptr": [
+   17140
+  ],
+  "jp": "得な性格というべきか…^L",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_04448",
+  "ptr": [
+   17492
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s59438_04674",
+  "ptr": [
+   18000
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_04690",
+  "ptr": [
+   18052
+  ],
+  "jp": "ああ、悪いな。^m",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_046b8",
+  "ptr": [
+   18092
+  ],
+  "jp": "今日はダメなんだ。^S^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_046e4",
+  "ptr": [
+   18136
+  ],
+  "jp": "^Cffff00しずく^C808080と待ち合わせて、^m",
+  "en": "",
+  "max": 40,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_04724",
+  "ptr": [
+   18200
+  ],
+  "jp": "買い物につき合ってやんなきゃ^L",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_049e8",
+  "ptr": [
+   18884
+  ],
+  "jp": "生稲",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_04a04",
+  "ptr": [
+   18936
+  ],
+  "jp": "^Cffff00しずく^C808080ちゃんと？^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_04a3c",
+  "ptr": [
+   18992
+  ],
+  "jp": "お前ら、マジで怪しいなあ。本当は^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_04a74",
+  "ptr": [
+   19048
+  ],
+  "jp": "禁断の間柄ってヤツじゃないのか？^L",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_04af0",
+  "ptr": [
+   19148
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_04b0c",
+  "ptr": [
+   19200
+  ],
+  "jp": "さあな、想像にお任せするよ^Cff70ff♥^C808080^L",
+  "en": "",
+  "max": 46,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_04c90",
+  "ptr": [
+   19564
+  ],
+  "jp": "生稲",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_04cac",
+  "ptr": [
+   19616
+  ],
+  "jp": "…お、おい⁉^m",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_04cd0",
+  "ptr": [
+   19652
+  ],
+  "jp": "ウソだろ、おいっ！^L",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0537c",
+  "ptr": [
+   21392
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s59438_055a0",
+  "ptr": [
+   21908
+  ],
+  "jp": "正門前では、^m",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_055c4",
+  "ptr": [
+   21944
+  ],
+  "jp": "すでに^Cffff00しずく^C808080が待っていた。^m",
+  "en": "",
+  "max": 44,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_05608",
+  "ptr": [
+   22012
+  ],
+  "jp": "駆け寄ってくる^N01を見つけ、^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0563c",
+  "ptr": [
+   22064
+  ],
+  "jp": "笑顔になる^L",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_05a9c",
+  "ptr": [
+   23208
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s59438_05cc8",
+  "ptr": [
+   23716
+  ],
+  "jp": "しずく",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_05ce4",
+  "ptr": [
+   23768
+  ],
+  "jp": "ご主人様！^L",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_05d4c",
+  "ptr": [
+   23848
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_05d68",
+  "ptr": [
+   23900
+  ],
+  "jp": "おう、早いな。^m",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_05d90",
+  "ptr": [
+   23940
+  ],
+  "jp": "待ったか？^L",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_05ee4",
+  "ptr": [
+   24256
+  ],
+  "jp": "しずく",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_05f00",
+  "ptr": [
+   24308
+  ],
+  "jp": "いいえ！^S^m",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_05fa0",
+  "ptr": [
+   24468
+  ],
+  "jp": "それより今日はスーパー『ぱんどら』で^m",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_05fdc",
+  "ptr": [
+   24528
+  ],
+  "jp": "大根とお味噌とトイレットペーパーが、^m",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_06018",
+  "ptr": [
+   24588
+  ],
+  "jp": "安売りなんです。^S^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_060c0",
+  "ptr": [
+   24756
+  ],
+  "jp": "参りましょうか^L",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0612c",
+  "ptr": [
+   24840
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_06148",
+  "ptr": [
+   24892
+  ],
+  "jp": "^Cffff00しずく^C808080…^C00ffff◇^C808080^m",
+  "en": "",
+  "max": 44,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0618c",
+  "ptr": [
+   24960
+  ],
+  "jp": "…あのな、オレが買い物っていったのは、^m",
+  "en": "",
+  "max": 40,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_061cc",
+  "ptr": [
+   25024
+  ],
+  "jp": "そういう意味じゃねえよ。^S^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_06200",
+  "ptr": [
+   25076
+  ],
+  "jp": "お前も女の子なんだし、^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_06230",
+  "ptr": [
+   25124
+  ],
+  "jp": "服とかアクセサリーとかさ^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_06390",
+  "ptr": [
+   25452
+  ],
+  "jp": "しずく",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_063ac",
+  "ptr": [
+   25504
+  ],
+  "jp": "ダメです。^m",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_063d0",
+  "ptr": [
+   25540
+  ],
+  "jp": "家のトイレットペーパーが、^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_06404",
+  "ptr": [
+   25592
+  ],
+  "jp": "もうすぐ切れそうなんです。^S^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_064b4",
+  "ptr": [
+   25768
+  ],
+  "jp": "それから階段の電球も、^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_064e4",
+  "ptr": [
+   25816
+  ],
+  "jp": "そろそろ取り替え時ですしね^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0656c",
+  "ptr": [
+   25928
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_06588",
+  "ptr": [
+   25980
+  ],
+  "jp": "^Cffff00しずく^C808080…お前、オバサンみたいだ^C00ffff◇^C808080^L",
+  "en": "",
+  "max": 66,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_06904",
+  "ptr": [
+   26848
+  ],
+  "jp": "しずく",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_06920",
+  "ptr": [
+   26900
+  ],
+  "jp": "そういうこと、いうんですかあ⁉^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_06a84",
+  "ptr": [
+   27288
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s59438_06ca8",
+  "ptr": [
+   27804
+  ],
+  "jp": "その指が奇妙な形を作る。^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_06cd8",
+  "ptr": [
+   27852
+  ],
+  "jp": "^N01はギクッとした。^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_06d04",
+  "ptr": [
+   27896
+  ],
+  "jp": "これは、もしや…？^L",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_07084",
+  "ptr": [
+   28816
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s59438_072b0",
+  "ptr": [
+   29324
+  ],
+  "jp": "しずく",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_072cc",
+  "ptr": [
+   29376
+  ],
+  "jp": "オン・マケイシバラヤ・ソワカ…^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_07460",
+  "ptr": [
+   29756
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0747c",
+  "ptr": [
+   29808
+  ],
+  "jp": "わあっ、^Cffff00しずく^C808080ゴメン！^m",
+  "en": "",
+  "max": 40,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_074bc",
+  "ptr": [
+   29872
+  ],
+  "jp": "オレが悪かったから、それだけはっ^C00ffff；^C808080^L",
+  "en": "",
+  "max": 52,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_075a4",
+  "ptr": [
+   30080
+  ],
+  "jp": "しずく",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_075c0",
+  "ptr": [
+   30132
+  ],
+  "jp": "もう遅いです！　『風塵』‼^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_07a08",
+  "ptr": [
+   31252
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s59438_07c34",
+  "ptr": [
+   31760
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_07c50",
+  "ptr": [
+   31812
+  ],
+  "jp": "わーーーーーーーーーっ‼^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_08014",
+  "ptr": [
+   32808
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s59438_08238",
+  "ptr": [
+   33324
+  ],
+  "jp": "こんな風にして、^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_08260",
+  "ptr": [
+   33364
+  ],
+  "jp": "日々は過ぎてゆくのだろう。^S^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_082b0",
+  "ptr": [
+   33444
+  ],
+  "jp": "今では、^Cffff00しずく^C808080がいない生活など、^m",
+  "en": "",
+  "max": 50,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_082f8",
+  "ptr": [
+   33516
+  ],
+  "jp": "考えられなくなっていた。^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_08704",
+  "ptr": [
+   34576
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s59438_08930",
+  "ptr": [
+   35084
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0894c",
+  "ptr": [
+   35136
+  ],
+  "jp": "お前さ、マジでもっと、^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0897c",
+  "ptr": [
+   35184
+  ],
+  "jp": "オシャレとかしてみろよ。^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_089ac",
+  "ptr": [
+   35232
+  ],
+  "jp": "他の女の子みたいにさ^L",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_08a74",
+  "ptr": [
+   35408
+  ],
+  "jp": "しずく",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_08a90",
+  "ptr": [
+   35460
+  ],
+  "jp": "ご主人様が、^m",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_08ab4",
+  "ptr": [
+   35496
+  ],
+  "jp": "そうおっしゃるのなら^Cff70ff♥^C808080^S^m",
+  "en": "",
+  "max": 42,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_08c04",
+  "ptr": [
+   35832
+  ],
+  "jp": "…オシャレしたら、^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_08c30",
+  "ptr": [
+   35876
+  ],
+  "jp": "わたしとデートしてくださいますか？^L",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_08cb0",
+  "ptr": [
+   35980
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_08ccc",
+  "ptr": [
+   36032
+  ],
+  "jp": "お？　おお、いいぜ^L",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_08e3c",
+  "ptr": [
+   36432
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s59438_08f74",
+  "ptr": [
+   36712
+  ],
+  "jp": "…今だって、^m",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_08f98",
+  "ptr": [
+   36748
+  ],
+  "jp": "もうデートみたいなもんだと、^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_08fcc",
+  "ptr": [
+   36800
+  ],
+  "jp": "思うけどなあ…^C00ffff◇^C808080^L",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_09164",
+  "ptr": [
+   37232
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s59438_09390",
+  "ptr": [
+   37740
+  ],
+  "jp": "しずく",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_093ac",
+  "ptr": [
+   37792
+  ],
+  "jp": "嬉しい^Cff70ff♥^C808080^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_093dc",
+  "ptr": [
+   37840
+  ],
+  "jp": "それじゃあ、わたし、^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_09408",
+  "ptr": [
+   37884
+  ],
+  "jp": "オシャレの勉強しますね^L",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0947c",
+  "ptr": [
+   37976
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_09498",
+  "ptr": [
+   38028
+  ],
+  "jp": "ああ、がんばれよ^L",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0955c",
+  "ptr": [
+   38200
+  ],
+  "jp": "しずく",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_09578",
+  "ptr": [
+   38252
+  ],
+  "jp": "……それと、^m",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0959c",
+  "ptr": [
+   38288
+  ],
+  "jp": "はやりのデートスポットっていうのも、^m",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_095d8",
+  "ptr": [
+   38348
+  ],
+  "jp": "調べなきゃ^Cff70ff♥^C808080^L",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_09650",
+  "ptr": [
+   38444
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0966c",
+  "ptr": [
+   38496
+  ],
+  "jp": "ああ、そうだな^L",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_09730",
+  "ptr": [
+   38668
+  ],
+  "jp": "しずく",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0974c",
+  "ptr": [
+   38720
+  ],
+  "jp": "お弁当も作らなきゃ。^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_09778",
+  "ptr": [
+   38764
+  ],
+  "jp": "お料理も勉強しますね^Cff70ff♥^C808080^L",
+  "en": "",
+  "max": 40,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_097fc",
+  "ptr": [
+   38872
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_09818",
+  "ptr": [
+   38924
+  ],
+  "jp": "それだけは許さん｜^L",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_09d0c",
+  "ptr": [
+   40224
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s59438_09f30",
+  "ptr": [
+   40740
+  ],
+  "jp": "^Cffff00滝沢^C808080も変わりない。^S^m",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_09f6c",
+  "ptr": [
+   40800
+  ],
+  "jp": "……あの日、^m",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_09f90",
+  "ptr": [
+   40836
+  ],
+  "jp": "彼が^N01に勝負を挑んだ^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_09fc0",
+  "ptr": [
+   40884
+  ],
+  "jp": "ことなど、ウソのようだ。^S^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_09ff4",
+  "ptr": [
+   40936
+  ],
+  "jp": "シレッと日々を送っている姿は、^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0a02c",
+  "ptr": [
+   40992
+  ],
+  "jp": "以前と少しも変わってないように^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0a064",
+  "ptr": [
+   41048
+  ],
+  "jp": "見える。^m",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0a084",
+  "ptr": [
+   41080
+  ],
+  "jp": "しかし…その心までは、^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0a0b4",
+  "ptr": [
+   41128
+  ],
+  "jp": "^N01にもわからない^L",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0a384",
+  "ptr": [
+   41848
+  ],
+  "jp": "そして、^Cffff00あゆり^C808080。^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0a3bc",
+  "ptr": [
+   41904
+  ],
+  "jp": "^Cffff00あゆり^C808080は、少し変わった。^S^m",
+  "en": "",
+  "max": 44,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0a400",
+  "ptr": [
+   41972
+  ],
+  "jp": "今までのように、よく笑い、^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0a434",
+  "ptr": [
+   42024
+  ],
+  "jp": "よくしゃべってはいる。^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0a464",
+  "ptr": [
+   42072
+  ],
+  "jp": "しかし、どこか違っていた。^S^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0a498",
+  "ptr": [
+   42124
+  ],
+  "jp": "ずっと見つめてきた^N01にしか、^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0a4d0",
+  "ptr": [
+   42180
+  ],
+  "jp": "わからなかったかもしれない。^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0a504",
+  "ptr": [
+   42232
+  ],
+  "jp": "だから、^N01は少し辛かった。^S^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0a53c",
+  "ptr": [
+   42288
+  ],
+  "jp": "^Cffff00あゆり^C808080を変えてしまったのは、^m",
+  "en": "",
+  "max": 46,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0a580",
+  "ptr": [
+   42356
+  ],
+  "jp": "今回の事件だということが、^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0a5b4",
+  "ptr": [
+   42408
+  ],
+  "jp": "わかっていたから^L",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0a7e8",
+  "ptr": [
+   42972
+  ],
+  "jp": "……そして、^Cffff00しずく^C808080と歩むことを^m",
+  "en": "",
+  "max": 48,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0a830",
+  "ptr": [
+   43044
+  ],
+  "jp": "決めた^N01には、^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0a858",
+  "ptr": [
+   43084
+  ],
+  "jp": "どうしてあげることもできないから。^S^m",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0a894",
+  "ptr": [
+   43144
+  ],
+  "jp": "それでも、^m",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0a8b8",
+  "ptr": [
+   43180
+  ],
+  "jp": "^Cffff00あゆり^C808080は笑っているのだろう。^m",
+  "en": "",
+  "max": 46,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0a8fc",
+  "ptr": [
+   43248
+  ],
+  "jp": "時々は、聖悟に長い手紙を^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0a92c",
+  "ptr": [
+   43296
+  ],
+  "jp": "書くのだろう。^m",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0a954",
+  "ptr": [
+   43336
+  ],
+  "jp": "そういう少女だ^L",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0b34c",
+  "ptr": [
+   45912
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0b578",
+  "ptr": [
+   46420
+  ],
+  "jp": "しずく",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0b594",
+  "ptr": [
+   46472
+  ],
+  "jp": "ご主人様、朝ですよ！^L",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0b6c8",
+  "ptr": [
+   46756
+  ],
+  "jp": "しずく",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0b6e4",
+  "ptr": [
+   46808
+  ],
+  "jp": "起きてください、ご主人様。^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0b718",
+  "ptr": [
+   46860
+  ],
+  "jp": "遅刻しちゃいますってば^L",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0b78c",
+  "ptr": [
+   46952
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0b7a8",
+  "ptr": [
+   47004
+  ],
+  "jp": "……うう～ん。^m",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0b7d0",
+  "ptr": [
+   47044
+  ],
+  "jp": "もう…１０分だけ…^C00ffff◇^C808080^L",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0bc40",
+  "ptr": [
+   48156
+  ],
+  "jp": "しずく",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0bc5c",
+  "ptr": [
+   48208
+  ],
+  "jp": "夜遅くまで、ゲームなんかしてるから、^m",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0bc98",
+  "ptr": [
+   48268
+  ],
+  "jp": "起きられないんです。^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0bcc4",
+  "ptr": [
+   48312
+  ],
+  "jp": "ほら、起きてくださいってば！^L",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_0be64",
+  "ptr": [
+   48728
+  ],
+  "jp": "……きゃああっ！^L",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s59438_10588",
+  "ptr": [
+   2660,
+   2780,
+   2812,
+   3384,
+   3764,
+   3928,
+   4916,
+   6112,
+   6916,
+   7100,
+   7828,
+   8800,
+   15716,
+   15836,
+   15868,
+   17844,
+   17964,
+   17996,
+   18880,
+   19144,
+   19560,
+   23560,
+   23680,
+   23712,
+   23844,
+   24252,
+   24836,
+   25448,
+   25924,
+   26844,
+   29168,
+   29288,
+   29320,
+   29752,
+   30076,
+   31604,
+   31724,
+   31756,
+   34928,
+   35048,
+   35080,
+   35404,
+   35976,
+   37584,
+   37704,
+   37736,
+   37972,
+   38196,
+   38440,
+   38664,
+   38868,
+   46264,
+   46384,
+   46416,
+   46752,
+   46948,
+   48152
+  ],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 40,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s59438_105b0",
+  "ptr": [
+   2200,
+   2276,
+   2304,
+   2864,
+   2912,
+   2972,
+   3156,
+   3232,
+   3280,
+   3436,
+   3816,
+   3980,
+   4968,
+   5020,
+   5064,
+   5972,
+   6012,
+   6164,
+   6968,
+   7000,
+   7152,
+   7880,
+   7932,
+   7996,
+   8852,
+   15256,
+   15332,
+   15360,
+   15920,
+   17384,
+   17460,
+   17488,
+   18048,
+   18088,
+   18132,
+   18196,
+   18932,
+   18988,
+   19044,
+   19196,
+   19612,
+   19648,
+   23100,
+   23176,
+   23204,
+   23764,
+   23896,
+   23936,
+   24304,
+   24464,
+   24524,
+   24584,
+   24752,
+   24888,
+   24956,
+   25020,
+   25072,
+   25120,
+   25500,
+   25536,
+   25588,
+   25764,
+   25812,
+   25976,
+   26896,
+   28708,
+   28784,
+   28812,
+   29372,
+   29804,
+   29868,
+   30128,
+   31144,
+   31220,
+   31248,
+   31808,
+   34468,
+   34544,
+   34572,
+   35132,
+   35180,
+   35228,
+   35456,
+   35492,
+   35828,
+   35872,
+   36028,
+   37124,
+   37200,
+   37228,
+   37788,
+   37836,
+   37880,
+   38024,
+   38248,
+   38284,
+   38344,
+   38492,
+   38716,
+   38760,
+   38920,
+   45804,
+   45880,
+   45908,
+   46468,
+   46804,
+   46856,
+   47000,
+   47040,
+   48204,
+   48264,
+   48308,
+   48724
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 680,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s59438_10858",
+  "ptr": [
+   36316,
+   36392,
+   36428,
+   36708,
+   36744,
+   36796
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 680,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s59438_10b00",
+  "ptr": [
+   11040,
+   11108,
+   11144,
+   11660,
+   11720,
+   11784,
+   11844,
+   12208,
+   12252,
+   12308,
+   12536,
+   12572,
+   12612,
+   12656,
+   12724,
+   12764,
+   12804,
+   12860,
+   12908,
+   13284,
+   13336,
+   13404,
+   13456,
+   13528,
+   14020,
+   14060,
+   14304,
+   14352,
+   16200,
+   16268,
+   16304,
+   16820,
+   16880,
+   16940,
+   16996,
+   17048,
+   17084,
+   17136,
+   21284,
+   21352,
+   21388,
+   21904,
+   21940,
+   22008,
+   22060,
+   27180,
+   27248,
+   27284,
+   27800,
+   27848,
+   27892,
+   32700,
+   32768,
+   32804,
+   33320,
+   33360,
+   33440,
+   33512,
+   40116,
+   40184,
+   40220,
+   40736,
+   40796,
+   40832,
+   40880,
+   40932,
+   40988,
+   41044,
+   41076,
+   41124,
+   41844,
+   41900,
+   41968,
+   42020,
+   42068,
+   42120,
+   42176,
+   42228,
+   42284,
+   42352,
+   42404,
+   42968,
+   43040,
+   43080,
+   43140,
+   43176,
+   43244,
+   43292,
+   43332
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 680,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ }
+]

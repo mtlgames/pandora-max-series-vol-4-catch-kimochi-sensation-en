@@ -1,0 +1,421 @@
+[
+ {
+  "id": "s24996_00da8",
+  "ptr": [
+   524,
+   648,
+   772,
+   896,
+   1020,
+   1144,
+   1268,
+   1392,
+   1516,
+   1640,
+   1764,
+   1888,
+   2012,
+   2136
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s24996_00dac",
+  "ptr": [],
+  "jp": "^lバグだ！",
+  "en": "",
+  "max": 10,
+  "box": "literal",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s24996_00e38",
+  "ptr": [
+   3512
+  ],
+  "jp": "^lあき",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s24996_00e40",
+  "ptr": [
+   3516
+  ],
+  "jp": "^lごちゃちるテレカ",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s24996_00e54",
+  "ptr": [
+   3520
+  ],
+  "jp": "^lピンクのボール",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s24996_00e68",
+  "ptr": [
+   3524
+  ],
+  "jp": "^lかすみのお弁当",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s24996_00e7c",
+  "ptr": [
+   3528
+  ],
+  "jp": "^lキーホルダー",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s24996_00e8c",
+  "ptr": [
+   3532
+  ],
+  "jp": "^lエッチなグラビア",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s24996_00ea0",
+  "ptr": [
+   3536
+  ],
+  "jp": "^lかすみの手紙",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s24996_00eb0",
+  "ptr": [
+   3540
+  ],
+  "jp": "^l極秘情報メモ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s24996_00ec0",
+  "ptr": [
+   3544
+  ],
+  "jp": "^lＰＭＳ攻略本",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s24996_00ed0",
+  "ptr": [
+   3548
+  ],
+  "jp": "^lハンカチーフ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s24996_00ee0",
+  "ptr": [
+   3552
+  ],
+  "jp": "^l白い封筒",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s24996_00eec",
+  "ptr": [
+   3556
+  ],
+  "jp": "^l金色の羽",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s24996_00ef8",
+  "ptr": [
+   3560
+  ],
+  "jp": "^l聖悟情報Ａ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s24996_00f08",
+  "ptr": [
+   3564
+  ],
+  "jp": "^l聖悟情報Ｂ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s24996_00f18",
+  "ptr": [
+   3568
+  ],
+  "jp": "^l聖悟情報Ｃ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s24996_00f28",
+  "ptr": [
+   3572
+  ],
+  "jp": "^l聖悟情報Ｄ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s24996_00f38",
+  "ptr": [
+   3576
+  ],
+  "jp": "^lまこと情報Ａ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s24996_00f48",
+  "ptr": [
+   3580
+  ],
+  "jp": "^lまこと情報Ｂ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s24996_00f58",
+  "ptr": [
+   3584
+  ],
+  "jp": "^lまこと情報Ｃ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s24996_00f68",
+  "ptr": [
+   3588
+  ],
+  "jp": "^lちづる情報Ａ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s24996_00f78",
+  "ptr": [
+   3592
+  ],
+  "jp": "^lちづる情報Ｂ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s24996_00f88",
+  "ptr": [
+   3596
+  ],
+  "jp": "^lちづる情報Ｃ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s24996_00f98",
+  "ptr": [
+   3600
+  ],
+  "jp": "^lえりか情報",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s24996_00fa8",
+  "ptr": [
+   3604
+  ],
+  "jp": "^lしおり情報",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s24996_00fb8",
+  "ptr": [
+   3608
+  ],
+  "jp": "^lひなた情報",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s24996_00fc8",
+  "ptr": [
+   3612
+  ],
+  "jp": "^l一階の鍵",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s24996_00fd4",
+  "ptr": [
+   3616
+  ],
+  "jp": "^l二階の鍵",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s24996_00fe0",
+  "ptr": [
+   3620
+  ],
+  "jp": "^l三階の鍵",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s24996_00fec",
+  "ptr": [
+   3624
+  ],
+  "jp": "^l四階の鍵",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s24996_00ff8",
+  "ptr": [
+   3628
+  ],
+  "jp": "^l謎の鍵",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s24996_01004",
+  "ptr": [
+   3632
+  ],
+  "jp": "^l肩たたき券",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s24996_01014",
+  "ptr": [
+   3636
+  ],
+  "jp": "^l所持アイテムなし",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,801 @@
+[
+ {
+  "id": "s49801_003c8",
+  "ptr": [
+   980
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49801_005f4",
+  "ptr": [
+   1488
+  ],
+  "jp": "？？？",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_00610",
+  "ptr": [
+   1540
+  ],
+  "jp": "ふう、重かった。^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_00638",
+  "ptr": [
+   1580
+  ],
+  "jp": "あの端っこの机に置いといてよ^L",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_006c0",
+  "ptr": [
+   1692
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_006dc",
+  "ptr": [
+   1744
+  ],
+  "jp": "うん、わかった。^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_00704",
+  "ptr": [
+   1784
+  ],
+  "jp": "…ところでさ、^m",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_0072c",
+  "ptr": [
+   1824
+  ],
+  "jp": "オレ達、どっかで会ったことない？^L",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_00800",
+  "ptr": [
+   2012
+  ],
+  "jp": "？？？",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_0081c",
+  "ptr": [
+   2064
+  ],
+  "jp": "ええ～？　そうだっけ……？^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_00850",
+  "ptr": [
+   2116
+  ],
+  "jp": "…そういわれてみれば、^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_00880",
+  "ptr": [
+   2164
+  ],
+  "jp": "そんなよーな気もするけど……^L",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_008f8",
+  "ptr": [
+   2260
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_00914",
+  "ptr": [
+   2312
+  ],
+  "jp": "だろ…？^L",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_00bc4",
+  "ptr": [
+   2976
+  ],
+  "jp": "？？？",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_00be0",
+  "ptr": [
+   3028
+  ],
+  "jp": "でも、それがどーかした？^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_00c10",
+  "ptr": [
+   3076
+  ],
+  "jp": "そんなん、どーだっていいじゃん。^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_00c48",
+  "ptr": [
+   3132
+  ],
+  "jp": "今は本を運んでるんだからさ^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_00cc0",
+  "ptr": [
+   3228
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_00cdc",
+  "ptr": [
+   3280
+  ],
+  "jp": "えっ？　ああ…うん^L",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_00f44",
+  "ptr": [
+   3928
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49801_01168",
+  "ptr": [
+   4444
+  ],
+  "jp": "運びながら見ると、なかなか^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_0119c",
+  "ptr": [
+   4496
+  ],
+  "jp": "見慣れないタイトルが並んでいる。^M",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_011d4",
+  "ptr": [
+   4552
+  ],
+  "jp": "加速器科学^S^m",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_011f8",
+  "ptr": [
+   4588
+  ],
+  "jp": "粉体の力学^S^m",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_0121c",
+  "ptr": [
+   4624
+  ],
+  "jp": "化学進化^S^m",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_01240",
+  "ptr": [
+   4660
+  ],
+  "jp": "分子進化学入門^S^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_01268",
+  "ptr": [
+   4700
+  ],
+  "jp": "……………………^L",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_01398",
+  "ptr": [
+   5028
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49801_015c4",
+  "ptr": [
+   5536
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_015e0",
+  "ptr": [
+   5588
+  ],
+  "jp": "…これ、全部読むの？^L",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_017b8",
+  "ptr": [
+   6036
+  ],
+  "jp": "？？？",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_017d4",
+  "ptr": [
+   6088
+  ],
+  "jp": "そうだよ^L",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_01838",
+  "ptr": [
+   6164
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_01854",
+  "ptr": [
+   6216
+  ],
+  "jp": "すげえなあ^C00ffff◇^C808080　オレなんか、^m",
+  "en": "",
+  "max": 44,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_01898",
+  "ptr": [
+   6284
+  ],
+  "jp": "タイトルの意味も理解できないぜ。^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_018d0",
+  "ptr": [
+   6340
+  ],
+  "jp": "頭いいんだな、あんた^L",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_01a2c",
+  "ptr": [
+   6664
+  ],
+  "jp": "？？？",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_01a48",
+  "ptr": [
+   6716
+  ],
+  "jp": "ええ…？^m",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_01a68",
+  "ptr": [
+   6748
+  ],
+  "jp": "そ、そうかな……えへへっ^Cff70ff♥^C808080^L",
+  "en": "",
+  "max": 44,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_01af0",
+  "ptr": [
+   6860
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_01b0c",
+  "ptr": [
+   6912
+  ],
+  "jp": "うん、すごいすごい。^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_01b38",
+  "ptr": [
+   6956
+  ],
+  "jp": "え～と…なんて名前だっけ？^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_01c9c",
+  "ptr": [
+   7288
+  ],
+  "jp": "まこと",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_01cb8",
+  "ptr": [
+   7340
+  ],
+  "jp": "^Cffff00日比野まこと^C808080。^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_01cf0",
+  "ptr": [
+   7396
+  ],
+  "jp": "…えへへ^Cff70ff♥^C808080^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_01d24",
+  "ptr": [
+   7448
+  ],
+  "jp": "本の内容、教えてやってもいいよ^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_01da0",
+  "ptr": [
+   7548
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_01dbc",
+  "ptr": [
+   7600
+  ],
+  "jp": "ああ…サンキュ。^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_01de4",
+  "ptr": [
+   7640
+  ],
+  "jp": "でもオレ、たぶん理解できないぜ。^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_01e1c",
+  "ptr": [
+   7696
+  ],
+  "jp": "それに…もう行かなきゃ^L",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_01ee8",
+  "ptr": [
+   7876
+  ],
+  "jp": "まこと",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_01f04",
+  "ptr": [
+   7928
+  ],
+  "jp": "そっかあ。じゃあ、今度な^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_01f78",
+  "ptr": [
+   8020
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_01f94",
+  "ptr": [
+   8072
+  ],
+  "jp": "ああ、またな^L",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_02594",
+  "ptr": [
+   9640
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49801_027b8",
+  "ptr": [
+   10156
+  ],
+  "jp": "^Cffff00まこと^C808080の笑顔に見送られ、^m",
+  "en": "",
+  "max": 42,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_027f8",
+  "ptr": [
+   10220
+  ],
+  "jp": "^N01は、２－Ｂの教室を後にした^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49801_06558",
+  "ptr": [
+   1332,
+   1452,
+   1484,
+   1688,
+   2008,
+   2256,
+   2972,
+   3224,
+   5380,
+   5500,
+   5532,
+   6032,
+   6160,
+   6660,
+   6856,
+   7284,
+   7544,
+   7872,
+   8016
+  ],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 40,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49801_06580",
+  "ptr": [
+   872,
+   948,
+   976,
+   1536,
+   1576,
+   1740,
+   1780,
+   1820,
+   2060,
+   2112,
+   2160,
+   2308,
+   3024,
+   3072,
+   3128,
+   3276,
+   4920,
+   4996,
+   5024,
+   5584,
+   6084,
+   6212,
+   6280,
+   6336,
+   6712,
+   6744,
+   6908,
+   6952,
+   7336,
+   7392,
+   7444,
+   7596,
+   7636,
+   7692,
+   7924,
+   8068
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 1360,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49801_06ad0",
+  "ptr": [
+   3820,
+   3888,
+   3924,
+   4440,
+   4492,
+   4548,
+   4584,
+   4620,
+   4656,
+   4696,
+   9532,
+   9600,
+   9636,
+   10152,
+   10216
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 680,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ }
+]

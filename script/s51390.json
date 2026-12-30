@@ -1,0 +1,565 @@
+[
+ {
+  "id": "s51390_003b4",
+  "ptr": [
+   960
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s51390_005e0",
+  "ptr": [
+   1468
+  ],
+  "jp": "滝沢",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51390_005fc",
+  "ptr": [
+   1520
+  ],
+  "jp": "よお、どうした…？^L",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51390_0066c",
+  "ptr": [
+   1608
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51390_00688",
+  "ptr": [
+   1660
+  ],
+  "jp": "^Cffff00滝沢^C808080……^C00ffff◇^C808080^m",
+  "en": "",
+  "max": 44,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51390_006cc",
+  "ptr": [
+   1728
+  ],
+  "jp": "実は、文化部長の^Cffff00しおり^C808080センパイと、^m",
+  "en": "",
+  "max": 52,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51390_00718",
+  "ptr": [
+   1804
+  ],
+  "jp": "これから勝負することになってんだ^L",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51390_00914",
+  "ptr": [
+   2288
+  ],
+  "jp": "滝沢",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51390_00930",
+  "ptr": [
+   2340
+  ],
+  "jp": "お前の人生ってイベント目白押しだな^L",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51390_009b0",
+  "ptr": [
+   2444
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51390_009cc",
+  "ptr": [
+   2496
+  ],
+  "jp": "笑えないジョークだぜ、^Cffff00滝沢^C808080。^m",
+  "en": "",
+  "max": 46,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51390_00a10",
+  "ptr": [
+   2564
+  ],
+  "jp": "こっちは真剣なんだ^L",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51390_00ad8",
+  "ptr": [
+   2740
+  ],
+  "jp": "滝沢",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51390_00af4",
+  "ptr": [
+   2792
+  ],
+  "jp": "深刻ぶったって、^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51390_00b1c",
+  "ptr": [
+   2832
+  ],
+  "jp": "事態は変わらねえだろう？^M",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51390_00bc8",
+  "ptr": [
+   3004
+  ],
+  "jp": "お前こそ、そろそろ勝負の前に、^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51390_00c00",
+  "ptr": [
+   3060
+  ],
+  "jp": "悲愴な顔すんのやめろって^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51390_00c74",
+  "ptr": [
+   3152
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51390_00c90",
+  "ptr": [
+   3204
+  ],
+  "jp": "で、でも…^L",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51390_00d50",
+  "ptr": [
+   3372
+  ],
+  "jp": "滝沢",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51390_00d6c",
+  "ptr": [
+   3424
+  ],
+  "jp": "同情買おうとして、^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51390_00d98",
+  "ptr": [
+   3468
+  ],
+  "jp": "みじめぶるのはカッコ悪いぜ。^M",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51390_00e48",
+  "ptr": [
+   3644
+  ],
+  "jp": "オレはちゃんと、こうやって^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51390_00e7c",
+  "ptr": [
+   3696
+  ],
+  "jp": "グチ聞いてやってんじゃん。^M",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51390_00f2c",
+  "ptr": [
+   3872
+  ],
+  "jp": "そんで倉田センパイに情報聞けば、^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51390_00f64",
+  "ptr": [
+   3928
+  ],
+  "jp": "準備万端だろ^L",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51390_00fcc",
+  "ptr": [
+   4008
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51390_00fe8",
+  "ptr": [
+   4060
+  ],
+  "jp": "………………^L",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51390_01138",
+  "ptr": [
+   4428
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s51390_0135c",
+  "ptr": [
+   4944
+  ],
+  "jp": "^Cffff00滝沢^C808080がいうと、^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51390_01394",
+  "ptr": [
+   5000
+  ],
+  "jp": "世の中はなんとも^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51390_013bc",
+  "ptr": [
+   5040
+  ],
+  "jp": "単純明快に聞こえる。^M",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51390_013e8",
+  "ptr": [
+   5084
+  ],
+  "jp": "奇妙な論理だが、^N01を^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51390_01418",
+  "ptr": [
+   5132
+  ],
+  "jp": "励ましてくれているのだろう^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51390_01554",
+  "ptr": [
+   5472
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s51390_01780",
+  "ptr": [
+   5980
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51390_0179c",
+  "ptr": [
+   6032
+  ],
+  "jp": "…わかったよ、サンキュ^L",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51390_018fc",
+  "ptr": [
+   6360
+  ],
+  "jp": "滝沢",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51390_01918",
+  "ptr": [
+   6412
+  ],
+  "jp": "そうそう、それでいいんだ。^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51390_0194c",
+  "ptr": [
+   6464
+  ],
+  "jp": "じゃあ、オレは行くからな^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51390_05938",
+  "ptr": [
+   1312,
+   1432,
+   1464,
+   1604,
+   2284,
+   2440,
+   2736,
+   3148,
+   3368,
+   4004,
+   5824,
+   5944,
+   5976,
+   6356
+  ],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 40,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s51390_05960",
+  "ptr": [
+   852,
+   928,
+   956,
+   1516,
+   1656,
+   1724,
+   1800,
+   2336,
+   2492,
+   2560,
+   2788,
+   2828,
+   3000,
+   3056,
+   3200,
+   3420,
+   3464,
+   3640,
+   3692,
+   3868,
+   3924,
+   4056,
+   5364,
+   5440,
+   5468,
+   6028,
+   6408,
+   6460
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 1360,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s51390_05eb0",
+  "ptr": [
+   4320,
+   4388,
+   4424,
+   4940,
+   4996,
+   5036,
+   5080,
+   5128
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 680,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ }
+]

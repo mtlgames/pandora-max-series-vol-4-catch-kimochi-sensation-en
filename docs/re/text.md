@@ -1,5 +1,7 @@
 # Text engine, encoding, fonts, and text inventory
 
+For insertion use the [phase 4 extraction inventory](extraction.md). It supersedes the preliminary counts and resolves the debug stubs, subcommand 0x0c and adjacent staging buffers.
+
 All findings below are **verified** by disassembling `SLPS_027.12` (`0x8015f380..0x80166b0c`), decoding all 3 font blocks
 in `DATA00.DAT`, and scanning all 1,842 discovered scripts plus `SLPS_027.12`.
 

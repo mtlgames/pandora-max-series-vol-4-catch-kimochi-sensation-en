@@ -1,0 +1,3028 @@
+[
+ {
+  "id": "s38991_009fc",
+  "ptr": [
+   1736,
+   1936,
+   2136,
+   2336,
+   2528
+  ],
+  "jp": "^l^C555555",
+  "en": "",
+  "max": 10,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s38991_00a08",
+  "ptr": [],
+  "jp": "^S",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s38991_00df4",
+  "ptr": [
+   2572
+  ],
+  "jp": "料理にも使われる『重曹』^m薬品としての名前は？",
+  "en": "",
+  "max": 46,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_00e24",
+  "ptr": [
+   2772
+  ],
+  "jp": "炭酸水素ナトリウム",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_00e38",
+  "ptr": [
+   2776
+  ],
+  "jp": "炭酸マグネシウム",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_00e4c",
+  "ptr": [
+   2780
+  ],
+  "jp": "カリウム",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_00e58",
+  "ptr": [
+   2784
+  ],
+  "jp": "ホウ酸",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_00e60",
+  "ptr": [
+   2576
+  ],
+  "jp": "コンピュータと人間の脳を連結させた^mコンピュータのことを何と呼ぶか？",
+  "en": "",
+  "max": 68,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_00ea8",
+  "ptr": [
+   2788
+  ],
+  "jp": "リンケージ・コンピュータ",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_00ec4",
+  "ptr": [
+   2792
+  ],
+  "jp": "バイオ・コンピュータ",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_00edc",
+  "ptr": [
+   2796
+  ],
+  "jp": "デュアル・コンピュータ",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_00ef4",
+  "ptr": [
+   2800
+  ],
+  "jp": "バーチャル・コンピュータ",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_00f10",
+  "ptr": [
+   2580
+  ],
+  "jp": "電気抵抗の単位は？",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_00f24",
+  "ptr": [
+   2804
+  ],
+  "jp": "オーム",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_00f2c",
+  "ptr": [
+   2808
+  ],
+  "jp": "アンペア",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_00f38",
+  "ptr": [
+   2812
+  ],
+  "jp": "ボルト",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_00f40",
+  "ptr": [
+   2816
+  ],
+  "jp": "ヘクトパスカル",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_00f50",
+  "ptr": [
+   2584
+  ],
+  "jp": "水を分解すると何になる？",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_00f6c",
+  "ptr": [
+   2820
+  ],
+  "jp": "水素と酸素",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_00f78",
+  "ptr": [
+   2824
+  ],
+  "jp": "水素と酵素",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_00f84",
+  "ptr": [
+   2828
+  ],
+  "jp": "塩素と酵素",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_00f90",
+  "ptr": [
+   2832
+  ],
+  "jp": "水素と二酸化炭素",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_00fa4",
+  "ptr": [
+   2588
+  ],
+  "jp": "バイオスフィアとは、どんな意味か？",
+  "en": "",
+  "max": 34,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_00fc8",
+  "ptr": [
+   2836
+  ],
+  "jp": "生物の存在する地域",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_00fdc",
+  "ptr": [
+   2840
+  ],
+  "jp": "地球の未知の場所",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_00ff0",
+  "ptr": [
+   2844
+  ],
+  "jp": "危険動物の生息する地域",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01008",
+  "ptr": [
+   2848
+  ],
+  "jp": "人工的に作られた場所",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01020",
+  "ptr": [
+   2592
+  ],
+  "jp": "ＦＭラジオの周波数の単位は？",
+  "en": "",
+  "max": 28,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01040",
+  "ptr": [
+   2852
+  ],
+  "jp": "ＭＨｚ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01048",
+  "ptr": [
+   2856
+  ],
+  "jp": "Ｈｚ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01050",
+  "ptr": [
+   2860
+  ],
+  "jp": "ＫＨｚ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01058",
+  "ptr": [
+   2864
+  ],
+  "jp": "ＧＨｚ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01060",
+  "ptr": [
+   2596
+  ],
+  "jp": "ＡＭラジオの周波数の単位は？",
+  "en": "",
+  "max": 28,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01080",
+  "ptr": [
+   2868
+  ],
+  "jp": "ｋＨｚ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01088",
+  "ptr": [
+   2872
+  ],
+  "jp": "Ｈｚ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01090",
+  "ptr": [
+   2876
+  ],
+  "jp": "ＭＨｚ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01098",
+  "ptr": [
+   2880
+  ],
+  "jp": "ＧＨｚ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_010a0",
+  "ptr": [
+   2600
+  ],
+  "jp": "イオン化傾向の最も大きいのは？",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_010c0",
+  "ptr": [
+   2884
+  ],
+  "jp": "亜鉛",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_010c8",
+  "ptr": [
+   2888
+  ],
+  "jp": "鉄",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_010cc",
+  "ptr": [
+   2892
+  ],
+  "jp": "金",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_010d0",
+  "ptr": [
+   2896
+  ],
+  "jp": "銅",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_010d4",
+  "ptr": [
+   2604
+  ],
+  "jp": "ビタミンＣの欠乏で起こる^m代表的な病気は？",
+  "en": "",
+  "max": 42,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01100",
+  "ptr": [
+   2900
+  ],
+  "jp": "壊血病",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01108",
+  "ptr": [
+   2904
+  ],
+  "jp": "夜盲症",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01110",
+  "ptr": [
+   2908
+  ],
+  "jp": "水疱瘡",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01118",
+  "ptr": [
+   2912
+  ],
+  "jp": "風疹",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01120",
+  "ptr": [
+   2608
+  ],
+  "jp": "元素記号Ｚｎはどんな金属？",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_0113c",
+  "ptr": [
+   2916
+  ],
+  "jp": "亜鉛",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01144",
+  "ptr": [
+   2920
+  ],
+  "jp": "鉄",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01148",
+  "ptr": [
+   2924
+  ],
+  "jp": "銅",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_0114c",
+  "ptr": [
+   2928
+  ],
+  "jp": "錫",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01150",
+  "ptr": [
+   2612
+  ],
+  "jp": "溶液中の水素イオン（Ｈ＋）濃度を^m示す単位はどれ？",
+  "en": "",
+  "max": 50,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01184",
+  "ptr": [
+   2932
+  ],
+  "jp": "ｐＨ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_0118c",
+  "ptr": [
+   2936
+  ],
+  "jp": "ｈＰ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01194",
+  "ptr": [
+   2940
+  ],
+  "jp": "ｍＰ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_0119c",
+  "ptr": [
+   2944
+  ],
+  "jp": "ｄＰＰ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_011a4",
+  "ptr": [
+   2616
+  ],
+  "jp": "オゾンの化学式は？",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_011b8",
+  "ptr": [
+   2948
+  ],
+  "jp": "Ｏ３",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_011c0",
+  "ptr": [
+   2952
+  ],
+  "jp": "Ｈ２Ｏ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_011c8",
+  "ptr": [
+   2956
+  ],
+  "jp": "Ｏ２",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_011d0",
+  "ptr": [
+   2960
+  ],
+  "jp": "ＣＨ３ＣＯＯＨ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_011e0",
+  "ptr": [
+   2620
+  ],
+  "jp": "元素Ｏが３個くっついてできるのは？",
+  "en": "",
+  "max": 34,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01204",
+  "ptr": [
+   2964
+  ],
+  "jp": "オゾン",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_0120c",
+  "ptr": [
+   2968
+  ],
+  "jp": "酸素",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01214",
+  "ptr": [
+   2972
+  ],
+  "jp": "水",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01218",
+  "ptr": [
+   2976
+  ],
+  "jp": "硫酸",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01220",
+  "ptr": [
+   2624
+  ],
+  "jp": "オゾン層破壊の原因として正しい^mのは？",
+  "en": "",
+  "max": 38,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01248",
+  "ptr": [
+   2980
+  ],
+  "jp": "フロンガス",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01254",
+  "ptr": [
+   2984
+  ],
+  "jp": "植物の減少",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01260",
+  "ptr": [
+   2988
+  ],
+  "jp": "温室効果",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_0126c",
+  "ptr": [
+   2992
+  ],
+  "jp": "人工衛星",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01278",
+  "ptr": [
+   2628
+  ],
+  "jp": "三角形の内角の和は？",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01290",
+  "ptr": [
+   2996
+  ],
+  "jp": "１８０度",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_0129c",
+  "ptr": [
+   3000
+  ],
+  "jp": "９０度",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_012a4",
+  "ptr": [
+   3004
+  ],
+  "jp": "６０度",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_012ac",
+  "ptr": [
+   3008
+  ],
+  "jp": "１３５度",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_012b8",
+  "ptr": [
+   2632
+  ],
+  "jp": "数字の０～９で、一番最後に作られた^mものはどれ？",
+  "en": "",
+  "max": 48,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_012ec",
+  "ptr": [
+   3012
+  ],
+  "jp": "０",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_012f0",
+  "ptr": [
+   3016
+  ],
+  "jp": "１",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_012f4",
+  "ptr": [
+   3020
+  ],
+  "jp": "９",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_012f8",
+  "ptr": [
+   3024
+  ],
+  "jp": "８",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_012fc",
+  "ptr": [
+   2636
+  ],
+  "jp": "ミクロンとはどれくらいの長さ？",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_0131c",
+  "ptr": [
+   3028
+  ],
+  "jp": "１０００分の１ミリ",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01330",
+  "ptr": [
+   3032
+  ],
+  "jp": "１０分の１ミリ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01340",
+  "ptr": [
+   3036
+  ],
+  "jp": "１００分の１ミリ",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01354",
+  "ptr": [
+   3040
+  ],
+  "jp": "１００００分の１ミリ",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_0136c",
+  "ptr": [
+   2640
+  ],
+  "jp": "『地域気象観測システム』を^m天気予報ではどう呼ぶ？",
+  "en": "",
+  "max": 50,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_013a0",
+  "ptr": [
+   3044
+  ],
+  "jp": "アメダス",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_013ac",
+  "ptr": [
+   3048
+  ],
+  "jp": "アメデス",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_013b8",
+  "ptr": [
+   3052
+  ],
+  "jp": "カメダス",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_013c4",
+  "ptr": [
+   3056
+  ],
+  "jp": "アメクレ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_013d0",
+  "ptr": [
+   2644
+  ],
+  "jp": "雲の中の無数の氷がぶつかり合うと^m起きる現象は？",
+  "en": "",
+  "max": 48,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01404",
+  "ptr": [
+   3060
+  ],
+  "jp": "雷",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01408",
+  "ptr": [
+   3064
+  ],
+  "jp": "台風",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01410",
+  "ptr": [
+   3068
+  ],
+  "jp": "雨",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01414",
+  "ptr": [
+   3072
+  ],
+  "jp": "なにも起きない",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01424",
+  "ptr": [
+   2648
+  ],
+  "jp": "人間の頭を活性化させるものとして^m有名な化学物質は？",
+  "en": "",
+  "max": 52,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_0145c",
+  "ptr": [
+   3076
+  ],
+  "jp": "ＤＨＡ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01464",
+  "ptr": [
+   3080
+  ],
+  "jp": "ＤＮＡ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_0146c",
+  "ptr": [
+   3084
+  ],
+  "jp": "ＤＫＡ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01474",
+  "ptr": [
+   3088
+  ],
+  "jp": "ＤＦＡ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_0147c",
+  "ptr": [
+   2652
+  ],
+  "jp": "科学記号『Ｈ２Ｏ』の物質名はなに？",
+  "en": "",
+  "max": 34,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_014a0",
+  "ptr": [
+   3092
+  ],
+  "jp": "水",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_014a4",
+  "ptr": [
+   3096
+  ],
+  "jp": "酸",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_014a8",
+  "ptr": [
+   3100
+  ],
+  "jp": "レニウム",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_014b4",
+  "ptr": [
+   3104
+  ],
+  "jp": "ベリリウム",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_014c0",
+  "ptr": [
+   2656
+  ],
+  "jp": "『Ｈ』の元素名は？",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_014d4",
+  "ptr": [
+   3108
+  ],
+  "jp": "水素",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_014dc",
+  "ptr": [
+   3112
+  ],
+  "jp": "リン",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_014e4",
+  "ptr": [
+   3116
+  ],
+  "jp": "塩素",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_014ec",
+  "ptr": [
+   3120
+  ],
+  "jp": "チョコレート",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_014fc",
+  "ptr": [
+   2660
+  ],
+  "jp": "２０世紀始めにアインシュタインが^m出版した本のタイトルは？",
+  "en": "",
+  "max": 58,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01538",
+  "ptr": [
+   3124
+  ],
+  "jp": "一般相対性理論",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01548",
+  "ptr": [
+   3128
+  ],
+  "jp": "高エネルギー物理学",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_0155c",
+  "ptr": [
+   3132
+  ],
+  "jp": "非線形光学",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01568",
+  "ptr": [
+   3136
+  ],
+  "jp": "肉体美物理学",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01578",
+  "ptr": [
+   2664
+  ],
+  "jp": "『Ｎ』を物理単位でなんとよむ？",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01598",
+  "ptr": [
+   3140
+  ],
+  "jp": "ニュートン",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_015a4",
+  "ptr": [
+   3144
+  ],
+  "jp": "ニュータイプ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_015b4",
+  "ptr": [
+   3148
+  ],
+  "jp": "ニューウェイブ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_015c4",
+  "ptr": [
+   3152
+  ],
+  "jp": "ニントン",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_015d0",
+  "ptr": [
+   2668
+  ],
+  "jp": "電流を示す単位『Ａ』、なんと読む？",
+  "en": "",
+  "max": 34,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_015f4",
+  "ptr": [
+   3156
+  ],
+  "jp": "アンペア",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01600",
+  "ptr": [
+   3160
+  ],
+  "jp": "アンペリ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_0160c",
+  "ptr": [
+   3164
+  ],
+  "jp": "アンニン",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01618",
+  "ptr": [
+   3168
+  ],
+  "jp": "アンコ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01620",
+  "ptr": [
+   2672
+  ],
+  "jp": "この中で核燃料として利用できる^m物質はどれ？",
+  "en": "",
+  "max": 44,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01650",
+  "ptr": [
+   3172
+  ],
+  "jp": "ウラン",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01658",
+  "ptr": [
+   3176
+  ],
+  "jp": "窒素",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01660",
+  "ptr": [
+   3180
+  ],
+  "jp": "イオン",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01668",
+  "ptr": [
+   3184
+  ],
+  "jp": "ナトリウム",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01674",
+  "ptr": [
+   2676
+  ],
+  "jp": "ノーベル賞の由来であるノーベルが^m発明したものは？",
+  "en": "",
+  "max": 50,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_016a8",
+  "ptr": [
+   3188
+  ],
+  "jp": "ダイナマイト",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_016b8",
+  "ptr": [
+   3192
+  ],
+  "jp": "核弾頭",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_016c0",
+  "ptr": [
+   3196
+  ],
+  "jp": "手榴弾",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_016c8",
+  "ptr": [
+   3200
+  ],
+  "jp": "ロケットランチャー",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_016dc",
+  "ptr": [
+   2680
+  ],
+  "jp": "原子は何種類存在する？",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_016f4",
+  "ptr": [
+   3204
+  ],
+  "jp": "１０９種類",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01700",
+  "ptr": [
+   3208
+  ],
+  "jp": "１０８種類",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_0170c",
+  "ptr": [
+   3212
+  ],
+  "jp": "１１０種類",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01718",
+  "ptr": [
+   3216
+  ],
+  "jp": "１１１種類",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01724",
+  "ptr": [
+   2684
+  ],
+  "jp": "火山の爆発でおきる『熱雲』。^mこれを別名なんという？",
+  "en": "",
+  "max": 52,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_0175c",
+  "ptr": [
+   3220
+  ],
+  "jp": "火砕流",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01764",
+  "ptr": [
+   3224
+  ],
+  "jp": "マグマ混合",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01770",
+  "ptr": [
+   3228
+  ],
+  "jp": "水蒸気爆発",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_0177c",
+  "ptr": [
+   3232
+  ],
+  "jp": "噴気活動",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01788",
+  "ptr": [
+   2688
+  ],
+  "jp": "超音速機などが起こす音の衝撃を^mなんという？",
+  "en": "",
+  "max": 44,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_017b8",
+  "ptr": [
+   3236
+  ],
+  "jp": "ソニックブーム",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_017c8",
+  "ptr": [
+   3240
+  ],
+  "jp": "ソニックビーム",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_017d8",
+  "ptr": [
+   3244
+  ],
+  "jp": "ソニックブーツ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_017e8",
+  "ptr": [
+   3248
+  ],
+  "jp": "ソニックジュース",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_017fc",
+  "ptr": [
+   2692
+  ],
+  "jp": "水滴が一定の氷点下の温度により^m棒状に凍結するのをなんという？",
+  "en": "",
+  "max": 62,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_0183c",
+  "ptr": [
+   3252
+  ],
+  "jp": "つらら",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01844",
+  "ptr": [
+   3256
+  ],
+  "jp": "ちゅらら",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01850",
+  "ptr": [
+   3260
+  ],
+  "jp": "むらら",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01858",
+  "ptr": [
+   3264
+  ],
+  "jp": "づらら",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01860",
+  "ptr": [
+   2696
+  ],
+  "jp": "『生命工学』を別の呼び方にすると？",
+  "en": "",
+  "max": 34,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01884",
+  "ptr": [
+   3268
+  ],
+  "jp": "バイオテクノロジー",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01898",
+  "ptr": [
+   3272
+  ],
+  "jp": "バイオテクニック",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_018ac",
+  "ptr": [
+   3276
+  ],
+  "jp": "バイオテクニシャン",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_018c0",
+  "ptr": [
+   3280
+  ],
+  "jp": "バイオハザード",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_018d0",
+  "ptr": [
+   2700
+  ],
+  "jp": "ＮＡＳＡが行っている地球外文明の^m探査計画は？",
+  "en": "",
+  "max": 46,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01900",
+  "ptr": [
+   3284
+  ],
+  "jp": "ＳＥＴＩ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_0190c",
+  "ptr": [
+   3288
+  ],
+  "jp": "ＳＡＤＡ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01918",
+  "ptr": [
+   3292
+  ],
+  "jp": "ＳＯＯＰ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01924",
+  "ptr": [
+   3296
+  ],
+  "jp": "ＳＵＧＩ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01930",
+  "ptr": [
+   2704
+  ],
+  "jp": "数字の単位で万→億→兆と次にくるのは？",
+  "en": "",
+  "max": 38,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01958",
+  "ptr": [
+   3300
+  ],
+  "jp": "京",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_0195c",
+  "ptr": [
+   3304
+  ],
+  "jp": "核",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01960",
+  "ptr": [
+   3308
+  ],
+  "jp": "鉾",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01964",
+  "ptr": [
+   3312
+  ],
+  "jp": "標",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01968",
+  "ptr": [
+   2708
+  ],
+  "jp": "数字の単位で分→厘と次に^mくるのは？",
+  "en": "",
+  "max": 36,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01990",
+  "ptr": [
+   3316
+  ],
+  "jp": "毛",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01994",
+  "ptr": [
+   3320
+  ],
+  "jp": "柔",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01998",
+  "ptr": [
+   3324
+  ],
+  "jp": "錬",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_0199c",
+  "ptr": [
+   3328
+  ],
+  "jp": "証",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_019a0",
+  "ptr": [
+   2712
+  ],
+  "jp": "プランクトンが異常発生したために、^m海水の表面が赤茶色に変色し、生物に^m害を及ぼす現象をなんという？",
+  "en": "",
+  "max": 100,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01a08",
+  "ptr": [
+   3332
+  ],
+  "jp": "赤潮",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01a10",
+  "ptr": [
+   3336
+  ],
+  "jp": "阿魔塩",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01a18",
+  "ptr": [
+   3340
+  ],
+  "jp": "死の潮",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01a20",
+  "ptr": [
+   3344
+  ],
+  "jp": "真紅潮",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01a28",
+  "ptr": [
+   2716
+  ],
+  "jp": "ナノテクノロジーの『ナノ』を数字に^mすると？",
+  "en": "",
+  "max": 44,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01a58",
+  "ptr": [
+   3348
+  ],
+  "jp": "１０億分の１",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01a68",
+  "ptr": [
+   3352
+  ],
+  "jp": "１００万分の１",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01a78",
+  "ptr": [
+   3356
+  ],
+  "jp": "１０万分の１",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01a88",
+  "ptr": [
+   3360
+  ],
+  "jp": "１０００分の１",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01a98",
+  "ptr": [
+   2720
+  ],
+  "jp": "金属や鉱物などを研究対象にする分野^mをなんというか？",
+  "en": "",
+  "max": 52,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01ad0",
+  "ptr": [
+   3364
+  ],
+  "jp": "無機化学",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01adc",
+  "ptr": [
+   3368
+  ],
+  "jp": "有機化学",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01ae8",
+  "ptr": [
+   3372
+  ],
+  "jp": "石化学",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01af0",
+  "ptr": [
+   3376
+  ],
+  "jp": "硬化学",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01af8",
+  "ptr": [
+   2724
+  ],
+  "jp": "中世の中国とイスラムで発展し^m１６世紀のイタリアで原型がつくられ^mた数学の分野は？",
+  "en": "",
+  "max": 82,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01b4c",
+  "ptr": [
+   3380
+  ],
+  "jp": "代数学",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01b54",
+  "ptr": [
+   3384
+  ],
+  "jp": "線形代数",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01b60",
+  "ptr": [
+   3388
+  ],
+  "jp": "代数幾何学",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01b6c",
+  "ptr": [
+   3392
+  ],
+  "jp": "割り算",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01b74",
+  "ptr": [
+   2728
+  ],
+  "jp": "原子核を構成する２つの素粒子とは^m陽子と何？",
+  "en": "",
+  "max": 44,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01ba4",
+  "ptr": [
+   3396
+  ],
+  "jp": "中性子",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01bac",
+  "ptr": [
+   3400
+  ],
+  "jp": "酵素",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01bb4",
+  "ptr": [
+   3404
+  ],
+  "jp": "陰子",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01bbc",
+  "ptr": [
+   3408
+  ],
+  "jp": "定子",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01bc4",
+  "ptr": [
+   2732
+  ],
+  "jp": "微分積分学の創始者と言われる人物の^m名前は？",
+  "en": "",
+  "max": 44,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01bf4",
+  "ptr": [
+   3412
+  ],
+  "jp": "ニュートン",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01c00",
+  "ptr": [
+   3416
+  ],
+  "jp": "クリントン",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01c0c",
+  "ptr": [
+   3420
+  ],
+  "jp": "フートン",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01c18",
+  "ptr": [
+   3424
+  ],
+  "jp": "ニントン",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01c24",
+  "ptr": [
+   2736
+  ],
+  "jp": "１９３１年に数学者ゲーデルが^m発見した定理とは？",
+  "en": "",
+  "max": 48,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01c58",
+  "ptr": [
+   3428
+  ],
+  "jp": "不完全性定理",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01c68",
+  "ptr": [
+   3432
+  ],
+  "jp": "不完全摂理",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01c74",
+  "ptr": [
+   3436
+  ],
+  "jp": "完全安全定理",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01c84",
+  "ptr": [
+   3440
+  ],
+  "jp": "不完全燃焼",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01c90",
+  "ptr": [
+   2740
+  ],
+  "jp": "『デオキシリボ核酸』を別の呼び方に^mすると？",
+  "en": "",
+  "max": 44,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01cc0",
+  "ptr": [
+   3444
+  ],
+  "jp": "ＤＮＡ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01cc8",
+  "ptr": [
+   3448
+  ],
+  "jp": "ＤＨＡ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01cd0",
+  "ptr": [
+   3452
+  ],
+  "jp": "ＤＯＡ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01cd8",
+  "ptr": [
+   3456
+  ],
+  "jp": "ＧＴＲ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01ce0",
+  "ptr": [
+   2744
+  ],
+  "jp": "南米のペルーやエクアドルの沿岸沖で^m冬頃から海水温が一時的に高くなる^m現象をなんというか？",
+  "en": "",
+  "max": 90,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01d3c",
+  "ptr": [
+   3460
+  ],
+  "jp": "エルニーニョ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01d4c",
+  "ptr": [
+   3464
+  ],
+  "jp": "エマニーニョ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01d5c",
+  "ptr": [
+   3468
+  ],
+  "jp": "エロニーニョ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01d6c",
+  "ptr": [
+   3472
+  ],
+  "jp": "マチョニーニョ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01d7c",
+  "ptr": [
+   2748
+  ],
+  "jp": "平年に比べて気温の低い日が続く夏を^mなんというか？",
+  "en": "",
+  "max": 50,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01db0",
+  "ptr": [
+   3476
+  ],
+  "jp": "冷夏",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01db8",
+  "ptr": [
+   3480
+  ],
+  "jp": "低夏",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01dc0",
+  "ptr": [
+   3484
+  ],
+  "jp": "冬夏",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01dc8",
+  "ptr": [
+   3488
+  ],
+  "jp": "氷夏",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01dd0",
+  "ptr": [
+   2752
+  ],
+  "jp": "ドイツの気象学者ウェゲナーが唱えた^m大陸に関する学説は？",
+  "en": "",
+  "max": 56,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01e0c",
+  "ptr": [
+   3492
+  ],
+  "jp": "大陸移動説",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01e18",
+  "ptr": [
+   3496
+  ],
+  "jp": "大陸陥没説",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01e24",
+  "ptr": [
+   3500
+  ],
+  "jp": "大陸隆起説",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01e30",
+  "ptr": [
+   3504
+  ],
+  "jp": "大陸分裂説",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01e3c",
+  "ptr": [
+   2756
+  ],
+  "jp": "ヘクトパスカルといえば、何の単位？",
+  "en": "",
+  "max": 34,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01e60",
+  "ptr": [
+   3508
+  ],
+  "jp": "気圧",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01e68",
+  "ptr": [
+   3512
+  ],
+  "jp": "重力",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01e70",
+  "ptr": [
+   3516
+  ],
+  "jp": "速度",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01e78",
+  "ptr": [
+   3520
+  ],
+  "jp": "遠心力",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01e80",
+  "ptr": [
+   2760
+  ],
+  "jp": "空気中の水蒸気が冷えてできた氷の^m結晶が、そのまま浮遊する現象を^mなんというか？",
+  "en": "",
+  "max": 80,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01ed4",
+  "ptr": [
+   3524
+  ],
+  "jp": "ダイヤモンドダスト",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01ee8",
+  "ptr": [
+   3528
+  ],
+  "jp": "アイスダスト",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01ef8",
+  "ptr": [
+   3532
+  ],
+  "jp": "ダイヤモンドアイス",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01f0c",
+  "ptr": [
+   3536
+  ],
+  "jp": "クリスタルダスト",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01f20",
+  "ptr": [
+   2764
+  ],
+  "jp": "「水兵リーベ、僕の船…」って何を^m覚えるための語呂合わせ？",
+  "en": "",
+  "max": 58,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01f5c",
+  "ptr": [
+   3540
+  ],
+  "jp": "元素記号表",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01f68",
+  "ptr": [
+   3544
+  ],
+  "jp": "エネルギー保存則",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01f7c",
+  "ptr": [
+   3548
+  ],
+  "jp": "タンパク質の質量",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01f90",
+  "ptr": [
+   3552
+  ],
+  "jp": "酸性かアルカリ性か",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01fa4",
+  "ptr": [
+   2768
+  ],
+  "jp": "１ｋｇの羽根と１ｋｇの鉄塊^m重いのはどっち？",
+  "en": "",
+  "max": 44,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01fd4",
+  "ptr": [
+   3556
+  ],
+  "jp": "同じ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01fdc",
+  "ptr": [
+   3560
+  ],
+  "jp": "鉄塊",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01fe4",
+  "ptr": [
+   3564
+  ],
+  "jp": "羽根",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38991_01fec",
+  "ptr": [
+   3568
+  ],
+  "jp": "わからない",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ }
+]

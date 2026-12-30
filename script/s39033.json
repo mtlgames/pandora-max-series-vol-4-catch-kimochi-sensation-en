@@ -1,0 +1,3028 @@
+[
+ {
+  "id": "s39033_009fc",
+  "ptr": [
+   1736,
+   1936,
+   2136,
+   2336,
+   2528
+  ],
+  "jp": "^l^C555555",
+  "en": "",
+  "max": 10,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s39033_00a08",
+  "ptr": [],
+  "jp": "^S",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s39033_00df4",
+  "ptr": [
+   2572
+  ],
+  "jp": "『ドラゴンナイツ・グロリアス』に出^mてくる、最強の女の子の名前は？",
+  "en": "",
+  "max": 66,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_00e38",
+  "ptr": [
+   2772
+  ],
+  "jp": "リリス・ランバルディ",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_00e50",
+  "ptr": [
+   2776
+  ],
+  "jp": "リリス・ガンバルディ",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_00e68",
+  "ptr": [
+   2780
+  ],
+  "jp": "アリス・ランバルディ",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_00e80",
+  "ptr": [
+   2784
+  ],
+  "jp": "リリス・バンバルディ",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_00e98",
+  "ptr": [
+   2576
+  ],
+  "jp": "このゲームのタイトル^m『×××～気持ちセンセーション～』^mこの×の中に入る部分は？",
+  "en": "",
+  "max": 82,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_00eec",
+  "ptr": [
+   2788
+  ],
+  "jp": "Ｃａｔｃｈ！",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_00efc",
+  "ptr": [
+   2792
+  ],
+  "jp": "Ｃａｃｃｉ！",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_00f0c",
+  "ptr": [
+   2796
+  ],
+  "jp": "Ｃａｓｈ！",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_00f18",
+  "ptr": [
+   2800
+  ],
+  "jp": "Ｃａｔ！",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_00f24",
+  "ptr": [
+   2580
+  ],
+  "jp": "パンドラマックスシリーズの希望小売^m価格は？",
+  "en": "",
+  "max": 44,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_00f54",
+  "ptr": [
+   2804
+  ],
+  "jp": "１９８０円",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_00f60",
+  "ptr": [
+   2808
+  ],
+  "jp": "２８００円",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_00f6c",
+  "ptr": [
+   2812
+  ],
+  "jp": "５８００円",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_00f78",
+  "ptr": [
+   2816
+  ],
+  "jp": "４８００円",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_00f84",
+  "ptr": [
+   2584
+  ],
+  "jp": "『ラビッシュ　ブレイズン』に登場す^mるキャラクター『もあもあ』の本当の^m名前は？",
+  "en": "",
+  "max": 80,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_00fd8",
+  "ptr": [
+   2820
+  ],
+  "jp": "もあーい",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_00fe4",
+  "ptr": [
+   2824
+  ],
+  "jp": "もーあい",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_00ff0",
+  "ptr": [
+   2828
+  ],
+  "jp": "もーあーい",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_00ffc",
+  "ptr": [
+   2832
+  ],
+  "jp": "もえもえ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01008",
+  "ptr": [
+   2588
+  ],
+  "jp": "『ドラゴンナイツ・グロリアス』に^mでてくる赤毛で関西弁をしゃべる^m男性キャラクターは？",
+  "en": "",
+  "max": 86,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01060",
+  "ptr": [
+   2836
+  ],
+  "jp": "チコ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01068",
+  "ptr": [
+   2840
+  ],
+  "jp": "リコ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01070",
+  "ptr": [
+   2844
+  ],
+  "jp": "チョコ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01078",
+  "ptr": [
+   2848
+  ],
+  "jp": "タコ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01080",
+  "ptr": [
+   2592
+  ],
+  "jp": "『ごちゃちる』で『んももももも』と^mしゃべるキャラクターといえば？",
+  "en": "",
+  "max": 66,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_010c4",
+  "ptr": [
+   2852
+  ],
+  "jp": "ケロッパ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_010d0",
+  "ptr": [
+   2856
+  ],
+  "jp": "ケロッピ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_010dc",
+  "ptr": [
+   2860
+  ],
+  "jp": "デロッパ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_010e8",
+  "ptr": [
+   2864
+  ],
+  "jp": "ケロザエモン",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_010f8",
+  "ptr": [
+   2596
+  ],
+  "jp": "『ドラゴンナイツ・グロリアス』の^mヒロイン・ポーチェが働いてるお店の^m名前は？",
+  "en": "",
+  "max": 78,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01148",
+  "ptr": [
+   2868
+  ],
+  "jp": "ブルーグラス",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01158",
+  "ptr": [
+   2872
+  ],
+  "jp": "グリーンウッド",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01168",
+  "ptr": [
+   2876
+  ],
+  "jp": "レッドシャーク",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01178",
+  "ptr": [
+   2880
+  ],
+  "jp": "ゴールドモンキー",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_0118c",
+  "ptr": [
+   2600
+  ],
+  "jp": "『ラビッシュ　ブレイズン』の主人公^mアルフレッドのお兄さんの名前は？",
+  "en": "",
+  "max": 68,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_011d4",
+  "ptr": [
+   2884
+  ],
+  "jp": "テリュース",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_011e0",
+  "ptr": [
+   2888
+  ],
+  "jp": "テリャース",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_011ec",
+  "ptr": [
+   2892
+  ],
+  "jp": "テリウス",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_011f8",
+  "ptr": [
+   2896
+  ],
+  "jp": "デリーシャス",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01208",
+  "ptr": [
+   2604
+  ],
+  "jp": "『ラビッシュ　ブレイズン』^mイフレー村の村長ターレスの自慢は？",
+  "en": "",
+  "max": 62,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01248",
+  "ptr": [
+   2900
+  ],
+  "jp": "筋肉",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01250",
+  "ptr": [
+   2904
+  ],
+  "jp": "頭脳明晰",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_0125c",
+  "ptr": [
+   2908
+  ],
+  "jp": "髭",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01260",
+  "ptr": [
+   2912
+  ],
+  "jp": "カツラ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01268",
+  "ptr": [
+   2608
+  ],
+  "jp": "『ラビッシュ　ブレイズン』の^mヒロイン、イリーシャの^m母親の名前は？",
+  "en": "",
+  "max": 68,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_012b0",
+  "ptr": [
+   2916
+  ],
+  "jp": "ジレーネ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_012bc",
+  "ptr": [
+   2920
+  ],
+  "jp": "ミレーネ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_012c8",
+  "ptr": [
+   2924
+  ],
+  "jp": "イレーネ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_012d4",
+  "ptr": [
+   2928
+  ],
+  "jp": "カレーネ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_012e0",
+  "ptr": [
+   2612
+  ],
+  "jp": "『ドラゴンナイツ・グロリアス』^mの主人公ダイクが使える最強の^m連携技は？",
+  "en": "",
+  "max": 72,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_0132c",
+  "ptr": [
+   2932
+  ],
+  "jp": "ドラゴンロア",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_0133c",
+  "ptr": [
+   2936
+  ],
+  "jp": "ドラゴンモア",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_0134c",
+  "ptr": [
+   2940
+  ],
+  "jp": "ドラゴンコア",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_0135c",
+  "ptr": [
+   2944
+  ],
+  "jp": "ドラゴンドア",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_0136c",
+  "ptr": [
+   2616
+  ],
+  "jp": "『ラビッシュ　ブレイズン』に^m召喚獣として登場する^m『ごちゃちる』のキャラクターは？",
+  "en": "",
+  "max": 84,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_013c4",
+  "ptr": [
+   2948
+  ],
+  "jp": "ミントちゃん",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_013d4",
+  "ptr": [
+   2952
+  ],
+  "jp": "ビンタちゃん",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_013e4",
+  "ptr": [
+   2956
+  ],
+  "jp": "クールちゃん",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_013f4",
+  "ptr": [
+   2960
+  ],
+  "jp": "ブレンダちゃん",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01404",
+  "ptr": [
+   2620
+  ],
+  "jp": "『ドラゴンナイツ・グロリアス』^m本編でダイク達を訓練指導する^m厳格な教官の名前は？",
+  "en": "",
+  "max": 82,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01458",
+  "ptr": [
+   2964
+  ],
+  "jp": "タートス",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01464",
+  "ptr": [
+   2968
+  ],
+  "jp": "ターレス",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01470",
+  "ptr": [
+   2972
+  ],
+  "jp": "タートル",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_0147c",
+  "ptr": [
+   2976
+  ],
+  "jp": "トースタ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01488",
+  "ptr": [
+   2624
+  ],
+  "jp": "『ごちゃちる』でいつもチルちゃんに^mかじられている哀れな^m黄色いイノシシの名前は？",
+  "en": "",
+  "max": 82,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_014dc",
+  "ptr": [
+   2980
+  ],
+  "jp": "ブッチ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_014e4",
+  "ptr": [
+   2984
+  ],
+  "jp": "プッチ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_014ec",
+  "ptr": [
+   2988
+  ],
+  "jp": "ベッチ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_014f4",
+  "ptr": [
+   2992
+  ],
+  "jp": "ボッチ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_014fc",
+  "ptr": [
+   2628
+  ],
+  "jp": "『ドラゴンナイツ・グロリアス』で^m３０代でドラゴンナイツを志願した^mキャラクターの名前は？",
+  "en": "",
+  "max": 90,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01558",
+  "ptr": [
+   2996
+  ],
+  "jp": "ボーボ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01560",
+  "ptr": [
+   3000
+  ],
+  "jp": "ポーポ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01568",
+  "ptr": [
+   3004
+  ],
+  "jp": "ブーブ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01570",
+  "ptr": [
+   3008
+  ],
+  "jp": "ぺーぺ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01578",
+  "ptr": [
+   2632
+  ],
+  "jp": "パンドラＭＡＸシリーズ第２弾^m『死者の呼ぶ館』の発売日は？",
+  "en": "",
+  "max": 58,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_015b4",
+  "ptr": [
+   3012
+  ],
+  "jp": "２０００年１月２０日",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_015cc",
+  "ptr": [
+   3016
+  ],
+  "jp": "２０００年１月２８日",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_015e4",
+  "ptr": [
+   3020
+  ],
+  "jp": "２０００年１月３０日",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_015fc",
+  "ptr": [
+   3024
+  ],
+  "jp": "２０００年２月１日",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01610",
+  "ptr": [
+   2636
+  ],
+  "jp": "パンドラＭＡＸシリーズ^m第３弾のソフトのタイトルは？",
+  "en": "",
+  "max": 52,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01648",
+  "ptr": [
+   3028
+  ],
+  "jp": "ラビッシュ　ブレイズン",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01660",
+  "ptr": [
+   3032
+  ],
+  "jp": "死者の呼ぶ館",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01670",
+  "ptr": [
+   3036
+  ],
+  "jp": "ドラゴンナイツ・グロリアス",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_0168c",
+  "ptr": [
+   3040
+  ],
+  "jp": "Ｃａｔｃｈ！",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_0169c",
+  "ptr": [
+   2640
+  ],
+  "jp": "『ドラゴンナイツ・グロリアス』で^m登場する酒好きのドラゴンナイツ隊員^mの名前は？",
+  "en": "",
+  "max": 80,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_016f0",
+  "ptr": [
+   3044
+  ],
+  "jp": "シグナス",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_016fc",
+  "ptr": [
+   3048
+  ],
+  "jp": "シグナル",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01708",
+  "ptr": [
+   3052
+  ],
+  "jp": "シングル",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01714",
+  "ptr": [
+   3056
+  ],
+  "jp": "ジングル",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01720",
+  "ptr": [
+   2644
+  ],
+  "jp": "『ラビッシュ　ブレイズン』に登場する^m美人盗賊アリエルの異名は？",
+  "en": "",
+  "max": 64,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01764",
+  "ptr": [
+   3060
+  ],
+  "jp": "緋色のアリエル",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01774",
+  "ptr": [
+   3064
+  ],
+  "jp": "黄色のアリエル",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01784",
+  "ptr": [
+   3068
+  ],
+  "jp": "神速のアリエル",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01794",
+  "ptr": [
+   3072
+  ],
+  "jp": "男殺しのアリエル",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_017a8",
+  "ptr": [
+   2648
+  ],
+  "jp": "『ドラゴンナイツ・グロリアス』^m『ラビッシュ　ブレイズン』に登場^mするウサギのモンスターの名前は？",
+  "en": "",
+  "max": 98,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_0180c",
+  "ptr": [
+   3076
+  ],
+  "jp": "キラーラビット",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_0181c",
+  "ptr": [
+   3080
+  ],
+  "jp": "ゴルゴラビット",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_0182c",
+  "ptr": [
+   3084
+  ],
+  "jp": "ジェノサイドラビット",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01844",
+  "ptr": [
+   3088
+  ],
+  "jp": "ラビット関根",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01854",
+  "ptr": [
+   2652
+  ],
+  "jp": "『ドラゴンナイツ・グロリアス』で^mデートできる女の子の人数は？",
+  "en": "",
+  "max": 62,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01894",
+  "ptr": [
+   3092
+  ],
+  "jp": "５人",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_0189c",
+  "ptr": [
+   3096
+  ],
+  "jp": "６人",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_018a4",
+  "ptr": [
+   3100
+  ],
+  "jp": "７人",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_018ac",
+  "ptr": [
+   3104
+  ],
+  "jp": "幼児から老婆まで全部",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_018c4",
+  "ptr": [
+   2656
+  ],
+  "jp": "『ラビッシュ　ブレイズン』の^mキャラクターで間違ってアルフレッド^mの弟子になった魔道士の名前は？",
+  "en": "",
+  "max": 96,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01928",
+  "ptr": [
+   3108
+  ],
+  "jp": "ステイン",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01934",
+  "ptr": [
+   3112
+  ],
+  "jp": "シュテイン",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01940",
+  "ptr": [
+   3116
+  ],
+  "jp": "ステビン",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_0194c",
+  "ptr": [
+   3120
+  ],
+  "jp": "ステミン",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01958",
+  "ptr": [
+   2660
+  ],
+  "jp": "『ラビッシュ　ブレイズン』の^mキャラクター、テリュースの職業は？",
+  "en": "",
+  "max": 64,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_0199c",
+  "ptr": [
+   3124
+  ],
+  "jp": "勇者",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_019a4",
+  "ptr": [
+   3128
+  ],
+  "jp": "騎士",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_019ac",
+  "ptr": [
+   3132
+  ],
+  "jp": "盗賊",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_019b4",
+  "ptr": [
+   3136
+  ],
+  "jp": "魔王",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_019bc",
+  "ptr": [
+   2664
+  ],
+  "jp": "ＭＡＸシリーズ共通の^mおまけと言えば？",
+  "en": "",
+  "max": 38,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_019e4",
+  "ptr": [
+   3140
+  ],
+  "jp": "ごちゃちる",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_019f0",
+  "ptr": [
+   3144
+  ],
+  "jp": "ごちゃびる",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_019fc",
+  "ptr": [
+   3148
+  ],
+  "jp": "ごちゃみる",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01a08",
+  "ptr": [
+   3152
+  ],
+  "jp": "ぎちゃちる",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01a14",
+  "ptr": [
+   2668
+  ],
+  "jp": "『ラビッシュ　ブレイズン』の^mオープニングを唄っている^mユニット名は？",
+  "en": "",
+  "max": 70,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01a5c",
+  "ptr": [
+   3156
+  ],
+  "jp": "ハニーパンチ♥",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01a6c",
+  "ptr": [
+   3160
+  ],
+  "jp": "ハニービー",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01a78",
+  "ptr": [
+   3164
+  ],
+  "jp": "ハニーブーメラン",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01a8c",
+  "ptr": [
+   3168
+  ],
+  "jp": "ハニーフラッシュ",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01aa0",
+  "ptr": [
+   2672
+  ],
+  "jp": "『死者の呼ぶ館』に登場する女の子^m可奈が大事に抱えている人形の^m種類は？",
+  "en": "",
+  "max": 72,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01aec",
+  "ptr": [
+   3172
+  ],
+  "jp": "市松人形",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01af8",
+  "ptr": [
+   3176
+  ],
+  "jp": "ＧＩ・ジョー人形",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01b0c",
+  "ptr": [
+   3180
+  ],
+  "jp": "怪獣の人形",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01b18",
+  "ptr": [
+   3184
+  ],
+  "jp": "雛人形",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01b20",
+  "ptr": [
+   2676
+  ],
+  "jp": "パンドラＭＡＸシリーズの中で^m初めて声優を起用したのは第何弾？",
+  "en": "",
+  "max": 62,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01b60",
+  "ptr": [
+   3188
+  ],
+  "jp": "第４弾",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01b68",
+  "ptr": [
+   3192
+  ],
+  "jp": "第３弾",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01b70",
+  "ptr": [
+   3196
+  ],
+  "jp": "第２弾",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01b78",
+  "ptr": [
+   3200
+  ],
+  "jp": "第１弾",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01b80",
+  "ptr": [
+   2680
+  ],
+  "jp": "『ドラゴンナイツ・グロリアス』で^mリリスが実地訓練前に手足に付けさせ^mられたものとは？",
+  "en": "",
+  "max": 86,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01bd8",
+  "ptr": [
+   3204
+  ],
+  "jp": "鉄球",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01be0",
+  "ptr": [
+   3208
+  ],
+  "jp": "爆弾",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01be8",
+  "ptr": [
+   3212
+  ],
+  "jp": "水着",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01bf0",
+  "ptr": [
+   3216
+  ],
+  "jp": "鎧",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01bf4",
+  "ptr": [
+   2684
+  ],
+  "jp": "『ラビッシュ　ブレイズン』の^mヒロイン・イリーシャの苗字は？",
+  "en": "",
+  "max": 60,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01c34",
+  "ptr": [
+   3220
+  ],
+  "jp": "ミルスター",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01c40",
+  "ptr": [
+   3224
+  ],
+  "jp": "ミルシュター",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01c50",
+  "ptr": [
+   3228
+  ],
+  "jp": "ミュルスター",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01c60",
+  "ptr": [
+   3232
+  ],
+  "jp": "ベムスター",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01c6c",
+  "ptr": [
+   2688
+  ],
+  "jp": "『ドラゴンナイツ・グロリアス』で^mドラゴン達が最も敵対する種族は？",
+  "en": "",
+  "max": 66,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01cb0",
+  "ptr": [
+   3236
+  ],
+  "jp": "ワイバーン",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01cbc",
+  "ptr": [
+   3240
+  ],
+  "jp": "ヒドラ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01cc4",
+  "ptr": [
+   3244
+  ],
+  "jp": "ザッハーク",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01cd0",
+  "ptr": [
+   3248
+  ],
+  "jp": "悪魔",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01cd8",
+  "ptr": [
+   2692
+  ],
+  "jp": "『ごちゃちる』でチルちゃんの他に^m空を飛べるキャラクターの名前は？",
+  "en": "",
+  "max": 66,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01d1c",
+  "ptr": [
+   3252
+  ],
+  "jp": "チャマおばさん",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01d2c",
+  "ptr": [
+   3256
+  ],
+  "jp": "ジャマおばさん",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01d3c",
+  "ptr": [
+   3260
+  ],
+  "jp": "チョマおばさん",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01d4c",
+  "ptr": [
+   3264
+  ],
+  "jp": "マッチョおばさん",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01d60",
+  "ptr": [
+   2696
+  ],
+  "jp": "『死者の呼ぶ館』で忌まわしき^m館のある森の名前は？",
+  "en": "",
+  "max": 50,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01d94",
+  "ptr": [
+   3268
+  ],
+  "jp": "迷いの森",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01da0",
+  "ptr": [
+   3272
+  ],
+  "jp": "誘惑の森",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01dac",
+  "ptr": [
+   3276
+  ],
+  "jp": "禁断の森",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01db8",
+  "ptr": [
+   3280
+  ],
+  "jp": "カツどんおお森",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01dc8",
+  "ptr": [
+   2700
+  ],
+  "jp": "チルちゃんに血を吸い尽くされた^mブッチの体は何色に変化する？",
+  "en": "",
+  "max": 60,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01e08",
+  "ptr": [
+   3284
+  ],
+  "jp": "青",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01e0c",
+  "ptr": [
+   3288
+  ],
+  "jp": "赤",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01e10",
+  "ptr": [
+   3292
+  ],
+  "jp": "白",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01e14",
+  "ptr": [
+   3296
+  ],
+  "jp": "ピンク",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01e1c",
+  "ptr": [
+   2704
+  ],
+  "jp": "『ラビッシュ　ブレイズン』に^m登場する三守護神。『もあもあ』と^m『ドグー』ともう１人は？",
+  "en": "",
+  "max": 88,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01e78",
+  "ptr": [
+   3300
+  ],
+  "jp": "ハニー",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01e80",
+  "ptr": [
+   3304
+  ],
+  "jp": "バニー",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01e88",
+  "ptr": [
+   3308
+  ],
+  "jp": "ブニー",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01e90",
+  "ptr": [
+   3312
+  ],
+  "jp": "ポニー",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01e98",
+  "ptr": [
+   2708
+  ],
+  "jp": "『ラビッシュ　ブレイズン』の主人公^mアルフレッドの苗字は？",
+  "en": "",
+  "max": 58,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01ed4",
+  "ptr": [
+   3316
+  ],
+  "jp": "カタルーシ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01ee0",
+  "ptr": [
+   3320
+  ],
+  "jp": "ガタルーシ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01eec",
+  "ptr": [
+   3324
+  ],
+  "jp": "カッタルイシ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01efc",
+  "ptr": [
+   3328
+  ],
+  "jp": "トンプソン",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01f08",
+  "ptr": [
+   2712
+  ],
+  "jp": "『ドラゴンナイツ・グロリアス』に^m登場するシグナスの所属する隊は？",
+  "en": "",
+  "max": 66,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01f4c",
+  "ptr": [
+   3332
+  ],
+  "jp": "地竜隊",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01f54",
+  "ptr": [
+   3336
+  ],
+  "jp": "空竜隊",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01f5c",
+  "ptr": [
+   3340
+  ],
+  "jp": "海竜隊",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01f64",
+  "ptr": [
+   3344
+  ],
+  "jp": "神竜隊",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01f6c",
+  "ptr": [
+   2716
+  ],
+  "jp": "『ドラゴンナイツ・グロリアス』の^mボーヘイムの村で最初に会える^mパーティメンバーは？",
+  "en": "",
+  "max": 84,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01fc4",
+  "ptr": [
+   3348
+  ],
+  "jp": "リリス",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01fcc",
+  "ptr": [
+   3352
+  ],
+  "jp": "チコ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01fd4",
+  "ptr": [
+   3356
+  ],
+  "jp": "ボーボ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01fdc",
+  "ptr": [
+   3360
+  ],
+  "jp": "パット",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_01fe4",
+  "ptr": [
+   2720
+  ],
+  "jp": "番外編『ラストワン・ドラゴン^mナイツ・グロリアス』の主人公は誰？",
+  "en": "",
+  "max": 64,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_02028",
+  "ptr": [
+   3364
+  ],
+  "jp": "チコ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_02030",
+  "ptr": [
+   3368
+  ],
+  "jp": "ダイク",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_02038",
+  "ptr": [
+   3372
+  ],
+  "jp": "リリス",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_02040",
+  "ptr": [
+   3376
+  ],
+  "jp": "グーリコ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_0204c",
+  "ptr": [
+   2724
+  ],
+  "jp": "番外編『ラストワン・ドラゴン^mナイツ・グロリアス』のエンディングの数は？",
+  "en": "",
+  "max": 72,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_02098",
+  "ptr": [
+   3380
+  ],
+  "jp": "３つ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_020a0",
+  "ptr": [
+   3384
+  ],
+  "jp": "５つ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_020a8",
+  "ptr": [
+   3388
+  ],
+  "jp": "７つ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_020b0",
+  "ptr": [
+   3392
+  ],
+  "jp": "９つ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_020b8",
+  "ptr": [
+   2728
+  ],
+  "jp": "番外編『ラストワン・ドラゴン^mナイツ・グロリアス』は、どのソフト^mに入ってる？",
+  "en": "",
+  "max": 78,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_02108",
+  "ptr": [
+   3396
+  ],
+  "jp": "死者の呼ぶ館",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_02118",
+  "ptr": [
+   3400
+  ],
+  "jp": "ドラゴンナイツ・グロリアス",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_02134",
+  "ptr": [
+   3404
+  ],
+  "jp": "ラビッシュ　ブレイズン",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_0214c",
+  "ptr": [
+   3408
+  ],
+  "jp": "ごちゃちる",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_02158",
+  "ptr": [
+   2732
+  ],
+  "jp": "『ごちゃちる』のキャラクター^mブッチは自分の事をなんて呼ぶ？",
+  "en": "",
+  "max": 60,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_02198",
+  "ptr": [
+   3412
+  ],
+  "jp": "ボキ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_021a0",
+  "ptr": [
+   3416
+  ],
+  "jp": "ボキン",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_021a8",
+  "ptr": [
+   3420
+  ],
+  "jp": "ボギ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_021b0",
+  "ptr": [
+   3424
+  ],
+  "jp": "ブギ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_021b8",
+  "ptr": [
+   2736
+  ],
+  "jp": "『ラビッシュ　ブレイズン』でアルフ^mレッドとフォルキュアスがタータへ^m侵入する為に民家から盗んだものは？",
+  "en": "",
+  "max": 104,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_02224",
+  "ptr": [
+   3428
+  ],
+  "jp": "服２着",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_0222c",
+  "ptr": [
+   3432
+  ],
+  "jp": "女性の下着",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_02238",
+  "ptr": [
+   3436
+  ],
+  "jp": "金庫",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_02240",
+  "ptr": [
+   3440
+  ],
+  "jp": "女性のハート",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_02250",
+  "ptr": [
+   2740
+  ],
+  "jp": "『ごちゃちる』のキャラクター^mケロッパのお腹についているものは？",
+  "en": "",
+  "max": 64,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_02294",
+  "ptr": [
+   3444
+  ],
+  "jp": "ポケット",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_022a0",
+  "ptr": [
+   3448
+  ],
+  "jp": "花壇",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_022a8",
+  "ptr": [
+   3452
+  ],
+  "jp": "風船",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_022b0",
+  "ptr": [
+   3456
+  ],
+  "jp": "ガトリングガン",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_022c0",
+  "ptr": [
+   2744
+  ],
+  "jp": "『ドラゴンナイツ・グロリアス』で^mグーリコとの戦闘に勝つと手に入る^mアイテムは？",
+  "en": "",
+  "max": 80,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_02314",
+  "ptr": [
+   3460
+  ],
+  "jp": "グーリコのバッジ",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_02328",
+  "ptr": [
+   3464
+  ],
+  "jp": "グーリコの銅像",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_02338",
+  "ptr": [
+   3468
+  ],
+  "jp": "グーリコのブロマイド",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_02350",
+  "ptr": [
+   3472
+  ],
+  "jp": "ウラン鉱石",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_0235c",
+  "ptr": [
+   2748
+  ],
+  "jp": "『ラビッシュ　ブレイズン』で^mアルフレッドが迷いの洞窟で村長の^m財布以外に見つけたものは？",
+  "en": "",
+  "max": 90,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_023b8",
+  "ptr": [
+   3476
+  ],
+  "jp": "エッチなグラビア",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_023cc",
+  "ptr": [
+   3480
+  ],
+  "jp": "ハードなグラビア",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_023e0",
+  "ptr": [
+   3484
+  ],
+  "jp": "鉄次郎のグラビア",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_023f4",
+  "ptr": [
+   3488
+  ],
+  "jp": "筋肉美追及概論の本",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_02408",
+  "ptr": [
+   2752
+  ],
+  "jp": "『死者の呼ぶ館』で登場する、手首に^m包帯を巻いた気弱な女性の名前は？",
+  "en": "",
+  "max": 68,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_02450",
+  "ptr": [
+   3492
+  ],
+  "jp": "神田美沙",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_0245c",
+  "ptr": [
+   3496
+  ],
+  "jp": "植田舞子",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_02468",
+  "ptr": [
+   3500
+  ],
+  "jp": "緒方可奈",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_02474",
+  "ptr": [
+   3504
+  ],
+  "jp": "みどり",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_0247c",
+  "ptr": [
+   2756
+  ],
+  "jp": "『ラビッシュ　ブレイズン』に入って^mいる『ごちゃちる』のストーリー^mタイトルは？",
+  "en": "",
+  "max": 80,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_024d0",
+  "ptr": [
+   3508
+  ],
+  "jp": "チルちゃん、遭難するの巻",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_024ec",
+  "ptr": [
+   3512
+  ],
+  "jp": "チルちゃん、釣りに行くの巻",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_02508",
+  "ptr": [
+   3516
+  ],
+  "jp": "チルちゃん、ツリーを飾るの巻",
+  "en": "",
+  "max": 28,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_02528",
+  "ptr": [
+   3520
+  ],
+  "jp": "チルちゃん、凧あげをするの巻",
+  "en": "",
+  "max": 28,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_02548",
+  "ptr": [
+   2760
+  ],
+  "jp": "『死者の呼ぶ館』にあるイベントで^m夕食後に皆で遊ぶトランプゲームは？",
+  "en": "",
+  "max": 68,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_02590",
+  "ptr": [
+   3524
+  ],
+  "jp": "ラストワン",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_0259c",
+  "ptr": [
+   3528
+  ],
+  "jp": "１５パズル",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_025a8",
+  "ptr": [
+   3532
+  ],
+  "jp": "神経衰弱",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_025b4",
+  "ptr": [
+   3536
+  ],
+  "jp": "王様の結婚",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_025c0",
+  "ptr": [
+   2764
+  ],
+  "jp": "『ラビッシュ　ブレイズン』で^mタータの街にかけられた^m呪いを解くのに必要なアイテムは？",
+  "en": "",
+  "max": 86,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_02618",
+  "ptr": [
+   3540
+  ],
+  "jp": "乙女の涙",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_02624",
+  "ptr": [
+   3544
+  ],
+  "jp": "乙女の拳",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_02630",
+  "ptr": [
+   3548
+  ],
+  "jp": "乙女の唇",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_0263c",
+  "ptr": [
+   3552
+  ],
+  "jp": "乙女の下着",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_02648",
+  "ptr": [
+   2768
+  ],
+  "jp": "『ドラゴンナイツ・グロリアス』の^mエンディングパターンは何種類？",
+  "en": "",
+  "max": 64,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_0268c",
+  "ptr": [
+   3556
+  ],
+  "jp": "２５種類",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_02698",
+  "ptr": [
+   3560
+  ],
+  "jp": "２４種類",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_026a4",
+  "ptr": [
+   3564
+  ],
+  "jp": "２６種類",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39033_026b0",
+  "ptr": [
+   3568
+  ],
+  "jp": "３５種類",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ }
+]

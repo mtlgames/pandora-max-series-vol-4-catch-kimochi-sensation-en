@@ -1,0 +1,613 @@
+[
+ {
+  "id": "s44311_004c4",
+  "ptr": [
+   1232
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44311_006f0",
+  "ptr": [
+   1740
+  ],
+  "jp": "ちづる",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_0070c",
+  "ptr": [
+   1792
+  ],
+  "jp": "ここは、一般生徒の立ち入りを^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_00740",
+  "ptr": [
+   1844
+  ],
+  "jp": "禁止しています。^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_00768",
+  "ptr": [
+   1884
+  ],
+  "jp": "何をしにいらしたのですか^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_007dc",
+  "ptr": [
+   1976
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_007f8",
+  "ptr": [
+   2028
+  ],
+  "jp": "……い、^Cffff00市松^C808080センパイ^C00ffff；^C808080^L",
+  "en": "",
+  "max": 56,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_008e4",
+  "ptr": [
+   2240
+  ],
+  "jp": "ちづる",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_00900",
+  "ptr": [
+   2292
+  ],
+  "jp": "はい、何でしょうか？^L",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_00970",
+  "ptr": [
+   2380
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_0098c",
+  "ptr": [
+   2432
+  ],
+  "jp": "い、いや^C00ffff；^C808080^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_009c0",
+  "ptr": [
+   2484
+  ],
+  "jp": "あの…オレ、実は……^C00ffff；^C808080^L",
+  "en": "",
+  "max": 40,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_00b30",
+  "ptr": [
+   2828
+  ],
+  "jp": "ちづる",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_00b4c",
+  "ptr": [
+   2880
+  ],
+  "jp": "その慌てようから考慮すると、^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_00b80",
+  "ptr": [
+   2932
+  ],
+  "jp": "わたくしが生徒会の者だということに、^m",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_00bbc",
+  "ptr": [
+   2992
+  ],
+  "jp": "ようやく気づいたようですね^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_00c34",
+  "ptr": [
+   3088
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_00c50",
+  "ptr": [
+   3140
+  ],
+  "jp": "…あ、ああ。^m",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_00c74",
+  "ptr": [
+   3176
+  ],
+  "jp": "その…噂で聞いて……^L",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_00d3c",
+  "ptr": [
+   3352
+  ],
+  "jp": "ちづる",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_00d58",
+  "ptr": [
+   3404
+  ],
+  "jp": "噂…？^L",
+  "en": "",
+  "max": 8,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_00dbc",
+  "ptr": [
+   3480
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_00dd8",
+  "ptr": [
+   3532
+  ],
+  "jp": "えっ⁉　あ、いや…^C00ffff；^C808080^L",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_00f44",
+  "ptr": [
+   3872
+  ],
+  "jp": "ちづる",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_00f60",
+  "ptr": [
+   3924
+  ],
+  "jp": "あまり…よい噂ではないようですね^L",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_00fdc",
+  "ptr": [
+   4024
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_00ff8",
+  "ptr": [
+   4076
+  ],
+  "jp": "い、いや^C00ffff；^C808080^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_0102c",
+  "ptr": [
+   4128
+  ],
+  "jp": "そんなことはっ…‼^L",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_010f4",
+  "ptr": [
+   4304
+  ],
+  "jp": "ちづる",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_01110",
+  "ptr": [
+   4356
+  ],
+  "jp": "いいわけは見苦しいですよ。^S^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_01254",
+  "ptr": [
+   4680
+  ],
+  "jp": "…よいのです。^m",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_0127c",
+  "ptr": [
+   4720
+  ],
+  "jp": "一般生徒の噂など、^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_012a8",
+  "ptr": [
+   4764
+  ],
+  "jp": "わたくしは気にしておりませんから^L",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_01324",
+  "ptr": [
+   4864
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_01340",
+  "ptr": [
+   4916
+  ],
+  "jp": "あ…そうですか^C00ffff◇^C808080^L",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_014a8",
+  "ptr": [
+   5252
+  ],
+  "jp": "ちづる",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_014c4",
+  "ptr": [
+   5304
+  ],
+  "jp": "…そんなことより、ここは、一般生徒^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_01500",
+  "ptr": [
+   5364
+  ],
+  "jp": "の立ち入りは禁止だと申し上げたはず…^m",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_0153c",
+  "ptr": [
+   5424
+  ],
+  "jp": "早く退室してください^L",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_015ac",
+  "ptr": [
+   5512
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_015c8",
+  "ptr": [
+   5564
+  ],
+  "jp": "あっ！　す、すみません^C00ffff；^C808080^L",
+  "en": "",
+  "max": 42,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_01be4",
+  "ptr": [
+   7160
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44311_01e08",
+  "ptr": [
+   7676
+  ],
+  "jp": "^N01は慌てて生徒指導室を^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_01e38",
+  "ptr": [
+   7724
+  ],
+  "jp": "後にした^L",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44311_05b70",
+  "ptr": [
+   1584,
+   1704,
+   1736,
+   1972,
+   2236,
+   2376,
+   2824,
+   3084,
+   3348,
+   3476,
+   3868,
+   4020,
+   4300,
+   4860,
+   5248,
+   5508
+  ],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 40,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44311_05b98",
+  "ptr": [
+   1124,
+   1200,
+   1228,
+   1788,
+   1840,
+   1880,
+   2024,
+   2288,
+   2428,
+   2480,
+   2876,
+   2928,
+   2988,
+   3136,
+   3172,
+   3400,
+   3528,
+   3920,
+   4072,
+   4124,
+   4352,
+   4676,
+   4716,
+   4760,
+   4912,
+   5300,
+   5360,
+   5420,
+   5560
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 1360,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44311_060e8",
+  "ptr": [
+   7052,
+   7120,
+   7156,
+   7672,
+   7720
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 680,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ }
+]

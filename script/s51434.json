@@ -1,0 +1,749 @@
+[
+ {
+  "id": "s51434_003b4",
+  "ptr": [
+   960
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s51434_005e0",
+  "ptr": [
+   1468
+  ],
+  "jp": "ひなた",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_005fc",
+  "ptr": [
+   1520
+  ],
+  "jp": "よお…！^m",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_0061c",
+  "ptr": [
+   1552
+  ],
+  "jp": "覚悟はできてるのか？^L",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_006ac",
+  "ptr": [
+   1672
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_006c8",
+  "ptr": [
+   1724
+  ],
+  "jp": "……さあ。^m",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_006ec",
+  "ptr": [
+   1760
+  ],
+  "jp": "ただ、ここまで来たら逃げられねえな。^m",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_00728",
+  "ptr": [
+   1820
+  ],
+  "jp": "…って思ってるだけですよ^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_00888",
+  "ptr": [
+   2148
+  ],
+  "jp": "ひなた",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_008a4",
+  "ptr": [
+   2200
+  ],
+  "jp": "それで充分だ。^m",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_008cc",
+  "ptr": [
+   2240
+  ],
+  "jp": "ケンカでもスポーツでも、^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_008fc",
+  "ptr": [
+   2288
+  ],
+  "jp": "さっさと腹決めた方が勝ちさ。^M",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_009ac",
+  "ptr": [
+   2464
+  ],
+  "jp": "人間、開き直っちまえば、^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_009dc",
+  "ptr": [
+   2512
+  ],
+  "jp": "よけいな力が抜けて、^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_00a08",
+  "ptr": [
+   2556
+  ],
+  "jp": "案外うまく行くもんだ^L",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_00a78",
+  "ptr": [
+   2644
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_00a94",
+  "ptr": [
+   2696
+  ],
+  "jp": "はあ…そういうもんですか^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_00b60",
+  "ptr": [
+   2876
+  ],
+  "jp": "ひなた",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_00b7c",
+  "ptr": [
+   2928
+  ],
+  "jp": "おうよ。^m",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_00b9c",
+  "ptr": [
+   2960
+  ],
+  "jp": "いっとくけど…開き直るのと、^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_00bd0",
+  "ptr": [
+   3012
+  ],
+  "jp": "あきらめるのは違うからな！^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_00c48",
+  "ptr": [
+   3108
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_00c64",
+  "ptr": [
+   3160
+  ],
+  "jp": "う～ん………^Sたぶん。^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_00c94",
+  "ptr": [
+   3208
+  ],
+  "jp": "オレ、あきらめたことはない^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_00cc8",
+  "ptr": [
+   3260
+  ],
+  "jp": "…つもりです^L",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_00f5c",
+  "ptr": [
+   3896
+  ],
+  "jp": "ひなた",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_00f78",
+  "ptr": [
+   3948
+  ],
+  "jp": "よっしゃ！^m",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_00f9c",
+  "ptr": [
+   3984
+  ],
+  "jp": "それでこそオレの見込んだ男だ！^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_00fd4",
+  "ptr": [
+   4040
+  ],
+  "jp": "がんばれよ…‼^L",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_010cc",
+  "ptr": [
+   4264
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_010e8",
+  "ptr": [
+   4316
+  ],
+  "jp": "はい！^L",
+  "en": "",
+  "max": 8,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_011a4",
+  "ptr": [
+   4480
+  ],
+  "jp": "ひなた",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_011c0",
+  "ptr": [
+   4532
+  ],
+  "jp": "あ、そうだ。^m",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_011e4",
+  "ptr": [
+   4568
+  ],
+  "jp": "お前に渡すものがあったんだっけ^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_01378",
+  "ptr": [
+   5004
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s51434_0159c",
+  "ptr": [
+   5520
+  ],
+  "jp": "^N01は、^m",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_015bc",
+  "ptr": [
+   5552
+  ],
+  "jp": "『^Cff00ffちづるの情報Ｂ^C808080』を手に入れた！^L",
+  "en": "",
+  "max": 50,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_01714",
+  "ptr": [
+   5920
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s51434_01940",
+  "ptr": [
+   6428
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_0195c",
+  "ptr": [
+   6480
+  ],
+  "jp": "^Cffff00ひなた^C808080センパイ、これは…？^L",
+  "en": "",
+  "max": 44,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_01d10",
+  "ptr": [
+   7404
+  ],
+  "jp": "ひなた",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_01d2c",
+  "ptr": [
+   7456
+  ],
+  "jp": "副会長の^Cffff00市松ちづる^C808080は、^m",
+  "en": "",
+  "max": 40,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_01d6c",
+  "ptr": [
+   7520
+  ],
+  "jp": "かなり手強いぜ。^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_01d94",
+  "ptr": [
+   7560
+  ],
+  "jp": "せいぜい役立ててくれや^L",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_01e08",
+  "ptr": [
+   7652
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_01e24",
+  "ptr": [
+   7704
+  ],
+  "jp": "…あ、ありがとうございます！^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_01e58",
+  "ptr": [
+   7756
+  ],
+  "jp": "オレ、^Cffff00ひなた^C808080センパイのためにも、^m",
+  "en": "",
+  "max": 50,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_01ea0",
+  "ptr": [
+   7828
+  ],
+  "jp": "がんばります！^L",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_02158",
+  "ptr": [
+   8500
+  ],
+  "jp": "ひなた",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_02174",
+  "ptr": [
+   8552
+  ],
+  "jp": "バ～カ、勝負なんてのは、^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_021a4",
+  "ptr": [
+   8600
+  ],
+  "jp": "自分のためにがんばりゃいいんだよ^L",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_0263c",
+  "ptr": [
+   9808
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s51434_02860",
+  "ptr": [
+   10324
+  ],
+  "jp": "^Cffff00ひなた^C808080の豪快な笑顔に見送られて、^m",
+  "en": "",
+  "max": 50,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_028a8",
+  "ptr": [
+   10396
+  ],
+  "jp": "^N01は、屋上を後にした^L",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51434_06618",
+  "ptr": [
+   1312,
+   1432,
+   1464,
+   1668,
+   2144,
+   2640,
+   2872,
+   3104,
+   3892,
+   4260,
+   4476,
+   6272,
+   6392,
+   6424,
+   7400,
+   7648,
+   8496
+  ],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 40,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s51434_06640",
+  "ptr": [
+   852,
+   928,
+   956,
+   1516,
+   1548,
+   1720,
+   1756,
+   1816,
+   2196,
+   2236,
+   2284,
+   2460,
+   2508,
+   2552,
+   2692,
+   2924,
+   2956,
+   3008,
+   3156,
+   3204,
+   3256,
+   3944,
+   3980,
+   4036,
+   4312,
+   4528,
+   4564,
+   5812,
+   5888,
+   5916,
+   6476,
+   7452,
+   7516,
+   7556,
+   7700,
+   7752,
+   7824,
+   8548,
+   8596
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 1360,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s51434_06b90",
+  "ptr": [
+   4896,
+   4964,
+   5000,
+   5516,
+   5548,
+   9700,
+   9768,
+   9804,
+   10320,
+   10392
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 680,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ }
+]

@@ -1,0 +1,580 @@
+[
+ {
+  "id": "s51318_00244",
+  "ptr": [
+   592
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s51318_00470",
+  "ptr": [
+   1100
+  ],
+  "jp": "？？？",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51318_0048c",
+  "ptr": [
+   1152
+  ],
+  "jp": "ええ～？　そうかなあ……^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51318_005f8",
+  "ptr": [
+   1548
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s51318_0081c",
+  "ptr": [
+   2064
+  ],
+  "jp": "少女は、大きな目を更に見開いて^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51318_00854",
+  "ptr": [
+   2120
+  ],
+  "jp": "^N01を見つめた。^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51318_0087c",
+  "ptr": [
+   2160
+  ],
+  "jp": "あどけない顔立ちが、いっそう幼く^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51318_008b4",
+  "ptr": [
+   2216
+  ],
+  "jp": "見える^L",
+  "en": "",
+  "max": 8,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51318_00a34",
+  "ptr": [
+   2624
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s51318_00c60",
+  "ptr": [
+   3132
+  ],
+  "jp": "？？？",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51318_00c7c",
+  "ptr": [
+   3184
+  ],
+  "jp": "…そういわれてみれば、^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51318_00cac",
+  "ptr": [
+   3232
+  ],
+  "jp": "そんなよーな気もするけど……^L",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51318_00d24",
+  "ptr": [
+   3328
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51318_00d40",
+  "ptr": [
+   3380
+  ],
+  "jp": "だろ…？^L",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51318_01084",
+  "ptr": [
+   4192
+  ],
+  "jp": "？？？",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51318_010a0",
+  "ptr": [
+   4244
+  ],
+  "jp": "でも、それがどーかした？^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51318_010d0",
+  "ptr": [
+   4292
+  ],
+  "jp": "そんなん、どーだっていいじゃん。^M",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51318_01184",
+  "ptr": [
+   4472
+  ],
+  "jp": "マコは今、ひなたぼっこ中なんだ。^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51318_011bc",
+  "ptr": [
+   4528
+  ],
+  "jp": "邪魔するなよな^L",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51318_01228",
+  "ptr": [
+   4612
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51318_01244",
+  "ptr": [
+   4664
+  ],
+  "jp": "あっ、ごめん！^L",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51318_01308",
+  "ptr": [
+   4836
+  ],
+  "jp": "？？？",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51318_01324",
+  "ptr": [
+   4888
+  ],
+  "jp": "ここは、マコの特等席なんだぞ。^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51318_0135c",
+  "ptr": [
+   4944
+  ],
+  "jp": "ほとんど誰も来ないしさ。^M",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51318_01408",
+  "ptr": [
+   5116
+  ],
+  "jp": "でも、お前が来るんなら、^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51318_01438",
+  "ptr": [
+   5164
+  ],
+  "jp": "マコは別の場所を探す^L",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51318_014a8",
+  "ptr": [
+   5252
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51318_014c4",
+  "ptr": [
+   5304
+  ],
+  "jp": "えっ…？^m",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51318_014e4",
+  "ptr": [
+   5336
+  ],
+  "jp": "別にいいじゃないか。^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51318_01510",
+  "ptr": [
+   5380
+  ],
+  "jp": "屋上は、こんなに広いんだし…^L",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51318_015e0",
+  "ptr": [
+   5564
+  ],
+  "jp": "？？？",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51318_015fc",
+  "ptr": [
+   5616
+  ],
+  "jp": "マコがいやなの。^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51318_01624",
+  "ptr": [
+   5656
+  ],
+  "jp": "特等席を、他人と半分こするなんて^L",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51318_017b0",
+  "ptr": [
+   6028
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51318_017cc",
+  "ptr": [
+   6080
+  ],
+  "jp": "あっ、ま…待ってくれよ！^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51318_017fc",
+  "ptr": [
+   6128
+  ],
+  "jp": "名前くらい…^L",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51318_01a60",
+  "ptr": [
+   6716
+  ],
+  "jp": "まこと",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51318_01a7c",
+  "ptr": [
+   6768
+  ],
+  "jp": "^Cffff00日比野まこと^C808080^L",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51318_01dfc",
+  "ptr": [
+   7696
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s51318_02020",
+  "ptr": [
+   8212
+  ],
+  "jp": "それだけいうと、^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51318_02048",
+  "ptr": [
+   8252
+  ],
+  "jp": "少女は去っていってしまった^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s51318_05da4",
+  "ptr": [
+   944,
+   1064,
+   1096,
+   2976,
+   3096,
+   3128,
+   3324,
+   4188,
+   4608,
+   4832,
+   5248,
+   5560,
+   6024,
+   6712
+  ],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 40,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s51318_05dcc",
+  "ptr": [
+   484,
+   560,
+   588,
+   1148,
+   2516,
+   2592,
+   2620,
+   3180,
+   3228,
+   3376,
+   4240,
+   4288,
+   4468,
+   4524,
+   4660,
+   4884,
+   4940,
+   5112,
+   5160,
+   5300,
+   5332,
+   5376,
+   5612,
+   5652,
+   6076,
+   6124,
+   6764
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 1360,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s51318_0631c",
+  "ptr": [
+   1440,
+   1508,
+   1544,
+   2060,
+   2116,
+   2156,
+   2212,
+   7588,
+   7656,
+   7692,
+   8208,
+   8248
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 680,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ }
+]

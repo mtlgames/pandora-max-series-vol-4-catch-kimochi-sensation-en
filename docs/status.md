@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 4. Extract scripts and executable strings.
+- **Phase:** 5. Engine spike and marker build.
 - **Done:**
   - Phase 0: repo wired (hooks, `rom.sha1`, build, check), tools fetched, emulator selfcheck and smoke pass.
   - Phase 1: complete research and recon documented and verified in `docs/re/` (`disc.md`, `archives.md`, `text.md`, `graphics.md`).
@@ -11,7 +11,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `tools/debug/save.py` + `tools/debug/save_layout.md` + `tests/test_save.py`: exact save format & 32-bit word-sum checksum (`0x8015e158`/`0x8015e1c8`, payload `0x500` B at `block+0x204`, covering `0x801a74a0`, `0x801b4f50`, `0x801a7320`, `0x801b4c20`), PS1 MC directory XOR, auto-captured game-written base (`work/saves/base.mcd`), and 4 edited save fixtures (`work/saves/case_*.mcd`) boot-verified via Title → Continue → Slot 1 → Yes (`--sav-flag 0x801a8930=0x4c`).
     - `tools/debug/string_viewer.lua` + `tools/debug/view_strings.py`: renders any string IDs through the game's real `op 0x30` VWF dialogue box (~5 frames/string, GPU double-buffer settled, color/dim reset per string), logs `TEXT <id>` for `textcover.py`, and produces 2× zoomed dialogue-box contact sheets (`work/qa/viewer_check/sheet.png`).
   - Phase 3: `python -X utf8 tools/build.py --identity` passed on 2026-12-31 at 02:54 Sydney time. A fresh unpack and repack matched both the original dump and `build/identity.bin` byte for byte (578,142,768 bytes, SHA-1 `5fd66572f631aa930fb55f387a33961d4ef376b8`). All six tests passed, including `tests/test_identity.py`. The 2,100-frame smoke test on `build/identity.cue` passed (`work/qa/identity_smoke/`).
-- **Next:** Phase 4. Use `docs/re/text.md` and `docs/re/archives.md` to extract the script and EXE strings. Test byte-exact decoding and re-encoding of every string and verify full coverage against the original text ranges.
+  - Phase 4: `python -X utf8 tools/extract.py check` passed against the Japanese dump. The 1,007 JSON files in `script/` cover 46,553 records (39,196 translation entries, 7,357 data entries). All 11 tests passed. See `docs/re/extraction.md` for the pointer format, fixed fields, staging buffers and coverage limits.
+- **Next:** Phase 5. Evaluate the English font and name-entry path, build and cold-boot a marker disc, then measure every box group with screenshots and pass the width gate. Check literal-only rows for actual use, keep pointer aliases together and bound every append. The current build still contains Japanese.
 - **Open bugs:** none.
 - **Not verified:** keyboard input in the PCSX-Redux window (unattended run); dump hash against Redump.
 - **Waiting on the user:** nothing holds up the work. When convenient: open `tools/pcsx/pcsx-redux.exe`, load the disc and check the keyboard moves the menus; compare the dump's hashes with Redump.

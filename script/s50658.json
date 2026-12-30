@@ -1,0 +1,448 @@
+[
+ {
+  "id": "s50658_003b4",
+  "ptr": [
+   960
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s50658_005e0",
+  "ptr": [
+   1468
+  ],
+  "jp": "生稲",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50658_005fc",
+  "ptr": [
+   1520
+  ],
+  "jp": "あれっ？　何してんだ、お前？^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50658_00630",
+  "ptr": [
+   1572
+  ],
+  "jp": "あのイヤミ女との勝負はついたのか？^L",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50658_006c0",
+  "ptr": [
+   1692
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50658_006dc",
+  "ptr": [
+   1744
+  ],
+  "jp": "いいや、まだだぜ。^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50658_00708",
+  "ptr": [
+   1788
+  ],
+  "jp": "それより…^Cffff00イクッチ^C808080？^m",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50658_00744",
+  "ptr": [
+   1848
+  ],
+  "jp": "お前こそ何を……？^L",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50658_009e4",
+  "ptr": [
+   2496
+  ],
+  "jp": "生稲",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50658_00a00",
+  "ptr": [
+   2548
+  ],
+  "jp": "へへぇ…オレは、^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50658_00a28",
+  "ptr": [
+   2588
+  ],
+  "jp": "この学園に入学したんだな～って、^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50658_00a60",
+  "ptr": [
+   2644
+  ],
+  "jp": "実感してたトコよ。^M",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50658_00b08",
+  "ptr": [
+   2812
+  ],
+  "jp": "噂通り可愛い女の子が多くてハッピー^Cff70ff♥^C808080^L",
+  "en": "",
+  "max": 54,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50658_00ea4",
+  "ptr": [
+   3736
+  ],
+  "jp": "でもよ…思ったより、生徒会が^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50658_00ed8",
+  "ptr": [
+   3788
+  ],
+  "jp": "ムチャやってるみたいだけどな。^M",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50658_00f8c",
+  "ptr": [
+   3968
+  ],
+  "jp": "これから肩身の狭い思いすんのかなー^C00ffff◇^C808080^m",
+  "en": "",
+  "max": 54,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50658_00fd8",
+  "ptr": [
+   4044
+  ],
+  "jp": "それだけが、^m",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50658_00ffc",
+  "ptr": [
+   4080
+  ],
+  "jp": "今のオレのたったひとつの悩みさ…^L",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50658_01178",
+  "ptr": [
+   4492
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s50658_012b0",
+  "ptr": [
+   4772
+  ],
+  "jp": "喜んだり、悲しんだり、^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50658_012e0",
+  "ptr": [
+   4820
+  ],
+  "jp": "本当に忙しいヤツだ。^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50658_0130c",
+  "ptr": [
+   4864
+  ],
+  "jp": "…まるで百面相だな^M",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50658_0152c",
+  "ptr": [
+   5432
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s50658_01758",
+  "ptr": [
+   5940
+  ],
+  "jp": "生稲",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50658_01774",
+  "ptr": [
+   5992
+  ],
+  "jp": "おっと、いけねえ。^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50658_017a0",
+  "ptr": [
+   6036
+  ],
+  "jp": "オレ、用事があったんだわ。^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50658_017d4",
+  "ptr": [
+   6088
+  ],
+  "jp": "じゃあな…！^L",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50658_01c00",
+  "ptr": [
+   7188
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s50658_01e24",
+  "ptr": [
+   7704
+  ],
+  "jp": "^Cffff00生稲^C808080は、^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50658_01e54",
+  "ptr": [
+   7752
+  ],
+  "jp": "慌ただしく教室を出ていった^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50658_05bb0",
+  "ptr": [
+   1312,
+   1432,
+   1464,
+   1688,
+   2492,
+   5784,
+   5904,
+   5936
+  ],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 40,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s50658_05bd8",
+  "ptr": [
+   852,
+   928,
+   956,
+   1516,
+   1568,
+   1740,
+   1784,
+   1844,
+   2544,
+   2584,
+   2640,
+   2808,
+   3732,
+   3784,
+   3964,
+   4040,
+   4076,
+   5324,
+   5400,
+   5428,
+   5988,
+   6032,
+   6084
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 680,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s50658_05e80",
+  "ptr": [
+   4376,
+   4452,
+   4488,
+   4768,
+   4816,
+   4860
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 680,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s50658_06128",
+  "ptr": [
+   7080,
+   7148,
+   7184,
+   7700,
+   7748
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 680,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ }
+]

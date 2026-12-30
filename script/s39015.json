@@ -1,0 +1,3028 @@
+[
+ {
+  "id": "s39015_009fc",
+  "ptr": [
+   1736,
+   1936,
+   2136,
+   2336,
+   2528
+  ],
+  "jp": "^l^C555555",
+  "en": "",
+  "max": 10,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s39015_00a08",
+  "ptr": [],
+  "jp": "^S",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s39015_00df4",
+  "ptr": [
+   2572
+  ],
+  "jp": "清少納言作『枕草子』。春は○○○○^mとありますが、あてはまるものは？",
+  "en": "",
+  "max": 68,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_00e3c",
+  "ptr": [
+   2772
+  ],
+  "jp": "あけぼの",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_00e48",
+  "ptr": [
+   2776
+  ],
+  "jp": "ほのぼの",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_00e54",
+  "ptr": [
+   2780
+  ],
+  "jp": "そのもの",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_00e60",
+  "ptr": [
+   2784
+  ],
+  "jp": "ゆうぐれ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_00e6c",
+  "ptr": [
+   2576
+  ],
+  "jp": "「名人でも失敗することがある」とい^mう意味のことわざで「○も木から落ち^mる」当てはまる生き物は？",
+  "en": "",
+  "max": 96,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_00ed0",
+  "ptr": [
+   2788
+  ],
+  "jp": "サル",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_00ed8",
+  "ptr": [
+   2792
+  ],
+  "jp": "イヌ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_00ee0",
+  "ptr": [
+   2796
+  ],
+  "jp": "キジ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_00ee8",
+  "ptr": [
+   2800
+  ],
+  "jp": "桃太郎",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_00ef0",
+  "ptr": [
+   2580
+  ],
+  "jp": "凹は何画？",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_00efc",
+  "ptr": [
+   2804
+  ],
+  "jp": "５画",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_00f04",
+  "ptr": [
+   2808
+  ],
+  "jp": "６画",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_00f0c",
+  "ptr": [
+   2812
+  ],
+  "jp": "７画",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_00f14",
+  "ptr": [
+   2816
+  ],
+  "jp": "８画",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_00f1c",
+  "ptr": [
+   2584
+  ],
+  "jp": "百人一首「田子の浦うち出でてみれば^m白妙の、富士の高嶺に雪は降りつつ」^mの作者は次のうち誰？",
+  "en": "",
+  "max": 92,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_00f7c",
+  "ptr": [
+   2820
+  ],
+  "jp": "山部赤人",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_00f88",
+  "ptr": [
+   2824
+  ],
+  "jp": "柿本人麻呂",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_00f94",
+  "ptr": [
+   2828
+  ],
+  "jp": "安部仲麻呂",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_00fa0",
+  "ptr": [
+   2832
+  ],
+  "jp": "小野小町",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_00fac",
+  "ptr": [
+   2588
+  ],
+  "jp": "腕を磨くために修行の旅に出ることを^m何という？",
+  "en": "",
+  "max": 46,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_00fdc",
+  "ptr": [
+   2836
+  ],
+  "jp": "武者修業",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_00fe8",
+  "ptr": [
+   2840
+  ],
+  "jp": "武士修行",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_00ff4",
+  "ptr": [
+   2844
+  ],
+  "jp": "侍修行",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_00ffc",
+  "ptr": [
+   2848
+  ],
+  "jp": "仙人修行",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01008",
+  "ptr": [
+   2592
+  ],
+  "jp": "「あたらしい」の送り仮名で正しいの^mは？",
+  "en": "",
+  "max": 40,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01034",
+  "ptr": [
+   2852
+  ],
+  "jp": "新しい",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_0103c",
+  "ptr": [
+   2856
+  ],
+  "jp": "新い",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01044",
+  "ptr": [
+   2860
+  ],
+  "jp": "新たらしい",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01050",
+  "ptr": [
+   2864
+  ],
+  "jp": "新らしい",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_0105c",
+  "ptr": [
+   2596
+  ],
+  "jp": "「もぐら」を漢字で書くと？",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01078",
+  "ptr": [
+   2868
+  ],
+  "jp": "土竜",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01080",
+  "ptr": [
+   2872
+  ],
+  "jp": "潜羅",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01088",
+  "ptr": [
+   2876
+  ],
+  "jp": "目無",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01090",
+  "ptr": [
+   2880
+  ],
+  "jp": "芋鋤",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01098",
+  "ptr": [
+   2600
+  ],
+  "jp": "「紅一点」といえば女性を花にたとえ^mた言葉だが、ではこの花は何？",
+  "en": "",
+  "max": 64,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_010dc",
+  "ptr": [
+   2884
+  ],
+  "jp": "ザクロ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_010e4",
+  "ptr": [
+   2888
+  ],
+  "jp": "バラ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_010ec",
+  "ptr": [
+   2892
+  ],
+  "jp": "サクラ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_010f4",
+  "ptr": [
+   2896
+  ],
+  "jp": "ユリ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_010fc",
+  "ptr": [
+   2604
+  ],
+  "jp": "「髀肉の嘆」の髀肉とはどこの肉？",
+  "en": "",
+  "max": 32,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01120",
+  "ptr": [
+   2900
+  ],
+  "jp": "腿",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01124",
+  "ptr": [
+   2904
+  ],
+  "jp": "頬",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01128",
+  "ptr": [
+   2908
+  ],
+  "jp": "腕",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_0112c",
+  "ptr": [
+   2912
+  ],
+  "jp": "胸",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01130",
+  "ptr": [
+   2608
+  ],
+  "jp": "紀貫之『土佐日記』は、どこから京の^m自邸へ出発したか？",
+  "en": "",
+  "max": 54,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01168",
+  "ptr": [
+   2916
+  ],
+  "jp": "国府",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01170",
+  "ptr": [
+   2920
+  ],
+  "jp": "瀬戸",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01178",
+  "ptr": [
+   2924
+  ],
+  "jp": "大津",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01180",
+  "ptr": [
+   2928
+  ],
+  "jp": "室津",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01188",
+  "ptr": [
+   2612
+  ],
+  "jp": "次の中で春の季語はどれか？",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_011a4",
+  "ptr": [
+   2932
+  ],
+  "jp": "余寒",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_011ac",
+  "ptr": [
+   2936
+  ],
+  "jp": "早苗月",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_011b4",
+  "ptr": [
+   2940
+  ],
+  "jp": "明の春",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_011bc",
+  "ptr": [
+   2944
+  ],
+  "jp": "節分",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_011c4",
+  "ptr": [
+   2616
+  ],
+  "jp": "次のうち俳人・井原西鶴の作品はど^mれ？",
+  "en": "",
+  "max": 38,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_011ec",
+  "ptr": [
+   2948
+  ],
+  "jp": "武道伝来記",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_011f8",
+  "ptr": [
+   2952
+  ],
+  "jp": "遊子方言",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01204",
+  "ptr": [
+   2956
+  ],
+  "jp": "伊曽保物語",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01210",
+  "ptr": [
+   2960
+  ],
+  "jp": "新花摘",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01218",
+  "ptr": [
+   2620
+  ],
+  "jp": "『耽美派』の作家は次のうち誰？",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01238",
+  "ptr": [
+   2964
+  ],
+  "jp": "永井荷風",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01244",
+  "ptr": [
+   2968
+  ],
+  "jp": "志賀直哉",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01250",
+  "ptr": [
+   2972
+  ],
+  "jp": "久米正雄",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_0125c",
+  "ptr": [
+   2976
+  ],
+  "jp": "中野重治",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01268",
+  "ptr": [
+   2624
+  ],
+  "jp": "「ものにこだわらず、さらりともの^mを運ぶ」の意味を示すのは次のうち^mどれ？",
+  "en": "",
+  "max": 74,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_012b4",
+  "ptr": [
+   2980
+  ],
+  "jp": "行雲流水",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_012c0",
+  "ptr": [
+   2984
+  ],
+  "jp": "円転滑脱",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_012cc",
+  "ptr": [
+   2988
+  ],
+  "jp": "疾風迅雷",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_012d8",
+  "ptr": [
+   2992
+  ],
+  "jp": "豪放磊落",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_012e4",
+  "ptr": [
+   2628
+  ],
+  "jp": "時間の対義語は？",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_012f8",
+  "ptr": [
+   2996
+  ],
+  "jp": "空間",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01300",
+  "ptr": [
+   3000
+  ],
+  "jp": "時差",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01308",
+  "ptr": [
+   3004
+  ],
+  "jp": "時空",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01310",
+  "ptr": [
+   3008
+  ],
+  "jp": "永遠",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01318",
+  "ptr": [
+   2632
+  ],
+  "jp": "「地図」の読み仮名は？",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01330",
+  "ptr": [
+   3012
+  ],
+  "jp": "ちず",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01338",
+  "ptr": [
+   3016
+  ],
+  "jp": "ちづ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01340",
+  "ptr": [
+   3020
+  ],
+  "jp": "ちと",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01348",
+  "ptr": [
+   3024
+  ],
+  "jp": "じず",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01350",
+  "ptr": [
+   2636
+  ],
+  "jp": "「土龍」の漢字の読み仮名は？",
+  "en": "",
+  "max": 28,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01370",
+  "ptr": [
+   3028
+  ],
+  "jp": "もぐら",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01378",
+  "ptr": [
+   3032
+  ],
+  "jp": "つちりゅう",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01384",
+  "ptr": [
+   3036
+  ],
+  "jp": "どりゅう",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01390",
+  "ptr": [
+   3040
+  ],
+  "jp": "アースドラゴン",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_013a0",
+  "ptr": [
+   2640
+  ],
+  "jp": "「我が辞書に不可能という言葉は^mない」誰の言葉？",
+  "en": "",
+  "max": 48,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_013d4",
+  "ptr": [
+   3044
+  ],
+  "jp": "ナポレオン",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_013e0",
+  "ptr": [
+   3048
+  ],
+  "jp": "ルイ１４世",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_013ec",
+  "ptr": [
+   3052
+  ],
+  "jp": "平清盛",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_013f4",
+  "ptr": [
+   3056
+  ],
+  "jp": "ヒットラー",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01400",
+  "ptr": [
+   2644
+  ],
+  "jp": "宝石「紅玉」を英語で言うと？",
+  "en": "",
+  "max": 28,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01420",
+  "ptr": [
+   3060
+  ],
+  "jp": "ルビー",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01428",
+  "ptr": [
+   3064
+  ],
+  "jp": "サファイア",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01434",
+  "ptr": [
+   3068
+  ],
+  "jp": "エメラルド",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01440",
+  "ptr": [
+   3072
+  ],
+  "jp": "ダイヤ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01448",
+  "ptr": [
+   2648
+  ],
+  "jp": "漢字で「鯛」と書いて何て読む？",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01468",
+  "ptr": [
+   3076
+  ],
+  "jp": "たい",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01470",
+  "ptr": [
+   3080
+  ],
+  "jp": "まぐろ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01478",
+  "ptr": [
+   3084
+  ],
+  "jp": "あじ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01480",
+  "ptr": [
+   3088
+  ],
+  "jp": "かつお",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01488",
+  "ptr": [
+   2652
+  ],
+  "jp": "「まごにも衣裳」の『まご』を漢字に^m直すと？",
+  "en": "",
+  "max": 44,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_014b8",
+  "ptr": [
+   3092
+  ],
+  "jp": "馬子",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_014c0",
+  "ptr": [
+   3096
+  ],
+  "jp": "孫",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_014c4",
+  "ptr": [
+   3100
+  ],
+  "jp": "真後",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_014cc",
+  "ptr": [
+   3104
+  ],
+  "jp": "摩語",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_014d4",
+  "ptr": [
+   2656
+  ],
+  "jp": "「ししまい」を漢字で書くと？",
+  "en": "",
+  "max": 28,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_014f4",
+  "ptr": [
+   3108
+  ],
+  "jp": "獅子舞",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_014fc",
+  "ptr": [
+   3112
+  ],
+  "jp": "獅子米",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01504",
+  "ptr": [
+   3116
+  ],
+  "jp": "四肢舞",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_0150c",
+  "ptr": [
+   3120
+  ],
+  "jp": "獅子毎",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01514",
+  "ptr": [
+   2660
+  ],
+  "jp": "「ブドウ」を漢字で書くと？",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01530",
+  "ptr": [
+   3124
+  ],
+  "jp": "葡萄",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01538",
+  "ptr": [
+   3128
+  ],
+  "jp": "葡童",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01540",
+  "ptr": [
+   3132
+  ],
+  "jp": "葡等",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01548",
+  "ptr": [
+   3136
+  ],
+  "jp": "葡奏",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01550",
+  "ptr": [
+   2664
+  ],
+  "jp": "「強者が弱者を征服する」を意味する^m４文字熟語をなんというか？",
+  "en": "",
+  "max": 62,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01590",
+  "ptr": [
+   3140
+  ],
+  "jp": "弱肉強食",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_0159c",
+  "ptr": [
+   3144
+  ],
+  "jp": "弱肉強奪",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_015a8",
+  "ptr": [
+   3148
+  ],
+  "jp": "弱肉暴食",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_015b4",
+  "ptr": [
+   3152
+  ],
+  "jp": "焼肉定食",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_015c0",
+  "ptr": [
+   2668
+  ],
+  "jp": "「鶴は千年、亀は○年」○の中に^m入る数字は？",
+  "en": "",
+  "max": 44,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_015f0",
+  "ptr": [
+   3156
+  ],
+  "jp": "万",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_015f4",
+  "ptr": [
+   3160
+  ],
+  "jp": "億",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_015f8",
+  "ptr": [
+   3164
+  ],
+  "jp": "兆",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_015fc",
+  "ptr": [
+   3168
+  ],
+  "jp": "一",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01600",
+  "ptr": [
+   2672
+  ],
+  "jp": "「君子○○○に近寄らず」の○○○に^m入る言葉は？",
+  "en": "",
+  "max": 48,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01634",
+  "ptr": [
+   3172
+  ],
+  "jp": "危うき",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_0163c",
+  "ptr": [
+   3176
+  ],
+  "jp": "犬小屋",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01644",
+  "ptr": [
+   3180
+  ],
+  "jp": "居酒屋",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_0164c",
+  "ptr": [
+   3184
+  ],
+  "jp": "あそこ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01654",
+  "ptr": [
+   2676
+  ],
+  "jp": "「短所」の同義語は？",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_0166c",
+  "ptr": [
+   3188
+  ],
+  "jp": "欠点",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01674",
+  "ptr": [
+   3192
+  ],
+  "jp": "短小",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_0167c",
+  "ptr": [
+   3196
+  ],
+  "jp": "欠陥",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01684",
+  "ptr": [
+   3200
+  ],
+  "jp": "欠損",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_0168c",
+  "ptr": [
+   2680
+  ],
+  "jp": "「春眠○を覚えず」の○に入る^m言葉は？",
+  "en": "",
+  "max": 38,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_016b4",
+  "ptr": [
+   3204
+  ],
+  "jp": "暁",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_016b8",
+  "ptr": [
+   3208
+  ],
+  "jp": "夜",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_016bc",
+  "ptr": [
+   3212
+  ],
+  "jp": "朝",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_016c0",
+  "ptr": [
+   3216
+  ],
+  "jp": "夕",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_016c4",
+  "ptr": [
+   2684
+  ],
+  "jp": "漢字で「馴鹿」と書いて何て読む？",
+  "en": "",
+  "max": 32,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_016e8",
+  "ptr": [
+   3220
+  ],
+  "jp": "トナカイ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_016f4",
+  "ptr": [
+   3224
+  ],
+  "jp": "バンビ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_016fc",
+  "ptr": [
+   3228
+  ],
+  "jp": "あばれしか",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01708",
+  "ptr": [
+   3232
+  ],
+  "jp": "ゾンビ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01710",
+  "ptr": [
+   2688
+  ],
+  "jp": "長歌、短歌、旋頭歌が編集されている^m日本最古の歌集は？",
+  "en": "",
+  "max": 54,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01748",
+  "ptr": [
+   3236
+  ],
+  "jp": "万葉集",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01750",
+  "ptr": [
+   3240
+  ],
+  "jp": "万頭集",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01758",
+  "ptr": [
+   3244
+  ],
+  "jp": "厳選！万葉集",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01768",
+  "ptr": [
+   3248
+  ],
+  "jp": "君にとどけ！万葉の調べ",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01780",
+  "ptr": [
+   2692
+  ],
+  "jp": "日本で最初の和歌集は？",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01798",
+  "ptr": [
+   3252
+  ],
+  "jp": "古今和歌集",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_017a4",
+  "ptr": [
+   3256
+  ],
+  "jp": "古今歌集",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_017b0",
+  "ptr": [
+   3260
+  ],
+  "jp": "古今こきん集",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_017c0",
+  "ptr": [
+   3264
+  ],
+  "jp": "聞け！俺の心の和歌を？",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_017d8",
+  "ptr": [
+   2696
+  ],
+  "jp": "平安中期の女流文学者の名前は？",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_017f8",
+  "ptr": [
+   3268
+  ],
+  "jp": "紫式部",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01800",
+  "ptr": [
+   3272
+  ],
+  "jp": "青式部",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01808",
+  "ptr": [
+   3276
+  ],
+  "jp": "赤式部",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01810",
+  "ptr": [
+   3280
+  ],
+  "jp": "群青式部",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_0181c",
+  "ptr": [
+   2700
+  ],
+  "jp": "俳句で、季節を表すために^m使われる言葉は？",
+  "en": "",
+  "max": 42,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01848",
+  "ptr": [
+   3284
+  ],
+  "jp": "季語",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01850",
+  "ptr": [
+   3288
+  ],
+  "jp": "英語",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01858",
+  "ptr": [
+   3292
+  ],
+  "jp": "季節語",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01860",
+  "ptr": [
+   3296
+  ],
+  "jp": "適当語",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01868",
+  "ptr": [
+   2704
+  ],
+  "jp": "「猫に小判」と同じ意味を持つ^mことわざは？",
+  "en": "",
+  "max": 42,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01894",
+  "ptr": [
+   3300
+  ],
+  "jp": "豚に真珠",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_018a0",
+  "ptr": [
+   3304
+  ],
+  "jp": "馬の耳に念仏",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_018b0",
+  "ptr": [
+   3308
+  ],
+  "jp": "仏の顔も三度",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_018c0",
+  "ptr": [
+   3312
+  ],
+  "jp": "窮鼠猫を噛む",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_018d0",
+  "ptr": [
+   2708
+  ],
+  "jp": "イギリスのことわざ「彼は木の^mスプーンをくわえて生まれてきた」^mの意味は？",
+  "en": "",
+  "max": 74,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_0191c",
+  "ptr": [
+   3316
+  ],
+  "jp": "貧しい家柄",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01928",
+  "ptr": [
+   3320
+  ],
+  "jp": "丈夫に生まれた",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01938",
+  "ptr": [
+   3324
+  ],
+  "jp": "何でも食べる子",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01948",
+  "ptr": [
+   3328
+  ],
+  "jp": "野蛮な子",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01954",
+  "ptr": [
+   2712
+  ],
+  "jp": "「フグ」を漢字で書くと？",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01970",
+  "ptr": [
+   3332
+  ],
+  "jp": "河豚",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01978",
+  "ptr": [
+   3336
+  ],
+  "jp": "河牛",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01980",
+  "ptr": [
+   3340
+  ],
+  "jp": "付愚",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01988",
+  "ptr": [
+   3344
+  ],
+  "jp": "婦倶",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01990",
+  "ptr": [
+   2716
+  ],
+  "jp": "絶世の美女といわれた平安前期の^m女流歌人の名前は？",
+  "en": "",
+  "max": 50,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_019c4",
+  "ptr": [
+   3348
+  ],
+  "jp": "小野小町",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_019d0",
+  "ptr": [
+   3352
+  ],
+  "jp": "小野下町",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_019dc",
+  "ptr": [
+   3356
+  ],
+  "jp": "小野田舎町",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_019e8",
+  "ptr": [
+   3360
+  ],
+  "jp": "小野尾町",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_019f4",
+  "ptr": [
+   2720
+  ],
+  "jp": "俳句で三句十七音の振り分け構成は？",
+  "en": "",
+  "max": 34,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01a18",
+  "ptr": [
+   3364
+  ],
+  "jp": "５・７・５",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01a24",
+  "ptr": [
+   3368
+  ],
+  "jp": "７・５・７",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01a30",
+  "ptr": [
+   3372
+  ],
+  "jp": "４・６・７",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01a3c",
+  "ptr": [
+   3376
+  ],
+  "jp": "７・５・５",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01a48",
+  "ptr": [
+   2724
+  ],
+  "jp": "紀行文『奥の細道』で有名な^m江戸前期の俳人の名前は？",
+  "en": "",
+  "max": 52,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01a80",
+  "ptr": [
+   3380
+  ],
+  "jp": "松尾芭蕉",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01a8c",
+  "ptr": [
+   3384
+  ],
+  "jp": "松尾伴内",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01a98",
+  "ptr": [
+   3388
+  ],
+  "jp": "松尾博士",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01aa4",
+  "ptr": [
+   3392
+  ],
+  "jp": "アウトロー松尾",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01ab4",
+  "ptr": [
+   2728
+  ],
+  "jp": "「きつつき」を漢字で書くと？",
+  "en": "",
+  "max": 28,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01ad4",
+  "ptr": [
+   3396
+  ],
+  "jp": "啄木鳥",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01adc",
+  "ptr": [
+   3400
+  ],
+  "jp": "木津突",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01ae4",
+  "ptr": [
+   3404
+  ],
+  "jp": "喫都木",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01aec",
+  "ptr": [
+   3408
+  ],
+  "jp": "啄本鳥",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01af4",
+  "ptr": [
+   2732
+  ],
+  "jp": "句文集『おらが春』『七番日記』で^m有名な江戸後期の俳人の名前は？",
+  "en": "",
+  "max": 64,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01b38",
+  "ptr": [
+   3412
+  ],
+  "jp": "小林一茶",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01b44",
+  "ptr": [
+   3416
+  ],
+  "jp": "小林喫茶",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01b50",
+  "ptr": [
+   3420
+  ],
+  "jp": "小林三茶",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01b5c",
+  "ptr": [
+   3424
+  ],
+  "jp": "小林福生",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01b68",
+  "ptr": [
+   2736
+  ],
+  "jp": "俳人・小林一茶のあだ名は？",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01b84",
+  "ptr": [
+   3428
+  ],
+  "jp": "弥太郎",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01b8c",
+  "ptr": [
+   3432
+  ],
+  "jp": "寝太郎",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01b94",
+  "ptr": [
+   3436
+  ],
+  "jp": "桃太郎",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01b9c",
+  "ptr": [
+   3440
+  ],
+  "jp": "金太郎",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01ba4",
+  "ptr": [
+   2740
+  ],
+  "jp": "「金鳳花」と書いて何て読む？",
+  "en": "",
+  "max": 28,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01bc4",
+  "ptr": [
+   3444
+  ],
+  "jp": "きんぽうげ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01bd0",
+  "ptr": [
+   3448
+  ],
+  "jp": "きんほうばな",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01be0",
+  "ptr": [
+   3452
+  ],
+  "jp": "きほげ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01be8",
+  "ptr": [
+   3456
+  ],
+  "jp": "きんほうか",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01bf4",
+  "ptr": [
+   2744
+  ],
+  "jp": "「猿も木から落ちる」と同じ意味を^m持つことわざは？",
+  "en": "",
+  "max": 50,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01c28",
+  "ptr": [
+   3460
+  ],
+  "jp": "河童の川流れ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01c38",
+  "ptr": [
+   3464
+  ],
+  "jp": "河童の寒稽古",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01c48",
+  "ptr": [
+   3468
+  ],
+  "jp": "河童の洗濯",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01c54",
+  "ptr": [
+   3472
+  ],
+  "jp": "河童の水死体",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01c64",
+  "ptr": [
+   2748
+  ],
+  "jp": "「急がば○○○」の○○○に^m入る言葉は？",
+  "en": "",
+  "max": 40,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01c90",
+  "ptr": [
+   3476
+  ],
+  "jp": "まわれ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01c98",
+  "ptr": [
+   3480
+  ],
+  "jp": "はしれ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01ca0",
+  "ptr": [
+   3484
+  ],
+  "jp": "あるけ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01ca8",
+  "ptr": [
+   3488
+  ],
+  "jp": "パンチ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01cb0",
+  "ptr": [
+   2752
+  ],
+  "jp": "「良薬は口に○○」の○○に入る^m言葉は？",
+  "en": "",
+  "max": 40,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01cdc",
+  "ptr": [
+   3492
+  ],
+  "jp": "苦し",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01ce4",
+  "ptr": [
+   3496
+  ],
+  "jp": "甘し",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01cec",
+  "ptr": [
+   3500
+  ],
+  "jp": "辛し",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01cf4",
+  "ptr": [
+   3504
+  ],
+  "jp": "激辛",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01cfc",
+  "ptr": [
+   2756
+  ],
+  "jp": "歌舞伎の「おやま」を漢字で書くと？",
+  "en": "",
+  "max": 34,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01d20",
+  "ptr": [
+   3508
+  ],
+  "jp": "女形",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01d28",
+  "ptr": [
+   3512
+  ],
+  "jp": "女役",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01d30",
+  "ptr": [
+   3516
+  ],
+  "jp": "女化",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01d38",
+  "ptr": [
+   3520
+  ],
+  "jp": "女山",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01d40",
+  "ptr": [
+   2760
+  ],
+  "jp": "「飼い○に手を噛まれる」の○に^m入る漢字は？",
+  "en": "",
+  "max": 44,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01d70",
+  "ptr": [
+   3524
+  ],
+  "jp": "犬",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01d74",
+  "ptr": [
+   3528
+  ],
+  "jp": "猫",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01d78",
+  "ptr": [
+   3532
+  ],
+  "jp": "鮫",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01d7c",
+  "ptr": [
+   3536
+  ],
+  "jp": "鰐",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01d80",
+  "ptr": [
+   2764
+  ],
+  "jp": "十七文字は何の異称？",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01d98",
+  "ptr": [
+   3540
+  ],
+  "jp": "俳句",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01da0",
+  "ptr": [
+   3544
+  ],
+  "jp": "短歌",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01da8",
+  "ptr": [
+   3548
+  ],
+  "jp": "長歌",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01db0",
+  "ptr": [
+   3552
+  ],
+  "jp": "秘密日記",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01dbc",
+  "ptr": [
+   2768
+  ],
+  "jp": "「五月雨」と書いて何て読む？",
+  "en": "",
+  "max": 28,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01ddc",
+  "ptr": [
+   3556
+  ],
+  "jp": "さみだれ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01de8",
+  "ptr": [
+   3560
+  ],
+  "jp": "ごがつう",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01df4",
+  "ptr": [
+   3564
+  ],
+  "jp": "さつきう",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39015_01e00",
+  "ptr": [
+   3568
+  ],
+  "jp": "みぞれあえ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ }
+]

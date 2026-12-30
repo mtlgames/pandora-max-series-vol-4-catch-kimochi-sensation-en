@@ -1,0 +1,699 @@
+[
+ {
+  "id": "s58062_00178",
+  "ptr": [
+   388
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s58062_003a4",
+  "ptr": [
+   896
+  ],
+  "jp": "はあぷ",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_003c0",
+  "ptr": [
+   948
+  ],
+  "jp": "…そうなの？^M",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_003e4",
+  "ptr": [
+   984
+  ],
+  "jp": "せっかくのチャンスを^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_00410",
+  "ptr": [
+   1028
+  ],
+  "jp": "無駄にするなんて、^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_0043c",
+  "ptr": [
+   1072
+  ],
+  "jp": "お兄ちゃんて欲がないんだね^M^l",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_004b4",
+  "ptr": [
+   1168
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_004d0",
+  "ptr": [
+   1220
+  ],
+  "jp": "いや、別にそういうわけじゃないけど^M^l",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_005c4",
+  "ptr": [
+   1440
+  ],
+  "jp": "はあぷ",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_005e0",
+  "ptr": [
+   1492
+  ],
+  "jp": "うふふ…今日のことは、お兄ちゃんと、^m",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_0061c",
+  "ptr": [
+   1552
+  ],
+  "jp": "はあぷだけのヒ・ミ・ツ♪^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_0064c",
+  "ptr": [
+   1600
+  ],
+  "jp": "…だからね^Cff70ff♥^C808080^M",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_00680",
+  "ptr": [
+   1652
+  ],
+  "jp": "じゃあね、お兄ちゃん♪^M",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_00a14",
+  "ptr": [
+   2600
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s58062_00b4c",
+  "ptr": [
+   2880
+  ],
+  "jp": "^W0010………^WFFFEまた消えたよ、オイ^C00ffff◇^Cffffff^M",
+  "en": "",
+  "max": 56,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_00b9c",
+  "ptr": [
+   2960
+  ],
+  "jp": "いったいなんだったんだ、あの子は？^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_00bd8",
+  "ptr": [
+   3020
+  ],
+  "jp": "今日はいろんな人に会う日だな。^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_00c10",
+  "ptr": [
+   3076
+  ],
+  "jp": "いや、人間じゃないのも混じってるけど^C00ffff◇^Cffffff^M",
+  "en": "",
+  "max": 56,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_00c60",
+  "ptr": [
+   3156
+  ],
+  "jp": "^W0010………^WFFFEって、今、何時だ⁉^m",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_00c9c",
+  "ptr": [
+   3216
+  ],
+  "jp": "オレの試験は……⁉^M",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_00e20",
+  "ptr": [
+   3628
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s58062_0104c",
+  "ptr": [
+   4136
+  ],
+  "jp": "？？？",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_01068",
+  "ptr": [
+   4188
+  ],
+  "jp": "あら、気が付いたのね？^M",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_01098",
+  "ptr": [
+   4236
+  ],
+  "jp": "あなた、教室で鼻血吹いて倒れたのよ^M",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_0145c",
+  "ptr": [
+   5224
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s58062_01688",
+  "ptr": [
+   5732
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_016a4",
+  "ptr": [
+   5784
+  ],
+  "jp": "ええっ…⁉^M^l",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_01b00",
+  "ptr": [
+   6876
+  ],
+  "jp": "保健の先生",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_01b20",
+  "ptr": [
+   6932
+  ],
+  "jp": "覚えてないの…？^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_01b48",
+  "ptr": [
+   6972
+  ],
+  "jp": "ふふっ、緊張しすぎちゃったのね^M^l",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_01bc4",
+  "ptr": [
+   7072
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_01be0",
+  "ptr": [
+   7124
+  ],
+  "jp": "そ、それで…試験は⁉^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_01c0c",
+  "ptr": [
+   7168
+  ],
+  "jp": "オレ、入学試験受けに来たんです^C00FFFF；^C808080^m",
+  "en": "",
+  "max": 50,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_01c54",
+  "ptr": [
+   7240
+  ],
+  "jp": "今からでも間に合いますか…⁉^M^l",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_01d44",
+  "ptr": [
+   7456
+  ],
+  "jp": "保健の先生",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_01d64",
+  "ptr": [
+   7512
+  ],
+  "jp": "うふふふ…^Cff70ff♥^C808080^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_01d98",
+  "ptr": [
+   7564
+  ],
+  "jp": "ちょうどよかったわね。^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_01dc8",
+  "ptr": [
+   7612
+  ],
+  "jp": "たった今、始まったところよ。^M",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_01dfc",
+  "ptr": [
+   7664
+  ],
+  "jp": "早く行きなさい。^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_01e24",
+  "ptr": [
+   7704
+  ],
+  "jp": "今なら、まだ入れてもらえるわ^M^l",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_01ea0",
+  "ptr": [
+   7804
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_01ebc",
+  "ptr": [
+   7856
+  ],
+  "jp": "は、はい…^C00FFFF；^C808080^M",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_024b0",
+  "ptr": [
+   9412
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s58062_026d4",
+  "ptr": [
+   9928
+  ],
+  "jp": "オレは慌てて試験会場に向かった。^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_0270c",
+  "ptr": [
+   9984
+  ],
+  "jp": "今日は、よく走る日だ^C00ffff◇^Cffffff^M",
+  "en": "",
+  "max": 40,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_0274c",
+  "ptr": [
+   10048
+  ],
+  "jp": "こんなフラフラの状態で試験を^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_02780",
+  "ptr": [
+   10100
+  ],
+  "jp": "受けて、本当に、^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_027a8",
+  "ptr": [
+   10140
+  ],
+  "jp": "だいじょうぶなんだろうか…^C00ffff◇^Cffffff^M",
+  "en": "",
+  "max": 46,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_027ec",
+  "ptr": [
+   10208
+  ],
+  "jp": "……とにかく、急ごう^C00FFFF；^C808080^M",
+  "en": "",
+  "max": 40,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s58062_04128",
+  "ptr": [
+   740,
+   860,
+   892,
+   1164,
+   1436,
+   3980,
+   4100,
+   4132,
+   5576,
+   5696,
+   5728,
+   6872,
+   7068,
+   7452,
+   7800
+  ],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 40,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s58062_04150",
+  "ptr": [
+   280,
+   356,
+   384,
+   944,
+   980,
+   1024,
+   1068,
+   1216,
+   1488,
+   1548,
+   1596,
+   1648,
+   3520,
+   3596,
+   3624,
+   4184,
+   4232,
+   5116,
+   5192,
+   5220,
+   5780,
+   6928,
+   6968,
+   7120,
+   7164,
+   7236,
+   7508,
+   7560,
+   7608,
+   7660,
+   7700,
+   7852
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 1360,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s58062_046a0",
+  "ptr": [
+   2484,
+   2560,
+   2596,
+   2876,
+   2956,
+   3016,
+   3072,
+   3152,
+   3212
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 1360,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s58062_04bf0",
+  "ptr": [
+   9304,
+   9372,
+   9408,
+   9924,
+   9980,
+   10044,
+   10096,
+   10136,
+   10204
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 2056,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ }
+]

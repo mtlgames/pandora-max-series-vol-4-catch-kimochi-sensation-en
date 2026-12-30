@@ -1,0 +1,3921 @@
+[
+ {
+  "id": "s30936_00088",
+  "ptr": [
+   120
+  ],
+  "jp": "なぜ、あなただったのだろう？^w60",
+  "en": "",
+  "max": 32,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_001cc",
+  "ptr": [
+   480
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30936_003f0",
+  "ptr": [
+   996
+  ],
+  "jp": "ケガをして、死にそうだったときに、^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_0042c",
+  "ptr": [
+   1056
+  ],
+  "jp": "助けてくれたから？^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_00458",
+  "ptr": [
+   1100
+  ],
+  "jp": "いいえ、そうではないはずだ。^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_0048c",
+  "ptr": [
+   1152
+  ],
+  "jp": "他の誰に助けられても、^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_004bc",
+  "ptr": [
+   1200
+  ],
+  "jp": "これほど心を奪われたりはしない。^M",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_004f4",
+  "ptr": [
+   1256
+  ],
+  "jp": "あなただったから、恋に落ちた。^M",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_0052c",
+  "ptr": [
+   1312
+  ],
+  "jp": "運命の出会いというものが、^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_00560",
+  "ptr": [
+   1364
+  ],
+  "jp": "本当にあるのなら、わたしにとって、^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_0059c",
+  "ptr": [
+   1424
+  ],
+  "jp": "あなたがまさしくそうだった。^M",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_005d0",
+  "ptr": [
+   1476
+  ],
+  "jp": "あなたこそが、運命だった^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_00768",
+  "ptr": [
+   1916
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30936_0098c",
+  "ptr": [
+   2432
+  ],
+  "jp": "あなたは、小さな家に住んでいた。^M",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_009c4",
+  "ptr": [
+   2488
+  ],
+  "jp": "やさしそうな女性が、^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_009f0",
+  "ptr": [
+   2532
+  ],
+  "jp": "家の前の畑を耕す。^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_00a1c",
+  "ptr": [
+   2576
+  ],
+  "jp": "あの人が、あなたの妻。^M",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_00a4c",
+  "ptr": [
+   2624
+  ],
+  "jp": "あなたは森に分け入り、山を登り、^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_00a84",
+  "ptr": [
+   2680
+  ],
+  "jp": "薬草を採っていた。^M",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_00ab0",
+  "ptr": [
+   2724
+  ],
+  "jp": "夕暮れ、帰ってきたあなたが、^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_00ae4",
+  "ptr": [
+   2776
+  ],
+  "jp": "出迎える妻と笑みを交わす。^M",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_00b18",
+  "ptr": [
+   2828
+  ],
+  "jp": "小さな家の中で、ささやかだけれど、^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_00b54",
+  "ptr": [
+   2888
+  ],
+  "jp": "暖かな夕食が始まる。^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_00b80",
+  "ptr": [
+   2932
+  ],
+  "jp": "遠く伝わってくる笑い声。^M",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_00bb0",
+  "ptr": [
+   2980
+  ],
+  "jp": "わたしは愚かしく傷ついて、^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_00be4",
+  "ptr": [
+   3032
+  ],
+  "jp": "今日もひとり、村をあとにする^L",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_00c18",
+  "ptr": [
+   3084
+  ],
+  "jp": "あなたと出会ってから、何回こうして、^m",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_00c54",
+  "ptr": [
+   3144
+  ],
+  "jp": "様子を見に来ただろう。^M",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_00c84",
+  "ptr": [
+   3192
+  ],
+  "jp": "１００年の約束なんて、^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_00cb4",
+  "ptr": [
+   3240
+  ],
+  "jp": "待っていられなかった。^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_00ce4",
+  "ptr": [
+   3288
+  ],
+  "jp": "あなたの姿を見たかった。^M",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_00d14",
+  "ptr": [
+   3336
+  ],
+  "jp": "わたし以外の女に微笑むのを見れば、^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_00d50",
+  "ptr": [
+   3396
+  ],
+  "jp": "心が痛むのはわかっていたけれど。^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_00d88",
+  "ptr": [
+   3452
+  ],
+  "jp": "１００年の約束なんて、ただのおとぎ話。^M",
+  "en": "",
+  "max": 40,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_00dc8",
+  "ptr": [
+   3516
+  ],
+  "jp": "わたしが愛したのは、^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_00df4",
+  "ptr": [
+   3560
+  ],
+  "jp": "あなたの子孫なんかじゃない。^M",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_00e28",
+  "ptr": [
+   3612
+  ],
+  "jp": "今を生きている、^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_00e50",
+  "ptr": [
+   3652
+  ],
+  "jp": "あなた自身の役に立ちたかった。^M",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_00e88",
+  "ptr": [
+   3708
+  ],
+  "jp": "１００年の約束なんて…^L",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_0107c",
+  "ptr": [
+   4240
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30936_012a0",
+  "ptr": [
+   4756
+  ],
+  "jp": "その日、あなたは帰ってこなかった。^M",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_012dc",
+  "ptr": [
+   4816
+  ],
+  "jp": "ふたつの山と川を越えて、^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_0130c",
+  "ptr": [
+   4864
+  ],
+  "jp": "町まで薬草を売りに行っていたから。^M",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_01348",
+  "ptr": [
+   4924
+  ],
+  "jp": "帰りは明日遅くになると、^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_01378",
+  "ptr": [
+   4972
+  ],
+  "jp": "妻にいう声を聞いた。^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_013a4",
+  "ptr": [
+   5016
+  ],
+  "jp": "追っていこうか？^M",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_013cc",
+  "ptr": [
+   5056
+  ],
+  "jp": "いいえ、^m",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_013ec",
+  "ptr": [
+   5088
+  ],
+  "jp": "あまり遠くまで行くわけにはいかない。^m",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_01428",
+  "ptr": [
+   5148
+  ],
+  "jp": "戦士として生まれ、^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_01454",
+  "ptr": [
+   5192
+  ],
+  "jp": "育てられた里には、背けない。^M",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_01488",
+  "ptr": [
+   5244
+  ],
+  "jp": "今でさえ、わたしの行動は^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_014b8",
+  "ptr": [
+   5292
+  ],
+  "jp": "不快に思われているだろう。^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_014ec",
+  "ptr": [
+   5344
+  ],
+  "jp": "本当なら、どうでもいいことだった。^M",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_01528",
+  "ptr": [
+   5404
+  ],
+  "jp": "あなたの側にいられるのなら、^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_0155c",
+  "ptr": [
+   5456
+  ],
+  "jp": "里を敵に回すことも、^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_01588",
+  "ptr": [
+   5500
+  ],
+  "jp": "脅威でなどあるものか。^M",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_015b8",
+  "ptr": [
+   5548
+  ],
+  "jp": "けれど、そうすれば里は、^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_015e8",
+  "ptr": [
+   5596
+  ],
+  "jp": "わたしの行動を修正しにかかるだろう。^m",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_01624",
+  "ptr": [
+   5656
+  ],
+  "jp": "あなたにも危害が及ぶに違いない。^M",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_0165c",
+  "ptr": [
+   5712
+  ],
+  "jp": "わたしは、見えない糸で^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_0168c",
+  "ptr": [
+   5760
+  ],
+  "jp": "縛られているも同然だった。^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_016c0",
+  "ptr": [
+   5812
+  ],
+  "jp": "それに………^L",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_01818",
+  "ptr": [
+   6188
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30936_01a3c",
+  "ptr": [
+   6704
+  ],
+  "jp": "あれが、予感というものだったろうか。^m",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_01a78",
+  "ptr": [
+   6764
+  ],
+  "jp": "わたしは、^m",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_01a9c",
+  "ptr": [
+   6800
+  ],
+  "jp": "不思議な胸騒ぎを感じていた。^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_01ad0",
+  "ptr": [
+   6852
+  ],
+  "jp": "何かが起こる。^M",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_01af8",
+  "ptr": [
+   6892
+  ],
+  "jp": "とぎすまされた五感が、^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_01b28",
+  "ptr": [
+   6940
+  ],
+  "jp": "そういっていた。^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_01b50",
+  "ptr": [
+   6980
+  ],
+  "jp": "だから、わたしは、そこにいなければ^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_01b8c",
+  "ptr": [
+   7040
+  ],
+  "jp": "ならなかったのだろう^L",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_01bb8",
+  "ptr": [
+   7084
+  ],
+  "jp": "夜更けに、それは起こった^L",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_01f5c",
+  "ptr": [
+   8048
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30936_02180",
+  "ptr": [
+   8564
+  ],
+  "jp": "村の一角から、火の手が上がった。^M",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_021b8",
+  "ptr": [
+   8620
+  ],
+  "jp": "肩を寄せ合うように建てられた、^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_021f0",
+  "ptr": [
+   8676
+  ],
+  "jp": "小さな家々に、瞬く間に燃え広がる。^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_02248",
+  "ptr": [
+   8764
+  ],
+  "jp": "炎は衰えることなく、^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_02274",
+  "ptr": [
+   8808
+  ],
+  "jp": "建物を飲み込んでゆく。^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_022a4",
+  "ptr": [
+   8856
+  ],
+  "jp": "着の身着のまま飛び出してきた村人が^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_022e0",
+  "ptr": [
+   8916
+  ],
+  "jp": "てんでに何かを叫んでいる。^M",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_02314",
+  "ptr": [
+   8968
+  ],
+  "jp": "けれど、わたしの耳は、^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_02344",
+  "ptr": [
+   9016
+  ],
+  "jp": "何も聞いていなかった。^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_02374",
+  "ptr": [
+   9064
+  ],
+  "jp": "村の一角を、ただ見つめる。^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_023a8",
+  "ptr": [
+   9116
+  ],
+  "jp": "あそこが、あなたの家。^M",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_023d8",
+  "ptr": [
+   9164
+  ],
+  "jp": "もうじき火の手が届きそうなのに、^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_02410",
+  "ptr": [
+   9220
+  ],
+  "jp": "あなたの妻は、まだ出てこない。^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_02448",
+  "ptr": [
+   9276
+  ],
+  "jp": "眠っているのだろうか？^M",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_02478",
+  "ptr": [
+   9324
+  ],
+  "jp": "この騒ぎが、^m",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_0249c",
+  "ptr": [
+   9360
+  ],
+  "jp": "聞こえないはずはないのに。^M",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_0260c",
+  "ptr": [
+   9728
+  ],
+  "jp": "炎が燃えさかる。^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_02634",
+  "ptr": [
+   9768
+  ],
+  "jp": "まもなく、あなたの家に燃え移る。^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_0266c",
+  "ptr": [
+   9824
+  ],
+  "jp": "あなたの妻は、まだ出てこない。^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_026a4",
+  "ptr": [
+   9880
+  ],
+  "jp": "何かあったのか。^M",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_026cc",
+  "ptr": [
+   9920
+  ],
+  "jp": "ことの重大さに、^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_026f4",
+  "ptr": [
+   9960
+  ],
+  "jp": "恐怖で動けなくなっているのかも。^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_0272c",
+  "ptr": [
+   10016
+  ],
+  "jp": "見に行った方がいいだろうか。^M",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_02760",
+  "ptr": [
+   10068
+  ],
+  "jp": "村人の目を避け、^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_02788",
+  "ptr": [
+   10108
+  ],
+  "jp": "わたしはあなたの家に忍び込んだ^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_02a2c",
+  "ptr": [
+   10816
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30936_02c50",
+  "ptr": [
+   11332
+  ],
+  "jp": "初めて足を踏み入れた、あなたの家。^M",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_02c8c",
+  "ptr": [
+   11392
+  ],
+  "jp": "こじんまりと片づいた家財道具には、^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_02cc8",
+  "ptr": [
+   11452
+  ],
+  "jp": "早くも火が回っていた^L",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_02eb4",
+  "ptr": [
+   11944
+  ],
+  "jp": "そして、倒れている女性。^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_02ee4",
+  "ptr": [
+   11992
+  ],
+  "jp": "あなたの妻だった。^M",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_02f10",
+  "ptr": [
+   12036
+  ],
+  "jp": "気を失っているのだろうか。^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_02f44",
+  "ptr": [
+   12088
+  ],
+  "jp": "駆け寄ろうとしたわたしの心に、^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_02f7c",
+  "ptr": [
+   12144
+  ],
+  "jp": "ふと、冷たいものが忍び込んだ。^M",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_02fb4",
+  "ptr": [
+   12200
+  ],
+  "jp": "“この人さえ、いなければ……”^M",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_02fec",
+  "ptr": [
+   12256
+  ],
+  "jp": "あなたが大切にしている人。^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_03020",
+  "ptr": [
+   12308
+  ],
+  "jp": "この人を見るときの、^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_0304c",
+  "ptr": [
+   12352
+  ],
+  "jp": "やさしい目を知っている。^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_0307c",
+  "ptr": [
+   12400
+  ],
+  "jp": "愛おしげな笑顔を知っている。^M",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_030b0",
+  "ptr": [
+   12452
+  ],
+  "jp": "苦しくて、ねたましくて、^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_030e0",
+  "ptr": [
+   12500
+  ],
+  "jp": "何度も胸を焦がした。^M",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_0310c",
+  "ptr": [
+   12544
+  ],
+  "jp": "この人がいなくなれば、^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_0313c",
+  "ptr": [
+   12592
+  ],
+  "jp": "その苦しみも終わる。^M",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_03168",
+  "ptr": [
+   12636
+  ],
+  "jp": "あなたが、わたしではない誰かを^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_031a0",
+  "ptr": [
+   12692
+  ],
+  "jp": "愛する姿を、見ずにすむ。^M",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_031d0",
+  "ptr": [
+   12740
+  ],
+  "jp": "“この人さえ、いなければ……”^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_03208",
+  "ptr": [
+   12796
+  ],
+  "jp": "そのとき、彼女がかすかにうめいた。^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_03244",
+  "ptr": [
+   12856
+  ],
+  "jp": "震える手が、^m",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_03268",
+  "ptr": [
+   12892
+  ],
+  "jp": "かばうように腹部を抱える。^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_0329c",
+  "ptr": [
+   12944
+  ],
+  "jp": "炎の照り返しの中で、^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_032c8",
+  "ptr": [
+   12988
+  ],
+  "jp": "そのくちびるが動いた。^M",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_032f8",
+  "ptr": [
+   13036
+  ],
+  "jp": "“ワタシノ、アカチャン…”^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_03630",
+  "ptr": [
+   13892
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30936_03854",
+  "ptr": [
+   14408
+  ],
+  "jp": "力一杯、^m",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_03874",
+  "ptr": [
+   14440
+  ],
+  "jp": "殴りつけられたような気がした。^M",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_038ac",
+  "ptr": [
+   14496
+  ],
+  "jp": "“わたしの赤ちゃん”^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_038d8",
+  "ptr": [
+   14540
+  ],
+  "jp": "彼女は、確かにそういった。^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_0390c",
+  "ptr": [
+   14592
+  ],
+  "jp": "大事そうに、両手でかばっている腹部。^m",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_03948",
+  "ptr": [
+   14652
+  ],
+  "jp": "あそこに、^m",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_0396c",
+  "ptr": [
+   14688
+  ],
+  "jp": "彼女とあなたの赤ん坊がいるのだ。^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_039a4",
+  "ptr": [
+   14744
+  ],
+  "jp": "わたしは……^L",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_039c8",
+  "ptr": [
+   14780
+  ],
+  "jp": "瞬時に、頭が冷えた。^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_039f4",
+  "ptr": [
+   14824
+  ],
+  "jp": "のぼせ上がって、^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_03a1c",
+  "ptr": [
+   14864
+  ],
+  "jp": "なんてバカなことを考えたのだろう。^M",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_03a58",
+  "ptr": [
+   14924
+  ],
+  "jp": "彼女の身に何かあれば、^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_03a88",
+  "ptr": [
+   14972
+  ],
+  "jp": "あなたは悲しむに決まっている。^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_03ac0",
+  "ptr": [
+   15028
+  ],
+  "jp": "それが留守中の出来事なら、^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_03af4",
+  "ptr": [
+   15080
+  ],
+  "jp": "よけいに自分を責めるだろう。^M",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_03b28",
+  "ptr": [
+   15132
+  ],
+  "jp": "あなたの、あの微笑みは、^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_03b58",
+  "ptr": [
+   15180
+  ],
+  "jp": "永久に失われる。^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_03b80",
+  "ptr": [
+   15220
+  ],
+  "jp": "それが、^m",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_03ba0",
+  "ptr": [
+   15252
+  ],
+  "jp": "わたしの望んだことだというの？^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_03e68",
+  "ptr": [
+   15996
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30936_0408c",
+  "ptr": [
+   16512
+  ],
+  "jp": "もう少しで、取り返しのつかない^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_040c4",
+  "ptr": [
+   16568
+  ],
+  "jp": "過ちを犯すところだった。^M",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_040f4",
+  "ptr": [
+   16616
+  ],
+  "jp": "わたしは、彼女を助け出す。^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_04128",
+  "ptr": [
+   16668
+  ],
+  "jp": "火は家全体に回り、^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_04154",
+  "ptr": [
+   16712
+  ],
+  "jp": "もう一刻の猶予もない。^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_04184",
+  "ptr": [
+   16760
+  ],
+  "jp": "熱気が顔を打つ。^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_041ac",
+  "ptr": [
+   16800
+  ],
+  "jp": "息苦しい。^M",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_041d0",
+  "ptr": [
+   16836
+  ],
+  "jp": "もう、この家は保たない。^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_04200",
+  "ptr": [
+   16884
+  ],
+  "jp": "早く逃げ出さなければ。^M",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_04230",
+  "ptr": [
+   16932
+  ],
+  "jp": "わたしは彼女を抱え、出口へ向かった。^m",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_0426c",
+  "ptr": [
+   16992
+  ],
+  "jp": "あとわずかで、^m",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_04294",
+  "ptr": [
+   17032
+  ],
+  "jp": "戸口にたどり着く、まさにそのとき^L",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_04458",
+  "ptr": [
+   17516
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30936_0467c",
+  "ptr": [
+   18032
+  ],
+  "jp": "天井の梁が崩れ落ちる。^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_046ac",
+  "ptr": [
+   18080
+  ],
+  "jp": "彼女を、いいえ彼女のおなかにいる^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_046e4",
+  "ptr": [
+   18136
+  ],
+  "jp": "子供を、死なせるわけにはいかない。^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_04720",
+  "ptr": [
+   18196
+  ],
+  "jp": "動かない体を抱え込み、^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_04750",
+  "ptr": [
+   18244
+  ],
+  "jp": "わたしは思いきり跳んだ^L",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_04a08",
+  "ptr": [
+   18972
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30936_04c2c",
+  "ptr": [
+   19488
+  ],
+  "jp": "飛び出したわたし達の背後で、^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_04c60",
+  "ptr": [
+   19540
+  ],
+  "jp": "轟音とともに家が崩れた。^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_04c90",
+  "ptr": [
+   19588
+  ],
+  "jp": "ほんの数秒の差だった。^M",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_04cc0",
+  "ptr": [
+   19636
+  ],
+  "jp": "腕の中で、彼女がうめき声を上げる。^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_04cfc",
+  "ptr": [
+   19696
+  ],
+  "jp": "どうやら、無事に助け出せたらしい。^M",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_04d38",
+  "ptr": [
+   19756
+  ],
+  "jp": "大きく息をついた拍子に、^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_04d68",
+  "ptr": [
+   19804
+  ],
+  "jp": "背中に激痛が走った。^M",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_04d94",
+  "ptr": [
+   19848
+  ],
+  "jp": "手を伸ばすと、ぬるっとした感触。^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_04dcc",
+  "ptr": [
+   19904
+  ],
+  "jp": "血だ。^m",
+  "en": "",
+  "max": 8,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_04dec",
+  "ptr": [
+   19936
+  ],
+  "jp": "それも、かなりの量。^M",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_04e18",
+  "ptr": [
+   19980
+  ],
+  "jp": "彼女をかばった分、^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_04e44",
+  "ptr": [
+   20024
+  ],
+  "jp": "動きが鈍くなったのだろう。^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_04e78",
+  "ptr": [
+   20076
+  ],
+  "jp": "崩れてくる梁を、^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_04ea0",
+  "ptr": [
+   20116
+  ],
+  "jp": "よけきれなかったのだ。^M",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_04ed0",
+  "ptr": [
+   20164
+  ],
+  "jp": "呼吸をするたび、^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_04ef8",
+  "ptr": [
+   20204
+  ],
+  "jp": "体の芯までしびれるようだ。^M",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_04f2c",
+  "ptr": [
+   20256
+  ],
+  "jp": "引きつれるような痛みを^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_04f5c",
+  "ptr": [
+   20304
+  ],
+  "jp": "伴っているのは、^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_04f84",
+  "ptr": [
+   20344
+  ],
+  "jp": "やけどもしているせいだろう^L",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_05208",
+  "ptr": [
+   21020
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30936_0542c",
+  "ptr": [
+   21536
+  ],
+  "jp": "村人が近づいてくる。^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_05458",
+  "ptr": [
+   21580
+  ],
+  "jp": "身重の、この人を心配しているのか。^M",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_05494",
+  "ptr": [
+   21640
+  ],
+  "jp": "早く、身を隠さなければ。^M",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_054c4",
+  "ptr": [
+   21688
+  ],
+  "jp": "立ち上がると、^m",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_054ec",
+  "ptr": [
+   21728
+  ],
+  "jp": "ふっと目の前が暗くなる。^M",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_0551c",
+  "ptr": [
+   21776
+  ],
+  "jp": "雲の上を歩くような、ふわふわと^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_05554",
+  "ptr": [
+   21832
+  ],
+  "jp": "頼りない足どりは、^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_05580",
+  "ptr": [
+   21876
+  ],
+  "jp": "大量の出血のせいだろう。^M",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_055b0",
+  "ptr": [
+   21924
+  ],
+  "jp": "歯を食いしばり、わたしは歩き出す。^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_055ec",
+  "ptr": [
+   21984
+  ],
+  "jp": "痛みは、^m",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_0560c",
+  "ptr": [
+   22016
+  ],
+  "jp": "一瞬でも醜い考えを^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_05638",
+  "ptr": [
+   22060
+  ],
+  "jp": "持ったことへの罰。^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_05664",
+  "ptr": [
+   22104
+  ],
+  "jp": "それなのに、わたしの心は^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_05694",
+  "ptr": [
+   22152
+  ],
+  "jp": "晴れ晴れとしていた。^M",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_056c0",
+  "ptr": [
+   22196
+  ],
+  "jp": "あなたの子供を^m",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_056e8",
+  "ptr": [
+   22236
+  ],
+  "jp": "守ることができたから。^M",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_05718",
+  "ptr": [
+   22284
+  ],
+  "jp": "あなたの妻と子を、あの炎の中で^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_05750",
+  "ptr": [
+   22340
+  ],
+  "jp": "失っていたら、わたし達の約束は^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_05788",
+  "ptr": [
+   22396
+  ],
+  "jp": "果たされないところだった。^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_057bc",
+  "ptr": [
+   22448
+  ],
+  "jp": "わたし達ふたりの、１００年の約束が^L",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_05b14",
+  "ptr": [
+   23336
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30936_05d38",
+  "ptr": [
+   23852
+  ],
+  "jp": "村人達が、あなたの妻を見つけ、^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_05d70",
+  "ptr": [
+   23908
+  ],
+  "jp": "抱き起こす。^M",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_05d94",
+  "ptr": [
+   23944
+  ],
+  "jp": "木立ごしに、それだけ確認すると、^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_05dcc",
+  "ptr": [
+   24000
+  ],
+  "jp": "わたしはまた歩き出す。^M",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_05dfc",
+  "ptr": [
+   24048
+  ],
+  "jp": "ふらつく足を踏みしめて。^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_05e2c",
+  "ptr": [
+   24096
+  ],
+  "jp": "湿った地面に、^m",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_05e54",
+  "ptr": [
+   24136
+  ],
+  "jp": "贖罪の血をしみ込ませながら。^M",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_05e88",
+  "ptr": [
+   24188
+  ],
+  "jp": "夜空を焦がし燃えさかる炎の音が、^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_05ec0",
+  "ptr": [
+   24244
+  ],
+  "jp": "小さくなる。^m",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_05ee4",
+  "ptr": [
+   24280
+  ],
+  "jp": "人々の叫び交わす声も、^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_05f14",
+  "ptr": [
+   24328
+  ],
+  "jp": "次第に聞き取れなくなってゆく。^M",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_05fc8",
+  "ptr": [
+   24508
+  ],
+  "jp": "指先が冷たい。^m",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_05ff0",
+  "ptr": [
+   24548
+  ],
+  "jp": "力が抜けてゆく。^m",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_06018",
+  "ptr": [
+   24588
+  ],
+  "jp": "視界が……暗くなる。^M",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_06044",
+  "ptr": [
+   24632
+  ],
+  "jp": "それでも、わたしは死なない。^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_06078",
+  "ptr": [
+   24684
+  ],
+  "jp": "こんなことくらいでは死ねない。^M",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_060b0",
+  "ptr": [
+   24740
+  ],
+  "jp": "“１００年後に、オレか、^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_060e0",
+  "ptr": [
+   24788
+  ],
+  "jp": "あんたの子孫が覚えていたら”^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_06114",
+  "ptr": [
+   24840
+  ],
+  "jp": "あなたは、そういった。^M",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_06144",
+  "ptr": [
+   24888
+  ],
+  "jp": "おとぎ話のような、ふたりの約束。^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_0617c",
+  "ptr": [
+   24944
+  ],
+  "jp": "“必ず守る”^m",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_061a0",
+  "ptr": [
+   24980
+  ],
+  "jp": "そう誓ったのだから^L",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_061cc",
+  "ptr": [
+   25024
+  ],
+  "jp": "感覚のない足を引きずり、^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_061fc",
+  "ptr": [
+   25072
+  ],
+  "jp": "わたしは森の奥へ進んでゆく。^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_06230",
+  "ptr": [
+   25124
+  ],
+  "jp": "生きるために。^M",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_06258",
+  "ptr": [
+   25164
+  ],
+  "jp": "生きて、約束を果たすために。^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_0628c",
+  "ptr": [
+   25216
+  ],
+  "jp": "あなたを愛した、たったひとつの証。^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_062c8",
+  "ptr": [
+   25276
+  ],
+  "jp": "１００年の約束のために…………^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_06504",
+  "ptr": [
+   25872
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30936_06730",
+  "ptr": [
+   26380
+  ],
+  "jp": "しずく",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_0674c",
+  "ptr": [
+   26432
+  ],
+  "jp": "……様？^M",
+  "en": "",
+  "max": 10,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_0676c",
+  "ptr": [
+   26464
+  ],
+  "jp": "ババ様、どうなさったのですか？^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_06a9c",
+  "ptr": [
+   27304
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30936_06cc8",
+  "ptr": [
+   27812
+  ],
+  "jp": "しずく",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_06ce4",
+  "ptr": [
+   27864
+  ],
+  "jp": "お顔の色が悪いようです。^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_06d14",
+  "ptr": [
+   27912
+  ],
+  "jp": "だいじょうぶですか？^L",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_06e70",
+  "ptr": [
+   28292
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30936_07094",
+  "ptr": [
+   28808
+  ],
+  "jp": "気遣うように、ひ孫娘のしずくが、^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_070cc",
+  "ptr": [
+   28864
+  ],
+  "jp": "のぞき込んでいる。^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_070f8",
+  "ptr": [
+   28908
+  ],
+  "jp": "いつの間にか、^m",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_07120",
+  "ptr": [
+   28948
+  ],
+  "jp": "うたた寝をしていたようだ。^M",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_07154",
+  "ptr": [
+   29000
+  ],
+  "jp": "不安げな表情の少女に、^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_07184",
+  "ptr": [
+   29048
+  ],
+  "jp": "手を振ってみせる。^M",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_071b0",
+  "ptr": [
+   29092
+  ],
+  "jp": "”だいじょうぶじゃ。^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_071dc",
+  "ptr": [
+   29136
+  ],
+  "jp": "夢を見ていたのじゃよ、遠い昔のな”^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_07218",
+  "ptr": [
+   29196
+  ],
+  "jp": "近頃では、^m",
+  "en": "",
+  "max": 12,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_0723c",
+  "ptr": [
+   29232
+  ],
+  "jp": "昔を思い起こすことが多くなった。^M",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_07274",
+  "ptr": [
+   29288
+  ],
+  "jp": "老いのせいだろうか。^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_072a0",
+  "ptr": [
+   29332
+  ],
+  "jp": "思わず、苦笑いが漏れる^L",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_0775c",
+  "ptr": [
+   30568
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30936_07988",
+  "ptr": [
+   31076
+  ],
+  "jp": "しずく",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_079a4",
+  "ptr": [
+   31128
+  ],
+  "jp": "…なら、よいのですが^L",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_07b00",
+  "ptr": [
+   31508
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30936_07d24",
+  "ptr": [
+   32024
+  ],
+  "jp": "ホッとしたように、^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_07d50",
+  "ptr": [
+   32068
+  ],
+  "jp": "しずくは居住まいを正す。^M",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_07e8c",
+  "ptr": [
+   32408
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30936_080b8",
+  "ptr": [
+   32916
+  ],
+  "jp": "しずく",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_080d4",
+  "ptr": [
+   32968
+  ],
+  "jp": "それはそうと、お呼びだそうですね。^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_08110",
+  "ptr": [
+   33028
+  ],
+  "jp": "なんのご用でしょうか？^L",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_08270",
+  "ptr": [
+   33412
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30936_08494",
+  "ptr": [
+   33928
+  ],
+  "jp": "里の長でもある、小さな老婆は、^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_084cc",
+  "ptr": [
+   33984
+  ],
+  "jp": "かしこまって座るしずくを見つめた。^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_08508",
+  "ptr": [
+   34044
+  ],
+  "jp": "思えば、長い年月だった。^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_08538",
+  "ptr": [
+   34092
+  ],
+  "jp": "やっと、時が満ちたのだ。^M",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_08568",
+  "ptr": [
+   34140
+  ],
+  "jp": "”これからいう場所へ行き、ある少年に^m",
+  "en": "",
+  "max": 38,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_085a4",
+  "ptr": [
+   34200
+  ],
+  "jp": "仕えてもらいたいのじゃ。^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_085d4",
+  "ptr": [
+   34248
+  ],
+  "jp": "そなたは未熟ではあるが、^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_08604",
+  "ptr": [
+   34296
+  ],
+  "jp": "わしの直系じゃしのう。”^M",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_08634",
+  "ptr": [
+   34344
+  ],
+  "jp": "老婆は、そういうと、^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_08660",
+  "ptr": [
+   34388
+  ],
+  "jp": "わずかに微笑んだ。^M",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_0868c",
+  "ptr": [
+   34432
+  ],
+  "jp": "１００年の昔の、小さな約束じゃ。^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_086c4",
+  "ptr": [
+   34488
+  ],
+  "jp": "忘れられているかもしれぬ。^m",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_086f8",
+  "ptr": [
+   34540
+  ],
+  "jp": "それでも…わしは、^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_08724",
+  "ptr": [
+   34584
+  ],
+  "jp": "この日を待っていたのじゃ。^M",
+  "en": "",
+  "max": 28,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_08758",
+  "ptr": [
+   34636
+  ],
+  "jp": "逝く人を見送り続け、ただひとり^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_08790",
+  "ptr": [
+   34692
+  ],
+  "jp": "残ってきたのも、約束が果たされるの^m",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_087cc",
+  "ptr": [
+   34752
+  ],
+  "jp": "を見届けるため。^M",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_087f4",
+  "ptr": [
+   34792
+  ],
+  "jp": "恥じらう娘のような、^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_08820",
+  "ptr": [
+   34836
+  ],
+  "jp": "初々しい表情が、一瞬のぞいた。^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_08858",
+  "ptr": [
+   34892
+  ],
+  "jp": "頭を下げたしずくには、^m",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_08888",
+  "ptr": [
+   34940
+  ],
+  "jp": "気づくすべもなかったが^L",
+  "en": "",
+  "max": 24,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_08a38",
+  "ptr": [
+   35396
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30936_08c64",
+  "ptr": [
+   35904
+  ],
+  "jp": "しずく",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_08c80",
+  "ptr": [
+   35956
+  ],
+  "jp": "かしこまりました、つぼみババ様。^m",
+  "en": "",
+  "max": 34,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_08cb8",
+  "ptr": [
+   36012
+  ],
+  "jp": "おつとめ、しかと果たします。^M",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_08e1c",
+  "ptr": [
+   36400
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30936_09040",
+  "ptr": [
+   36916
+  ],
+  "jp": "若き日の曾祖母にも似た、^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_09070",
+  "ptr": [
+   36964
+  ],
+  "jp": "まっすぐな瞳で、しずくがうなずく。^L",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_090ac",
+  "ptr": [
+   37024
+  ],
+  "jp": "そして時を越え、物語は始まる^L",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s30936_0a9cc",
+  "ptr": [
+   26224,
+   26344,
+   26376,
+   27656,
+   27776,
+   27808,
+   30920,
+   31040,
+   31072,
+   32760,
+   32880,
+   32912,
+   35748,
+   35868,
+   35900
+  ],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 40,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30936_0a9f4",
+  "ptr": [
+   25764,
+   25840,
+   25868,
+   26428,
+   26460,
+   27196,
+   27272,
+   27300,
+   27860,
+   27908,
+   30460,
+   30536,
+   30564,
+   31124,
+   32300,
+   32376,
+   32404,
+   32964,
+   33024,
+   35288,
+   35364,
+   35392,
+   35952,
+   36008
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 2720,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s30936_0b494",
+  "ptr": [
+   372,
+   440,
+   476,
+   992,
+   1052,
+   1096,
+   1148,
+   1196,
+   1252,
+   1308,
+   1360,
+   1420,
+   1472,
+   1808,
+   1876,
+   1912,
+   2428,
+   2484,
+   2528,
+   2572,
+   2620,
+   2676,
+   2720,
+   2772,
+   2824,
+   2884,
+   2928,
+   2976,
+   3028,
+   3080,
+   3140,
+   3188,
+   3236,
+   3284,
+   3332,
+   3392,
+   3448,
+   3512,
+   3556,
+   3608,
+   3648,
+   3704,
+   4132,
+   4200,
+   4236,
+   4752,
+   4812,
+   4860,
+   4920,
+   4968,
+   5012,
+   5052,
+   5084,
+   5144,
+   5188,
+   5240,
+   5288,
+   5340,
+   5400,
+   5452,
+   5496,
+   5544,
+   5592,
+   5652,
+   5708,
+   5756,
+   5808,
+   6080,
+   6148,
+   6184,
+   6700,
+   6760,
+   6796,
+   6848,
+   6888,
+   6936,
+   6976,
+   7036,
+   7080,
+   7940,
+   8008,
+   8044,
+   8560,
+   8616,
+   8672,
+   8760,
+   8804,
+   8852,
+   8912,
+   8964,
+   9012,
+   9060,
+   9112,
+   9160,
+   9216,
+   9272,
+   9320,
+   9356,
+   9724,
+   9764,
+   9820,
+   9876,
+   9916,
+   9956,
+   10012,
+   10064,
+   10104,
+   10708,
+   10776,
+   10812,
+   11328,
+   11388,
+   11448,
+   11940,
+   11988,
+   12032,
+   12084,
+   12140,
+   12196,
+   12252,
+   12304,
+   12348,
+   12396,
+   12448,
+   12496,
+   12540,
+   12588,
+   12632,
+   12688,
+   12736,
+   12792,
+   12852,
+   12888,
+   12940,
+   12984,
+   13032,
+   13784,
+   13852,
+   13888,
+   14404,
+   14436,
+   14492,
+   14536,
+   14588,
+   14648,
+   14684,
+   14740,
+   14776,
+   14820,
+   14860,
+   14920,
+   14968,
+   15024,
+   15076,
+   15128,
+   15176,
+   15216,
+   15248,
+   15888,
+   15956,
+   15992,
+   16508,
+   16564,
+   16612,
+   16664,
+   16708,
+   16756,
+   16796,
+   16832,
+   16880,
+   16928,
+   16988,
+   17028,
+   17408,
+   17476,
+   17512,
+   18028,
+   18076,
+   18132,
+   18192,
+   18240,
+   18864,
+   18932,
+   18968,
+   19484,
+   19536,
+   19584,
+   19632,
+   19692,
+   19752,
+   19800,
+   19844,
+   19900,
+   19932,
+   19976,
+   20020,
+   20072,
+   20112,
+   20160,
+   20200,
+   20252,
+   20300,
+   20340,
+   20912,
+   20980,
+   21016,
+   21532,
+   21576,
+   21636,
+   21684,
+   21724,
+   21772,
+   21828,
+   21872,
+   21920,
+   21980,
+   22012,
+   22056,
+   22100,
+   22148,
+   22192,
+   22232,
+   22280,
+   22336,
+   22392,
+   22444,
+   23228,
+   23296,
+   23332,
+   23848,
+   23904,
+   23940,
+   23996,
+   24044,
+   24092,
+   24132,
+   24184,
+   24240,
+   24276,
+   24324,
+   24504,
+   24544,
+   24584,
+   24628,
+   24680,
+   24736,
+   24784,
+   24836,
+   24884,
+   24940,
+   24976,
+   25020,
+   25068,
+   25120,
+   25160,
+   25212,
+   25272,
+   28184,
+   28252,
+   28288,
+   28804,
+   28860,
+   28904,
+   28944,
+   28996,
+   29044,
+   29088,
+   29132,
+   29192,
+   29228,
+   29284,
+   29328,
+   31400,
+   31468,
+   31504,
+   32020,
+   32064,
+   33304,
+   33372,
+   33408,
+   33924,
+   33980,
+   34040,
+   34088,
+   34136,
+   34196,
+   34244,
+   34292,
+   34340,
+   34384,
+   34428,
+   34484,
+   34536,
+   34580,
+   34632,
+   34688,
+   34748,
+   34788,
+   34832,
+   34888,
+   34936,
+   36292,
+   36360,
+   36396,
+   36912,
+   36960,
+   37020
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 2056,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ }
+]

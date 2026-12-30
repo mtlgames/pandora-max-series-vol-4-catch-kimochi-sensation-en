@@ -1,0 +1,3028 @@
+[
+ {
+  "id": "s39038_009fc",
+  "ptr": [
+   1736,
+   1936,
+   2136,
+   2336,
+   2528
+  ],
+  "jp": "^l^C555555",
+  "en": "",
+  "max": 10,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s39038_00a08",
+  "ptr": [],
+  "jp": "^S",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s39038_00df4",
+  "ptr": [
+   2572
+  ],
+  "jp": "『ＰＨＳ』の『Ｐ』って何の頭文字？",
+  "en": "",
+  "max": 34,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_00e18",
+  "ptr": [
+   2772
+  ],
+  "jp": "ＰＥＲＳＯＮＡＬ",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_00e2c",
+  "ptr": [
+   2776
+  ],
+  "jp": "ＰＥＲＦＥＣＴ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_00e3c",
+  "ptr": [
+   2780
+  ],
+  "jp": "ＰＥＲＣＥＮＴ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_00e4c",
+  "ptr": [
+   2784
+  ],
+  "jp": "ＰＥＲＦＵＭＥ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_00e5c",
+  "ptr": [
+   2576
+  ],
+  "jp": "その美しさから「白鷺城」の異名を^m持つ城は？",
+  "en": "",
+  "max": 44,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_00e8c",
+  "ptr": [
+   2788
+  ],
+  "jp": "姫路城",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_00e94",
+  "ptr": [
+   2792
+  ],
+  "jp": "青葉城",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_00e9c",
+  "ptr": [
+   2796
+  ],
+  "jp": "大阪城",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_00ea4",
+  "ptr": [
+   2800
+  ],
+  "jp": "江戸城",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_00eac",
+  "ptr": [
+   2580
+  ],
+  "jp": "リンスの代用品として使える調味料は^m次のうちどれ？",
+  "en": "",
+  "max": 50,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_00ee0",
+  "ptr": [
+   2804
+  ],
+  "jp": "マヨネーズ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_00eec",
+  "ptr": [
+   2808
+  ],
+  "jp": "ケチャップ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_00ef8",
+  "ptr": [
+   2812
+  ],
+  "jp": "しょうゆ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_00f04",
+  "ptr": [
+   2816
+  ],
+  "jp": "そばつゆ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_00f10",
+  "ptr": [
+   2584
+  ],
+  "jp": "裁縫道具で、縫い目をほどくのに使う^m道具は？",
+  "en": "",
+  "max": 44,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_00f40",
+  "ptr": [
+   2820
+  ],
+  "jp": "リッパー",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_00f4c",
+  "ptr": [
+   2824
+  ],
+  "jp": "ピッカー",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_00f58",
+  "ptr": [
+   2828
+  ],
+  "jp": "チャコ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_00f60",
+  "ptr": [
+   2832
+  ],
+  "jp": "ルーラー",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_00f6c",
+  "ptr": [
+   2588
+  ],
+  "jp": "東南アジア諸国連合を略すと？",
+  "en": "",
+  "max": 28,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_00f8c",
+  "ptr": [
+   2836
+  ],
+  "jp": "ＡＳＥＡＮ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_00f98",
+  "ptr": [
+   2840
+  ],
+  "jp": "ＡＳＩＡ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_00fa4",
+  "ptr": [
+   2844
+  ],
+  "jp": "ＡＳＡＬＴ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_00fb0",
+  "ptr": [
+   2848
+  ],
+  "jp": "ＡＮＩＥＳ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_00fbc",
+  "ptr": [
+   2592
+  ],
+  "jp": "エジプトのピラミッド、最大のものは^m高さ何メートル？",
+  "en": "",
+  "max": 52,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_00ff4",
+  "ptr": [
+   2852
+  ],
+  "jp": "約１５０メートル",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01008",
+  "ptr": [
+   2856
+  ],
+  "jp": "約２００メートル",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_0101c",
+  "ptr": [
+   2860
+  ],
+  "jp": "約３３３メートル",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01030",
+  "ptr": [
+   2864
+  ],
+  "jp": "約６００メートル",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01044",
+  "ptr": [
+   2596
+  ],
+  "jp": "シュレッダーは、どこの国で^m生まれたもの？",
+  "en": "",
+  "max": 42,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01070",
+  "ptr": [
+   2868
+  ],
+  "jp": "日本",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01078",
+  "ptr": [
+   2872
+  ],
+  "jp": "イギリス",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01084",
+  "ptr": [
+   2876
+  ],
+  "jp": "ベルギー",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01090",
+  "ptr": [
+   2880
+  ],
+  "jp": "ノルウェー",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_0109c",
+  "ptr": [
+   2600
+  ],
+  "jp": "この中でテレビに接続して^m遊ぶものは？",
+  "en": "",
+  "max": 38,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_010c4",
+  "ptr": [
+   2884
+  ],
+  "jp": "プレイステーション",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_010d8",
+  "ptr": [
+   2888
+  ],
+  "jp": "携帯電話",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_010e4",
+  "ptr": [
+   2892
+  ],
+  "jp": "ノートパソコン",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_010f4",
+  "ptr": [
+   2896
+  ],
+  "jp": "ゲームボーイ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01104",
+  "ptr": [
+   2604
+  ],
+  "jp": "願いがかなう腕輪、ミサンガ。^mどこで生まれたか？",
+  "en": "",
+  "max": 48,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01138",
+  "ptr": [
+   2900
+  ],
+  "jp": "ブラジル",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01144",
+  "ptr": [
+   2904
+  ],
+  "jp": "日本",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_0114c",
+  "ptr": [
+   2908
+  ],
+  "jp": "アメリカ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01158",
+  "ptr": [
+   2912
+  ],
+  "jp": "イタリア",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01164",
+  "ptr": [
+   2608
+  ],
+  "jp": "次の中で、単体では役に立たない^mのはどれ？",
+  "en": "",
+  "max": 42,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01190",
+  "ptr": [
+   2916
+  ],
+  "jp": "プレイステーション",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_011a4",
+  "ptr": [
+   2920
+  ],
+  "jp": "携帯電話",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_011b0",
+  "ptr": [
+   2924
+  ],
+  "jp": "ノートパソコン",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_011c0",
+  "ptr": [
+   2928
+  ],
+  "jp": "ゲームボーイ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_011d0",
+  "ptr": [
+   2612
+  ],
+  "jp": "次のうち伸縮性のある布地は？^m",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_011f0",
+  "ptr": [
+   2932
+  ],
+  "jp": "オペコット",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_011fc",
+  "ptr": [
+   2936
+  ],
+  "jp": "コーデュロイ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_0120c",
+  "ptr": [
+   2940
+  ],
+  "jp": "オーガンジー",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_0121c",
+  "ptr": [
+   2944
+  ],
+  "jp": "ストレックス",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_0122c",
+  "ptr": [
+   2616
+  ],
+  "jp": "表から目立たないように縫製したファ^mスナーを何という？",
+  "en": "",
+  "max": 54,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01264",
+  "ptr": [
+   2948
+  ],
+  "jp": "コンシール",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01270",
+  "ptr": [
+   2952
+  ],
+  "jp": "オープンゲット",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01280",
+  "ptr": [
+   2956
+  ],
+  "jp": "クローズド",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_0128c",
+  "ptr": [
+   2960
+  ],
+  "jp": "インパルス",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01298",
+  "ptr": [
+   2620
+  ],
+  "jp": "地域社会に貢献している、人間中心の^m企業を何と呼ぶか？",
+  "en": "",
+  "max": 54,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_012d0",
+  "ptr": [
+   2964
+  ],
+  "jp": "グッド・ピープル・カンパニー",
+  "en": "",
+  "max": 28,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_012f0",
+  "ptr": [
+   2968
+  ],
+  "jp": "アース・カンパニー",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01304",
+  "ptr": [
+   2972
+  ],
+  "jp": "ネイチャー・カンパニー",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_0131c",
+  "ptr": [
+   2976
+  ],
+  "jp": "エコロジー・グループ",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01334",
+  "ptr": [
+   2624
+  ],
+  "jp": "日本に初めてクレジット・カードの^mシステムが導入されたのはいつ？",
+  "en": "",
+  "max": 64,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01378",
+  "ptr": [
+   2980
+  ],
+  "jp": "昭和３５年",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01384",
+  "ptr": [
+   2984
+  ],
+  "jp": "昭和４０年",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01390",
+  "ptr": [
+   2988
+  ],
+  "jp": "昭和４５年",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_0139c",
+  "ptr": [
+   2992
+  ],
+  "jp": "昭和５０年",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_013a8",
+  "ptr": [
+   2628
+  ],
+  "jp": "浦島太郎はなぜ『おじいさん』に^mなったのでしょう？",
+  "en": "",
+  "max": 50,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_013dc",
+  "ptr": [
+   2996
+  ],
+  "jp": "男だから",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_013e8",
+  "ptr": [
+   3000
+  ],
+  "jp": "乙姫の陰謀",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_013f4",
+  "ptr": [
+   3004
+  ],
+  "jp": "カメの思いやり",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01404",
+  "ptr": [
+   3008
+  ],
+  "jp": "遊びすぎた",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01410",
+  "ptr": [
+   2632
+  ],
+  "jp": "兵器の俗称『ＮＢＣ兵器』。Ｎは核、^mＢは生物。ではＣは？",
+  "en": "",
+  "max": 56,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_0144c",
+  "ptr": [
+   3012
+  ],
+  "jp": "化学",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01454",
+  "ptr": [
+   3016
+  ],
+  "jp": "宇宙",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_0145c",
+  "ptr": [
+   3020
+  ],
+  "jp": "地雷",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01464",
+  "ptr": [
+   3024
+  ],
+  "jp": "長距離",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_0146c",
+  "ptr": [
+   2636
+  ],
+  "jp": "西暦１８０１年から１９００年までは何世紀？",
+  "en": "",
+  "max": 42,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01498",
+  "ptr": [
+   3028
+  ],
+  "jp": "１９世紀",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_014a4",
+  "ptr": [
+   3032
+  ],
+  "jp": "１８世紀",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_014b0",
+  "ptr": [
+   3036
+  ],
+  "jp": "１７世紀",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_014bc",
+  "ptr": [
+   3040
+  ],
+  "jp": "２０世紀",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_014c8",
+  "ptr": [
+   2640
+  ],
+  "jp": "西暦２０００から７００年経つと^m何世紀？",
+  "en": "",
+  "max": 40,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_014f4",
+  "ptr": [
+   3044
+  ],
+  "jp": "２７世紀",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01500",
+  "ptr": [
+   3048
+  ],
+  "jp": "２８世紀",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_0150c",
+  "ptr": [
+   3052
+  ],
+  "jp": "２６世紀",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01518",
+  "ptr": [
+   3056
+  ],
+  "jp": "３０世紀",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01524",
+  "ptr": [
+   2644
+  ],
+  "jp": "ジェット機の燃料は？",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_0153c",
+  "ptr": [
+   3060
+  ],
+  "jp": "ジェット燃料",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_0154c",
+  "ptr": [
+   3064
+  ],
+  "jp": "軽油",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01554",
+  "ptr": [
+   3068
+  ],
+  "jp": "灯油",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_0155c",
+  "ptr": [
+   3072
+  ],
+  "jp": "ガソリン",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01568",
+  "ptr": [
+   2648
+  ],
+  "jp": "タヌキと人間との戦いをコミカルに^m描いた、高畑勲監督作品のアニメの^mタイトルは？",
+  "en": "",
+  "max": 80,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_015bc",
+  "ptr": [
+   3076
+  ],
+  "jp": "平成狸合戦ぽんぽこ",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_015d0",
+  "ptr": [
+   3080
+  ],
+  "jp": "平成狸合戦ぼこぼこ",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_015e4",
+  "ptr": [
+   3084
+  ],
+  "jp": "平成狸合戦ぼとぼと",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_015f8",
+  "ptr": [
+   3088
+  ],
+  "jp": "平成狸合戦どんどこ",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_0160c",
+  "ptr": [
+   2652
+  ],
+  "jp": "日本で最初の美容院が開業したのは^mどこ？",
+  "en": "",
+  "max": 40,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01638",
+  "ptr": [
+   3092
+  ],
+  "jp": "横浜",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01640",
+  "ptr": [
+   3096
+  ],
+  "jp": "日光",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01648",
+  "ptr": [
+   3100
+  ],
+  "jp": "浅草",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01650",
+  "ptr": [
+   3104
+  ],
+  "jp": "尾道",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01658",
+  "ptr": [
+   2656
+  ],
+  "jp": "日本の食卓には欠かせない納豆。^m登場したのは何時代？",
+  "en": "",
+  "max": 52,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01690",
+  "ptr": [
+   3108
+  ],
+  "jp": "平安時代",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_0169c",
+  "ptr": [
+   3112
+  ],
+  "jp": "鎌倉時代",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_016a8",
+  "ptr": [
+   3116
+  ],
+  "jp": "戦国時代",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_016b4",
+  "ptr": [
+   3120
+  ],
+  "jp": "江戸時代",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_016c0",
+  "ptr": [
+   2660
+  ],
+  "jp": "５千円札に描かれている人物は？",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_016e0",
+  "ptr": [
+   3124
+  ],
+  "jp": "新渡戸稲造",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_016ec",
+  "ptr": [
+   3128
+  ],
+  "jp": "福沢諭吉",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_016f8",
+  "ptr": [
+   3132
+  ],
+  "jp": "伊藤博文",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01704",
+  "ptr": [
+   3136
+  ],
+  "jp": "徳川家康",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01710",
+  "ptr": [
+   2664
+  ],
+  "jp": "次の中でコードレス電話と呼べない^mものは？",
+  "en": "",
+  "max": 42,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_0173c",
+  "ptr": [
+   3140
+  ],
+  "jp": "公衆電話",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01748",
+  "ptr": [
+   3144
+  ],
+  "jp": "自動車電話",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01754",
+  "ptr": [
+   3148
+  ],
+  "jp": "携帯電話",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01760",
+  "ptr": [
+   3152
+  ],
+  "jp": "子機",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01768",
+  "ptr": [
+   2668
+  ],
+  "jp": "宮崎駿プロデュース作品^m『耳をすませば』の舞台モデルである^m地名は？",
+  "en": "",
+  "max": 68,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_017b0",
+  "ptr": [
+   3156
+  ],
+  "jp": "東京都多摩市",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_017c0",
+  "ptr": [
+   3160
+  ],
+  "jp": "東京都町田市",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_017d0",
+  "ptr": [
+   3164
+  ],
+  "jp": "東京都八王子市",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_017e0",
+  "ptr": [
+   3168
+  ],
+  "jp": "神奈川県横浜市",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_017f0",
+  "ptr": [
+   2672
+  ],
+  "jp": "環境問題の１つである^m光化学スモッグが、最初に確認^mされた場所は？",
+  "en": "",
+  "max": 66,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01834",
+  "ptr": [
+   3172
+  ],
+  "jp": "アメリカ・ロサンゼルス",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_0184c",
+  "ptr": [
+   3176
+  ],
+  "jp": "日本・栃木",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01858",
+  "ptr": [
+   3180
+  ],
+  "jp": "ドイツ・ベルリン",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_0186c",
+  "ptr": [
+   3184
+  ],
+  "jp": "中国・北京",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01878",
+  "ptr": [
+   2676
+  ],
+  "jp": "１万円札に描かれている人物は？",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01898",
+  "ptr": [
+   3188
+  ],
+  "jp": "福沢諭吉",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_018a4",
+  "ptr": [
+   3192
+  ],
+  "jp": "福沢輸血",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_018b0",
+  "ptr": [
+   3196
+  ],
+  "jp": "夏目漱石",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_018bc",
+  "ptr": [
+   3200
+  ],
+  "jp": "新渡戸稲造",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_018c8",
+  "ptr": [
+   2680
+  ],
+  "jp": "１９世紀、江戸（現・東京）の両国で^m考案され、今や日本を代表する^m食べ物とは？",
+  "en": "",
+  "max": 78,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01918",
+  "ptr": [
+   3204
+  ],
+  "jp": "握り寿司",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01924",
+  "ptr": [
+   3208
+  ],
+  "jp": "たくあん",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01930",
+  "ptr": [
+   3212
+  ],
+  "jp": "うどん",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01938",
+  "ptr": [
+   3216
+  ],
+  "jp": "ワニステーキ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01948",
+  "ptr": [
+   2684
+  ],
+  "jp": "日本の貿易黒字により起きた、強烈な^m日本批判を何という？",
+  "en": "",
+  "max": 56,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01984",
+  "ptr": [
+   3220
+  ],
+  "jp": "ジャパン・バッシング",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_0199c",
+  "ptr": [
+   3224
+  ],
+  "jp": "リビジョニズム",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_019ac",
+  "ptr": [
+   3228
+  ],
+  "jp": "グッバイ・ジャパン",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_019c0",
+  "ptr": [
+   3232
+  ],
+  "jp": "ノーバイカー運動",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_019d4",
+  "ptr": [
+   2688
+  ],
+  "jp": "日本で初めて高速道路が開通したのは^m阪神高速道路。ではその年は？",
+  "en": "",
+  "max": 64,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01a18",
+  "ptr": [
+   3236
+  ],
+  "jp": "１９６３年",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01a24",
+  "ptr": [
+   3240
+  ],
+  "jp": "１９７３年",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01a30",
+  "ptr": [
+   3244
+  ],
+  "jp": "１９８３年",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01a3c",
+  "ptr": [
+   3248
+  ],
+  "jp": "１９９３年",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01a48",
+  "ptr": [
+   2692
+  ],
+  "jp": "ハネムーンを蜜月旅行というのは^mどういう理由から？",
+  "en": "",
+  "max": 50,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01a7c",
+  "ptr": [
+   3252
+  ],
+  "jp": "昔、新婚は蜂蜜酒を飲んだから",
+  "en": "",
+  "max": 28,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01a9c",
+  "ptr": [
+   3256
+  ],
+  "jp": "甘い間柄の例えから",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01ab0",
+  "ptr": [
+   3260
+  ],
+  "jp": "昔、嫁入り道具に蜂が必要だった",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01ad0",
+  "ptr": [
+   3264
+  ],
+  "jp": "妊娠を月に例え、その願望から",
+  "en": "",
+  "max": 28,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01af0",
+  "ptr": [
+   2696
+  ],
+  "jp": "ガラスを磨くのに適している天気は？",
+  "en": "",
+  "max": 34,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01b14",
+  "ptr": [
+   3268
+  ],
+  "jp": "曇り",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01b1c",
+  "ptr": [
+   3272
+  ],
+  "jp": "快晴",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01b24",
+  "ptr": [
+   3276
+  ],
+  "jp": "雨",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01b28",
+  "ptr": [
+   3280
+  ],
+  "jp": "雪",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01b2c",
+  "ptr": [
+   2700
+  ],
+  "jp": "９３年９月に羽田空港にオープンした^m旅客ターミナルの愛称は？",
+  "en": "",
+  "max": 60,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01b6c",
+  "ptr": [
+   3284
+  ],
+  "jp": "ビッグバード",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01b7c",
+  "ptr": [
+   3288
+  ],
+  "jp": "ブルースカイ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01b8c",
+  "ptr": [
+   3292
+  ],
+  "jp": "スペースワールド",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01ba0",
+  "ptr": [
+   3296
+  ],
+  "jp": "ワールドアイランド",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01bb4",
+  "ptr": [
+   2704
+  ],
+  "jp": "トイレのことを日本では^m化粧室、手洗いなどという。^mさて、ドイツでは？",
+  "en": "",
+  "max": 70,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01bfc",
+  "ptr": [
+   3300
+  ],
+  "jp": "０号室",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01c04",
+  "ptr": [
+   3304
+  ],
+  "jp": "病室",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01c0c",
+  "ptr": [
+   3308
+  ],
+  "jp": "待合室",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01c14",
+  "ptr": [
+   3312
+  ],
+  "jp": "霊安室",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01c1c",
+  "ptr": [
+   2708
+  ],
+  "jp": "トイレのことを日本では^m化粧室、手洗いなどという。^mさて、タイでは？",
+  "en": "",
+  "max": 68,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01c64",
+  "ptr": [
+   3316
+  ],
+  "jp": "水の部屋",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01c70",
+  "ptr": [
+   3320
+  ],
+  "jp": "宝石の部屋",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01c7c",
+  "ptr": [
+   3324
+  ],
+  "jp": "香水の部屋",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01c88",
+  "ptr": [
+   3328
+  ],
+  "jp": "花の部屋",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01c94",
+  "ptr": [
+   2712
+  ],
+  "jp": "トイレのことを日本では^m化粧室、手洗いなどという。^mさて、インドネシアでは？",
+  "en": "",
+  "max": 76,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01ce4",
+  "ptr": [
+   3332
+  ],
+  "jp": "小さな部屋",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01cf0",
+  "ptr": [
+   3336
+  ],
+  "jp": "かわいい部屋",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01d00",
+  "ptr": [
+   3340
+  ],
+  "jp": "素朴な部屋",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01d0c",
+  "ptr": [
+   3344
+  ],
+  "jp": "輝く部屋",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01d18",
+  "ptr": [
+   2716
+  ],
+  "jp": "次の中で、本当に存在する牧場の^m名前は？",
+  "en": "",
+  "max": 40,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01d44",
+  "ptr": [
+   3348
+  ],
+  "jp": "タマゴひろい牧場",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01d58",
+  "ptr": [
+   3352
+  ],
+  "jp": "ソバ作り牧場",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01d68",
+  "ptr": [
+   3356
+  ],
+  "jp": "たけのこ狩り牧場",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01d7c",
+  "ptr": [
+   3360
+  ],
+  "jp": "イチゴ狩り牧場",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01d8c",
+  "ptr": [
+   2720
+  ],
+  "jp": "手につけるのはマニキュア。^m足につけるのは？",
+  "en": "",
+  "max": 44,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01dbc",
+  "ptr": [
+   3364
+  ],
+  "jp": "ペディキュア",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01dcc",
+  "ptr": [
+   3368
+  ],
+  "jp": "レグキュア",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01dd8",
+  "ptr": [
+   3372
+  ],
+  "jp": "フットキュア",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01de8",
+  "ptr": [
+   3376
+  ],
+  "jp": "マリキュア",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01df4",
+  "ptr": [
+   2724
+  ],
+  "jp": "幼児の間で人気沸騰、しまじろう^mといえば、何のキャラクター？",
+  "en": "",
+  "max": 60,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01e34",
+  "ptr": [
+   3380
+  ],
+  "jp": "虎",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01e38",
+  "ptr": [
+   3384
+  ],
+  "jp": "犬",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01e3c",
+  "ptr": [
+   3388
+  ],
+  "jp": "パンダ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01e44",
+  "ptr": [
+   3392
+  ],
+  "jp": "コアラ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01e4c",
+  "ptr": [
+   2728
+  ],
+  "jp": "レトロといって人気の１９２０から^m５０年代のアメリカ製電気商品は^m通称なんと呼ばれているか？",
+  "en": "",
+  "max": 92,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01eac",
+  "ptr": [
+   3396
+  ],
+  "jp": "ラビッシュ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01eb8",
+  "ptr": [
+   3400
+  ],
+  "jp": "アウトポット",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01ec8",
+  "ptr": [
+   3404
+  ],
+  "jp": "キラースチール",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01ed8",
+  "ptr": [
+   3408
+  ],
+  "jp": "ホットスポット",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01ee8",
+  "ptr": [
+   2732
+  ],
+  "jp": "海外旅行で自分の身分を^m証明する物といえば？",
+  "en": "",
+  "max": 44,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01f18",
+  "ptr": [
+   3412
+  ],
+  "jp": "パスポート",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01f24",
+  "ptr": [
+   3416
+  ],
+  "jp": "保険証",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01f2c",
+  "ptr": [
+   3420
+  ],
+  "jp": "戸籍謄本",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01f38",
+  "ptr": [
+   3424
+  ],
+  "jp": "運転免許証",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01f44",
+  "ptr": [
+   2736
+  ],
+  "jp": "ゲイのことを昔は何と呼んでいたか？",
+  "en": "",
+  "max": 34,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01f68",
+  "ptr": [
+   3428
+  ],
+  "jp": "ブルーボーイ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01f78",
+  "ptr": [
+   3432
+  ],
+  "jp": "ピンクボーイ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01f88",
+  "ptr": [
+   3436
+  ],
+  "jp": "シュガーボーイ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01f98",
+  "ptr": [
+   3440
+  ],
+  "jp": "キャットボーイ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01fa8",
+  "ptr": [
+   2740
+  ],
+  "jp": "最初に出来た駅のキオスクは^m昭和７年。当時最も売れた^mベストセラー商品とは？",
+  "en": "",
+  "max": 76,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_01ff8",
+  "ptr": [
+   3444
+  ],
+  "jp": "空気枕",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_02000",
+  "ptr": [
+   3448
+  ],
+  "jp": "おにぎり",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_0200c",
+  "ptr": [
+   3452
+  ],
+  "jp": "新聞",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_02014",
+  "ptr": [
+   3456
+  ],
+  "jp": "折りたたみイス",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_02024",
+  "ptr": [
+   2744
+  ],
+  "jp": "日本の冬にはかかせないコタツ。^m元はどこの国で生まれた？",
+  "en": "",
+  "max": 56,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_02060",
+  "ptr": [
+   3460
+  ],
+  "jp": "日本",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_02068",
+  "ptr": [
+   3464
+  ],
+  "jp": "中国",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_02070",
+  "ptr": [
+   3468
+  ],
+  "jp": "ロシア",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_02078",
+  "ptr": [
+   3472
+  ],
+  "jp": "カナダ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_02080",
+  "ptr": [
+   2748
+  ],
+  "jp": "昔の楊枝には、片方にあるものが^mくっついていた。さて、それは何？",
+  "en": "",
+  "max": 64,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_020c4",
+  "ptr": [
+   3476
+  ],
+  "jp": "歯ブラシ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_020d0",
+  "ptr": [
+   3480
+  ],
+  "jp": "鉛筆",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_020d8",
+  "ptr": [
+   3484
+  ],
+  "jp": "火打石",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_020e0",
+  "ptr": [
+   3488
+  ],
+  "jp": "錐",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_020e4",
+  "ptr": [
+   2752
+  ],
+  "jp": "モデルの最初の呼び名は？",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_02100",
+  "ptr": [
+   3492
+  ],
+  "jp": "マネキンガール",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_02110",
+  "ptr": [
+   3496
+  ],
+  "jp": "モデラー",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_0211c",
+  "ptr": [
+   3500
+  ],
+  "jp": "ウォーキングドール",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_02130",
+  "ptr": [
+   3504
+  ],
+  "jp": "クワイエットスター",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_02144",
+  "ptr": [
+   2756
+  ],
+  "jp": "結婚指輪の起源は^mどこの国から？",
+  "en": "",
+  "max": 32,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_02168",
+  "ptr": [
+   3508
+  ],
+  "jp": "エジプト",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_02174",
+  "ptr": [
+   3512
+  ],
+  "jp": "スウェーデン",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_02184",
+  "ptr": [
+   3516
+  ],
+  "jp": "オーストラリア",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_02194",
+  "ptr": [
+   3520
+  ],
+  "jp": "タイ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_0219c",
+  "ptr": [
+   2760
+  ],
+  "jp": "世界で初めて制服が定着した職業は？",
+  "en": "",
+  "max": 34,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_021c0",
+  "ptr": [
+   3524
+  ],
+  "jp": "軍人",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_021c8",
+  "ptr": [
+   3528
+  ],
+  "jp": "学生",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_021d0",
+  "ptr": [
+   3532
+  ],
+  "jp": "看護婦",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_021d8",
+  "ptr": [
+   3536
+  ],
+  "jp": "鉄道員",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_021e0",
+  "ptr": [
+   2764
+  ],
+  "jp": "ＦＢＩは何の略？",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_021f4",
+  "ptr": [
+   3540
+  ],
+  "jp": "連邦捜査局",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_02200",
+  "ptr": [
+   3544
+  ],
+  "jp": "アメリカ中央情報局",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_02214",
+  "ptr": [
+   3548
+  ],
+  "jp": "アメリカ総合検察局",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_02228",
+  "ptr": [
+   3552
+  ],
+  "jp": "重犯罪極秘捜査局",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_0223c",
+  "ptr": [
+   2768
+  ],
+  "jp": "フィニッシング・スクールとは^m何の学校？",
+  "en": "",
+  "max": 40,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_02268",
+  "ptr": [
+   3556
+  ],
+  "jp": "社交界での教養",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_02278",
+  "ptr": [
+   3560
+  ],
+  "jp": "老後の楽しみ方",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_02288",
+  "ptr": [
+   3564
+  ],
+  "jp": "釣り",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39038_02290",
+  "ptr": [
+   3568
+  ],
+  "jp": "６０歳以上の学校",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ }
+]

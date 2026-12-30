@@ -1,0 +1,3028 @@
+[
+ {
+  "id": "s39010_009fc",
+  "ptr": [
+   1736,
+   1936,
+   2136,
+   2336,
+   2528
+  ],
+  "jp": "^l^C555555",
+  "en": "",
+  "max": 10,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s39010_00a08",
+  "ptr": [],
+  "jp": "^S",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s39010_00df4",
+  "ptr": [
+   2572
+  ],
+  "jp": "道路標識で、その形が逆三角形^mになっているのは２つ、『徐行』と^m何？",
+  "en": "",
+  "max": 68,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_00e3c",
+  "ptr": [
+   2772
+  ],
+  "jp": "止まれ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_00e44",
+  "ptr": [
+   2776
+  ],
+  "jp": "駐車禁止",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_00e50",
+  "ptr": [
+   2780
+  ],
+  "jp": "落石注意",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_00e5c",
+  "ptr": [
+   2784
+  ],
+  "jp": "一方通行",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_00e68",
+  "ptr": [
+   2576
+  ],
+  "jp": "雨の日の走行中、車のタイヤと路面の^m間に水のまくができて、制御不可能に^mなってしまう現象を何という？",
+  "en": "",
+  "max": 100,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_00ed0",
+  "ptr": [
+   2788
+  ],
+  "jp": "ハイドロプレーニング現象",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_00eec",
+  "ptr": [
+   2792
+  ],
+  "jp": "ハイドロールプレイング現象",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_00f08",
+  "ptr": [
+   2796
+  ],
+  "jp": "ハイドライド現象",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_00f1c",
+  "ptr": [
+   2800
+  ],
+  "jp": "ハイドロプレーヤー現象",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_00f34",
+  "ptr": [
+   2580
+  ],
+  "jp": "スカイラインを造っているメーカー^mは？",
+  "en": "",
+  "max": 38,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_00f5c",
+  "ptr": [
+   2804
+  ],
+  "jp": "日産",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_00f64",
+  "ptr": [
+   2808
+  ],
+  "jp": "ＴＯＹＯＴＡ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_00f74",
+  "ptr": [
+   2812
+  ],
+  "jp": "三菱",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_00f7c",
+  "ptr": [
+   2816
+  ],
+  "jp": "ヤマハ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_00f84",
+  "ptr": [
+   2584
+  ],
+  "jp": "『ＶＴＥＣ』という強力エンジンを^m開発した自動車メーカーは？",
+  "en": "",
+  "max": 60,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_00fc4",
+  "ptr": [
+   2820
+  ],
+  "jp": "本田技研工業",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_00fd4",
+  "ptr": [
+   2824
+  ],
+  "jp": "ＴＯＹＯＴＡ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_00fe4",
+  "ptr": [
+   2828
+  ],
+  "jp": "ＭＡＺＤＡ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_00ff0",
+  "ptr": [
+   2832
+  ],
+  "jp": "三菱",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_00ff8",
+  "ptr": [
+   2588
+  ],
+  "jp": "ランサーエボリューションは^mどこの自動車メーカーで生産されて^mいる？",
+  "en": "",
+  "max": 68,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01040",
+  "ptr": [
+   2836
+  ],
+  "jp": "三菱",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01048",
+  "ptr": [
+   2840
+  ],
+  "jp": "ＴＯＹＯＴＡ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01058",
+  "ptr": [
+   2844
+  ],
+  "jp": "日産",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01060",
+  "ptr": [
+   2848
+  ],
+  "jp": "アルファ社",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_0106c",
+  "ptr": [
+   2592
+  ],
+  "jp": "現在ＷＲＣ出場している^m『プジョー２０６ＷＲＣ』の^m駆動方式は？",
+  "en": "",
+  "max": 64,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_010b0",
+  "ptr": [
+   2852
+  ],
+  "jp": "４ＷＤ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_010b8",
+  "ptr": [
+   2856
+  ],
+  "jp": "ＦＦ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_010c0",
+  "ptr": [
+   2860
+  ],
+  "jp": "ＦＲ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_010c8",
+  "ptr": [
+   2864
+  ],
+  "jp": "ＭＲ",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_010d0",
+  "ptr": [
+   2596
+  ],
+  "jp": "運転席の横にある、駐停車時に使う^mレバーをなんと呼ぶ？",
+  "en": "",
+  "max": 54,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01108",
+  "ptr": [
+   2868
+  ],
+  "jp": "サイドブレーキ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01118",
+  "ptr": [
+   2872
+  ],
+  "jp": "サイド装置",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01124",
+  "ptr": [
+   2876
+  ],
+  "jp": "サイドシステム",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01134",
+  "ptr": [
+   2880
+  ],
+  "jp": "サイドスティック",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01148",
+  "ptr": [
+   2600
+  ],
+  "jp": "車を横に滑らせて走る事を何という？",
+  "en": "",
+  "max": 34,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_0116c",
+  "ptr": [
+   2884
+  ],
+  "jp": "ドリフト",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01178",
+  "ptr": [
+   2888
+  ],
+  "jp": "タックイン",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01184",
+  "ptr": [
+   2892
+  ],
+  "jp": "サイドスキップ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01194",
+  "ptr": [
+   2896
+  ],
+  "jp": "インベーダー",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_011a4",
+  "ptr": [
+   2604
+  ],
+  "jp": "ＦＲマシン『Ｓ２０００』を作った^m自動車メーカーは？",
+  "en": "",
+  "max": 52,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_011dc",
+  "ptr": [
+   2900
+  ],
+  "jp": "本田技研工業",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_011ec",
+  "ptr": [
+   2904
+  ],
+  "jp": "ＴＯＹＯＴＡ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_011fc",
+  "ptr": [
+   2908
+  ],
+  "jp": "三菱",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01204",
+  "ptr": [
+   2912
+  ],
+  "jp": "ＭＡＺＤＡ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01210",
+  "ptr": [
+   2608
+  ],
+  "jp": "世界的に有名な公道レース^m『ＷＲＣ』とは何の略？",
+  "en": "",
+  "max": 48,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01244",
+  "ptr": [
+   2916
+  ],
+  "jp": "ワールドラリーチャンピオンシップ",
+  "en": "",
+  "max": 32,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01268",
+  "ptr": [
+   2920
+  ],
+  "jp": "ワールドラビットチャンピョンシップ",
+  "en": "",
+  "max": 34,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_0128c",
+  "ptr": [
+   2924
+  ],
+  "jp": "ワールドラリーコンテスト",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_012a8",
+  "ptr": [
+   2928
+  ],
+  "jp": "ワールドランボウモノコンテスト",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_012c8",
+  "ptr": [
+   2612
+  ],
+  "jp": "スピードメーターの横にある^mもう一つのメーターの名前は？",
+  "en": "",
+  "max": 56,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01304",
+  "ptr": [
+   2932
+  ],
+  "jp": "タコメーター",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01314",
+  "ptr": [
+   2936
+  ],
+  "jp": "イカメーター",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01324",
+  "ptr": [
+   2940
+  ],
+  "jp": "パワーメーター",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01334",
+  "ptr": [
+   2944
+  ],
+  "jp": "ガンバルメーター",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01348",
+  "ptr": [
+   2616
+  ],
+  "jp": "車の方向を変えるのに絶対必要で^m常に運転席の前についてる丸い^m取っ手部分の名前は？",
+  "en": "",
+  "max": 82,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_0139c",
+  "ptr": [
+   2948
+  ],
+  "jp": "ハンドル",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_013a8",
+  "ptr": [
+   2952
+  ],
+  "jp": "エンバン",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_013b4",
+  "ptr": [
+   2956
+  ],
+  "jp": "フリスビー",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_013c0",
+  "ptr": [
+   2960
+  ],
+  "jp": "オボン",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_013c8",
+  "ptr": [
+   2620
+  ],
+  "jp": "『デコトラ』とは何の略称？",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_013e4",
+  "ptr": [
+   2964
+  ],
+  "jp": "デコレーショントラック",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_013fc",
+  "ptr": [
+   2968
+  ],
+  "jp": "デコボコトラック",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01410",
+  "ptr": [
+   2972
+  ],
+  "jp": "デコレーショントロッコ",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01428",
+  "ptr": [
+   2976
+  ],
+  "jp": "デコッパチトラック",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_0143c",
+  "ptr": [
+   2624
+  ],
+  "jp": "スーパーカー『カウンタック』。^mこのカウンタックを日本語に訳すと？",
+  "en": "",
+  "max": 66,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01480",
+  "ptr": [
+   2980
+  ],
+  "jp": "ぶったまげ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_0148c",
+  "ptr": [
+   2984
+  ],
+  "jp": "ちびりまくり",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_0149c",
+  "ptr": [
+   2988
+  ],
+  "jp": "釘付け",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_014a4",
+  "ptr": [
+   2992
+  ],
+  "jp": "心を盗む",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_014b0",
+  "ptr": [
+   2628
+  ],
+  "jp": "左折や右折をする際に点灯させる^m方向指示機。^mこれを英語でいうと？",
+  "en": "",
+  "max": 66,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_014f4",
+  "ptr": [
+   2996
+  ],
+  "jp": "ウィンカー",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01500",
+  "ptr": [
+   3000
+  ],
+  "jp": "ヴィンカー",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_0150c",
+  "ptr": [
+   3004
+  ],
+  "jp": "ウェインカー",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_0151c",
+  "ptr": [
+   3008
+  ],
+  "jp": "ヴェインカー",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_0152c",
+  "ptr": [
+   2632
+  ],
+  "jp": "車の窓ガラスに吹きかける液体の^m名称は？",
+  "en": "",
+  "max": 40,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01558",
+  "ptr": [
+   3012
+  ],
+  "jp": "ウォッシャー",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01568",
+  "ptr": [
+   3016
+  ],
+  "jp": "ヴォッシャー",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01578",
+  "ptr": [
+   3020
+  ],
+  "jp": "モッシャー",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01584",
+  "ptr": [
+   3024
+  ],
+  "jp": "ベッシャー",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01590",
+  "ptr": [
+   2636
+  ],
+  "jp": "車の内装部分をインテリア。^mでは外装部分は？",
+  "en": "",
+  "max": 44,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_015c0",
+  "ptr": [
+   3028
+  ],
+  "jp": "エクステリア",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_015d0",
+  "ptr": [
+   3032
+  ],
+  "jp": "ゼクステリア",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_015e0",
+  "ptr": [
+   3036
+  ],
+  "jp": "メクステリア",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_015f0",
+  "ptr": [
+   3040
+  ],
+  "jp": "エクステリアイヌ",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01604",
+  "ptr": [
+   2640
+  ],
+  "jp": "レースドライバーの車はもちろん^m一部の市販車にも標準装備されている^m固定型シートの名前は？",
+  "en": "",
+  "max": 90,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01660",
+  "ptr": [
+   3044
+  ],
+  "jp": "バケットシート",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01670",
+  "ptr": [
+   3048
+  ],
+  "jp": "バスケットシート",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01684",
+  "ptr": [
+   3052
+  ],
+  "jp": "バケッチシート",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01694",
+  "ptr": [
+   3056
+  ],
+  "jp": "ガチットシート",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_016a4",
+  "ptr": [
+   2644
+  ],
+  "jp": "ＡＴと違って自分でギアを変える^m方式の車をなんと呼ぶか？",
+  "en": "",
+  "max": 56,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_016e0",
+  "ptr": [
+   3060
+  ],
+  "jp": "マニュアル車",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_016f0",
+  "ptr": [
+   3064
+  ],
+  "jp": "ギアマシン車",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01700",
+  "ptr": [
+   3068
+  ],
+  "jp": "マシンコントロール車",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01718",
+  "ptr": [
+   3072
+  ],
+  "jp": "マジックコントロール車",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01730",
+  "ptr": [
+   2648
+  ],
+  "jp": "『カーブ』をレース用語でいうと？",
+  "en": "",
+  "max": 32,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01754",
+  "ptr": [
+   3076
+  ],
+  "jp": "コーナー",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01760",
+  "ptr": [
+   3080
+  ],
+  "jp": "ゾーン",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01768",
+  "ptr": [
+   3084
+  ],
+  "jp": "曲がりゾーン",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01778",
+  "ptr": [
+   3088
+  ],
+  "jp": "カーブコーナー",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01788",
+  "ptr": [
+   2652
+  ],
+  "jp": "自動車メーカー『マツダ』が誇る^m最小で軽量ながらも、ハイパワーを^m出すエンジンの名前は？",
+  "en": "",
+  "max": 88,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_017e4",
+  "ptr": [
+   3092
+  ],
+  "jp": "ロータリー",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_017f0",
+  "ptr": [
+   3096
+  ],
+  "jp": "ラータリー",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_017fc",
+  "ptr": [
+   3100
+  ],
+  "jp": "レータリー",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01808",
+  "ptr": [
+   3104
+  ],
+  "jp": "ロリーター",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01814",
+  "ptr": [
+   2656
+  ],
+  "jp": "車が前につんのめって跳ね上がる^m現象をなんというか？",
+  "en": "",
+  "max": 52,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_0184c",
+  "ptr": [
+   3108
+  ],
+  "jp": "キックバック",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_0185c",
+  "ptr": [
+   3112
+  ],
+  "jp": "キックパンチ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_0186c",
+  "ptr": [
+   3116
+  ],
+  "jp": "キックブロー",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_0187c",
+  "ptr": [
+   3120
+  ],
+  "jp": "キックサクレツ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_0188c",
+  "ptr": [
+   2660
+  ],
+  "jp": "車のフロントガラスについている、^m雨を払ってくれる２本の^m棒状の部分は？",
+  "en": "",
+  "max": 72,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_018d8",
+  "ptr": [
+   3124
+  ],
+  "jp": "ワイパー",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_018e4",
+  "ptr": [
+   3128
+  ],
+  "jp": "グリッパー",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_018f0",
+  "ptr": [
+   3132
+  ],
+  "jp": "ハイパー",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_018fc",
+  "ptr": [
+   3136
+  ],
+  "jp": "ホッパー",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01908",
+  "ptr": [
+   2664
+  ],
+  "jp": "二つのウィンカーを点滅させる^mボタンの名称は？",
+  "en": "",
+  "max": 46,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01938",
+  "ptr": [
+   3140
+  ],
+  "jp": "ハザード",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01944",
+  "ptr": [
+   3144
+  ],
+  "jp": "ファザード",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01950",
+  "ptr": [
+   3148
+  ],
+  "jp": "リザード",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_0195c",
+  "ptr": [
+   3152
+  ],
+  "jp": "ブリザード",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01968",
+  "ptr": [
+   2668
+  ],
+  "jp": "車のライトを上向きに切り替える^m機能をなんという？",
+  "en": "",
+  "max": 50,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_0199c",
+  "ptr": [
+   3156
+  ],
+  "jp": "ハイビーム",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_019a8",
+  "ptr": [
+   3160
+  ],
+  "jp": "アップビーム",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_019b8",
+  "ptr": [
+   3164
+  ],
+  "jp": "ウルトラビーム",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_019c8",
+  "ptr": [
+   3168
+  ],
+  "jp": "レーザービーム",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_019d8",
+  "ptr": [
+   2672
+  ],
+  "jp": "車は一定の距離を走ると、必ず交換^mするものがあります。その交換する^mものとはなんでしょう？",
+  "en": "",
+  "max": 90,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01a34",
+  "ptr": [
+   3172
+  ],
+  "jp": "エンジンオイル",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01a44",
+  "ptr": [
+   3176
+  ],
+  "jp": "サスペンション",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01a54",
+  "ptr": [
+   3180
+  ],
+  "jp": "スピードメーター",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01a68",
+  "ptr": [
+   3184
+  ],
+  "jp": "オリーブオイル",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01a78",
+  "ptr": [
+   2676
+  ],
+  "jp": "ガソリンがもうすぐなくなることを^m示すランプの名前は？",
+  "en": "",
+  "max": 54,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01ab0",
+  "ptr": [
+   3188
+  ],
+  "jp": "ガソリンランプ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01ac0",
+  "ptr": [
+   3192
+  ],
+  "jp": "ハングリーランプ",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01ad4",
+  "ptr": [
+   3196
+  ],
+  "jp": "エンジンランプ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01ae4",
+  "ptr": [
+   3200
+  ],
+  "jp": "爆破ランプ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01af0",
+  "ptr": [
+   2680
+  ],
+  "jp": "発電機とガソリンエンジン^mバッテリーとモーターを組み合わせた^m省エネ車をなんという？",
+  "en": "",
+  "max": 84,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01b48",
+  "ptr": [
+   3204
+  ],
+  "jp": "ハイブリッドカー",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01b5c",
+  "ptr": [
+   3208
+  ],
+  "jp": "フューチャーカー",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01b70",
+  "ptr": [
+   3212
+  ],
+  "jp": "エコロジーカー",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01b80",
+  "ptr": [
+   3216
+  ],
+  "jp": "エネルギーカー",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01b90",
+  "ptr": [
+   2684
+  ],
+  "jp": "車の窓を手動ではなく、ボタン一つで^m開閉する装置の名前は？",
+  "en": "",
+  "max": 58,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01bcc",
+  "ptr": [
+   3220
+  ],
+  "jp": "パワーウィンドウ",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01be0",
+  "ptr": [
+   3224
+  ],
+  "jp": "ボムウィンドウ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01bf0",
+  "ptr": [
+   3228
+  ],
+  "jp": "クリーンウィンドウ",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01c04",
+  "ptr": [
+   3232
+  ],
+  "jp": "ブロークンウィンドウ",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01c1c",
+  "ptr": [
+   2688
+  ],
+  "jp": "車両を購入する場合、必ず加入^mしなくてはいけないものは？",
+  "en": "",
+  "max": 56,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01c58",
+  "ptr": [
+   3236
+  ],
+  "jp": "自賠責保険",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01c64",
+  "ptr": [
+   3240
+  ],
+  "jp": "車両保険",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01c70",
+  "ptr": [
+   3244
+  ],
+  "jp": "健康保険",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01c7c",
+  "ptr": [
+   3248
+  ],
+  "jp": "年金保険",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01c88",
+  "ptr": [
+   2692
+  ],
+  "jp": "事故で保険金を請求する際に必要と^mなる事故証明書をどこでもらう？",
+  "en": "",
+  "max": 64,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01ccc",
+  "ptr": [
+   3252
+  ],
+  "jp": "警察署",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01cd4",
+  "ptr": [
+   3256
+  ],
+  "jp": "市役所（区役所）",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01ce8",
+  "ptr": [
+   3260
+  ],
+  "jp": "自動車学校",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01cf4",
+  "ptr": [
+   3264
+  ],
+  "jp": "自動車試験場",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01d04",
+  "ptr": [
+   2696
+  ],
+  "jp": "５年間無事故無違反のドライバーの^m免許証の色は？",
+  "en": "",
+  "max": 48,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01d38",
+  "ptr": [
+   3268
+  ],
+  "jp": "ゴールド",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01d44",
+  "ptr": [
+   3272
+  ],
+  "jp": "プラチナ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01d50",
+  "ptr": [
+   3276
+  ],
+  "jp": "シルバー",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01d5c",
+  "ptr": [
+   3280
+  ],
+  "jp": "グレイ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01d64",
+  "ptr": [
+   2700
+  ],
+  "jp": "高級車として有名な^m『メルセデスベンツ』は^mどこの国の車？",
+  "en": "",
+  "max": 58,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01da0",
+  "ptr": [
+   3284
+  ],
+  "jp": "ドイツ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01da8",
+  "ptr": [
+   3288
+  ],
+  "jp": "イタリア",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01db4",
+  "ptr": [
+   3292
+  ],
+  "jp": "フランス",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01dc0",
+  "ptr": [
+   3296
+  ],
+  "jp": "イギリス",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01dcc",
+  "ptr": [
+   2704
+  ],
+  "jp": "栃木県茂木市に位置しＨＯＮＤＡが^mオーナーであるサーキット場の^m名前は？",
+  "en": "",
+  "max": 72,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01e18",
+  "ptr": [
+   3300
+  ],
+  "jp": "ツインリンクもてぎ",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01e2c",
+  "ptr": [
+   3304
+  ],
+  "jp": "サーキットもてぎ",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01e40",
+  "ptr": [
+   3308
+  ],
+  "jp": "ツインリンクＨＯＮＤＡ",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01e58",
+  "ptr": [
+   3312
+  ],
+  "jp": "もてぎサーキット",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01e6c",
+  "ptr": [
+   2708
+  ],
+  "jp": "国産車のハンドルの位置は？",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01e88",
+  "ptr": [
+   3316
+  ],
+  "jp": "右",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01e8c",
+  "ptr": [
+   3320
+  ],
+  "jp": "左",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01e90",
+  "ptr": [
+   3324
+  ],
+  "jp": "中央",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01e98",
+  "ptr": [
+   3328
+  ],
+  "jp": "なし",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01ea0",
+  "ptr": [
+   2712
+  ],
+  "jp": "車のボディと車輪を支えて^m地面からくる衝撃を守ってくれる^mバネ部分をなんというか？",
+  "en": "",
+  "max": 82,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01ef4",
+  "ptr": [
+   3332
+  ],
+  "jp": "サスペンション",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01f04",
+  "ptr": [
+   3336
+  ],
+  "jp": "サスペンス",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01f10",
+  "ptr": [
+   3340
+  ],
+  "jp": "バネバネ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01f1c",
+  "ptr": [
+   3344
+  ],
+  "jp": "バネクッション",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01f2c",
+  "ptr": [
+   2716
+  ],
+  "jp": "年に１回、フランスで行われる^m伝統的ともいえる２４時間耐久レース^mをなんというか？",
+  "en": "",
+  "max": 82,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01f80",
+  "ptr": [
+   3348
+  ],
+  "jp": "ルマン２４時間耐久レース",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01f9c",
+  "ptr": [
+   3352
+  ],
+  "jp": "ラマン２４時間耐久レース",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01fb8",
+  "ptr": [
+   3356
+  ],
+  "jp": "レマン２４時間耐久レース",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01fd4",
+  "ptr": [
+   3360
+  ],
+  "jp": "ロマン２４時間耐久レース",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_01ff0",
+  "ptr": [
+   2720
+  ],
+  "jp": "コースにある幾つものパイロンを^m旋回しながらゴールまでのタイムを^m競う、自動車競技の名前は？",
+  "en": "",
+  "max": 92,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_02050",
+  "ptr": [
+   3364
+  ],
+  "jp": "ジムカーナ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_0205c",
+  "ptr": [
+   3368
+  ],
+  "jp": "ジムガーナ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_02068",
+  "ptr": [
+   3372
+  ],
+  "jp": "ベムカーナ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_02074",
+  "ptr": [
+   3376
+  ],
+  "jp": "ジャムカーナ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_02084",
+  "ptr": [
+   2724
+  ],
+  "jp": "赤の部分が点滅している信号機が^mあった場合、ドライバーがとらなければ^mいけない行動とは？",
+  "en": "",
+  "max": 88,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_020e0",
+  "ptr": [
+   3380
+  ],
+  "jp": "一時停止",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_020ec",
+  "ptr": [
+   3384
+  ],
+  "jp": "徐行",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_020f4",
+  "ptr": [
+   3388
+  ],
+  "jp": "フルアクセル",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_02104",
+  "ptr": [
+   3392
+  ],
+  "jp": "ドリフト",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_02110",
+  "ptr": [
+   2728
+  ],
+  "jp": "車を購入する際、必ず付けなくては^mいけないものとは？",
+  "en": "",
+  "max": 52,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_02148",
+  "ptr": [
+   3396
+  ],
+  "jp": "ナンバープレート",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_0215c",
+  "ptr": [
+   3400
+  ],
+  "jp": "ウイング",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_02168",
+  "ptr": [
+   3404
+  ],
+  "jp": "ホイールカバー",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_02178",
+  "ptr": [
+   3408
+  ],
+  "jp": "無線傍受アンテナ",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_0218c",
+  "ptr": [
+   2732
+  ],
+  "jp": "ガソリンの種類は『レギュラー』と^mもう１つ何がある？",
+  "en": "",
+  "max": 52,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_021c4",
+  "ptr": [
+   3412
+  ],
+  "jp": "ハイオク",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_021d0",
+  "ptr": [
+   3416
+  ],
+  "jp": "バイオク",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_021dc",
+  "ptr": [
+   3420
+  ],
+  "jp": "タイオク",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_021e8",
+  "ptr": [
+   3424
+  ],
+  "jp": "パイオク",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_021f4",
+  "ptr": [
+   2736
+  ],
+  "jp": "直進４００メートルの速さを競う^m競技をなんというか？",
+  "en": "",
+  "max": 52,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_0222c",
+  "ptr": [
+   3428
+  ],
+  "jp": "ゼロヨン",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_02238",
+  "ptr": [
+   3432
+  ],
+  "jp": "セロヨン",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_02244",
+  "ptr": [
+   3436
+  ],
+  "jp": "ロケット４００",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_02254",
+  "ptr": [
+   3440
+  ],
+  "jp": "ジェット４００",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_02264",
+  "ptr": [
+   2740
+  ],
+  "jp": "車を動かすときに踏むペダルは？",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_02284",
+  "ptr": [
+   3444
+  ],
+  "jp": "アクセル",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_02290",
+  "ptr": [
+   3448
+  ],
+  "jp": "ブレーキ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_0229c",
+  "ptr": [
+   3452
+  ],
+  "jp": "クラッチ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_022a8",
+  "ptr": [
+   3456
+  ],
+  "jp": "ジェットペダル",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_022b8",
+  "ptr": [
+   2744
+  ],
+  "jp": "一般的な高速道路での、普通乗用車の^m法定速度は？",
+  "en": "",
+  "max": 48,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_022ec",
+  "ptr": [
+   3460
+  ],
+  "jp": "８０ｋｍ／ｈ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_022fc",
+  "ptr": [
+   3464
+  ],
+  "jp": "１２０ｋｍ／ｈ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_0230c",
+  "ptr": [
+   3468
+  ],
+  "jp": "１６０ｋｍ／ｈ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_0231c",
+  "ptr": [
+   3472
+  ],
+  "jp": "２６０ｋｍ／ｈ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_0232c",
+  "ptr": [
+   2748
+  ],
+  "jp": "車の後ろ下部分にある円形の煙突状の^m部分をなんというか？",
+  "en": "",
+  "max": 56,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_02368",
+  "ptr": [
+   3476
+  ],
+  "jp": "マフラー",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_02374",
+  "ptr": [
+   3480
+  ],
+  "jp": "手編みマフラー",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_02384",
+  "ptr": [
+   3484
+  ],
+  "jp": "フラフラー",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_02390",
+  "ptr": [
+   3488
+  ],
+  "jp": "車煙突",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_02398",
+  "ptr": [
+   2752
+  ],
+  "jp": "車の前輪から後輪までの長さを表す^m言葉をなんというか？",
+  "en": "",
+  "max": 54,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_023d0",
+  "ptr": [
+   3492
+  ],
+  "jp": "ホイールベース",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_023e0",
+  "ptr": [
+   3496
+  ],
+  "jp": "ホイニーベース",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_023f0",
+  "ptr": [
+   3500
+  ],
+  "jp": "ホームベース",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_02400",
+  "ptr": [
+   3504
+  ],
+  "jp": "ホワイトベース",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_02410",
+  "ptr": [
+   2756
+  ],
+  "jp": "ハンドルについているボタンを押すと^mけたたましい音がなる装置をなんと^mいうか？",
+  "en": "",
+  "max": 78,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_02460",
+  "ptr": [
+   3508
+  ],
+  "jp": "クラクション",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_02470",
+  "ptr": [
+   3512
+  ],
+  "jp": "どきなさいブザー",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_02484",
+  "ptr": [
+   3516
+  ],
+  "jp": "アトラクション",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_02494",
+  "ptr": [
+   3520
+  ],
+  "jp": "デンジャーブザー",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_024a8",
+  "ptr": [
+   2760
+  ],
+  "jp": "走行している車をストップさせたい^mときに踏むペダルは？",
+  "en": "",
+  "max": 54,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_024e0",
+  "ptr": [
+   3524
+  ],
+  "jp": "ブレーキ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_024ec",
+  "ptr": [
+   3528
+  ],
+  "jp": "アクセル",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_024f8",
+  "ptr": [
+   3532
+  ],
+  "jp": "クラッチ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_02504",
+  "ptr": [
+   3536
+  ],
+  "jp": "アクセルとクラッチ両方",
+  "en": "",
+  "max": 22,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_0251c",
+  "ptr": [
+   2764
+  ],
+  "jp": "雪が降ったときなどにつけるタイヤを^mなんというか？",
+  "en": "",
+  "max": 50,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_02550",
+  "ptr": [
+   3540
+  ],
+  "jp": "スタッドレスタイヤ",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_02564",
+  "ptr": [
+   3544
+  ],
+  "jp": "ノンスリップタイヤ",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_02578",
+  "ptr": [
+   3548
+  ],
+  "jp": "ズバットレスタイヤ",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_0258c",
+  "ptr": [
+   3552
+  ],
+  "jp": "ズコットレスタイヤ",
+  "en": "",
+  "max": 18,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_025a0",
+  "ptr": [
+   2768
+  ],
+  "jp": "車の後ろについている赤いランプを^mなんというか？",
+  "en": "",
+  "max": 48,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_025d4",
+  "ptr": [
+   3556
+  ],
+  "jp": "ブレーキランプ",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_025e4",
+  "ptr": [
+   3560
+  ],
+  "jp": "ブレーキライト",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_025f4",
+  "ptr": [
+   3564
+  ],
+  "jp": "ブレーキレッド",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39010_02604",
+  "ptr": [
+   3568
+  ],
+  "jp": "レッドランプ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ }
+]

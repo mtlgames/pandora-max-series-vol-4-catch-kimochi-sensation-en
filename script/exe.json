@@ -1,0 +1,46 @@
+[
+ {
+  "id": "exe_011e4",
+  "ptr": [],
+  "jp": "里見　　",
+  "en": "",
+  "max": 8,
+  "box": "name",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_011f0",
+  "ptr": [],
+  "jp": "英彦　　",
+  "en": "",
+  "max": 8,
+  "box": "name",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_474bc",
+  "ptr": [
+   291972
+  ],
+  "jp": "里見　　",
+  "en": "",
+  "max": 8,
+  "box": "name",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_474c8",
+  "ptr": [
+   291976
+  ],
+  "jp": "英彦　　",
+  "en": "",
+  "max": 8,
+  "box": "name",
+  "status": "todo",
+  "notes": ""
+ }
+]

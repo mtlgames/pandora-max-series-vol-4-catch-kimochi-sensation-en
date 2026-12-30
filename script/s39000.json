@@ -1,0 +1,3028 @@
+[
+ {
+  "id": "s39000_009fc",
+  "ptr": [
+   1736,
+   1936,
+   2136,
+   2336,
+   2528
+  ],
+  "jp": "^l^C555555",
+  "en": "",
+  "max": 10,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s39000_00a08",
+  "ptr": [],
+  "jp": "^S",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s39000_00df4",
+  "ptr": [
+   2572
+  ],
+  "jp": "ホラー小説『リング』で重要なキー^mワードになるものは？",
+  "en": "",
+  "max": 54,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_00e2c",
+  "ptr": [
+   2772
+  ],
+  "jp": "ビデオ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_00e34",
+  "ptr": [
+   2776
+  ],
+  "jp": "インターネット",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_00e44",
+  "ptr": [
+   2780
+  ],
+  "jp": "ワイドショー",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_00e54",
+  "ptr": [
+   2784
+  ],
+  "jp": "同人誌",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_00e5c",
+  "ptr": [
+   2576
+  ],
+  "jp": "ホラー小説『パラサイト・イヴ』で^m重要なキーワードになるものは？",
+  "en": "",
+  "max": 64,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_00ea0",
+  "ptr": [
+   2788
+  ],
+  "jp": "ミトコンドリア",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_00eb0",
+  "ptr": [
+   2792
+  ],
+  "jp": "ゴルジ体",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_00ebc",
+  "ptr": [
+   2796
+  ],
+  "jp": "細胞壁",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_00ec4",
+  "ptr": [
+   2800
+  ],
+  "jp": "葉緑素",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_00ecc",
+  "ptr": [
+   2580
+  ],
+  "jp": "ギリシャの旅人、盗人、商業の神、^mゼウスの伝令といえば？",
+  "en": "",
+  "max": 56,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_00f08",
+  "ptr": [
+   2804
+  ],
+  "jp": "ヘルメス",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_00f14",
+  "ptr": [
+   2808
+  ],
+  "jp": "アポロ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_00f1c",
+  "ptr": [
+   2812
+  ],
+  "jp": "アレス",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_00f24",
+  "ptr": [
+   2816
+  ],
+  "jp": "バッカス",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_00f30",
+  "ptr": [
+   2584
+  ],
+  "jp": "ワーグナー『ニーベルンゲンの指輪』^mの元になった神話は？",
+  "en": "",
+  "max": 56,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_00f6c",
+  "ptr": [
+   2820
+  ],
+  "jp": "北欧神話",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_00f78",
+  "ptr": [
+   2824
+  ],
+  "jp": "ギリシャ神話",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_00f88",
+  "ptr": [
+   2828
+  ],
+  "jp": "シュメール神話",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_00f98",
+  "ptr": [
+   2832
+  ],
+  "jp": "アフリカ神話",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_00fa8",
+  "ptr": [
+   2588
+  ],
+  "jp": "『ワラキア公ヴラド・ツェペシュ４世』^mといえば、何のモデル？",
+  "en": "",
+  "max": 60,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_00fe8",
+  "ptr": [
+   2836
+  ],
+  "jp": "ドラキュラ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_00ff4",
+  "ptr": [
+   2840
+  ],
+  "jp": "オオカミ男",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01000",
+  "ptr": [
+   2844
+  ],
+  "jp": "青ひげ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01008",
+  "ptr": [
+   2848
+  ],
+  "jp": "フランケンシュタイン",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01020",
+  "ptr": [
+   2592
+  ],
+  "jp": "伊藤潤二原作『うずまき』で^m主人公の女の子の名前は？",
+  "en": "",
+  "max": 52,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01058",
+  "ptr": [
+   2852
+  ],
+  "jp": "桐絵",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01060",
+  "ptr": [
+   2856
+  ],
+  "jp": "桐香",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01068",
+  "ptr": [
+   2860
+  ],
+  "jp": "桐奈",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01070",
+  "ptr": [
+   2864
+  ],
+  "jp": "桐美",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01078",
+  "ptr": [
+   2596
+  ],
+  "jp": "伊藤潤二原作『うずまき』の舞台と^mなる呪われた街の名前は？",
+  "en": "",
+  "max": 58,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_010b4",
+  "ptr": [
+   2868
+  ],
+  "jp": "黒渦町",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_010bc",
+  "ptr": [
+   2872
+  ],
+  "jp": "ナルト村",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_010c8",
+  "ptr": [
+   2876
+  ],
+  "jp": "災難町",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_010d0",
+  "ptr": [
+   2880
+  ],
+  "jp": "祟町",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_010d8",
+  "ptr": [
+   2600
+  ],
+  "jp": "ホラー小説『リング』でシリーズを^m通して人々を呪う少女の名前は？",
+  "en": "",
+  "max": 64,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_0111c",
+  "ptr": [
+   2884
+  ],
+  "jp": "貞子",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01124",
+  "ptr": [
+   2888
+  ],
+  "jp": "まどか",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_0112c",
+  "ptr": [
+   2892
+  ],
+  "jp": "真紀",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01134",
+  "ptr": [
+   2896
+  ],
+  "jp": "花子",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_0113c",
+  "ptr": [
+   2604
+  ],
+  "jp": "番町皿屋敷に登場する女性の幽霊は？",
+  "en": "",
+  "max": 34,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01160",
+  "ptr": [
+   2900
+  ],
+  "jp": "お菊さん",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_0116c",
+  "ptr": [
+   2904
+  ],
+  "jp": "お常さん",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01178",
+  "ptr": [
+   2908
+  ],
+  "jp": "おせつさん",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01184",
+  "ptr": [
+   2912
+  ],
+  "jp": "およねさん",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01190",
+  "ptr": [
+   2608
+  ],
+  "jp": "起き上がって徘徊する死体をなんと^mいう？",
+  "en": "",
+  "max": 40,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_011bc",
+  "ptr": [
+   2916
+  ],
+  "jp": "ゾンビ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_011c4",
+  "ptr": [
+   2920
+  ],
+  "jp": "ゴースト",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_011d0",
+  "ptr": [
+   2924
+  ],
+  "jp": "ヘルレイザー",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_011e0",
+  "ptr": [
+   2928
+  ],
+  "jp": "ナイトメア",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_011ec",
+  "ptr": [
+   2612
+  ],
+  "jp": "『魔狼』の異名を持つ北欧神話の^m狼の名前は？",
+  "en": "",
+  "max": 44,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_0121c",
+  "ptr": [
+   2932
+  ],
+  "jp": "フェンリル",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01228",
+  "ptr": [
+   2936
+  ],
+  "jp": "ヴェリガル",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01234",
+  "ptr": [
+   2940
+  ],
+  "jp": "フェリシス",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01240",
+  "ptr": [
+   2944
+  ],
+  "jp": "ウェンリル",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_0124c",
+  "ptr": [
+   2616
+  ],
+  "jp": "日本神話に登場する^m巨大蛇『ヤマタノオロチ』の^m頭の数は？",
+  "en": "",
+  "max": 58,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01288",
+  "ptr": [
+   2948
+  ],
+  "jp": "８本",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01290",
+  "ptr": [
+   2952
+  ],
+  "jp": "５５本",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01298",
+  "ptr": [
+   2956
+  ],
+  "jp": "２２本",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_012a0",
+  "ptr": [
+   2960
+  ],
+  "jp": "７７本",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_012a8",
+  "ptr": [
+   2620
+  ],
+  "jp": "凄まじい怨念で人間を呪うネコを^mなんと呼ぶか？",
+  "en": "",
+  "max": 46,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_012d8",
+  "ptr": [
+   2964
+  ],
+  "jp": "化けネコ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_012e4",
+  "ptr": [
+   2968
+  ],
+  "jp": "禿げネコ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_012f0",
+  "ptr": [
+   2972
+  ],
+  "jp": "三毛ネコ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_012fc",
+  "ptr": [
+   2976
+  ],
+  "jp": "とるネコ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01308",
+  "ptr": [
+   2624
+  ],
+  "jp": "人の死を予言し泣き続ける伝説上の^m精霊の名前は？",
+  "en": "",
+  "max": 48,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_0133c",
+  "ptr": [
+   2980
+  ],
+  "jp": "バンシー",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01348",
+  "ptr": [
+   2984
+  ],
+  "jp": "バンジー",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01354",
+  "ptr": [
+   2988
+  ],
+  "jp": "ピンチー",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01360",
+  "ptr": [
+   2992
+  ],
+  "jp": "チンパンジー",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01370",
+  "ptr": [
+   2628
+  ],
+  "jp": "『地獄の番犬』と呼ばれる犬の名前は？",
+  "en": "",
+  "max": 36,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01398",
+  "ptr": [
+   2996
+  ],
+  "jp": "ケルベロス",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_013a4",
+  "ptr": [
+   3000
+  ],
+  "jp": "デルベロス",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_013b0",
+  "ptr": [
+   3004
+  ],
+  "jp": "ヘルベロス",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_013bc",
+  "ptr": [
+   3008
+  ],
+  "jp": "キルベロス",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_013c8",
+  "ptr": [
+   2632
+  ],
+  "jp": "悪魔と契約をかわし魔力を得た女性を^mなんと呼ぶか？",
+  "en": "",
+  "max": 50,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_013fc",
+  "ptr": [
+   3012
+  ],
+  "jp": "魔女",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01404",
+  "ptr": [
+   3016
+  ],
+  "jp": "魔人",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_0140c",
+  "ptr": [
+   3020
+  ],
+  "jp": "魔物",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01414",
+  "ptr": [
+   3024
+  ],
+  "jp": "マッチョ女",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01420",
+  "ptr": [
+   2636
+  ],
+  "jp": "死体を生き物の様に操る術者を^mなんという？",
+  "en": "",
+  "max": 42,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_0144c",
+  "ptr": [
+   3028
+  ],
+  "jp": "ネクロマンサー",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_0145c",
+  "ptr": [
+   3032
+  ],
+  "jp": "ネクラマンサー",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_0146c",
+  "ptr": [
+   3036
+  ],
+  "jp": "ネコマンサー",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_0147c",
+  "ptr": [
+   3040
+  ],
+  "jp": "ネグラマンサー",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_0148c",
+  "ptr": [
+   2640
+  ],
+  "jp": "人の姿を石に変える蛇の名前は？",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_014ac",
+  "ptr": [
+   3044
+  ],
+  "jp": "バシリスク",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_014b8",
+  "ptr": [
+   3048
+  ],
+  "jp": "パピリスク",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_014c4",
+  "ptr": [
+   3052
+  ],
+  "jp": "ハピリスク",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_014d0",
+  "ptr": [
+   3056
+  ],
+  "jp": "ラリリスク",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_014dc",
+  "ptr": [
+   2644
+  ],
+  "jp": "人を引きずり込んで成仏しようとする^m海の悪霊の名前は？",
+  "en": "",
+  "max": 54,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01514",
+  "ptr": [
+   3060
+  ],
+  "jp": "ミサキ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_0151c",
+  "ptr": [
+   3064
+  ],
+  "jp": "ミザキ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01524",
+  "ptr": [
+   3068
+  ],
+  "jp": "ミナキ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_0152c",
+  "ptr": [
+   3072
+  ],
+  "jp": "ミガキ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01534",
+  "ptr": [
+   2648
+  ],
+  "jp": "学校のトイレに現われる女の子の^m幽霊の名前は？",
+  "en": "",
+  "max": 46,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01564",
+  "ptr": [
+   3076
+  ],
+  "jp": "花子さん",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01570",
+  "ptr": [
+   3080
+  ],
+  "jp": "和子さん",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_0157c",
+  "ptr": [
+   3084
+  ],
+  "jp": "和歌子さん",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01588",
+  "ptr": [
+   3088
+  ],
+  "jp": "お銀さん",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01594",
+  "ptr": [
+   2652
+  ],
+  "jp": "幽霊など奇怪なモノが^m写っている写真をなんというか？",
+  "en": "",
+  "max": 52,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_015cc",
+  "ptr": [
+   3092
+  ],
+  "jp": "心霊写真",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_015d8",
+  "ptr": [
+   3096
+  ],
+  "jp": "写真現象",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_015e4",
+  "ptr": [
+   3100
+  ],
+  "jp": "呪い写真",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_015f0",
+  "ptr": [
+   3104
+  ],
+  "jp": "幽霊とツーショットフォト",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_0160c",
+  "ptr": [
+   2656
+  ],
+  "jp": "『こっくりさん』という儀式を始める^mと予言を授けに現われる動物の霊は？",
+  "en": "",
+  "max": 70,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01654",
+  "ptr": [
+   3108
+  ],
+  "jp": "狐",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01658",
+  "ptr": [
+   3112
+  ],
+  "jp": "犬",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_0165c",
+  "ptr": [
+   3116
+  ],
+  "jp": "猫",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01660",
+  "ptr": [
+   3120
+  ],
+  "jp": "虎",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01664",
+  "ptr": [
+   2660
+  ],
+  "jp": "満月の夜になると半獣半人になる^mモンスターをなんて呼ぶ？",
+  "en": "",
+  "max": 56,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_016a0",
+  "ptr": [
+   3124
+  ],
+  "jp": "狼男",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_016a8",
+  "ptr": [
+   3128
+  ],
+  "jp": "ハーフ狼",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_016b4",
+  "ptr": [
+   3132
+  ],
+  "jp": "殺人狼",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_016bc",
+  "ptr": [
+   3136
+  ],
+  "jp": "狼キング",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_016c8",
+  "ptr": [
+   2664
+  ],
+  "jp": "人が死んだ後に渡ると言い伝えられて^mいる河の名前は？",
+  "en": "",
+  "max": 52,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01700",
+  "ptr": [
+   3140
+  ],
+  "jp": "三途の河",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_0170c",
+  "ptr": [
+   3144
+  ],
+  "jp": "腕途の河",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01718",
+  "ptr": [
+   3148
+  ],
+  "jp": "麺途の河",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01724",
+  "ptr": [
+   3152
+  ],
+  "jp": "杏途の河",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01730",
+  "ptr": [
+   2668
+  ],
+  "jp": "生前、悪行を行った魂はどこにいくと^m伝えられている？",
+  "en": "",
+  "max": 52,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01768",
+  "ptr": [
+   3156
+  ],
+  "jp": "地獄",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01770",
+  "ptr": [
+   3160
+  ],
+  "jp": "天国",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01778",
+  "ptr": [
+   3164
+  ],
+  "jp": "宇宙",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01780",
+  "ptr": [
+   3168
+  ],
+  "jp": "南の島",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01788",
+  "ptr": [
+   2672
+  ],
+  "jp": "生前、善行を積んだ魂はどこにいくと^m伝えられている？",
+  "en": "",
+  "max": 52,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_017c0",
+  "ptr": [
+   3172
+  ],
+  "jp": "天国",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_017c8",
+  "ptr": [
+   3176
+  ],
+  "jp": "宇宙",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_017d0",
+  "ptr": [
+   3180
+  ],
+  "jp": "南の島",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_017d8",
+  "ptr": [
+   3184
+  ],
+  "jp": "地獄",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_017e0",
+  "ptr": [
+   2676
+  ],
+  "jp": "お坊さんや、葬儀や法事の参列者が^m手にする、糸で連ねた玉をなんと^mいう？",
+  "en": "",
+  "max": 72,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_0182c",
+  "ptr": [
+   3188
+  ],
+  "jp": "数珠",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01834",
+  "ptr": [
+   3192
+  ],
+  "jp": "霊珠",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_0183c",
+  "ptr": [
+   3196
+  ],
+  "jp": "数玉",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01844",
+  "ptr": [
+   3200
+  ],
+  "jp": "霊の輪",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_0184c",
+  "ptr": [
+   2680
+  ],
+  "jp": "胎児の霊を別の呼び方にすると？",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_0186c",
+  "ptr": [
+   3204
+  ],
+  "jp": "水子の霊",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01878",
+  "ptr": [
+   3208
+  ],
+  "jp": "赤子の魂",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01884",
+  "ptr": [
+   3212
+  ],
+  "jp": "青子の霊",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01890",
+  "ptr": [
+   3216
+  ],
+  "jp": "緑子の魂",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_0189c",
+  "ptr": [
+   2684
+  ],
+  "jp": "スウェーデンのジョン・オーマリー氏^mは、ある特異体質の持ち主である。^mその特異体質とは？",
+  "en": "",
+  "max": 88,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_018f8",
+  "ptr": [
+   3220
+  ],
+  "jp": "心臓が２つある",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01908",
+  "ptr": [
+   3224
+  ],
+  "jp": "触るものを金に変える",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01920",
+  "ptr": [
+   3228
+  ],
+  "jp": "涙が石になる",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01930",
+  "ptr": [
+   3232
+  ],
+  "jp": "動物と話せる",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01940",
+  "ptr": [
+   2688
+  ],
+  "jp": "家に現われると幸福を呼び、立ち去る^mときは不幸を呼ぶ、子供の妖怪の^m名前は？",
+  "en": "",
+  "max": 76,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01990",
+  "ptr": [
+   3236
+  ],
+  "jp": "座敷わらし",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_0199c",
+  "ptr": [
+   3240
+  ],
+  "jp": "座敷こぞう",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_019a8",
+  "ptr": [
+   3244
+  ],
+  "jp": "座敷キッド",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_019b4",
+  "ptr": [
+   3248
+  ],
+  "jp": "座敷ボウズ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_019c0",
+  "ptr": [
+   2692
+  ],
+  "jp": "ヒマラヤに棲むといわれる伝説の^m雪男の名前は？",
+  "en": "",
+  "max": 46,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_019f0",
+  "ptr": [
+   3252
+  ],
+  "jp": "イエティ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_019fc",
+  "ptr": [
+   3256
+  ],
+  "jp": "獣人",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01a04",
+  "ptr": [
+   3260
+  ],
+  "jp": "ウー",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01a0c",
+  "ptr": [
+   3264
+  ],
+  "jp": "ヨーウィ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01a18",
+  "ptr": [
+   2696
+  ],
+  "jp": "十字架やニンニクが苦手な^mモンスターは？",
+  "en": "",
+  "max": 40,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01a44",
+  "ptr": [
+   3268
+  ],
+  "jp": "ドラキュラ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01a50",
+  "ptr": [
+   3272
+  ],
+  "jp": "フランケン",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01a5c",
+  "ptr": [
+   3276
+  ],
+  "jp": "狼男",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01a64",
+  "ptr": [
+   3280
+  ],
+  "jp": "鬼",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01a68",
+  "ptr": [
+   2700
+  ],
+  "jp": "幽霊が他人の肉体に乗り移る現象を^mなんというか？",
+  "en": "",
+  "max": 48,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01a9c",
+  "ptr": [
+   3284
+  ],
+  "jp": "憑依",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01aa4",
+  "ptr": [
+   3288
+  ],
+  "jp": "幽体合体",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01ab0",
+  "ptr": [
+   3292
+  ],
+  "jp": "乗幽",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01ab8",
+  "ptr": [
+   3296
+  ],
+  "jp": "ボディダイブ",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01ac8",
+  "ptr": [
+   2704
+  ],
+  "jp": "自分の魂が一時的に肉体から離れる^m現象をなんというか？",
+  "en": "",
+  "max": 54,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01b00",
+  "ptr": [
+   3300
+  ],
+  "jp": "幽体離脱",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01b0c",
+  "ptr": [
+   3304
+  ],
+  "jp": "肉体離脱",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01b18",
+  "ptr": [
+   3308
+  ],
+  "jp": "一時離脱",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01b24",
+  "ptr": [
+   3312
+  ],
+  "jp": "幽体脱出",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01b30",
+  "ptr": [
+   2708
+  ],
+  "jp": "日本では昔から幽霊は何の木の下に^m現われるといわれている？",
+  "en": "",
+  "max": 58,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01b6c",
+  "ptr": [
+   3316
+  ],
+  "jp": "柳",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01b70",
+  "ptr": [
+   3320
+  ],
+  "jp": "銀杏",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01b78",
+  "ptr": [
+   3324
+  ],
+  "jp": "クヌギ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01b80",
+  "ptr": [
+   3328
+  ],
+  "jp": "桜",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01b84",
+  "ptr": [
+   2712
+  ],
+  "jp": "頭のお皿が目印で川の中に生息すると^mいわれる妖怪の名前は？",
+  "en": "",
+  "max": 58,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01bc0",
+  "ptr": [
+   3332
+  ],
+  "jp": "カッパ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01bc8",
+  "ptr": [
+   3336
+  ],
+  "jp": "コッパ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01bd0",
+  "ptr": [
+   3340
+  ],
+  "jp": "グッパ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01bd8",
+  "ptr": [
+   3344
+  ],
+  "jp": "タッパ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01be0",
+  "ptr": [
+   2716
+  ],
+  "jp": "昔から幽霊が姿を表す時、体の^mどの部分がないと言われているか？",
+  "en": "",
+  "max": 62,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01c20",
+  "ptr": [
+   3348
+  ],
+  "jp": "足",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01c24",
+  "ptr": [
+   3352
+  ],
+  "jp": "腕",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01c28",
+  "ptr": [
+   3356
+  ],
+  "jp": "首",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01c2c",
+  "ptr": [
+   3360
+  ],
+  "jp": "毛髪",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01c34",
+  "ptr": [
+   2720
+  ],
+  "jp": "日本では猫を痛めつけたり殺したり^mすると、どうなると言われている？",
+  "en": "",
+  "max": 66,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01c78",
+  "ptr": [
+   3364
+  ],
+  "jp": "夜中に化けてでる",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01c8c",
+  "ptr": [
+   3368
+  ],
+  "jp": "夜中に来て部屋中おしっこをまく",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01cac",
+  "ptr": [
+   3372
+  ],
+  "jp": "夜中飲みに付き合わされる",
+  "en": "",
+  "max": 24,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01cc8",
+  "ptr": [
+   3376
+  ],
+  "jp": "夜中に猫の大群が襲ってくる",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01ce4",
+  "ptr": [
+   2724
+  ],
+  "jp": "『体が犬で顔が人間』で話題となった^m謎の生物は？",
+  "en": "",
+  "max": 48,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01d18",
+  "ptr": [
+   3380
+  ],
+  "jp": "人面犬",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01d20",
+  "ptr": [
+   3384
+  ],
+  "jp": "化け犬",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01d28",
+  "ptr": [
+   3388
+  ],
+  "jp": "魔物犬",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01d30",
+  "ptr": [
+   3392
+  ],
+  "jp": "新型クリーチャー",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01d44",
+  "ptr": [
+   2728
+  ],
+  "jp": "昔から幽霊が現われたときの^m第一声は？",
+  "en": "",
+  "max": 38,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01d6c",
+  "ptr": [
+   3396
+  ],
+  "jp": "うらめしや～",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01d7c",
+  "ptr": [
+   3400
+  ],
+  "jp": "いためしや～",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01d8c",
+  "ptr": [
+   3404
+  ],
+  "jp": "ていしょくや～",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01d9c",
+  "ptr": [
+   3408
+  ],
+  "jp": "いかりや～",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01da8",
+  "ptr": [
+   2732
+  ],
+  "jp": "政府の隠ぺい工作や陰謀を阻止する^mために存在するといわれるアメリカの^m謎の組織とは？",
+  "en": "",
+  "max": 84,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01e00",
+  "ptr": [
+   3412
+  ],
+  "jp": "ＣＯＭ－１２",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01e10",
+  "ptr": [
+   3416
+  ],
+  "jp": "マジェスティック１２",
+  "en": "",
+  "max": 20,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01e28",
+  "ptr": [
+   3420
+  ],
+  "jp": "ローンガンメン",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01e38",
+  "ptr": [
+   3424
+  ],
+  "jp": "ＭＩＢ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01e40",
+  "ptr": [
+   2736
+  ],
+  "jp": "吸血鬼が好んで吸うものは？",
+  "en": "",
+  "max": 26,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01e5c",
+  "ptr": [
+   3428
+  ],
+  "jp": "人間の血",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01e68",
+  "ptr": [
+   3432
+  ],
+  "jp": "ワイン",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01e70",
+  "ptr": [
+   3436
+  ],
+  "jp": "動物の血",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01e7c",
+  "ptr": [
+   3440
+  ],
+  "jp": "日本酒の熱燗",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01e8c",
+  "ptr": [
+   2740
+  ],
+  "jp": "霊力の強い人間が口から吐き出す^m白くて長い物体は？",
+  "en": "",
+  "max": 50,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01ec0",
+  "ptr": [
+   3444
+  ],
+  "jp": "エクトプラズム",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01ed0",
+  "ptr": [
+   3448
+  ],
+  "jp": "レクトブラズム",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01ee0",
+  "ptr": [
+   3452
+  ],
+  "jp": "ビロビロ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01eec",
+  "ptr": [
+   3456
+  ],
+  "jp": "チューイングガム",
+  "en": "",
+  "max": 16,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01f00",
+  "ptr": [
+   2744
+  ],
+  "jp": "うそつきは閻魔様に何を抜かれると^m言われてる？",
+  "en": "",
+  "max": 46,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01f30",
+  "ptr": [
+   3460
+  ],
+  "jp": "舌",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01f34",
+  "ptr": [
+   3464
+  ],
+  "jp": "腕",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01f38",
+  "ptr": [
+   3468
+  ],
+  "jp": "足",
+  "en": "",
+  "max": 2,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01f3c",
+  "ptr": [
+   3472
+  ],
+  "jp": "髪の毛全部",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01f48",
+  "ptr": [
+   2748
+  ],
+  "jp": "鬼が下半身にはいているものは？",
+  "en": "",
+  "max": 30,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01f68",
+  "ptr": [
+   3476
+  ],
+  "jp": "腰巻き",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01f70",
+  "ptr": [
+   3480
+  ],
+  "jp": "ブリーフ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01f7c",
+  "ptr": [
+   3484
+  ],
+  "jp": "ふんどし",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01f88",
+  "ptr": [
+   3488
+  ],
+  "jp": "女性物の下着",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01f98",
+  "ptr": [
+   2752
+  ],
+  "jp": "１９９９年についての不吉な予言詩を^m書いた予言者の名前は？",
+  "en": "",
+  "max": 58,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01fd4",
+  "ptr": [
+   3492
+  ],
+  "jp": "ノストラダムス",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01fe4",
+  "ptr": [
+   3496
+  ],
+  "jp": "ノストロダムス",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_01ff4",
+  "ptr": [
+   3500
+  ],
+  "jp": "ノスストダムス",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_02004",
+  "ptr": [
+   3504
+  ],
+  "jp": "ノスカラデムス",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_02014",
+  "ptr": [
+   2756
+  ],
+  "jp": "地図上になく、付近では何度もＵＦＯ^mが目撃されているアメリカ軍基地の^m名前は？",
+  "en": "",
+  "max": 78,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_02064",
+  "ptr": [
+   3508
+  ],
+  "jp": "エリア５１",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_02070",
+  "ptr": [
+   3512
+  ],
+  "jp": "エリア７７７",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_02080",
+  "ptr": [
+   3516
+  ],
+  "jp": "エリア５９６３",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_02090",
+  "ptr": [
+   3520
+  ],
+  "jp": "エリア２９８",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_020a0",
+  "ptr": [
+   2760
+  ],
+  "jp": "『ポルターガイスト』を直訳すると？",
+  "en": "",
+  "max": 34,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_020c4",
+  "ptr": [
+   3524
+  ],
+  "jp": "さわがしい幽霊",
+  "en": "",
+  "max": 14,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_020d4",
+  "ptr": [
+   3528
+  ],
+  "jp": "うわきな幽霊",
+  "en": "",
+  "max": 12,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_020e4",
+  "ptr": [
+   3532
+  ],
+  "jp": "キレる幽霊",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_020f0",
+  "ptr": [
+   3536
+  ],
+  "jp": "わらう幽霊",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_020fc",
+  "ptr": [
+   2764
+  ],
+  "jp": "水に棲む妖怪『カッパ』の大好物は？",
+  "en": "",
+  "max": 34,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_02120",
+  "ptr": [
+   3540
+  ],
+  "jp": "キュウリ",
+  "en": "",
+  "max": 8,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_0212c",
+  "ptr": [
+   3544
+  ],
+  "jp": "すいか",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_02134",
+  "ptr": [
+   3548
+  ],
+  "jp": "牛丼",
+  "en": "",
+  "max": 4,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_0213c",
+  "ptr": [
+   3552
+  ],
+  "jp": "ブランデー",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_02148",
+  "ptr": [
+   2768
+  ],
+  "jp": "孫悟空の元になったといわれる、^mインド神話の神は？",
+  "en": "",
+  "max": 50,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_0217c",
+  "ptr": [
+   3556
+  ],
+  "jp": "ハヌマーン",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_02188",
+  "ptr": [
+   3560
+  ],
+  "jp": "ラーマ",
+  "en": "",
+  "max": 6,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_02190",
+  "ptr": [
+   3564
+  ],
+  "jp": "クリシュナ",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s39000_0219c",
+  "ptr": [
+   3568
+  ],
+  "jp": "ブラフマー",
+  "en": "",
+  "max": 10,
+  "box": "table",
+  "status": "todo",
+  "notes": ""
+ }
+]

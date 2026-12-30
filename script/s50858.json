@@ -1,0 +1,612 @@
+[
+ {
+  "id": "s50858_002a0",
+  "ptr": [
+   684
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s50858_004cc",
+  "ptr": [
+   1192
+  ],
+  "jp": "あゆり",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50858_004e8",
+  "ptr": [
+   1244
+  ],
+  "jp": "…そうなんだ。^m",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50858_00510",
+  "ptr": [
+   1284
+  ],
+  "jp": "せっかく一緒に帰れるかもって、^m",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50858_00548",
+  "ptr": [
+   1340
+  ],
+  "jp": "思ったんだけどな^L",
+  "en": "",
+  "max": 18,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50858_005c4",
+  "ptr": [
+   1440
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50858_005e0",
+  "ptr": [
+   1492
+  ],
+  "jp": "え…ええっ^C00ffff；^C808080^m",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50858_00614",
+  "ptr": [
+   1544
+  ],
+  "jp": "あ、^Cffff00あゆり^C808080ちゃん、今なんて…っ⁉^L",
+  "en": "",
+  "max": 50,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50858_0080c",
+  "ptr": [
+   2024
+  ],
+  "jp": "あゆり",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50858_00828",
+  "ptr": [
+   2076
+  ],
+  "jp": "………………^L",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50858_00890",
+  "ptr": [
+   2156
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50858_008ac",
+  "ptr": [
+   2208
+  ],
+  "jp": "^Cffff00あゆり^C808080ちゃんてば！^L",
+  "en": "",
+  "max": 36,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50858_00b88",
+  "ptr": [
+   2916
+  ],
+  "jp": "あゆり",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50858_00ba4",
+  "ptr": [
+   2968
+  ],
+  "jp": "な、なんでもないもん^C00ffff；^C808080^L",
+  "en": "",
+  "max": 40,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50858_00f10",
+  "ptr": [
+   3876
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s50858_01134",
+  "ptr": [
+   4392
+  ],
+  "jp": "カバンを手に取り、^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50858_01160",
+  "ptr": [
+   4436
+  ],
+  "jp": "^Cffff00あゆり^C808080はパタパタとドアに向かう。^m",
+  "en": "",
+  "max": 50,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50858_011a8",
+  "ptr": [
+   4508
+  ],
+  "jp": "すねたような横顔が、愛らしい^L",
+  "en": "",
+  "max": 30,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50858_012e4",
+  "ptr": [
+   4848
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s50858_01510",
+  "ptr": [
+   5356
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50858_0152c",
+  "ptr": [
+   5408
+  ],
+  "jp": "^Cffff00あゆり^C808080ちゃ～ん^C00ffff◇^C808080^L",
+  "en": "",
+  "max": 50,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50858_015c8",
+  "ptr": [
+   5540
+  ],
+  "jp": "あゆり",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50858_015e4",
+  "ptr": [
+   5592
+  ],
+  "jp": "………………^L",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50858_017dc",
+  "ptr": [
+   6128
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s50858_01a00",
+  "ptr": [
+   6644
+  ],
+  "jp": "^N01の呼びかけに、^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50858_01a2c",
+  "ptr": [
+   6688
+  ],
+  "jp": "^Cffff00あゆり^C808080は立ち止まった。^M",
+  "en": "",
+  "max": 40,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50858_01a6c",
+  "ptr": [
+   6752
+  ],
+  "jp": "そして振り向くと、^m",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50858_01a98",
+  "ptr": [
+   6796
+  ],
+  "jp": "少し照れたような笑顔で、^m",
+  "en": "",
+  "max": 26,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50858_01ac8",
+  "ptr": [
+   6844
+  ],
+  "jp": "^N01を見つめ返した^L",
+  "en": "",
+  "max": 20,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50858_01f98",
+  "ptr": [
+   8100
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s50858_021c4",
+  "ptr": [
+   8608
+  ],
+  "jp": "あゆり",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50858_021e0",
+  "ptr": [
+   8660
+  ],
+  "jp": "…また今度、^m",
+  "en": "",
+  "max": 14,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50858_02204",
+  "ptr": [
+   8696
+  ],
+  "jp": "一緒に帰ってくれるよね^Cff70ff♥^C808080^L",
+  "en": "",
+  "max": 42,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50858_02288",
+  "ptr": [
+   8804
+  ],
+  "jp": "^N01",
+  "en": "",
+  "max": 4,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50858_022a4",
+  "ptr": [
+   8856
+  ],
+  "jp": "^Cffff00あゆり^C808080ちゃん…^L",
+  "en": "",
+  "max": 32,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50858_025b8",
+  "ptr": [
+   9620
+  ],
+  "jp": "あゆり",
+  "en": "",
+  "max": 6,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50858_025d4",
+  "ptr": [
+   9672
+  ],
+  "jp": "じゃ、じゃあね^L",
+  "en": "",
+  "max": 16,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50858_02948",
+  "ptr": [
+   10588
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s50858_02b6c",
+  "ptr": [
+   11104
+  ],
+  "jp": "^N01の返事も待たず、^m",
+  "en": "",
+  "max": 22,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50858_02b98",
+  "ptr": [
+   11148
+  ],
+  "jp": "^Cffff00あゆり^C808080は教室を出ていった^L",
+  "en": "",
+  "max": 42,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50858_02cb8",
+  "ptr": [
+   11468
+  ],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "control",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s50858_02df0",
+  "ptr": [
+   11748
+  ],
+  "jp": "あ、^Cffff00あゆり^C808080ちゃんって可愛い…^Cff70ff♥^C808080^L",
+  "en": "",
+  "max": 64,
+  "box": "append",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s50858_06b88",
+  "ptr": [
+   1036,
+   1156,
+   1188,
+   1436,
+   2020,
+   2152,
+   2912,
+   5200,
+   5320,
+   5352,
+   5536,
+   8452,
+   8572,
+   8604,
+   8800,
+   9616
+  ],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 40,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s50858_06bb0",
+  "ptr": [
+   576,
+   652,
+   680,
+   1240,
+   1280,
+   1336,
+   1488,
+   1540,
+   2072,
+   2204,
+   2964,
+   4740,
+   4816,
+   4844,
+   5404,
+   5588,
+   7992,
+   8068,
+   8096,
+   8656,
+   8692,
+   8852,
+   9668
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 680,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s50858_06e58",
+  "ptr": [
+   11352,
+   11428,
+   11464,
+   11744
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 680,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s50858_07100",
+  "ptr": [
+   3768,
+   3836,
+   3872,
+   4388,
+   4432,
+   4504,
+   6020,
+   6088,
+   6124,
+   6640,
+   6684,
+   6748,
+   6792,
+   6840,
+   10480,
+   10548,
+   10584,
+   11100,
+   11144
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 680,
+  "box": "buffer",
+  "status": "data",
+  "notes": ""
+ }
+]
