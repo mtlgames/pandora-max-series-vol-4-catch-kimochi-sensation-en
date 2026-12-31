@@ -1,6 +1,6 @@
 img	clear	text	box	style
 34892_00	all=none	One February	0,0,80,32	font=round fill=#ffffff stroke=1,#414141 size=13
-34897_00	all=none	Next|morning	0,0,64,32	font=round fill=#ffffff stroke=1,#414141 size=14
+34897_00	all=none	Next morning	0,0,64,32	font=round fill=#ffffff stroke=1,#414141 size=11 xscale=0.82
 34946_00	all=none	...That night	0,0,120,24	font=round fill=#ffffff stroke=1,#414141 size=17
 34947_00	all=none	Next day, after school	0,0,128,24	font=round fill=#ffffff stroke=1,#414141 size=14 xscale=0.82
 34966_00	all=none	And then... after school	0,0,192,24	font=round fill=#ffffff stroke=1,#414141 size=17
@@ -9,20 +9,20 @@ img	clear	text	box	style
 34978_00	all=none	The next day, it happened.	0,0,216,24	font=round fill=#ffffff stroke=1,#414141 size=17
 35023_00	all=none	And then... one Sunday	0,0,232,32	font=round fill=#ffffff stroke=1,#414141 size=17
 61185_50	all=none	A while later	0,0,88,24	font=round fill=#ffffff stroke=1,#414141 size=14
-35089_00	all=none	Episode One	0,0,200,34	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=15
-35089_00		Labyrinth of Lament	0,40,200,38	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=17
-35093_00	all=none	Episode Two	0,0,200,34	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=15
-35093_00		Flower Blooming in the Abyss	0,40,200,38	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=13
-35097_00	all=none	Episode Three	0,0,200,34	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=15
-35097_00		Sleep in the Deep Forest	0,40,200,38	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=15
-35101_00	all=none	Episode Four	0,0,200,34	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=15
-35101_00		The Girl Doll	0,40,200,38	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=19
-35105_00	all=none	Episode Five	0,0,200,34	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=15
-35105_00		Daughter of the Silver Wheel	0,40,200,38	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=13
-35109_00	all=none	Episode Six	0,0,200,34	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=15
-35109_00		Insects Crawling in the Dark	0,40,200,38	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=13
-35113_00	all=none	Episode Seven	0,0,200,34	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=15
-35113_00		Prey of the Snare	0,40,200,38	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=18
+35089_00	all=none	Episode One	0,0,192,34	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=15
+35089_00		Labyrinth of Lament	0,40,192,38	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=17
+35093_00	all=none	Episode Two	0,0,192,34	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=15
+35093_00		Flower Blooming in the Abyss	0,40,192,38	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=13
+35097_00	all=none	Episode Three	0,0,192,34	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=15
+35097_00		Sleep in the Deep Forest	0,40,192,38	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=15
+35101_00	all=none	Episode Four	0,0,192,34	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=15
+35101_00		The Girl Doll	0,40,192,38	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=19
+35105_00	all=none	Episode Five	0,0,192,34	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=15
+35105_00		Daughter of the Silver Wheel	0,40,192,38	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=13
+35109_00	all=none	Episode Six	0,0,192,34	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=15
+35109_00		Insects Crawling in the Dark	0,40,192,38	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=13
+35113_00	all=none	Episode Seven	0,0,192,34	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=15
+35113_00		Prey of the Snare	0,40,192,38	font=serif-b fill=#e6d5d5 stroke=3,#620810 stroke2=3,#290808 size=18
 35032_00	all=none	A Day in the Life of|an Exam Student	0,1,144,34	font=sans-cond-b fill=#ffac20 stroke=1,#201000 shadow=1,1,#201000 size=14 spacing=1
 35032_00		~The End~	0,39,144,22	font=sans-cond-b fill=#ffac20 stroke=1,#201000 shadow=1,1,#201000 size=17
 35035_00	all=none	An Exam Student's|Morning	0,1,136,34	font=sans-cond-b fill=#20a4ff stroke=1,#001018 shadow=1,1,#001018 size=14 spacing=1

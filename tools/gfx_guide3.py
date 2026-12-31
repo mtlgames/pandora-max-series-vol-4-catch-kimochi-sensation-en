@@ -88,9 +88,11 @@ OBJECTS = {
                      39, "Here we reveal those combinations, so if you",
                      57, "haven't seen the more spectacular combos yet,",
                      75, "be sure to take a look!"),
-        # "Key Items" of the first line is the third line's, shown a second time: same words 62 px apart
-        "392-397": L(7, 27, "Key Items") + L(7, 47, "can be obtained in all sorts of ways.")
-        + R(66, 64, "Here are") + L(69, 64, "Key Items") + L(7, 83, "by name, and how to get some."),
+        # "Key Items can be" of line 1 (x=7..95) is line 3's (x=69..157), shown a second time 62 px right
+        "392-397": L(7, 27, "Key Items can be") + L(99, 27, "found all over")
+        + L(7, 47, "the world in various ways.")
+        + L(7, 64, "Find where") + L(69, 64, "Key Items can be") + L(161, 64, "found")
+        + L(7, 83, "by checking their names here."),
         "398": L(15, 11, "After clearing Tarta's royal palace events,",
                  29, "visit the palace again, and you'll be able",
                  46, "to synthesize weapons. Synthesis is a",
@@ -106,14 +108,14 @@ OBJECTS = {
         "405": C("Blue Pendant"), "406": C("Maiden's Tear"), "407": C("Cavern Brooch"),
         "408": C("Thales's Wallet"), "409": C("Dragon Scale"), "410": C("Rosary"), "411": C("Two Dresses"),
         "412": C("Withered Rose"), "413": C("Mysterious Note"), "414": C("White Knight Card", 1),
-        "415": C("Standard Synthesis"), "416": C("Same-Rank Synthesis"), "417": C("Fixed Synthesis"),
+        "415": C("Basic Synthesis"), "416": C("Same-Rank Synthesis"), "417": C("Fixed Synthesis"),
         "418": C("Special Rules"),
         "421": C("Same-Type Mix"),  # "Same-Type Synthesis" does not fit 64 px
     },
     62733: {
         "423-424": L(2, 0, "A beautiful blue stone pendant that Irisha", 17, "wore around her neck"),
         # the first 112 px of this line and of 452-457's are one texture
-        "425-427": L(3, 0, "Forest of Carase:") + L(117, 0, "in a dragon's nest"),
+        "425-427": [(0, 3, "At the Forest of Carase,", "l", 12, 107)] + L(114, 0, "in a dragon's nest"),
         "428-429": L(1, 0, "A gem needed to unseal the Statue of the Maiden"),
         "430-431": L(2, 0, "Cursed Waterway chest"),
         "432-433": L(2, 0, "A lovely brooch showing a man and a woman", 17, "gazing at each other"),
@@ -125,7 +127,7 @@ OBJECTS = {
         "441-442": L(3, 1, "A cross pendant worn by a nun of the", 19, "Setima Abbey"),
         "443-447": L(3, 1, "Your reward for saving Sylphy, held captive", 18, "at the shoe shop in Setima"),
         "448-449": L(4, 1, "Women's casual clothes, stolen from a house at", 19, "great risk, for drag"),
-        "452-457": L(3, 2, "Forest of Carase:") + L(117, 2, "in a house on")
+        "452-457": [(2, 3, "At the Forest of Carase,", "l", 12, 107)] + L(114, 2, "in a house on")
         + L(16, 22, "the") + L(38, 22, "Pass of Kanwoo"),
         "458": L(3, 0, "Three sadly withered roses"),
         "459-460": L(2, 1, "At the choices after the escape game,", 19, "pick 'Climb the tree'"),
@@ -144,7 +146,7 @@ OBJECTS = {
         "474-480": L(3, 3, "Synthesizing weapons of the same rank (two",
                      22, "of the same weapon included) gives a weapon",
                      39, "of one of their types, one rank higher.")
-        + L(4, 73, "Ex.)") + L(33, 73, "Long Sword [Sword Rank 3] +")
+        + L(4, 73, "Ex:") + L(33, 73, "Long Sword [Sword Rank 3] +")
         + L(35, 92, "Hand Axe [Scythe/Axe Rank 3] =", 110, "Buster Sword [Sword Rank 4]"),
         "481-494": L(3, 2, "Synthesizing weapons of the same type but",
                      19, "different ranks gives a weapon of that type",
@@ -153,16 +155,17 @@ OBJECTS = {
         + L(25, 80, "*") + L(8, 98, "uses")
         + L(36, 80, "Synthesis of the same type and rank", 98, "the rule for 'two weapons of the")
         # the three "Short Sword" lines are one texture, shifted differently each side of x 127: break them there
-        + L(5, 156, "Ex.)") + L(34, 156, "Short Sword") + L(130, 156, "[Sword Rank 2]")
+        + L(5, 156, "Ex:") + L(34, 156, "Short Sword") + L(130, 156, "[Sword Rank 2]")
         + L(33, 174, "Broadsword", 193, "Buster Sword")
         + L(130, 174, "[Sword Rank 4]", 193, "[Sword Rank 6]")
-        + L(35, 236, "Short Sword", 256, "Short Sword", 275, "Long Sword")
-        + L(133, 236, "[Sword Rank 2]", 256, "[Sword Rank 2]", 275, "[Sword Rank 3]")
+        + L(35, 236, "Short Sword", 256, "Short Sword")
+        + L(133, 236, "[Sword Rank 2]", 256, "[Sword Rank 2]")
+        + L(35, 275, "Long Sword [Sword Rank 3]")
         + L(247, 156, "+") + L(243, 174, "=") + L(250, 236, "+") + L(248, 256, "="),
         "495-500": L(3, 3, "Synthesizing weapons differing in type and",
                      21, "rank creates 'a weapon of the lower-ranked",
                      40, "type with the higher rank'.")
-        + L(4, 87, "Ex.)") + L(33, 87, "Short Sword [Sword Rank 2] +")
+        + L(4, 87, "Ex:") + L(33, 87, "Short Sword [Sword Rank 2] +")
         + L(34, 106, "Hand Axe [Scythe/Axe Rank 3] =") + L(35, 123, "Long Sword [Sword Rank 3]"),
         "501-502": L(4, 3, "When one of the 3 creation rules other than",
                      21, "Fixed Synthesis applies and no weapon fits,",
@@ -171,13 +174,16 @@ OBJECTS = {
     },
     62826: {
         "507": C("2-Way Combo"), "508": C("3-Way Combo"), "509": C("4-Way Combo", 1),
-        "510-524": L(85, 3, "By changing equipment,", 20, "the party can unleash all",
-                     37, "sorts of attacks. When all", 57, "of certain skills can be",
-                     75, "used in the party, its")
-        + L(8, 92, "members join forces according to the",
-            111, "combination and unleash a special combo.",
-            129, "To set off a special combo, though, you need")
-        + L(27, 146, "enough combo points to use") + L(8, 163, "each of its skills."),
+        # rec 513 (x=220..236, y=75) shares 62826_03 (5..21, 54..71) = (x=5..21, y=147): both read "to"!
+        # Keep x=205..207 of 62826_03 blank so rec 505 (1 px left overread) never bleeds beside the Combo Skills bubble.
+        "510-524": L(85, 3, "By changing equipment,", 21, "the party can unleash all",
+                     39, "sorts of attacks. When all", 57, "of certain skills are",
+                     75, "usable in the party, ready") + L(223, 75, "to")
+        + L(8, 93, "join forces based on the",
+            111, "combination, a special combo fires.",
+            129, "To use a special combo, you have",
+            147, "to spend enough combo points for",
+            165, "each of its skills."),
         "525-529": L(96, 3, "The magic attacks each", 21, "member can use go from",
                      39, "Lv1 to Lv3. Once the", 57, "whole party can cast",
                      75, "all of Lv1 to Lv3, you")
@@ -279,17 +285,18 @@ def layout(pack):
             _letter(flat, 0, None, lines[0][2], "c", size[1])
             mask = Image.new("L", size, 0)
             mask.paste(flat.transpose(Image.ROTATE_270), ((size[0] - 18) // 2, 0))
+            canvas = mask.point(lambda v: 3 if v else 0)
         else:
             mask = Image.new("L", size, 0)
             for y, x, text, align, *fit in lines:
                 _letter(mask, y, x, text, align, size[0], *fit)
-        canvas = _classes(mask)
+            canvas = _classes(mask)
         shown = Image.new("L", size, 0)
         clash = 0
         for r in rs:
             for k, sx, sy, sw, sh, dx, dy in _hits(r, pack):
                 cx, cy = r[0] - x0 + dx, r[1] - y0 + dy
-                if k not in pieces:
+                if k not in pieces or name in VERTICAL:
                     t = gfx.tim(k)
                     pieces[k], written[k] = Image.new("L", (t.w, t.h), 0), Image.new("L", (t.w, t.h), 0)
                 part = canvas.crop((cx, cy, cx + sw, cy + sh))
@@ -339,7 +346,7 @@ def cut(im, row):
     pieces, _ = layout(int(img.split("_")[0]))
     letter, outline, edge = inks(img)
     pal = [gfx.rgba(c) for c in gfx.palette(img, row["style"].get("pal"))]
-    colours = {1: pal[edge], 2: pal[outline], 3: pal[letter]}
+    colours = {3: pal[14]} if img in ("62826_08", "62826_12") else {1: pal[edge], 2: pal[outline], 3: pal[letter]}
     out = Image.new("RGBA", im.size, (0, 0, 0, 0))
     out.putdata([colours.get(v, (0, 0, 0, 0)) for v in pieces[img].getdata()])
     return out

@@ -185,7 +185,7 @@
    2024
   ],
   "jp": "ああ、それはありません。^m",
-  "en": "Ah, no, there is not. They could not possibly still be alive.[wait]After all, they have gone more than three months without food or drink...",
+  "en": "Ah, no, that is impossible.[n]They could not still be alive.[wait]After all, they have gone more than three months without food or drink...",
   "max": 26,
   "box": "append",
   "status": "done",
@@ -281,7 +281,7 @@
    2500
   ],
   "jp": "気になるようでしたら、^m",
-  "en": "If it troubles you, why not go and see for yourself?[wait]I shall show you to my wife's room.",
+  "en": "If it troubles you, see for yourself.[wait]I shall show you to my wife's room.",
   "max": 24,
   "box": "append",
   "status": "done",

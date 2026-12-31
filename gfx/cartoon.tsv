@@ -4,11 +4,13 @@ img	clear	text	box	style
 679_06	all=none	The End	-248,2,256,94	custom=rings font=round size=58 fill=#00b4e6 rings=2:#f6f600,3:#cd0062,4:#f6f6f6
 744_41	all=none		0,0,248,120	custom=logo off=0
 744_46	all=none		0,0,48,120	custom=logo off=248
-744_86	all=none	Chiru	0,0,48,24	font=sans-cond-b fill=#ffffff stroke=2,#1829a4 size=18
-744_83	all=none	-chan	0,0,72,24	font=sans-cond-b fill=#ffffff stroke=2,#1829a4 size=18 pal=744_86
-744_84	all=none	Goes	0,0,64,24	font=sans-cond-b fill=#ffffff stroke=2,#1829a4 size=18 pal=744_86
-744_85	all=none	Fishing	0,0,48,24	font=sans-cond-b fill=#ffffff stroke=2,#1829a4 size=15 pal=744_86
-744_80	all=none	!	0,0,48,24	font=sans-cond-b fill=#ffffff stroke=2,#1829a4 size=18 pal=744_86
+744_87			all	custom=logo_shadow off=0 pal=744_41
+744_88			all	custom=logo_shadow off=248 pal=744_41
+744_86	all=none	Chiru-chan Goes Fishing!	0,0,48,24	custom=subtitle off=0 span=45
+744_83	all=none	Chiru-chan Goes Fishing!	0,0,72,24	custom=subtitle off=45 span=70 pal=744_86
+744_84	all=none	Chiru-chan Goes Fishing!	0,0,64,24	custom=subtitle off=115 span=60 pal=744_86
+744_85	all=none	Chiru-chan Goes Fishing!	0,0,48,24	custom=subtitle off=175 span=42 pal=744_86
+744_80	all=none	Chiru-chan Goes Fishing!	0,0,48,24	custom=subtitle off=217 span=48 pal=744_86
 917_00	0,0,40,41=none 100,0,36,42=none	FW	0,0,46,42	font=bangers size=30 fill=#ffffff stroke=3,#0000f6
 917_00		IP	92,0,44,42	font=bangers size=30 fill=#ffffff stroke=3,#0000f6
 973_00	all=none	CHO	0,0,72,64	font=bangers size=40 fill=#ffffff stroke=3,#000852

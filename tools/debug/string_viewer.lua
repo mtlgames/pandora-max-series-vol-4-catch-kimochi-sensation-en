@@ -41,10 +41,26 @@ local SYS_MODE_ADDR  = 0x801b4c3a
 local SYS_SCENE_ADDR = 0x801b4c3c
 local SYS_SUB_ADDR   = 0x801b4c3e
 local PROLOGUE_SIZE  = 58768
+local HEAP_LOW_END   = 0x8018f7c8
+local SCRATCH_BUF    = 0x800c0000
+
+local MOVED = { sizes = {} }
+if not JP then
+  local ok, t = pcall(dofile, ROOT .. "work/moved.lua")
+  if ok and t and t.sizes then MOVED = t end
+end
+local function same_size(got, want)
+  if got == want then return true end
+  for _, s in ipairs(MOVED.sizes[want] or {}) do
+    if got == s then return true end
+  end
+  return false
+end
 
 -- Window struct offsets (verified in docs/re/text.md & disassembly of 0x801623f0..0x80163d00)
 local WIN_FLAGS      = 0x34    -- u16: bit 4 (0x10)=wait btn, bit 6 (0x40)=wait frames, bit 8 (0x100)=^L clear, bit 9 (0x200)=^M newline
 local WIN_CURSOR     = 0x1040  -- u32: 2-byte step cursor into current string
+local WIN_COUNT      = 0x1044  -- u32: sprite/glyph count on current page
 local WIN_STR_PTR    = 0x108c  -- u32: RAM pointer to active string
 local WIN_SPEED      = 0x1098  -- u16: typing speed (0xffff = instant)
 local WIN_DELAY      = 0x109c  -- u16: frame delay counter
@@ -75,13 +91,13 @@ end
 local function find_dialogue_window()
   local cur = r32(TASK_LIST_HEAD)
   local guard = 0
-  while cur >= 0x80010000 and cur < 0x80200000 and guard < 32 do
+  while cur >= 0x80010000 and cur < 0x80200000 and guard < 64 do
     local base = r32(cur + 0x40)
     local win  = r32(cur + 0x44)
-    if base >= 0x80010000 and base < 0x80200000 and r32(base) == PROLOGUE_SIZE
+    if base >= 0x80010000 and base < 0x80200000 and same_size(r32(base), PROLOGUE_SIZE)
        and win >= 0x80010000 and win < 0x80200000 then
       local sptr = r32(win + WIN_STR_PTR)
-      if sptr >= 0x80010000 and sptr < 0x80200000 then
+      if sptr >= 0x80010000 and sptr < 0x80200000 and (r16(win + WIN_FLAGS) & 0x10) ~= 0 then
         return win, sptr
       end
     end
@@ -122,18 +138,34 @@ L.on_frame(function(n)
     if ITEMS[1].rect and state_written and n < 1520 then
       for slot = 0,31 do
         local base = r32(0x801a71a8 + slot*4)
-        if base >= 0x80010000 and base < 0x801f0000 and r32(base) == PROLOGUE_SIZE then
+        if base >= 0x80010000 and base < 0x801f0000 and same_size(r32(base), PROLOGUE_SIZE) then
           w32(base + 0x958, 0x40814081)
         end
       end
     end
     if state_written and n >= 1520 then
       local win, sptr = find_dialogue_window()
-      if win and (r16(win + WIN_FLAGS) & 0x10) ~= 0 then
+      if win then
         active_win = win
-        str_buf = sptr
+        -- For cover runs, hide the separate host speaker nameplate window ("Hidehiko") without touching script bytecode
+        if ITEMS[1].x then
+          local cur = r32(TASK_LIST_HEAD)
+          local guard = 0
+          while cur >= 0x80010000 and cur < 0x80200000 and guard < 64 do
+            local w = r32(cur + 0x44)
+            if w >= 0x80010000 and w < 0x80200000 and w ~= active_win and r32(w + WIN_COUNT) > 0 then
+              w32(w + WIN_COUNT, 0)
+            end
+            cur = r32(cur + 0x50)
+            guard = guard + 1
+          end
+        end
+        local heap_end = r32(HEAP_LOW_END)
+        str_buf = (ITEMS[1].x and heap_end < SCRATCH_BUF - 0x4000) and SCRATCH_BUF or sptr
         phase = "inject"
-        L.log(string.format("VIEWER_READY frame=%d win=0x%08x buf=0x%08x items=%d", n, win, sptr, #ITEMS))
+        L.log(string.format("VIEWER_READY frame=%d win=0x%08x buf=0x%08x heap=0x%08x items=%d", n, win, str_buf, heap_end, #ITEMS))
+        L.log(string.format("WINDOW x=%d y=%d w=%d h=%d pc=%d pl=%d", r16(win+12), r16(win+14),
+          r16(win+0x1090), r16(win+0x1092), peek(win+0x10a0), peek(win+0x10a1)))
       end
     end
     return
@@ -154,6 +186,13 @@ L.on_frame(function(n)
       w16(active_win + 0xe, y)
       w16(active_win + 0x1090, w)
       w16(active_win + 0x1092, h)
+    elseif it.x then
+      w16(active_win + 0xc, it.x)
+      w16(active_win + 0xe, it.y)
+      w16(active_win + 0x1090, it.w)
+      w16(active_win + 0x1092, it.h)
+      poke(active_win + 0x10a0, it.pc)
+      poke(active_win + 0x10a1, it.pl)
     end
     -- Prepend "^l^C808080^b" (clear box, reset default white color & dim tint) and append "^L" (pause) + NUL
     -- 5e 6c = "^l", 5e 43 38 30 38 30 38 30 = "^C808080", 5e 62 = "^b", 5e 4c = "^L"
@@ -178,8 +217,12 @@ L.on_frame(function(n)
       poke(active_win + WIN_WAIT_F, 1)
     end
     if n >= wait_until and ((r16(active_win + WIN_FLAGS) & 0x10) ~= 0 or n >= wait_until + 45) then
-      -- Wait 3 frames for PS1 double-buffered GPU display list to present the newly drawn glyphs
-      wait_until = n + (ITEMS[idx].rect and 12 or 3)
+      -- Wait 6 frames for PS1 double-buffered GPU display list to present the newly drawn glyphs (shot = false: no picture)
+      if ITEMS[idx].shot == false then
+        wait_until = n
+      else
+        wait_until = n + (ITEMS[idx].rect and 12 or 6)
+      end
       phase = "settle"
     end
     return
@@ -188,15 +231,23 @@ L.on_frame(function(n)
   if phase == "settle" then
     if n >= wait_until then
       local it = ITEMS[idx]
-      local shot_name = it.shot or string.format("s%04d", idx)
+      local px, py = r16(active_win + 0x1094), r16(active_win + 0x1096)
       if it.rect then
-        L.log(string.format("PEN %s %d %d", it.id, r16(active_win + 0x1094),
-                            r16(active_win + 0x1096)))
+        L.log(string.format("PEN %s %d %d", it.id, px, py))
       end
-      L.shot(shot_name)
-      if not logged[it.id] then
-        L.log("TEXT " .. it.id)
-        logged[it.id] = true
+      if it.shot ~= false then
+        L.shot(it.shot or string.format("s%04d", idx))
+      end
+      if it.x then
+        L.log(string.format("MEASURE %s x=%d y=%d count=%d flags=%d", it.id,
+          px - r16(active_win + 0xc), py - r16(active_win + 0xe),
+          r32(active_win + WIN_COUNT), r16(active_win + WIN_FLAGS)))
+      end
+      for _, text in ipairs(it.texts or { it.id }) do
+        if not logged[text] then
+          L.log("TEXT " .. text)
+          logged[text] = true
+        end
       end
       idx = idx + 1
       phase = "inject"

@@ -7,10 +7,10 @@ img	clear	text	box	style
 26396_08	all=#000000	And the birth of the Dragon	0,0,160,35	custom=lines size=15 sy=1.3 fill=#f0fff4 ring=1:#1c6a34 align=r
 26396_09	all=#000000	Knights will change the future.	0,0,160,35	custom=lines size=15 sy=1.3 fill=#f0fff4 ring=1:#1c6a34 align=l
 # dragon captions
-26448_02	all=none	When a man first	0,0,128,28	custom=lines font=round size=16 sy=1.2 fill=#00ffff
-26448_03	all=none	rides a dragon,	0,0,104,28	custom=lines font=round size=16 sy=1.2 fill=#00ffff
-26448_04	all=none	a true man awakens in him.	0,0,192,28	custom=lines font=round size=16 sy=1.2 fill=#00ffff
-26448_05	all=none	rides a dragon,	0,0,104,28	custom=lines font=round size=16 sy=1.2 fill=#ff0000
+26448_02	all=none	a man truly	0,0,128,28	custom=lines font=round size=16 sy=1.2 fill=#00ffff
+26448_03	all=none	Riding a dragon,	0,0,104,28	custom=lines font=round size=15 sy=1.2 fill=#00ffff
+26448_04	all=none	awakens the hero within.	0,0,192,28	custom=lines font=round size=16 sy=1.2 fill=#00ffff
+26448_05	all=none	Riding a dragon,	0,0,104,28	custom=lines font=round size=15 sy=1.2 fill=#ff0000
 26448_06	all=none		all	aa=0
 # character cards
 26487_00		 	all	custom=whites rects=160,2,160,140

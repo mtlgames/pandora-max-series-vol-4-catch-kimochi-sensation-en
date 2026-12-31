@@ -193,7 +193,7 @@
    7380
   ],
   "jp": "○：入力　×：削除　△：変換　□無変換^m{L1}{R1}：カーソル移動{L1}{R1}：文字種変更^mＳＴＡＲＴ：決定　ＳＥＬＥＣＴ：デフォルト^m",
-  "en": "○:Enter ×:Delete △:Convert □:Keep[n]{L1}{R1}:Cursor {L1}{R1}:Characters[n]START:Confirm SELECT:Default",
+  "en": "○:Enter ×:Delete △:Convert □:Keep[n]D-Pad:Cursor  L1/R1:Page[n]START:Confirm SELECT:Default",
   "max": 120,
   "box": "direct",
   "status": "done",

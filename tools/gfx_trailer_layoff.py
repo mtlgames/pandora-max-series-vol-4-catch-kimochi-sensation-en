@@ -17,7 +17,7 @@ def stretched(text, w, h, name, fill_w=False):
     return mask.resize((max(1, w if fill_w else min(w, natural)), h), Image.LANCZOS)
 
 
-def paint(im, mask, at, fill, strokes):
+def paint(im, mask, at, fill, strokes, solid_fill=False):
     """The mask with its outlines, over whatever is there."""
     pad = sum(n for n, _ in strokes)
     big = Image.new("L", (mask.width + 2 * pad, mask.height + 2 * pad), 0)
@@ -26,7 +26,7 @@ def paint(im, mask, at, fill, strokes):
     for n, c in strokes:
         total += n
         layers.insert(0, (gfx.grow(big, total).point(lambda v: 255 if v >= 110 else 0), c))
-    layers.append((big, fill))
+    layers.append((big.point(lambda v: 255 if v >= 110 else 0) if solid_fill else big, fill))
     over = Image.new("RGBA", im.size, (0, 0, 0, 0))
     for m, c in layers:
         one = Image.new("RGBA", im.size, (0, 0, 0, 0))
@@ -46,7 +46,7 @@ def strokes_of(style):
     return out
 
 
-def head(im, row):
+def head(im, row, solid_fill=False):
     """Tabloid lettering: each line of text fills its share of the box. The box may start outside the
     image (negative x or y), so one caption cut into several pictures joins up again."""
     style = row["style"]
@@ -56,10 +56,12 @@ def head(im, row):
     pad = sum(n for n, _ in strokes)
     gap = int(style.get("spacing", 2))
     high = (h - 2 * pad - gap * (len(lines) - 1)) // len(lines)
+    align = style.get("align", "c")
     for n, line in enumerate(lines):
         mask = stretched(line, w - 2 * pad, high, style.get("font", "impact"), style.get("wide") == "1")
-        left = x + (w - mask.width) // 2
-        paint(im, mask, (left, y + pad + n * (high + gap)), gfx.colour(style.get("fill", "#ffffff")), strokes)
+        left = x + {"l": pad, "c": (w - mask.width) // 2, "r": w - pad - mask.width}[align]
+        paint(im, mask, (left, y + pad + n * (high + gap)), gfx.colour(style.get("fill", "#ffffff")), strokes,
+              solid_fill=solid_fill)
 
 
 def tile(im, row):
@@ -70,7 +72,7 @@ def tile(im, row):
         for x in range(x0, x1):
             hole = y % 4 == 2 and x % 3 == 0 or y % 4 == 0 and x % 3 == 1
             px[x, y] = (0, 0, 0, 0) if hole else (16, 16, 16, 255)
-    head(im, row)
+    head(im, row, solid_fill=True)
 
 
 def banner(im, row):

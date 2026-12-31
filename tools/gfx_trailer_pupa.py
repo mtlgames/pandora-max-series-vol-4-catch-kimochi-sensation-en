@@ -59,3 +59,36 @@ def wallpaper(im, row):
     letters = np.array(text) > 0
     out[letters] = (out[letters] * np.array([1.0, 0.6, 0.6])).astype("uint8")
     im.paste(Image.fromarray(out).convert("RGBA"))
+
+
+def title(im, row):
+    """Horizontal gothic title 'PUPA OF / DARKNESS' sliced at true screen offsets (0, 52, 106 across 4px/6px gaps).
+    Each letter is placed individually so every inter-letter gap is uniform across the three 48 px sprites."""
+    off = int(row["style"]["off"])
+    canvas = Image.new("RGBA", (154, 128), (0, 0, 0, 0))
+    # Both lines share the exact same horizontal span (0..136, centre ~68) across [0..47], [52..99], [106..153]
+    letters = [
+        # PUPA OF: P(0..15) U(25..41) | P(52..67) A(76..92) | O(106..119) F(126..138)  -> span 0..138, mid=69
+        ("P", 0, 10, 16, 42), ("U", 25, 10, 17, 42),
+        ("P", 52, 10, 16, 42), ("A", 76, 10, 17, 42),
+        ("O", 106, 10, 14, 42), ("F", 126, 10, 13, 42),
+        # DARKNESS: D(0..12) A(18..30) R(36..48) | K(53..65) N(70..82) E(88..100) | S(106..118) S(124..136) -> span 0..136, mid=68
+        ("D", 0, 86, 12, 36), ("A", 18, 86, 12, 36), ("R", 36, 86, 12, 36),
+        ("K", 53, 86, 12, 36), ("N", 70, 86, 12, 36), ("E", 88, 86, 12, 36),
+        ("S", 106, 86, 12, 36), ("S", 124, 86, 12, 36),
+    ]
+    f = gfx.font("serif-b", 60)
+    _, top_ref, _, bot_ref = f.getbbox("ABCDEFGHIJKLMNOPQRSTUVWXYZ")
+    for ch, x, y, w, h in letters:
+        l, _, r, _ = f.getbbox(ch)
+        m = Image.new("L", (r - l, bot_ref - top_ref), 0)
+        ImageDraw.Draw(m).text((-l, -top_ref), ch, font=f, fill=255)
+        m = m.resize((w, h), Image.LANCZOS)
+        pad = 1
+        big = Image.new("L", (m.width + 2 * pad, m.height + 2 * pad), 0)
+        big.paste(m, (pad, pad))
+        ring = gfx.grow(big, pad).point(lambda v: 255 if v >= 110 else 0)
+        canvas.paste(Image.new("RGBA", big.size, gfx.colour("#101010")), (x - pad, y - pad), ring)
+        canvas.paste(Image.new("RGBA", big.size, gfx.colour("#ffffff")), (x - pad, y - pad),
+                     big.point(lambda v: 255 if v >= 110 else 0))
+    return canvas.crop((off, 0, off + im.width, im.height))

@@ -43,6 +43,7 @@ def _paint(im, mask, fill, under=None, shadow=None):
 def page(im, row):
     """One image's share of an answer: box = x,y of its first line; from = the first line it shows."""
     x, y, w, h = gfx.rect(row["box"], im)
+    w = min(w, 224 - x)
     lines = _wrap(row["text"], w)
     first, count = int(row["style"].get("from", 0)), (im.height - y + 3) // PITCH
     total = int(row["style"].get("end", first + count))

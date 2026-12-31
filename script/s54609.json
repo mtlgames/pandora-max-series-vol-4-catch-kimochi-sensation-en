@@ -989,7 +989,7 @@
    12920
   ],
   "jp": "すべての富を宝石に変え、^m身につけて運んだ^m流浪の民を見ればわかるように、^w20^m財産はかさばらないモノが^m一番なのだ」^L",
-  "en": "Consider the nomads who turned all their wealth into jewels and wore them as they traveled.[w20] The best form of wealth takes up the least space.\"",
+  "en": "Consider the nomads who turned all their wealth into jewels and wore it wherever they went.[w20][wait]The best wealth takes up the least space.\"",
   "max": 120,
   "box": "table",
   "status": "done",
@@ -1073,7 +1073,7 @@
    12948
   ],
   "jp": "主人公は、^m『えりかの情報』を手に入れた！^L入学したばかりの、^mえりかの情報まで持っているとは、^m侮れない男だ。^w10^mだが、とりあえず今は感謝しておこう。^L",
-  "en": "[name] got 'Erika Info'![page]She'd only just enrolled, and he already had a file on Erika. Not a man to be taken lightly.[w10] For now, though, best to just be grateful.",
+  "en": "[name] got 'Erika Info'![page]She'd just enrolled, and he already had a file on her. Not a man to take lightly.[w10][wait]For now, best to just be grateful.",
   "max": 156,
   "box": "table",
   "status": "done",

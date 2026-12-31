@@ -74,5 +74,8 @@ def patch(data):
                 raise ValueError(f"name entry {at:#x}: symbols not found")
             p = at + raw.index(a)
             b[p:p + len(a)] = z.encode("cp932")
+    # SELECT (:Default) copies 0x0f50 / 0x0f5c via op 31 01 mode 0 (name_set): put English default names there
+    words(b, 0x0f50, "97a28ca981408140", b"Satomi\x00\x00".hex())
+    words(b, 0x0f5c, "8970954681408140", b"Hidehiko".hex())
     pack_into("<I", b, 0, len(b))
     return bytes(b)

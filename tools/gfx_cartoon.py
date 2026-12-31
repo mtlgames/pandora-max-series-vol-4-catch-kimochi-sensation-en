@@ -162,3 +162,33 @@ def minilogo(im, row):
         rings(im, dict(row, box=box, text=text,
                        style={"font": "round", "fill": "#ee6200", "rings": "2:#ffffff", "size": "15"}))
     return im
+
+
+def logo_shadow(im, row):
+    """Rebuild 744_87/744_88 (subtractive sky+cloud underlay behind the Gocha-Chiru! logo) masked to our English logo.
+    Palette index 15 (#ffffff in 744_41's CLUT) is transparent in the shadow's runtime CLUT; sky pixels stay intact."""
+    off = int(row["style"].get("off", 0))
+    fg_img = "744_41" if off == 0 else "744_46"
+    fg = logo(Image.new("RGBA", im.size, (0, 0, 0, 0)), dict(row, img=fg_img, style={"off": str(off)}))
+    fg_a = np.array(fg.getchannel("A")) > 0
+    orig = np.array(gfx.picture(row["img"], "744_41").convert("RGBA"))
+    pal = [gfx.rgba(c) for c in gfx.palette("744_41")]
+    trans = np.array(pal[15], np.uint8)  # index 15 = transparent in runtime CLUT
+    sky1, sky4 = np.array(pal[1], np.uint8), np.array(pal[4], np.uint8)
+    orig_trans = (orig[..., :3] == trans[:3]).all(axis=2)
+    yy, xx = np.mgrid[:orig.shape[0], :orig.shape[1]]
+    dither = np.where(((xx + yy) & 1)[..., None] == 0, sky1, sky4)
+    out = np.where(fg_a[..., None], np.where(orig_trans[..., None], dither, orig), trans)
+    return Image.fromarray(out.astype(np.uint8), "RGBA")
+
+
+def subtitle(im, row):
+    """One continuous 265x24 subtitle strip sliced at exact non-overlapping screen spans across 744_86/83/84/85/80."""
+    off = int(row["style"]["off"])
+    span = int(row["style"].get("span", im.width))
+    big = Image.new("RGBA", (265, 24), (0, 0, 0, 0))
+    gfx.label(big, dict(row, box="0,0,265,24", style={"font": "sans-cond-b", "size": "18",
+                        "fill": "#ffffff", "stroke": "2,#1829a4"}))
+    out = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    out.paste(big.crop((off, 0, off + span, im.height)), (0, 0))
+    return out

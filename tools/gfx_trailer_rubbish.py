@@ -35,7 +35,9 @@ def cap(im, row):
     pad = rings * width
     ox, oy = (int(v) for v in s.get("at", "0,0").split(","))
     bx, by, bw, bh = (int(v) for v in row["box"].split(","))
-    text, heart = row["text"].rstrip("♥"), row["text"].endswith("♥")
+    raw = row["text"]
+    heart = "♥" in raw
+    text, after = raw.split("♥", 1) if heart else (raw, "")
     name = s.get("font", "game")
     style = {k: v for k, v in s.items() if k in ("tracking", "xscale")}
     style["aa"] = "0"
@@ -43,7 +45,9 @@ def cap(im, row):
     for size in sizes:
         m = gfx.text_mask(text.split("|"), name, size, style)
         box = m.getbbox()
-        need = box[2] - box[0] + 2 * pad + (9 if heart else 0)
+        m2 = gfx.text_mask([after], name, size, style) if after else None
+        b2 = m2.getbbox() if m2 else None
+        need = box[2] - box[0] + 2 * pad + (9 if heart else 0) + ((b2[2] - b2[0] + 2) if b2 else 0)
         if need <= bw and box[3] - box[1] + 2 * pad <= bh:
             break
     else:
@@ -60,8 +64,29 @@ def cap(im, row):
             for i, c in enumerate(line):
                 if c == "1" and 0 <= hx + i < im.width and 0 <= hy + j < im.height:
                     ink.putpixel((hx + i, hy + j), 255)
+        if m2 and b2:
+            c2 = m2.crop((b2[0], 0 if name == "game" else b2[1], b2[2], m2.height if name == "game" else b2[3]))
+            ink.paste(c2, (hx + 9, top - oy))
     for n in range(rings, 0, -1):
         _paste(im, gfx.grow(ink, n * width), pal[ix[n]])
+    _paste(im, ink, pal[ix[0]])
+    return im
+
+
+def tilde(im, row):
+    """Crisp 1-pixel-thin full-width wave dash (~) matching the JP 16 px sprite slot so punctuation never floats."""
+    s = row["style"]
+    pal = [gfx.rgba(c) for c in gfx.palette(row["img"], s.get("pal"))]
+    ix = [int(v) for v in s["ix"].split(",")]
+    bx, by, bw, bh = (int(v) for v in row["box"].split(","))
+    ink = Image.new("L", im.size, 0)
+    # Smooth 1 px thin sinusoidal wave across bx+2..bx+bw-3 at mid-height (matching JP ～ stroke weight)
+    for dx in range(2, bw - 2):
+        t = (dx - 2) / max(1, bw - 5)
+        dy = round(bh / 2 - 1.5 * np.sin(2 * np.pi * t))
+        if 0 <= bx + dx < im.width and 0 <= by + dy < im.height:
+            ink.putpixel((bx + dx, by + dy), 255)
+    _paste(im, gfx.grow(ink, 1), pal[ix[1]])
     _paste(im, ink, pal[ix[0]])
     return im
 

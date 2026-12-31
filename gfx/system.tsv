@@ -4,7 +4,8 @@ img	clear	text	box	style
 5509_06	10,3,76,11=at:8,7	Continue	8,2,80,12	font=sans-b size=11 fill=#de5a8b
 5509_07	10,3,76,11=at:8,7	Load Data	8,2,80,12	font=sans-b size=11 fill=#de5a8b
 5509_08	10,3,76,11=at:8,7	New Game	8,2,80,12	font=sans-b size=11 fill=#de5a8b
-5509_42	all=none	©Takahiro Seguchi	0,0,104,16	font=sans-b size=11 fill=#184a94 stroke=1,#bdeeff
+5509_42	all=none	©Takahiro Seguchi	0,0,104,16	font=sans-cond-b size=11 xscale=0.92 fill=#6a3139 stroke=1,#c5a4a4 pal=5509_02
+5509_34			all	custom=underlay
 24396_05	20,3,57,34=at:12,20	Slot 1	22,4,54,16	font=sans-b size=14 fill=#ffffff stroke=1,#101010
 24396_05		Slot 2	22,20,54,16	font=sans-b size=14 fill=#737373 stroke=1,#101010
 24396_11	20,3,57,34=at:12,20	Slot 1	22,4,54,16	font=sans-b size=14 fill=#737373 stroke=1,#101010 pal=24396_05

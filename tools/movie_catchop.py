@@ -47,7 +47,8 @@ class Text:
         self.core, self.dark = core, dark
         self.full = float(np.median([self.contrast(i) for i in inner]))
         self.old = np.zeros((h, w), np.uint8)
-        self.old[self.rows] = grown(core, 7) | grown(dark, 3)
+        self.old[self.rows] = grown(core, 5) | grown(dark, 5)
+        self.horiz = rows == (68, 184)
         self.fill, self.rim = np.zeros((2, h, w))
         for x, y, anchor, size, words in english:
             for layer, stroke in ((self.fill, 0), (self.rim, 1.6)):
@@ -66,15 +67,27 @@ class Text:
         return any(a <= i <= b for a, b in self.spans)
 
     def draw(self, movie, i, img):
-        much = float(np.clip(self.contrast(i) / self.full, 0, 1)) if self.shows(i) else 0
-        if much < 0.04:
+        if not self.shows(i):
+            return
+        much = float(np.clip(self.contrast(i) / self.full, 0, 1))
+        if much < 0.01:
             return
         if much > 0.8:  # what is behind the letters moves the measure a little
             much = 1
         for n, plane in enumerate(img):
-            mask = self.old if n == 0 else self.old.reshape(120, 2, 160, 2).max((1, 3))
-            clean = cv2.inpaint(plane.clip(0, 255).astype(np.uint8), mask, 3, cv2.INPAINT_TELEA)
-            plane[mask > 0] = clean[mask > 0]
+            mask = self.old if n == 0 else grown(self.old.reshape(120, 2, 160, 2).max((1, 3)), 2)
+            if self.horiz and n == 0:
+                # Opening credits sit on a horizontally-striped wall: row-wise interpolation keeps every stripe crisp.
+                xs = np.arange(plane.shape[1])
+                for y in np.flatnonzero(mask.any(axis=1)):
+                    m = mask[y] > 0
+                    good = ~m
+                    if good.any():
+                        plane[y, m] = np.interp(xs[m], xs[good], plane[y, good])
+            else:
+                clean = cv2.inpaint(plane.clip(0, 255).astype(np.uint8), mask, 3,
+                                    cv2.INPAINT_TELEA if n == 0 else cv2.INPAINT_NS)
+                plane[mask > 0] = clean[mask > 0]
         movie.put(img, self.rim * much, (0, 0, 0))
         movie.put(img, self.fill * much, (255, 255, 255))
 

@@ -5,14 +5,14 @@ img	clear	text	box	style
 62430_03	all=none	Ending List	0,0,136,16	custom=strip font=serif-b size=14 aa=1 squeeze=0.75
 62430_04	all=none	Getting Rare Items	0,0,144,16	custom=strip font=serif-b size=14 aa=1 squeeze=0.75
 # Ending list introduction
-62454_02	all=none	There are 25 endings in all,	0,0,128,16	custom=strip total=248 off=0 squeeze=0.8
-62454_03	all=none	There are 25 endings in all,	0,0,120,16	custom=strip total=248 off=128 squeeze=0.8
-62454_04	all=none	each with its own conditions.	0,0,120,16	custom=strip total=192 off=0 squeeze=0.8
-62454_05	all=none	each with its own conditions.	0,0,72,16	custom=strip total=192 off=120 squeeze=0.8
-62454_06	all=none	Here they all are, so	0,0,168,16	custom=strip squeeze=0.8
-62454_07	all=none	if some are still unseen,	0,0,112,16	custom=strip total=216 off=0 squeeze=0.8
-62454_09	all=none	if some are still unseen,	0,0,104,16	custom=strip total=216 off=112 squeeze=0.8 pal=62454_02
-62454_10	all=none	give them a look!	0,0,112,16	custom=strip squeeze=0.8 pal=62454_02
+62454_02	all=none	There are 25 endings in all,	0,0,128,16	custom=strip total=248 off=0 align=c squeeze=0.8
+62454_03	all=none	There are 25 endings in all,	0,0,120,16	custom=strip total=248 off=128 align=c squeeze=0.8
+62454_04	all=none	each with its own conditions.	0,0,120,16	custom=strip total=192 off=0 align=c squeeze=0.8
+62454_05	all=none	each with its own conditions.	0,0,72,16	custom=strip total=192 off=120 align=c squeeze=0.8
+62454_06	all=none	Here they all are, so	0,0,168,16	custom=strip align=c squeeze=0.8
+62454_07	all=none	if some are still unseen,	0,0,112,16	custom=strip total=216 off=0 align=c squeeze=0.8
+62454_09	all=none	if some are still unseen,	0,0,104,16	custom=strip total=216 off=112 align=c squeeze=0.8 pal=62454_02
+62454_10	all=none	give them a look!	0,0,112,16	custom=strip align=c squeeze=0.8 pal=62454_02
 62454_11	all=none	*Many of your stats carry over to later runs,|so from your second time through, these|steps may not always bring up the ending.	0,0,120,40	custom=strip total=232 off=0 align=c squeeze=0.8 pal=62454_02
 62454_12	all=none	*Many of your stats carry over to later runs,|so from your second time through, these|steps may not always bring up the ending.	0,0,112,40	custom=strip total=232 off=120 align=c squeeze=0.8 pal=62454_02
 # Ending titles 01-25 (wording of the Vol. 1 patch)
@@ -117,17 +117,17 @@ img	clear	text	box	style
 62514_72	all=none	In Chapter 2.	0,0,88,16	custom=strip squeeze=0.8
 62514_73	all=none	In Chapter 3.	0,0,88,16	custom=strip squeeze=0.8
 # Rare item introduction
-62564_02	all=none	You can get key items	0,0,176,16	custom=strip squeeze=0.8
-62564_03	all=none	in all sorts of ways.	0,0,152,16	custom=strip squeeze=0.8
-62564_04	all=none	Here are their names	0,0,168,16	custom=strip squeeze=0.8
-62564_05	all=none	and how to get them.	0,0,136,16	custom=strip squeeze=0.8
-62564_06	all=none	If you haven't collected them all,	0,0,112,16	custom=strip total=224 off=0 squeeze=0.8
-62564_06		If you haven't collected them all,	0,16,112,16	custom=strip total=224 off=112 squeeze=0.8
-62564_07	all=none	look here!	0,0,88,16	custom=strip squeeze=0.8
-62564_08	all=none	*Key items you're sure to get at the hero's	0,0,112,16	custom=strip total=224 off=0 align=c squeeze=0.8
-62564_08		home or through events are left out.	0,16,112,16	custom=strip total=224 off=0 align=c squeeze=0.8
-62564_08		*Key items you're sure to get at the hero's	0,32,112,16	custom=strip total=224 off=112 align=c squeeze=0.8
-62564_08		home or through events are left out.	0,48,112,16	custom=strip total=224 off=112 align=c squeeze=0.8
+62564_02	all=none	You can get key items	0,0,176,16	custom=strip align=c squeeze=0.8
+62564_03	all=none	in all sorts of ways.	0,0,152,16	custom=strip align=c squeeze=0.8
+62564_04	all=none	Here are their names	0,0,168,16	custom=strip align=c squeeze=0.8
+62564_05	all=none	and how to get them.	0,0,136,16	custom=strip align=c squeeze=0.8
+62564_06	all=none	If you haven't collected them all,	0,0,112,16	custom=strip total=224 off=0 align=c squeeze=0.8
+62564_06		If you haven't collected them all,	0,16,112,16	custom=strip total=224 off=112 align=c squeeze=0.8
+62564_07	all=none	look here!	0,0,88,16	custom=strip align=c squeeze=0.8
+62564_08	all=none	*Key items you're sure to get at the hero's	0,0,104,16	custom=strip total=212 off=0 align=c squeeze=0.8
+62564_08		home or through events are left out.	0,16,104,16	custom=strip total=212 off=0 align=c squeeze=0.8
+62564_08		*Key items you're sure to get at the hero's	0,32,108,16	custom=strip total=212 off=104 align=c squeeze=0.8
+62564_08		home or through events are left out.	0,48,108,16	custom=strip total=212 off=104 align=c squeeze=0.8
 # Item names
 62564_11	all=none	Gooriko's Badge	0,0,112,16	custom=strip align=c squeeze=0.8
 62564_11		Cave Lake Brooch	0,16,112,16	custom=strip align=c squeeze=0.8

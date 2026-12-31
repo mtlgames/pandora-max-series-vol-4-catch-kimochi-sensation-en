@@ -88,10 +88,12 @@ def slot_slice(mcd: bytearray, slot: int) -> tuple[int, int]:
 
 
 def encode_name8(text: str) -> bytes:
-    """Encode an up-to-8-byte Shift-JIS name padded with fullwidth spaces (0x81 0x40) + NUL."""
+    """Encode an up-to-8-byte name + NUL. ASCII names NUL-pad (asm/names.asm); SJIS pads with fullwidth spaces."""
     raw = text.encode("cp932")
     if len(raw) > 8:
         raise ValueError(f"name {text!r} encodes to {len(raw)} bytes (max 8)")
+    if text.isascii():
+        return raw + b"\x00" * (9 - len(raw))
     while len(raw) + 2 <= 8:
         raw += b"\x81\x40"
     if len(raw) < 8:
@@ -307,6 +309,46 @@ def make_cases(base_path: Path, out_dir: Path, rom_path: Path = DEFAULT_ROM) -> 
     return written
 
 
+def make_stress(base_path: Path, out_dir: Path, rom_path: Path = DEFAULT_ROM) -> list[Path]:
+    """Generate Phase 8 stress-test save fixtures (wide/short 8-letter English names, max items/unlocks, zero state)."""
+    if not base_path.is_file():
+        capture_base(rom_path, base_path)
+    base = base_path.read_bytes()
+    out_dir.mkdir(parents=True, exist_ok=True)
+    cases = [
+        ("stress_wide_name.mcd", dict(
+            mode=0, scene=45, sub=0, story_active=True,
+            family="WWWWWWWW", given="WWWWWWWW", speed=0xFFFF,
+        )),
+        ("stress_short_name.mcd", dict(
+            mode=0, scene=45, sub=0, story_active=True,
+            family="A", given="B", speed=0xFFFF,
+        )),
+        ("stress_max_all.mcd", dict(
+            mode=0, scene=800, sub=0, story_active=True,
+            family="WWWWWWWW", given="WWWWWWWW",
+            unlock_all=True, all_items=True,
+            gvars={i: 99 for i in range(3, 12)},
+        )),
+        ("stress_zero.mcd", dict(
+            mode=0, scene=45, sub=0, story_active=True,
+            family="Satomi", given="Hidehiko",
+            gvars={i: 0 for i in range(3, 12)},
+        )),
+    ]
+    written = []
+    for fname, kw in cases:
+        out = out_dir / fname
+        data = edit_save(base, **kw)
+        errs = verify_mcd(data)
+        if errs:
+            raise RuntimeError(f"{fname} failed self-verify: {errs}")
+        out.write_bytes(data)
+        written.append(out)
+        print(f"wrote {out}")
+    return written
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -348,6 +390,11 @@ def main(argv=None) -> int:
     p_mc.add_argument("--out", default=str(DEFAULT_OUT_DIR))
     p_mc.add_argument("--rom", default=str(DEFAULT_ROM))
 
+    p_ms = sub.add_parser("make-stress", help="write Phase 8 stress-test save cases into work/saves/")
+    p_ms.add_argument("--base", default=str(DEFAULT_BASE))
+    p_ms.add_argument("--out", default=str(DEFAULT_OUT_DIR))
+    p_ms.add_argument("--rom", default=str(DEFAULT_ROM))
+
     a = ap.parse_args(argv)
     if a.cmd == "capture-base":
         capture_base(Path(a.rom), Path(a.out))
@@ -388,6 +435,9 @@ def main(argv=None) -> int:
         return 0
     if a.cmd == "make-cases":
         make_cases(Path(a.base), Path(a.out), Path(a.rom))
+        return 0
+    if a.cmd == "make-stress":
+        make_stress(Path(a.base), Path(a.out), Path(a.rom))
         return 0
     return 1
 

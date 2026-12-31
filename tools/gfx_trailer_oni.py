@@ -10,8 +10,8 @@ from PIL import Image, ImageDraw
 
 import gfx
 
-BIG = 88  # size of the marquee letters
-WIDEST = 0.85  # and never wider than this, so that neighbouring windows look alike
+BIG = 68  # size of the marquee letters
+WIDEST = 0.68  # and never wider than this, so that neighbouring windows look alike
 EDGE = "#414141"
 
 

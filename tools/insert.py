@@ -66,6 +66,8 @@ def lay_out(us, size):
         if u["box"] == "player" or not u["en"]:
             continue
         px, _ = SIZE[u["box"]]
+        if u["lines"] == 1:
+            px = max(px, dict(speaker=128, rival=64, item=128).get(u["box"], 0))
         start = at if u["cont"] and u["box"] == group else (0, 0)
         if u["head"]:
             start = pen(u["head"], start, px)
@@ -195,6 +197,16 @@ def script(s, block, rows, us):
             if word(block, p) != where(by_id[i]):
                 raise ValueError(f"{i}: pointer at {p:#x} changed")
             pack_into("<I", room.data, p, start)
+    # Pink nameplate width switch only has entries 0..8 (16 px/cell in JP); set cells from English pixel width so
+    # >8-letter names (e.g. "Schoolgirl", "Old Man Sakura") never overflow the jump table and softlock.
+    nameplate_len = bytes.fromhex("070300bf00000200070500bf00000200")
+    for u in us:
+        if u["box"] == "speaker" and u["en"] and u["rows"][0]["box"] == "append":
+            at = u["rows"][0]["ptr"][0]
+            if bytes(block[at + 4:at + 20]) == nameplate_len:
+                cells = min(8, max(4, (units.width(u["en"]) + 15) // 16))
+                op = b"\x07\x01\x00\xbf\x00\x00" + cells.to_bytes(2, "little")
+                room.data[at + 4:at + 20] = op * 2
     data = room.data
     while len(data) % 4:
         data.append(0)

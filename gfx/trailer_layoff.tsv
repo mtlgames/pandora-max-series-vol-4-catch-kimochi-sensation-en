@@ -17,35 +17,35 @@ img	clear	text	box	style
 4223_05	all=none	I'm afraid that at the end of this week,	0,2,280,20	custom=head fill=#ffffff stroke=1,#181818
 4223_07	all=none	I'm afraid that at the end of this week,	-248,2,280,20	custom=head fill=#ffffff stroke=1,#181818
 4223_06	all=none	we'll have to let you go.	0,2,224,20	custom=head fill=#ffffff stroke=1,#181818
-4223_08	all=none	L	0,3,32,42	custom=head fill=#ffffff stroke=1,#181818
-4223_09	all=none	AY	0,3,48,42	custom=head fill=#ffffff stroke=1,#181818 wide=1
-4223_10	all=none	OF	0,3,40,42	custom=head fill=#ffffff stroke=1,#181818 wide=1
-4223_11	all=none	F!	0,3,48,42	custom=head fill=#ffffff stroke=1,#181818 wide=1
+4223_08	all=none	LAYOFF!	0,3,168,42	custom=head fill=#ffffff stroke=1,#181818 wide=1
+4223_09	all=none	LAYOFF!	-32,3,168,42	custom=head fill=#ffffff stroke=1,#181818 wide=1
+4223_10	all=none	LAYOFF!	-80,3,168,42	custom=head fill=#ffffff stroke=1,#181818 wide=1
+4223_11	all=none	LAYOFF!	-120,3,168,42	custom=head fill=#ffffff stroke=1,#181818 wide=1
 4272_01	all=none	Taizo Ogawara, 46.|The world gave him the cold shoulder.	0,2,296,52	custom=head fill=#ffffff stroke=2,#181818
 4272_02	all=none	Taizo Ogawara, 46.|The world gave him the cold shoulder.	-248,2,296,52	custom=head fill=#ffffff stroke=2,#181818
-4472_01	all=none	No way,	0,1,56,26	custom=head fill=#ffffff stroke=2,#080808
-4472_02	all=none	me, laid off...?	0,1,200,26	custom=head fill=#ffffff stroke=2,#080808
+4472_01	all=none	No way,	0,1,56,26	custom=head fill=#ffffff stroke=2,#080808 align=r
+4472_02	all=none	me, laid off...?	2,1,130,26	custom=head fill=#ffffff stroke=2,#080808 align=l
 4472_03	all=none	NO!!	0,4,240,72	custom=head font=round fill=#ffffff stroke=1,#181818
-4514_01	all=none	I WON'T BE|LAID OFF!!	0,8,304,144	custom=head fill=#ffffff stroke=1,#181818 spacing=8
-4514_02	all=none	I WON'T BE|LAID OFF!!	-248,8,304,144	custom=head fill=#ffffff stroke=1,#181818 spacing=8
+4514_01	all=none	I WON'T BE|LAID OFF!!	0,8,304,144	custom=head fill=#ffffff stroke=2,#181818 spacing=8
+4514_02	all=none	I WON'T BE|LAID OFF!!	-248,8,304,144	custom=head fill=#ffffff stroke=2,#181818 spacing=8
 4562_00	all=none	...That's it. I'll just build a bomb.	0,5,288,38	custom=head fill=#ffffff stroke=1,#181818
 4562_01	all=none	...That's it. I'll just build a bomb.	-248,5,288,38	custom=head fill=#ffffff stroke=1,#181818
 4562_02	all=none	Then I'll blow the company sky-high.	0,5,256,38	custom=head fill=#ffffff stroke=1,#181818
 4562_03	all=none	Then I'll blow the company sky-high.	-248,5,256,38	custom=head fill=#ffffff stroke=1,#181818
-4562_04	all=none	BLAME THE COMPANY	0,4,304,80	custom=head fill=#ffffff stroke=1,#181818
-4562_05	all=none	BLAME THE COMPANY	-248,4,304,80	custom=head fill=#ffffff stroke=1,#181818
-4562_06	all=none	BLAME THE POLITICIANS	0,4,304,80	custom=head fill=#ffffff stroke=1,#181818
-4562_07	all=none	BLAME THE POLITICIANS	-248,4,304,80	custom=head fill=#ffffff stroke=1,#181818
-4562_08	all=none	BLAME JAPAN	0,4,304,80	custom=head fill=#ffffff stroke=1,#181818
-4562_09	all=none	BLAME JAPAN	-248,4,304,80	custom=head fill=#ffffff stroke=1,#181818
+4562_04	all=none	THE COMPANY IS TO	14,4,230,80	custom=head fill=#ffffff stroke=1,#181818 align=r
+4562_05	all=none	BLAME	0,4,46,80	custom=head fill=#ffffff stroke=1,#181818 wide=1
+4562_06	all=none	POLITICIANS ARE TO	14,4,230,80	custom=head fill=#ffffff stroke=1,#181818 align=r
+4562_07	all=none	BLAME	0,4,46,80	custom=head fill=#ffffff stroke=1,#181818 wide=1
+4562_08	all=none	EVEN JAPAN IS TO	14,4,230,80	custom=head fill=#ffffff stroke=1,#181818 align=r
+4562_09	all=none	BLAME	0,4,46,80	custom=head fill=#ffffff stroke=1,#181818 wide=1
 4589_02	all=none	BUT	1,36,46,100	custom=head fill=#ffffff stroke=1,#080808
-4589_04	all=none	BUT	1,-52,46,100	custom=head fill=#ffffff stroke=1,#080808
+4589_04	all=none	BUT	7,-52,46,100	custom=head fill=#ffffff stroke=1,#080808
 4589_03	all=none	HOWEVER	2,30,116,108	custom=head fill=#ffffff stroke=1,#080808
-4589_05	all=none	HOWEVER	2,-50,116,108	custom=head fill=#ffffff stroke=1,#080808
-4589_09		Putting his plot to blow up|the company into action,	0,3,304,50	custom=tile fill=#ffffff stroke=1,#838383
-4589_10		Putting his plot to blow up|the company into action,	-248,3,304,50	custom=tile fill=#ffffff stroke=1,#838383
-4589_11		"The Man Who|Stole the Sun,"	6,3,188,50	custom=tile fill=#ffffff stroke=1,#838383
-4589_12		Taizo|Ogawara.	6,3,132,50	custom=tile fill=#ffffff stroke=1,#838383
+4589_05	all=none	HOWEVER	6,-50,116,108	custom=head fill=#ffffff stroke=1,#080808
+4589_09		Putting his plot to blow up|the company into action,	0,1,304,45	custom=tile fill=#ffffff stroke=2,#101010
+4589_10		Putting his plot to blow up|the company into action,	-248,1,304,45	custom=tile fill=#ffffff stroke=2,#101010
+4589_11		"The Man Who|Stole the Sun,"	6,3,188,50	custom=tile fill=#ffffff stroke=2,#101010
+4589_12		Taizo|Ogawara.	6,3,132,50	custom=tile fill=#ffffff stroke=2,#101010
 4639_01	all=none	B	all	custom=bang
 4639_02	all=none	AN	all	custom=bang wide=1
 4639_03	all=none	G!	all	custom=bang
@@ -60,12 +60,12 @@ img	clear	text	box	style
 4693_02	all=none	Why?	0,0,120,32	custom=head font=round fill=#ffffff stroke=3,#394120
 4693_03	all=none	How come??	0,2,160,34	custom=head font=round fill=#ffffff stroke=3,#394120
 4693_04	all=none	Why is this happening???	0,2,216,34	custom=head font=round fill=#ffffff stroke=3,#394120
-4693_06	all=none	TAIZO,	0,3,96,58	custom=head fill=#f6f6f6 stroke=1,#414a31 wide=1
-4693_07	all=none	4	0,3,32,58	custom=head fill=#f6f6f6 stroke=1,#414a31
-4693_08	all=none	6,	0,3,32,58	custom=head fill=#f6f6f6 stroke=1,#414a31
-4693_09	all=none	A	0,3,48,58	custom=head fill=#f6f6f6 stroke=1,#414a31
-4693_11	all=none	MAN	0,3,48,58	custom=head fill=#f6f6f6 stroke=1,#414a31 wide=1
-4693_12	all=none	!!	0,3,16,54	custom=head fill=#f6f6f6 stroke=1,#414a31
+4693_06	all=none	IZO,	0,3,88,58	custom=head fill=#f6f6f6 stroke=1,#414a31 wide=1
+4693_07	all=none	4	4,3,28,58	custom=head fill=#f6f6f6 stroke=1,#414a31
+4693_08	all=none	6	4,3,28,58	custom=head fill=#f6f6f6 stroke=1,#414a31
+4693_09	all=none	!!	2,3,36,58	custom=head fill=#f6f6f6 stroke=1,#414a31
+4693_11	all=none	TA	2,3,44,58	custom=head fill=#f6f6f6 stroke=1,#414a31 wide=1
+4693_12	all=none		all	aa=0
 4693_10	all=none	Can he really save the company|that threw him away!?	0,1,304,46	custom=head fill=#f6f6f6 stroke=1,#414a31
 4693_05	all=none	Can he really save the company|that threw him away!?	-248,1,304,46	custom=head fill=#f6f6f6 stroke=1,#414a31
 4693_17	all=none	Following|"Dragon Knights Glorious,"	0,3,288,58	custom=head fill=#f6f6f6 stroke=1,#414a31

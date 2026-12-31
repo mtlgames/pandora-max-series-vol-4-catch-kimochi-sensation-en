@@ -1,10 +1,10 @@
 img	clear	text	box	style
 25740_01	0,0,80,43=none 0,51,80,29=none		0,0,1,1	custom=wipe area=0,43,80,8 ink=#ff5a00,#ff7b10,#e63900,#ffffff,#ffd5d5 tol=40 how=tex
-25740_01		Gocha-|Chiru!	0,17,80,38	font=round size=16 spacing=-1 fill=#ff5a00 stroke=2,#ffffff stroke2=1,#a01830
-25740_01		Chiru-chan|Goes Fishing	0,55,80,23	font=sans-cond-b size=11 spacing=0 fill=#ffffff stroke=1,#20308c
+25740_01		Gocha-|Chiru!	0,14,80,28	font=round size=11 spacing=-1 fill=#ff5a00 stroke=2,#ffffff stroke2=1,#a01830
+25740_01		Chiru-chan|Goes Fishing	0,41,80,17	font=sans-cond-b size=8 spacing=-1 fill=#ffffff stroke=1,#20308c
 25740_02	0,0,80,43=none 0,51,80,29=none		0,0,1,1	custom=wipe area=0,43,80,8 ink=#b48341,#cd9c5a,#946a29,#fff6e6,#eedec5 tol=40 how=tex
-25740_02		Gocha-|Chiru!	0,17,80,38	font=round size=16 spacing=-1 fill=#b48341 stroke=2,#fff6e6 stroke2=1,#6a4418
-25740_02		Chiru-chan|Goes Fishing	0,55,80,23	font=sans-cond-b size=11 spacing=0 fill=#fff6e6 stroke=1,#6a4418
+25740_02		Gocha-|Chiru!	0,14,80,28	font=round size=11 spacing=-1 fill=#b48341 stroke=2,#fff6e6 stroke2=1,#6a4418
+25740_02		Chiru-chan|Goes Fishing	0,41,80,17	font=sans-cond-b size=8 spacing=-1 fill=#fff6e6 stroke=1,#6a4418
 25740_09			0,0,1,1	custom=wipe area=8,29,66,25 light=150 dark=8 grow=2
 25740_09		Side|Stories	0,20,80,44	font=serif-b size=18 spacing=0 fill=#ffffff stroke=2,#181010
 25740_10			0,0,1,1	custom=wipe area=8,29,66,25 light=150 dark=8 grow=2
@@ -49,7 +49,7 @@ img	clear	text	box	style
 38809_17	all=none	Design Art	0,0,96,32	font=round fill=#7b83ff shadow=1,1,#000008 size=17
 38809_20	all=none	Expressions	0,0,96,32	font=round fill=#7b83ff shadow=1,1,#000008 size=17
 38809_07		Graphic Gallery	0,6,272,60	custom=wipe area=20,12,236,46 keep=#0862e6,#0862ee,#0862de,#1062de,#086aee,#085ad5,#106af6,#086af6 tol=14 grow=1 how=tex font=round size=30 fill=#f68383 shadow=2,2,#100000
-38809_19		Completion	4,1,68,30	custom=wipe area=4,3,68,26 keep=#0862ee,#0862de,#086af6,#085acd,#0862e6,#086aee tol=14 grow=1 how=tex font=round size=14 fill=#ff7b7b shadow=1,1,#081020
+38809_19		Completion	0,1,62,30	custom=wipe area=4,3,68,26 keep=#0862ee,#0862de,#086af6,#085acd,#0862e6,#086aee tol=14 grow=1 how=tex font=round size=13 fill=#ff7b7b shadow=1,1,#081020
 38809_21		Hide Icons	18,1,56,14	custom=wipe area=17,2,57,12 keep=#f6bd5a,#eeac5a,#ffcd5a,#de9c5a,#cd8b5a,#ffcd62,#cd8352,#f6b45a,#ffc55a,#ffd55a,#dea452,#d5945a tol=18 grow=0 how=tex font=sans-cond-b size=12 shadow=1,1,#292929 align=l fill=#4aace6
 38809_21		Back	92,1,26,14	custom=wipe area=91,2,27,12 keep=#f6bd5a,#eeac5a,#ffcd5a,#de9c5a,#cd8b5a,#ffcd62,#cd8352,#f6b45a,#ffc55a,#ffd55a,#dea452,#d5945a tol=18 grow=0 how=tex font=sans-cond-b size=12 shadow=1,1,#292929 align=l fill=#4aace6
 59953_13		Photo Studio	0,0,272,64	custom=wipe area=55,11,166,46 keep=#18bd7b,#18b473,#18c57b,#18bd73,#18ac73,#20cd83,#18a46a tol=20 grow=1 how=tex font=round size=34 tracking=2 fill=#f6ee18 shadow=3,3,#181000

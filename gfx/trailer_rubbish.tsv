@@ -18,30 +18,38 @@ img	clear	text	box	style
 # shouts
 2424_02		Chief~!	0,0,248,96	custom=cap bg=0 ix=1 font=bangers size=88
 2424_03		Al~!	0,0,240,80	custom=cap bg=0 ix=1 font=bangers size=80
-# Alfred
-2461_00		"Chief, I'm going to be	0,0,136,16	custom=cap bg=0 ix=2,4 font=sans-cond-b size=13 align=r tracking=0.6
-2461_01		a hero.	0,0,48,16	custom=cap bg=0 ix=2,4 font=sans-cond-b size=13 align=l tracking=0.6
+# Alfred (0..47 = "Chief, 48..60 = repeated dot '.', 60..136 = I'm gonna be, 2461_01 = a hero at y+2)
+2461_00		"Chief	0,0,47,16	custom=cap bg=0 ix=2,4 font=sans-cond-b size=13 align=r tracking=0.5
+2461_00		.	48,0,12,16	custom=cap ix=2,4 align=c
+2461_00		I'm gonna be	60,0,75,16	custom=cap ix=2,4 font=sans-cond-b size=13 align=r tracking=0.5
+2461_01		a hero	3,0,44,16	custom=cap bg=0 ix=2,4 font=sans-cond-b size=13 align=l tracking=0.5 at=0,4
 2461_05		'Cause..."	8,0,88,16	custom=cap bg=0 ix=2,4 pal=2461_00 align=l
 2461_10		'Cause..."	8,0,88,16	custom=cap bg=0 ix=2,4 pal=2461_00 align=l at=0,8
 2461_11		Alfred	0,0,88,16	custom=cap bg=0 ix=2,4 align=l
 2519_02		Heroes get all the girls~!	all	custom=wave
 2519_07		Heroes get all the girls~!	all	custom=wave pal=2519_02
-# Irisha
-2583_02		Irisha: "Are you all right~?"	0,0,224,16	custom=cap bg=0 ix=2,4 pal=2461_00 align=l
-2583_03		If Al's going to be a hero,	0,0,208,16	custom=cap bg=0 ix=2,4 pal=2461_00 align=r
-2583_04		then	0,0,48,16	custom=cap bg=0 ix=2,4 pal=2461_00 align=c
-2583_05		I'm coming along too~♥	0,0,168,16	custom=cap bg=0 ix=2,4 pal=2461_00 align=l
+# Irisha (2583_02: 0..74 = speaker, 88..179 = are you doing okay, 180..195 = "~" reused after Al & okay, 196..212 = ?" ; 2583_03: 0..29 = "Al shared, 32..195 = , if you're gonna be a hero, 196..207 = "," reused after Al~ & hero)
+2583_02		Irisha	0,0,74,15	custom=cap bg=0 ix=2,4 pal=2461_00 align=l
+2583_02		are you doing okay	88,2,92,14	custom=cap ix=2,4 pal=2461_00 font=sans-cond-b size=12 xscale=1.01 align=r
+2583_02		~	180,3,16,9	custom=tilde ix=2,4 pal=2461_00
+2583_02		?"	195,2,17,11	custom=cap ix=2,4 pal=2461_00 font=sans-cond-b size=12 align=l
+2583_03		"Al	0,2,30,11	custom=cap bg=0 ix=2,4 pal=2461_00 font=sans-cond-b size=12 align=r
+2583_03		, if you're gonna be a hero	30,0,166,15	custom=cap ix=2,4 pal=2461_00 font=sans-cond-b size=13 xscale=1.16 align=l
+2583_03		,	195,5,13,11	custom=cap ix=2,4 pal=2461_00 font=sans-cond-b size=12 align=l
+2583_04		then	14,0,33,16	custom=cap bg=0 ix=2,4 pal=2461_00 align=r
+2583_05		I'm coming too~♥"	5,0,163,16	custom=cap bg=0 ix=2,4 pal=2461_00 align=l
 2583_13	all=none		all	aa=0
-2583_14	all=none		all	aa=0
-2583_11		Main Story Heroine	0,0,248,24	custom=cap bg=0 ix=14,2,1 font=round size=20 align=l
+2583_11		Main Story Heroine	0,0,116,24	custom=cap bg=0 ix=14,2,1 font=round size=13 align=l
 2583_12		Irisha Milstar	0,0,248,24	custom=cap bg=0 ix=12,3,1 font=round size=22
-# Phorkyas
-2642_01		Hold it right there~!	0,0,136,16	custom=cap bg=0 ix=2,4 font=sans-cond-b size=13 align=l tracking=1
-2642_02		Phorkyas: "Far more than you,	0,0,256,15	custom=cap bg=0 ix=2,4 align=l
+# Phorkyas (2642_02: 0..105 = speaker, 108..118 = opening "; 2687_15: 0..105 = speaker, 109..233 = 124 px dialogue)
+2642_01		Hold it right there~!"	0,0,134,16	custom=cap bg=0 ix=2,4 font=sans-cond-b size=12 align=l
+2642_02		Phorkyas	0,0,105,15	custom=cap bg=0 ix=2,4 align=l
+2642_02		"	108,0,10,14	custom=cap ix=2,4 align=r
 2642_06	all=none		all	aa=0
-2687_15		Phorkyas: "Far more than you,	0,0,256,15	custom=cap bg=0 ix=2,4 align=l
-2687_16		I deserve to be	0,0,120,15	custom=cap bg=0 ix=2,4 align=r
-2687_26		the hero!!"	0,0,136,15	custom=cap bg=0 ix=2,4 pal=2687_15 align=l
+2687_15		Phorkyas	0,0,105,15	custom=cap bg=0 ix=2,4 align=l
+2687_15		"More than you,	109,0,124,15	custom=cap ix=2,4 font=sans-cond-b size=13 align=l
+2687_16		I deserve to be	0,0,114,15	custom=cap bg=0 ix=2,4 align=r
+2687_26		the hero!!"	0,0,132,15	custom=cap bg=0 ix=2,4 pal=2687_15 align=l
 # 'flawless except for the face': 19 | 20 | 21 | 18
 2687_19		Flawless Except His Face	0,0,168,24	custom=cap bg=0 ix=14,3,1 pal=2687_17 font=round size=16
 2687_20		Flawless Except His Face	0,0,168,24	custom=cap bg=0 ix=14,3,1 pal=2687_17 font=round size=16 at=40,0
@@ -53,13 +61,20 @@ img	clear	text	box	style
 2687_24		Phorkyas de Morlot	0,0,296,24	custom=cap bg=0 ix=7,3,1 pal=2687_17 font=round size=23 at=120,0 tracking=2 xscale=1.2
 2687_25		Phorkyas de Morlot	0,0,296,24	custom=cap bg=0 ix=7,3,1 pal=2687_17 font=round size=23 at=120,8 tracking=2 xscale=1.2
 2687_17		Phorkyas de Morlot	0,0,296,24	custom=cap bg=0 ix=7,3,1 font=round size=23 at=232,0 tracking=2 xscale=1.2
-# Stein
+# Stein (2794_05: 0..64 = speaker, 64..144 = scr 0..80; 2794_15 = scr 80..96; 2794_05 192..208 = scr 96..112; 72..88 reused at scr 112..128; 208..240 = scr 128..160)
 2749_04		Um...	0,0,40,16	custom=cap bg=0 ix=3,4 font=sans-cond-b size=14
-2749_05		Stein: "M-Master~"	0,0,176,16	custom=cap bg=0 ix=3,2 align=l
-2794_05		Stein: "Master, I'll come along	0,0,240,16	custom=cap bg=0 ix=3,2 align=r
-2794_10		too."	0,0,40,16	custom=cap bg=0 ix=3,2 align=l
-2794_11		A Skilled(?)	0,0,120,24	custom=cap bg=15 ix=14,4 pal=2794_02 font=round size=16 align=r
-2794_16		Mage	0,0,40,24	custom=cap bg=15 ix=14,4 pal=2794_02 font=round size=16 align=l
+2749_05		Stein	0,0,63,16	custom=cap bg=0 ix=3,2 align=l
+2749_05		"M-Master~"	65,0,111,16	custom=cap ix=3,2 align=l
+2794_05		Stein	0,0,63,16	custom=cap bg=0 ix=3,2 align=l
+2794_05		"	65,2,7,5	custom=cap ix=3,2 font=sans-cond-b size=12 align=r
+2794_05		I'll	73,0,15,16	custom=cap ix=3,2 font=sans-cond-b size=12 align=c
+2794_05		go, Master!	89,0,55,16	custom=cap ix=3,2 font=sans-cond-b size=12 align=r
+2794_15		Wait,	2,0,30,16	custom=cap bg=0 ix=3,2 pal=2794_05 font=sans-cond-b size=12 align=c
+2794_05		Wait,	178,0,30,16	custom=cap ix=3,2 font=sans-cond-b size=12 align=c
+2794_05		come	209,0,30,16	custom=cap ix=3,2 font=sans-cond-b size=12 align=c
+2794_10		too."	0,0,38,16	custom=cap bg=0 ix=3,2 font=sans-cond-b size=12 align=l
+2794_11		A Skilled(?)	0,0,115,24	custom=cap bg=0 ix=14,4 pal=2794_02 font=sans-b size=15 align=r
+2794_16		Mage	1,0,39,24	custom=cap bg=0 ix=14,4 pal=2794_02 font=sans-b size=15 xscale=0.88 align=l
 2794_12		Stein Endymion	24,0,240,32	custom=cap bg=0 ix=11,4,1 font=round size=27 width=2
 2794_13		Stein Endymion	24,0,240,32	custom=cap bg=0 ix=11,4,1 font=round size=27 width=2 at=248,-24
 # Alfred, the hero

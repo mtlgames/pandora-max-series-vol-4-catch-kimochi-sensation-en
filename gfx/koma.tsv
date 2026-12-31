@@ -4,15 +4,16 @@ img	clear	text	box	style
 # 63541_05, 63541_07, 63604_04: handwriting 4-6 px high. Only 直樹さん and MAX can be made out; the rest of the English
 # is written from the staff's caption for that card (s05204_00c00, _00a58, _00eac), not read. 63541_06: the seal is
 # taken for the artist's name and drawn as initials (s05204_00c84)
+63478_00		GRAND|PRIZE	4,9,32,20	custom=card area=7,10,33,10,33,26,7,26 mask=dark:150 grow=1 paper=inpaint font=sans-cond-b size=9 fill=#5a2414 stroke=1,#fff8c8 pitch=8
 63478_02		So cheap!|Keep the MAX|series going!	0,1,62,25	custom=card area=0,2,64,2,64,25,0,25 mask=grey:90 paper=#f8fcf8 size=8 fill=#40504c stroke=1,#f8fcf8 pitch=8 align=l
 63478_02		Go for it!	38,1,31,10	custom=card area=33,2,70,2,68,17,33,17 mask=red:14 paper=#f8fcf8 size=8 fill=#b04038 stroke=1,#f8fcf8
 63478_02		I'll buy|them all!	76,1,34,17	custom=card area=76,3,104,3,111,14,108,17,76,17 mask=grey paper=#f4fcf6 size=8 fill=#40504c stroke=1,#f4fcf6 pitch=8
 63478_03		Dragon|Knights|Glorious	36,47,52,28	custom=card area=38,48,86,48,84,60,80,73,38,73 size=10 fill=#101830 stroke=1,#f8f0b0 pitch=8
 63478_06		1,980|yen!?|RPG at|that|price?!|Wow!	6,8,33,48	custom=card area=5,7,40,7,40,28,39,50,38,56,33,62,33,75,34,79,28,84,28,112,23,117,23,130,27,140,30,150,31,156,5,156 paper=#fdfdf6 size=9 fill=#202830 pitch=8
-63478_06		Rubbish|Blazon|next!	3,58,33,25	custom=card size=9 fill=#202830 pitch=8
-63478_06		Can't|wait!	5,87,23,17	custom=card size=9 fill=#202830 pitch=8
-63478_06		Great|for my|thin|wallet!	5,106,24,32	custom=card size=9 fill=#202830 pitch=8
-63478_06		2000.|1.3	5,140,23,16	custom=card size=9 fill=#202830 pitch=8
+63478_06		Rubbish|Blazon|next!	4,58,28,24	custom=card size=8 fill=#202830 pitch=8
+63478_06		Can't|wait!	4,87,22,16	custom=card size=8 fill=#202830 pitch=8
+63478_06		Easy|on my|cash!	3,106,21,28	custom=card size=8 fill=#202830 pitch=8
+63478_06		2000.|1.3	4,140,22,15	custom=card size=8 fill=#202830 pitch=8
 63541_03			0,0,1,1	custom=card area=5,102,27,102,27,113,24,120,19,123,14,126,12,133,12,139,5,139 mask=dark:178 grow=1 paper=#ffcd4a
 63541_03			0,0,1,1	custom=card area=5,82,27,82,27,102,5,102 mask=dark:148 grow=1 paper=#ffbd4a
 63541_03		So, that's that!	5,10,18,134	custom=card area=5,8,28,8,28,54,24,62,23,72,24,80,26,84,26,100,25,122,20,123,17,125,13,133,13,138,5,138 mask=dark:138 grow=2 size=15 fill=#302850 stroke=1,#fff0c8 rotate=-90

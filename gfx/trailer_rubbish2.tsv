@@ -15,9 +15,9 @@ img	clear	text	box	style
 27987_10	all=none	fun too, but...	-49,0,113,29	font=serif-b size=18 fill=#080808 stroke=1,#ffffff pal=27987_00
 27987_09	all=none	fun too, but...	-81,3,113,29	font=serif-b size=18 fill=#080808 stroke=1,#ffffff pal=27987_00
 27991_01	all=none	A Man's Romance	0,0,248,48	font=impact size=34 fill=#080808 stroke=2,#c51818
-28030_31	all=none	This time it's	0,0,104,40	font=impact size=19 fill=#080808 stroke=3,#ffffff
-28030_34	all=none	a harem	0,0,144,40	font=sans-b size=28 fill=#de6a73 stroke=3,#ffffff
-28086_22	all=none	!?	0,0,72,40	font=sans-b size=30 fill=#080808 stroke=3,#ffffff
+28030_31	all=none	This time	0,0,97,36	font=sans-b size=22 xscale=0.82 fill=#080808 stroke=3,#ffffff align=r
+28030_34	all=none	it's a harem	0,0,140,40	font=sans-b size=23 xscale=1.02 fill=#de6a73 stroke=3,#ffffff align=r
+28086_22	all=none	!?	0,4,68,36	font=sans-b size=24 fill=#080808 stroke=3,#ffffff align=l
 28204_00	0,0,198,72=none 198,0,10,50=none	Rubbish|Blazon	4,7,194,64	custom=logo font=impact slant=0.3 widen=1.7
 28209_00	all=none	Coming Soon	0,0,200,48	font=impact size=34 fill=#ffffff stroke=1,#414141
 28212_00	all=none	Planned price: 1,980 yen	0,0,280,48	font=sans-cond-b size=28 fill=#ffffff stroke=1,#414141

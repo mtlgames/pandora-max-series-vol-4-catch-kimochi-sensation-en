@@ -4,10 +4,10 @@ img	clear	text	box	style
 61843_00		It was the very darkness closing in...	4,21,274,18	font=serif-b size=12 fill=#ffffff stroke=1,#101010 align=l
 61843_01	all=#000000	It was where reality and nightmare crossed...	-244,1,274,18	font=serif-b size=12 fill=#ffffff stroke=1,#101010 align=l
 61843_01		It was the very darkness closing in...	-244,21,274,18	font=serif-b size=12 fill=#ffffff stroke=1,#101010 align=l
-61848_01	all=none	Seven men and women roam a deep forest.	6,3,224,18	font=serif-b size=11 fill=#ffffff stroke=1,#181818 align=l
-61848_01		Rumor says that no one who enters	6,23,224,18	font=serif-b size=11 fill=#ffffff stroke=1,#181818 align=l
-61848_01		these woods ever leaves. It is known as	6,43,224,18	font=serif-b size=11 fill=#ffffff stroke=1,#181818 align=l
-61848_01		...and that is where they were.	60,98,170,18	font=serif-b size=11 fill=#ffffff stroke=1,#181818 align=l
+61848_01	all=none	Seven men and women roam a deep forest.	6,3,224,18	font=serif-b size=12 xscale=0.94 fill=#ffffff stroke=1,#181818 align=l
+61848_01		Rumor says that no one who enters	6,23,224,18	font=serif-b size=12 xscale=0.94 fill=#ffffff stroke=1,#181818 align=l
+61848_01		these woods ever leaves. It is known as	6,43,224,18	font=serif-b size=12 xscale=0.94 fill=#ffffff stroke=1,#181818 align=l
+61848_01		...and that is where they were.	60,98,170,18	font=serif-b size=12 xscale=0.94 fill=#ffffff stroke=1,#181818 align=l
 61848_02	all=none	But deep inside	6,3,262,18	font=serif-b size=11 fill=#ffffff stroke=1,#181818 align=l
 61848_02		the party comes upon a lone mansion.	6,60,262,18	font=serif-b size=11 fill=#ffffff stroke=1,#181818 align=l
 61848_02		Urged on by an old man who seems to live there,	6,80,262,18	font=serif-b size=11 fill=#ffffff stroke=1,#181818 align=l xscale=0.94
@@ -16,7 +16,7 @@ img	clear	text	box	style
 61848_03		the party comes upon a lone mansion.	-242,60,262,18	font=serif-b size=11 fill=#ffffff stroke=1,#181818 align=l
 61848_03		Urged on by an old man who seems to live there,	-242,80,262,18	font=serif-b size=11 fill=#ffffff stroke=1,#181818 align=l xscale=0.94
 61848_03		they step inside, and what they see is...	-242,100,262,18	font=serif-b size=11 fill=#ffffff stroke=1,#181818 align=l
-61848_06	all=none	'Forest of the Lost'	2,0,156,32	custom=brush font=serif-b size=20 xscale=0.9 fill=#d54a4a stroke=1,#080000
+61848_06	all=none	'Forest of the Lost'	2,0,156,32	custom=brush font=serif-b size=20 xscale=0.9 fill=#d54a4a
 61902_01	all=none	Is there any escape from the mansion?	3,1,290,18	font=serif-b size=11 fill=#ffffff stroke=1,#181818 align=l
 61902_01		Or can they only wait for death?	90,21,190,18	font=serif-b size=11 fill=#ffffff stroke=1,#181818 align=l
 61902_01		In woods seething with ancient grudges, a stage	10,41,284,18	font=serif-b size=11 fill=#ffffff stroke=1,#181818 align=l
@@ -31,13 +31,13 @@ img	clear	text	box	style
 61902_03		of terror and fantasy now raises its curtain...	-240,61,276,18	font=serif-b size=11 fill=#ffffff stroke=1,#181818 align=r
 61902_06	all=none	A shadow of terror attacks the party!	3,1,290,18	font=serif-b size=11 fill=#ffffff stroke=1,#181818 align=l pal=61902_01
 61902_06		It slays them one by one. What is this shadow?	3,21,290,18	font=serif-b size=11 fill=#ffffff stroke=1,#181818 align=l pal=61902_01
-61902_06		A deranged murderer?	46,41,240,18	font=serif-b size=11 fill=#ffffff stroke=1,#181818 align=l pal=61902_01
+61902_06		A deranged murderer?	46,41,160,18	font=serif-b size=11 fill=#ffffff stroke=1,#181818 align=r pal=61902_01
 61902_06		Or a demonic being lurking in the woods!?	16,61,278,18	font=serif-b size=11 fill=#ffffff stroke=1,#181818 align=r pal=61902_01
 61902_07	all=none	A shadow of terror attacks the party!	-253,1,290,18	font=serif-b size=11 fill=#ffffff stroke=1,#181818 align=l pal=61902_01
 61902_07		It slays them one by one. What is this shadow?	-253,21,290,18	font=serif-b size=11 fill=#ffffff stroke=1,#181818 align=l pal=61902_01
-61902_07		A deranged murderer?	-210,41,240,18	font=serif-b size=11 fill=#ffffff stroke=1,#181818 align=l pal=61902_01
+61902_07		A deranged murderer?	-210,41,160,18	font=serif-b size=11 fill=#ffffff stroke=1,#181818 align=r pal=61902_01
 61902_07		Or a demonic being lurking in the woods!?	-240,61,278,18	font=serif-b size=11 fill=#ffffff stroke=1,#181818 align=r pal=61902_01
-61902_08	all=none	Or is it...	2,0,92,24	custom=brush font=serif-b size=16 fill=#f60808 stroke=1,#180000
+61902_08	all=none	Or is it...	2,4,92,18	custom=brush font=serif-b size=13 fill=#f60808 stroke=1,#180000
 61951_01	all=none	The|Presence|of|Spirits	6,4,92,192	custom=brush font=serif-b size=24 fill=#dee6f6 stroke=1,#101010 xscale=0.82 spacing=16
 61951_02	all=none	Old|Man	6,0,52,32	custom=brush font=serif-b size=16 fill=#bdf6c5 spacing=1
 61951_03	0,0,255,47=none	Welcome,  dear guests	6,4,242,40	custom=brush font=serif-b size=21 fill=#ffffff
@@ -59,9 +59,9 @@ img	clear	text	box	style
 62051_04	all=none	A FRIGHTFUL|WOMAN	8,0,206,54	custom=brush font=serif-b size=23 fill=#f60000 spacing=3
 62051_05	all=none	MIDORI	0,0,112,224	custom=column font=serif-b size=58 fill=#00ff00 xscale=0.9
 62051_06	all=none	MIDORI	0,-112,112,224	custom=column font=serif-b size=58 fill=#00ff00 xscale=0.9
-62246_08	all=none	In an eerie Western mansion, a feast of tragedy begins. Who will shake off the closing hand of evil and survive? From the staff of 'Gakkou de Atta Kowai Hanashi' comes PlayStation software that pursues all the thrills of classic horror...	4,0,1408,16	font=serif-b size=11 fill=#ffffff stroke=1,#101010 align=l
-62246_09	all=#000000	In an eerie Western mansion, a feast of tragedy begins. Who will shake off the closing hand of evil and survive? From the staff of 'Gakkou de Atta Kowai Hanashi' comes PlayStation software that pursues all the thrills of classic horror...	-252,0,1408,16	font=serif-b size=11 fill=#d5def6 stroke=1,#000020 align=l
-62246_10	all=#000000	In an eerie Western mansion, a feast of tragedy begins. Who will shake off the closing hand of evil and survive? From the staff of 'Gakkou de Atta Kowai Hanashi' comes PlayStation software that pursues all the thrills of classic horror...	-508,0,1408,16	font=serif-b size=11 fill=#d5def6 stroke=1,#000020 align=l
-62246_11	all=#000000	In an eerie Western mansion, a feast of tragedy begins. Who will shake off the closing hand of evil and survive? From the staff of 'Gakkou de Atta Kowai Hanashi' comes PlayStation software that pursues all the thrills of classic horror...	-764,0,1408,16	font=serif-b size=11 fill=#d5def6 stroke=1,#000020 align=l
-62246_12	all=#000000	In an eerie Western mansion, a feast of tragedy begins. Who will shake off the closing hand of evil and survive? From the staff of 'Gakkou de Atta Kowai Hanashi' comes PlayStation software that pursues all the thrills of classic horror...	-1020,0,1408,16	font=serif-b size=11 fill=#d5def6 stroke=1,#000020 align=l
-62246_13	all=#000000	In an eerie Western mansion, a feast of tragedy begins. Who will shake off the closing hand of evil and survive? From the staff of 'Gakkou de Atta Kowai Hanashi' comes PlayStation software that pursues all the thrills of classic horror...	-1276,0,1408,16	font=serif-b size=11 fill=#d5def6 stroke=1,#000020 align=l
+62246_08	all=none	In an eerie old mansion, a dark feast begins. Who	6,0,244,16	font=serif-b size=11 fill=#d5def6 stroke=1,#000020 align=l
+62246_09	all=#000000	will shake off the closing hand of evil and survive?	4,0,248,16	font=serif-b size=11 fill=#d5def6 stroke=1,#000020 align=l
+62246_10	all=#000000	From the staff of 'Gakkou de Atta Kowai Hanashi'	3,0,250,16	font=serif-b size=11 xscale=0.98 fill=#d5def6 stroke=1,#000020 align=l
+62246_11	all=#000000	comes a PlayStation title that pursues all the thrills	4,0,248,16	font=serif-b size=11 fill=#d5def6 stroke=1,#000020 align=l
+62246_12	all=#000000	of classic horror...	4,0,248,16	font=serif-b size=11 fill=#d5def6 stroke=1,#000020 align=l
+62246_13	all=#000000		all	aa=0

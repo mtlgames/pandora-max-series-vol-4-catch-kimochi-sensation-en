@@ -18,7 +18,7 @@ img	clear	text	box	style
 25357_06	12,5,81,15=#f6dee6 12,20,81,1=at:10,20 12,4,81,1=at:10,4	Audiovisual Room	10,5,84,15	font=sans-cond-b size=12 fill=#103962 shadow=1,1,#83bdde xscale=0.9
 25481_11	12,5,89,15=#f6dee6 12,20,89,1=at:10,20 12,4,89,1=at:10,4	Student Council Room	10,5,92,15	font=sans-cond-b size=11 fill=#103962 shadow=1,1,#83bdde xscale=0.8
 25481_12	12,5,65,15=#f6dee6 12,20,65,1=at:10,20 12,4,65,1=at:10,4	Art Room	10,5,68,15	font=sans-cond-b size=13 fill=#103962 shadow=1,1,#83bdde
-25004_10	6,4,68,16=#f6eecd	Kamatani City	7,4,66,15	font=sans-cond-b size=13 fill=#315a39 shadow=1,1,#7bde9c xscale=0.85
+25004_10	11,4,58,16=#f6eecd	Kamatani City	11,4,58,15	font=sans-cond-b size=12 fill=#315a39 shadow=1,1,#7bde9c xscale=0.80
 25106_22	13,4,70,16=#f6eec5	Academy 1F	11,4,74,15	font=sans-cond-b size=13 fill=#315a39 shadow=1,1,#7bde9c
 25232_01	13,4,70,16=#f6eecd	Academy 2F	11,4,74,15	font=sans-cond-b size=13 fill=#315a39 shadow=1,1,#7bde9c
 25357_02	13,4,70,16=#eee6cd	Academy 3F	11,4,74,15	font=sans-cond-b size=13 fill=#315a39 shadow=1,1,#7bde9c

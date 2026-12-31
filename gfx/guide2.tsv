@@ -5,9 +5,9 @@ img	clear	text	box	style
 62944_00	all=none	Q1|How many endings are there?	0,7,248,0	custom=question
 62944_01	all=none	Q2|What changes when I convert|my data?	0,3,264,0	custom=question
 62944_02	all=none	Q2|What changes when I convert|my data?	160,3,264,0	custom=question
-62944_03	all=none	Q3|Please tell me where to find|the extra scenarios!	0,3,264,0	custom=question
-62944_04	all=none	Q3|Please tell me where to find|the extra scenarios!	80,3,264,0	custom=question
-62944_05	all=none	Q3|Please tell me where to find|the extra scenarios!	160,3,264,0	custom=question
+62944_03	all=none	Q3|Where can I find the extra scenarios?	0,3,264,0	custom=question
+62944_04	all=none	Q3|Where can I find the extra scenarios?	80,3,264,0	custom=question
+62944_05	all=none	Q3|Where can I find the extra scenarios?	160,3,264,0	custom=question
 62944_06	all=none	Q4|The story moved on even though|I hadn't picked a choice?	0,2,264,0	custom=question
 62944_07	all=none	Q4|The story moved on even though|I hadn't picked a choice?	160,2,264,0	custom=question
 62944_08	all=none	Q5|Some choices never change color,|however often I play?	0,3,264,0	custom=question

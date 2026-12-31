@@ -75,6 +75,18 @@ local SCENES = {
   trailer_layoff     = { boot_target = 0x01cc, dref = 0x5e00e51c, expect_size = 190952 },
   trailer_pupa       = { boot_target = 0x01cc, dref = 0x2600e57a, expect_size = 76436 },
   trailer_oni        = { boot_target = 0x01cc, dref = 0x5400e617, expect_size = 171752 },
+  ep4_card           = {
+    boot_target = 0x01cc, dref = 0x1a0075bb, expect_size = 53032,
+    script_patch = { { 0x02e4, 0, 0x070078a4 } },  -- run real Episode 4 card script (sec 30884)
+  },
+  ep5_card           = {
+    boot_target = 0x01cc, dref = 0x1a0075bb, expect_size = 53032,
+    script_patch = { { 0x02e4, 0, 0x070078ab } },  -- run real Episode 5 card script (sec 30891)
+  },
+  ep6_card           = {
+    boot_target = 0x01cc, dref = 0x1a0075bb, expect_size = 53032,
+    script_patch = { { 0x02e4, 0, 0x070078b2 } },  -- run real Episode 6 card script (sec 30898)
+  },
   debug_menu         = {
     boot_target = 0x0114, mode = 0, idx = 45, expect_size = 2136,
     hub_patch = { { 0x0040, 0x00000004, 0x00000048 } },  -- skip GOTO +0x00bc -> run sec 39217
@@ -184,6 +196,21 @@ end
 if IDX ~= nil then
   SCENE = "idx"
   SCENES.idx = { boot_target = 0x0114, mode = 0, idx = tonumber(IDX), expect_size = tonumber(SIZE) }
+end
+-- Any direct script by DataRef: --var WARP_DREF=0x... --var WARP_SIZE=<byte_size>
+if WARP_DREF ~= nil then
+  SCENE = (SCENE ~= nil and SCENE ~= "") and SCENE or "dref"
+  SCENES[SCENE] = { boot_target = 0x01cc, dref = tonumber(WARP_DREF), expect_size = tonumber(WARP_SIZE), unlock = true }
+end
+-- Any caption / episode / ending card script played via Prologue's opening card slot (s40662+0x9350):
+-- --var CARD_DREF=0x...
+if CARD_DREF ~= nil then
+  SCENE = (SCENE ~= nil and SCENE ~= "") and SCENE or "card"
+  local cd = tonumber(CARD_DREF)
+  SCENES[SCENE] = {
+    boot_target = 0x0114, mode = 0, idx = 45, expect_size = 58768,
+    script_patch = { { 0x934c, 0, MOVED.refs[cd] or cd } },
+  }
 end
 local cfg = (SCENE ~= nil and SCENE ~= "") and SCENES[SCENE] or nil
 if SCENE ~= nil and SCENE ~= "" and not cfg then

@@ -101,7 +101,7 @@
    2608
   ],
   "jp": "ねえ…走ってもムダなんだよ。^m",
-  "en": "Hey... there's no point in running. I made the hallway reeeeally long, so the monster can't get away.[wait]I made a labyrinth. No matter how much you run, you can't get out of here.[wait]Not the Minotaur...! Not me...! And not you either!",
+  "en": "Hey... there's no point in running. I made the hallway reeeeally long, so the monster can't get away.[wait]I made a labyrinth. No matter how much you run, you can't get out of here.[wait]Not the Minotaur...! Not me...![n]And not you either!",
   "max": 30,
   "box": "append",
   "status": "done",

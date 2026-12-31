@@ -93,7 +93,7 @@
    9604
   ],
   "jp": "^C00ff00■操作方法^C808080^m解答にはコントローラの各ボタンが^m対応しています。",
-  "en": "[C00ff00]■Controls[/][n]Each answer matches a button on the controller.",
+  "en": "[C00ff00]■Controls[/][n]Each answer matches a controller button.",
   "max": 78,
   "box": "direct",
   "status": "done",
@@ -105,7 +105,7 @@
    9652
   ],
   "jp": "^C00ff00■遊び方^C808080^mクイズには、２つのモードがあります。^m^C00ffffノーマル…^C808080^m^Cff00ff１：^C808080プレイヤーのジャンル選択^m方向キー（左スティック）でカーソルを動かし、^m",
-  "en": "[C00ff00]■How to Play[/][n]The quiz has two modes.[n][C00ffff]Normal...[/][n][Cff00ff]1:[/] The player picks a genre[n]Move the cursor with the D-pad (left stick),",
+  "en": "[C00ff00]■How to Play[/][n]The quiz has two modes.[n][C00ffff]Normal...[/][n][Cff00ff]1:[/] The player picks a genre[n]Move the cursor with the D-pad (left stick).",
   "max": 184,
   "box": "direct",
   "status": "done",
@@ -117,7 +117,7 @@
    9700
   ],
   "jp": "○ボタンでジャンルを決定します。^m^Cff00ff２：^C808080対戦キャラクター解答^m選んだジャンルの問題が、相手に出題^mされます。^m正解すると正解数がカウントされ、^m誤答、制限時間オーバーすると^m",
-  "en": "and press ○ to choose a genre.[n][Cff00ff]2:[/] The opponent answers[n]Your opponent gets a question from that genre.[n]Right answers are counted. A wrong answer or running out of time",
+  "en": "Press ○ to pick a genre.[n][n][Cff00ff]2:[/] The opponent answers[n]Your opponent gets a question[n]from that genre. Right answers[n]are added to their score.",
   "max": 188,
   "box": "direct",
   "status": "done",
@@ -129,7 +129,7 @@
    9748
   ],
   "jp": "ハートマークを１つ失います。^m^Cff00ff３：^C808080相手のジャンル選択^m同様に、今度は相手がジャンルを^m決めます。^m",
-  "en": "costs them 1 heart.[n][Cff00ff]3:[/] The opponent picks a genre[n]Now your opponent picks a genre the same way.",
+  "en": "A wrong answer or running out of time costs them 1 heart.[n][Cff00ff]3:[/] The opponent picks a genre[n]Now your opponent picks a genre the same way.",
   "max": 114,
   "box": "direct",
   "status": "done",
@@ -189,7 +189,7 @@
    9988
   ],
   "jp": "^C00ffffタイムアタック…^C808080^mノーマルと違い、制限時間を１問づつ^m持つのではなくクイズゲーム全体で^m",
-  "en": "[C00ffff]Time Attack...[/][n]Unlike Normal, time is not set per question. One limit covers",
+  "en": "[C00ffff]Time Attack...[/][n]Unlike Normal, time isn't set per question.",
   "max": 104,
   "box": "direct",
   "status": "done",
@@ -201,7 +201,7 @@
    10036
   ],
   "jp": "持ちます。^mノーマルと同じように交互に問題を^m出題しますが、誤答すると^m",
-  "en": "the whole quiz. You take turns as in Normal, but a wrong answer",
+  "en": "One time limit covers the whole quiz.[n]Like Normal, you take turns answering[n]questions, so watch the clock.",
   "max": 72,
   "box": "direct",
   "status": "done",
@@ -213,7 +213,7 @@
    10084
   ],
   "jp": "タイムゲージが０になり時計マークを^m１つ失います。^m５問ずつ出題した時点で、正解数が^m多い方が勝ちです。^mただし、解答中に時計マークが０に^mなると、無条件で負けになって^mしまいます。^m",
-  "en": "empties the time gauge and costs 1 clock.[n]After 5 questions each, whoever has more right answers wins. However, if you hit 0 clocks while answering, you lose unconditionally.",
+  "en": "A wrong answer empties the time gauge and costs 1 clock.[n]After 5 questions each, whoever has more right answers wins. However, if you hit 0 clocks while answering, you lose unconditionally.",
   "max": 184,
   "box": "direct",
   "status": "done",
