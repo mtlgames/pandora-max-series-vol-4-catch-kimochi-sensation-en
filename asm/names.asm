@@ -7,7 +7,7 @@
 ;   name_get    slot -> eight cells   (mode 1, 1 and 2: name entry's two fields)
 ;   name_title  slot -> eight cells   (mode 1, 3: the first cells of the memory card title, full-width for the BIOS)
 ;   name_next   the text engine's ^N reader: next character of a slot
-; The code sits in a library function nothing calls or points at (8016cf80, 796 bytes; docs/re/names.md).
+; The code sits in a library function nothing calls or points at (8016cf80, 796 bytes).
 
 .psx
 .open "SLPS_027.12", 0x8013f800

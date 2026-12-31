@@ -209,7 +209,7 @@
    5136
   ],
   "jp": "なんで、そんなカッコウを…？^m",
-  "en": "Why are you dressed like that...? [W0010]............[WFFFE]Gasp! Don't tell me you're into that sort of thing...!?",
+  "en": "Why are you dressed like that...? [W0010]...[WFFFE]Gasp! Don't tell me you're into that sort of thing...!?",
   "max": 30,
   "box": "append",
   "status": "done",
@@ -437,7 +437,7 @@
    6304
   ],
   "jp": "…とにかく、そのカッコやめません？^m",
-  "en": "...Anyway, could you please change out of that? I kinda... can't relax with you like that......[C00ffff]◇[Cffffff]",
+  "en": "...Anyway, could you please change out of that? I kinda... can't relax with you like that...[C00ffff]◇[Cffffff]",
   "max": 36,
   "box": "append",
   "status": "done",
@@ -509,7 +509,7 @@
    9412
   ],
   "jp": "……それで、^m",
-  "en": "......So, did you find the person you were looking for?",
+  "en": "...So, did you find the person you were looking for?",
   "max": 14,
   "box": "append",
   "status": "done",
@@ -941,7 +941,7 @@
    19576
   ],
   "jp": "…………あいかわらず、ノンキだな^C00ffff◇^Cffffff^m",
-  "en": "............As carefree as ever, I see[C00ffff]◇[Cffffff] There's no use talking to you any further.[wait]We're leaving, Alfred!",
+  "en": "...As carefree as ever, I see[C00ffff]◇[Cffffff] There's no use talking to you any further.[wait]We're leaving, Alfred!",
   "max": 52,
   "box": "append",
   "status": "done",
@@ -1073,7 +1073,7 @@
    22136
   ],
   "jp": "……は、はい^M^l",
-  "en": "......S-Sure.",
+  "en": "...S-Sure.",
   "max": 16,
   "box": "append",
   "status": "done",
@@ -1133,7 +1133,7 @@
    23760
   ],
   "jp": "……え、ええ⁉^M^l",
-  "en": "......Wh-Whaaat!?",
+  "en": "...Wh-Whaaat!?",
   "max": 18,
   "box": "append",
   "status": "done",
@@ -1181,7 +1181,7 @@
    25416
   ],
   "jp": "^W0010………^WFFFE行っちゃった。^M",
-  "en": ".........[WFFFE]They're gone.[wait]What was the deal with those people, anyway? I sure am meeting a lot of people today.[wait]Well, some of them weren't exactly people[C00ffff]◇[Cffffff][wait][W0010].........[WFFFE]Wait, what time is it!? What about my exam...!?",
+  "en": "...[WFFFE]They're gone.[wait]What was the deal with those people, anyway? I sure am meeting a lot of people today.[wait]Well, some of them weren't exactly people[C00ffff]◇[Cffffff][wait][W0010]...[WFFFE]Wait, what time is it!? What about my exam...!?",
   "max": 34,
   "box": "append",
   "status": "done",
@@ -1313,7 +1313,7 @@
    28160
   ],
   "jp": "……あっ！　ここの先生ですね^C00FFFF；^C808080^m",
-  "en": "......Ah! You're a teacher here, right?[gloom] I just wanna ask you something. Do you know what time it is...!?",
+  "en": "...Ah! You're a teacher here, right?[gloom] I just wanna ask you something. Do you know what time it is...!?",
   "max": 48,
   "box": "append",
   "status": "done",
@@ -1505,7 +1505,7 @@
    29320
   ],
   "jp": "ええっ…⁉^m",
-  "en": "Whaaat...!? Th-That can't be right......",
+  "en": "Whaaat...!? Th-That can't be right...",
   "max": 12,
   "box": "append",
   "status": "done",

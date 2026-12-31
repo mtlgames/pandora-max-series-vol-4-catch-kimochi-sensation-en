@@ -3,7 +3,7 @@
 The Japanese script gives each name four cells of 16 pixels and lists eight cursor places, one by one. Its cell buffers
 already hold eight characters (6ab8 family, 6acc given). Here the cells are 8 pixels wide, the cursor counts to 15 and
 finds its place in a table, and every key press sends the cells through the name slots (asm/names.asm), which turns the
-page's wide letters into the narrow ones. Word layout: docs/re/names.md. `patch` checks each word it replaces.
+page's wide letters into the narrow ones. `patch` checks each word it replaces.
 """
 from struct import pack, pack_into
 

@@ -261,6 +261,8 @@ def problems(entry, en, terms):
     # only where the JP has conversions: elsewhere an English "100%" is plain text (guardian, printed by shot)
     if (fmt := [c[-1] for c in PRINTF.findall(jp)]) and fmt != [c[-1] for c in PRINTF.findall(en)]:
         out.append(f"printf conversions differ: JP {fmt} EN {[c[-1] for c in PRINTF.findall(en)]}")
+    if "...." in en:
+        out.append('more than one "..." for a pause (glossary)')
     if re.search(VARIABLE + r"(st|nd|rd|th)\b", en):
         out.append('ordinal suffix after a variable (write "No. [var]")')
     jp_plain = TOKEN.sub("", jp)

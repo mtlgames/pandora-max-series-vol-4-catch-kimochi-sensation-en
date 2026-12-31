@@ -6,8 +6,9 @@ pieces).
 
 Style keys (all in picture coordinates):
   area=x,y,x,y,..   polygon to erase (omit: nothing is erased)
-  mask=all|dark:N|light:N|red|blue|warm:N
-                                     which pixels of the area are lettering (warm: spares a blue frame)
+  mask=all|dark:N|light:N|red|blue|warm:N|grey:N
+                                     which pixels of the area are lettering (warm: spares a blue frame; grey: pencil,
+                                     spares coloured and very dark art)
   paper=#rrggbb|inpaint              what replaces them
   grow=N            widen the mask (default 0)
   font, size, fill, stroke=W,#rrggbb, align=l|c|r, pitch=N, rotate=DEG, aa
@@ -46,6 +47,8 @@ def _wanted(spec, c):
         return c[0] - c[1] > int(n or 50)
     if name == "blue":
         return c[2] - c[0] > int(n or 50)
+    if name == "grey":  # pencil on white paper, but not the green or black leaves it runs over
+        return max(c[:3]) - min(c[:3]) < 32 and int(n or 60) < lum < 245
     if name == "warm":  # red or black lettering and its fringe, but not a blue frame
         return c[0] >= c[2] - 15 and lum < int(n or 245)
     return True

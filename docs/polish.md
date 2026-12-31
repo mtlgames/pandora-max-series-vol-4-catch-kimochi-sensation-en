@@ -599,3 +599,24 @@ Minor notes from the reviews. One pass ticks each: fixed, or `waived: reason`.
 - [x] fixed: s39033_023b8 - Racy pin-up - The same Japanese item appears as “Racy Pin-up” at s24996_00e8c and “Naughty Pinups” here. - Racy Pin-up
 - [x] waived: the Japanese says she can't reach the end of the hallway, not the stairs. s30165_004ac
 - [x] waived: the title carries -san on both names, as the glossary rules. s59864_03e78
+
+## Critical and Important findings of the batch and quiz reviews not taken
+
+Every other one went in as `work/review/fix_*.tsv`, or a later edit of the line settled it. Ellipses: D12.
+- [x] waived: s44991_008bc "delicate woman" - "frail" is what s44978_00988 says in the parallel scene, and the hero's echo in s44991_00bd4 repeats it.
+- [x] waived: s52361_033f0 'Dragon Knights Glorious' - the Japanese says ドラナイ, the fans' short form, which the glossary renders 'Dragon Knights'.
+- [x] fixed: s45839_00604 "Mako" named too early - settled in s45839_00604 itself; s45850_00e4c, where she first says it, stays.
+- [x] waived: s38952_013cc drop "Japanese" - the fact holds for the Japanese ending themes; "no vocals" was taken.
+- [x] waived: s38967_01830 Basking shark for シロナガスクジラ, s39019_01c0c Quebec for northern Canada - they swap the fact asked about (D10).
+- [x] waived: s38967_01b00 asagao, s38971_00fb8 agents J and K, s39024_021e4 polygon, s39038_01164 separate screen, s39038_01710 radio link - reworded another way that keeps the Japanese question (D10).
+- [x] waived: s39038_00f4c Needle threader for ピッカー - "Seam gripper" already removes the second right answer.
+- [x] waived: s39038_01ee8 immigration - "standard document" already rules out a driver's license.
+- [x] waived: s39038_019c0 leading "The" - the other choices have none.
+
+## Story pass after the ellipsis sweep
+- [x] fixed: s40632_06f60, s39010_022b8 (dated to 2000: 120km/h is a real limit today) - the two Important notes.
+- [x] fixed: s40662_00cec, s41003_07e1c, s41410_01dc8, s41249_072e0, s42233_05fec, s42393_01a58, s42393_04670, s45262_01264, s47458_00c5c, s48338_00bc4, s49536_00aa8, s50658_012b0, s53452_01118, s53452_04504, s53199_04c08, s53267_04f28, s53333_040c8, s53422_02ad8, s39957_06378, s59438_063ac, s31098_03304, s31098_07278, s31098_08fe4, s55373_02848 - small wording notes.
+- [x] waived: s30165_004ac, s59864_03e78 - ruled on above.
+- [x] waived: s30165_00a3c - a child ghost chatting; contractions suit her, and the chapter keeps them elsewhere.
+- [x] waived: s40632_00c8c, s40058_00910 - grouping of the chapter file only, not in the game.
+- [x] fixed: s40900_00398, s41308_03a1c, s41308_00c48, s42007_00ea4, s42393_034b8, s42478_03fc0, s42393_086b0, s42478_093b4, s44621_00a10, s47844_00324, s48130_02648, s48763_0305c, s49276_00fd0, s49367_01450, s39872_03364, s40023_05014, s31098_03304, s31098_02528, s55638_019f8, s55561_0413c, s61799_0413c, s59576_058e8, s59677_02a60, s59438_041c4, s39957_040bc, s59539_0ac7c, s39841_07ab4, s59910_06ff8, s59910_0c918, s40150_02200, s40165_01e1c, s47948_00cc0 - small wording notes of the second reading; the review agent checked each in context.

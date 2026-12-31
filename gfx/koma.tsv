@@ -1,5 +1,9 @@
 img	clear	text	box	style
 # Illustration-gallery postcards (not four-panel strips). Coordinates are in the reassembled picture: tools/gfx_koma.py
+# 63478_02: the handwriting is a best guess: MAXシリーズは安い.. 続けて.. ／ 応援します (red) ／ シリーズ全部買うつもり
+63478_02		So cheap!|Keep the MAX|series going!	0,1,62,25	custom=card area=0,2,64,2,64,25,0,25 mask=grey:90 paper=#f8fcf8 size=8 fill=#40504c stroke=1,#f8fcf8 pitch=8 align=l
+63478_02		Go for it!	38,1,31,10	custom=card area=33,2,70,2,68,17,33,17 mask=red:14 paper=#f8fcf8 size=8 fill=#b04038 stroke=1,#f8fcf8
+63478_02		I'll buy|them all!	76,1,34,17	custom=card area=76,3,104,3,111,14,108,17,76,17 mask=grey paper=#f4fcf6 size=8 fill=#40504c stroke=1,#f4fcf6 pitch=8
 63478_03		Dragon|Knights|Glorious	36,47,52,28	custom=card area=38,48,86,48,84,60,80,73,38,73 size=10 fill=#101830 stroke=1,#f8f0b0 pitch=8
 63478_06		1,980|yen!?|RPG at|that|price?!|Wow!	6,8,33,48	custom=card area=5,7,40,7,40,28,39,50,38,56,33,62,33,75,34,79,28,84,28,112,23,117,23,130,27,140,30,150,31,156,5,156 paper=#fdfdf6 size=9 fill=#202830 pitch=8
 63478_06		Rubbish|Blazon|next!	3,58,33,25	custom=card size=9 fill=#202830 pitch=8

@@ -14,7 +14,9 @@ spelling to use, "she / her / he / his" only say that a pronoun may stand in for
 
 ## Style rules
 - Punctuation map: 「」 -> "...", 『』 -> '...', … -> ..., ⁉ -> !?, ‼ -> !!, ～ -> ~ (drawn-out sound) or --, （） -> ( ).
-- A page that opens on dots keeps them ("...Huh?"), but one "..." is enough for ………….
+- One pause is one "...", however long the Japanese run (…, ……, …………): never four dots or more, and a silent page is
+  "..." too. `check` refuses longer runs. A page that opens on dots keeps them ("...Huh?"). Pauses timed by codes stay
+  apart ("[w05]...[w05]...").
 - Titles of books, shows and games: '...'.
 - ♥ and [gloom] [sweat] [tear] are drawn after the word they belong to: "Come in♥", "Not again[sweat]".
 

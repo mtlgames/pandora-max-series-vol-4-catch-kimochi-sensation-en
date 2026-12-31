@@ -1,4 +1,4 @@
-"""Independent text reviews by the review agent of docs/decisions.md (codex), and what comes back from them.
+"""Independent text reviews by the review agent of docs/decisions.md (D11), and what comes back from them.
 
     python -X utf8 tools/review.py batches b002 b003 .. [--jobs 5]   pairs file, review, work/review/bNNN.report.md
     python -X utf8 tools/review.py story [CHAPTER ..] [--jobs 5]     every chapter without a current verdict
@@ -7,7 +7,9 @@
     python -X utf8 tools/review.py fixes NAME ..                     the reports' Fixes to work/review/fix_NAME.tsv,
                                                                      each checked; rows the check refuses are listed
     python -X utf8 tools/review.py polish NAME ..                    batch reports' Minors into docs/polish.md
-    python -X utf8 tools/review.py check                             every batch has a finished review
+    python -X utf8 tools/review.py check                             every batch has a finished review (not that each
+                                                                     finding was taken: rejected Critical/Important ones
+                                                                     go to docs/polish.md with the reason)
 
 A review that already has a report is not run again (delete the report to repeat it).
 """
@@ -23,7 +25,7 @@ from skill import SKILL  # noqa: E402
 
 REVIEW = ROOT / "work/review"
 STORY = ROOT / "work/qa/story"
-AGENT = "codex"
+AGENT = "claude:claude-sonnet-5-6"
 PY = [sys.executable, "-X", "utf8"]
 
 

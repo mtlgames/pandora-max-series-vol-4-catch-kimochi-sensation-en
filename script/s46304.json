@@ -17,7 +17,7 @@
    880
   ],
   "jp": "誰もいない…か。^m",
-  "en": "Nobody here... huh. No point hanging around. Guess I'll head back inside......[sync] Huh? There's something on the ground.[wait]Is this... a handkerchief?[wait]The fabric's all silky smooth. And... it smells really nice.[wait]......Hm?[sync] H-Hey......? Is this... a lipstick mark!?",
+  "en": "Nobody here... huh. No point hanging around. Guess I'll head back inside...[sync] Huh? There's something on the ground.[wait]Is this... a handkerchief?[wait]The fabric's all silky smooth. And... it smells really nice.[wait]...Hm?[sync] H-Hey...? Is this... a lipstick mark!?",
   "max": 18,
   "box": "append",
   "status": "done",
@@ -221,7 +221,7 @@
    3948
   ],
   "jp": "^w10あ、^w10ああ^w10…うん。^m",
-  "en": "[w10]A-[w10]Ah[w10]...yeah. ......Well, I suppose you could say that.",
+  "en": "[w10]A-[w10]Ah[w10]...yeah. ...Well, I suppose you could say that.",
   "max": 30,
   "box": "append",
   "status": "done",
@@ -365,7 +365,7 @@
    6324
   ],
   "jp": "中辻先生が、あんな物を持ってる^m",
-  "en": "Who'd have thought Nakatsuji-sensei would be carrying something like that around?[wait]...I wonder who that lipstick mark belongs to...? ......Now I'm kinda curious.",
+  "en": "Who'd have thought Nakatsuji-sensei would be carrying something like that around?[wait]...I wonder who that lipstick mark belongs to...? ...Now I'm kinda curious.",
   "max": 32,
   "box": "append",
   "status": "done",
