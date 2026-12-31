@@ -453,6 +453,7 @@ def check_group(group):
             bad.append(f"gfx/{group}.tsv: no image {img}")
             continue
         own.append((img, copies(img)))
+        bad += [f"gfx/{group}.tsv:{r['line']}: {img}: four dots or more (D12)" for r in rows if "...." in r["text"]]
         try:
             _, index_, more = draw(img, rows)
             bad += more

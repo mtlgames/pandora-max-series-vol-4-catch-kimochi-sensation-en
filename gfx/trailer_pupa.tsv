@@ -19,6 +19,6 @@ img	clear	text	box	style
 62422_06	all=none	Pupa	0,0,48,128	custom=column font=serif-b size=44 fill=#ffffff stroke=2,#101010
 62422_01	all=none	of	0,20,48,100	custom=column font=serif-b size=40 fill=#e60808 stroke=2,#180000
 62422_02	all=none	Darkness	0,0,48,128	custom=column font=serif-b size=30 xscale=0.82 fill=#e60808 stroke=2,#180000
-62422_03	all=none	"Please wait a little, until a new terror emerges...."	2,2,260,20	font=serif-b size=12 fill=#e60808 stroke=1,#180000
-62422_04	all=none	"Please wait a little, until a new terror emerges...."	-246,2,260,20	font=serif-b size=12 fill=#e60808 stroke=1,#180000
+62422_03	all=none	"Please wait a little, until a new terror emerges..."	2,2,260,20	font=serif-b size=12 fill=#e60808 stroke=1,#180000
+62422_04	all=none	"Please wait a little, until a new terror emerges..."	-246,2,260,20	font=serif-b size=12 fill=#e60808 stroke=1,#180000
 62422_05	all=none	Planned price:|1,980 yen	0,0,96,24	font=sans-cond-b size=11 fill=#ffffff stroke=1,#101010 spacing=0

@@ -32,6 +32,6 @@ img	clear	text	box	style
 35042_00	all=none	Legend of Oracle	0,1,200,34	font=sans-cond-b fill=#8be69c stroke=1,#101810 shadow=1,1,#101810 size=14 spacing=1
 35042_00		~The End~	0,39,200,22	font=sans-cond-b fill=#8be69c stroke=1,#101810 shadow=1,1,#101810 size=17
 35117_02	0,33,256,47=none	This is as far as the trial version goes.|Look forward to the full game!	0,35,256,44	font=sans-cond-b size=14 fill=#de0808 stroke=2,#ffffff spacing=7
-19385_00	10,50,300,72=#ffffff	“....”	40,60,240,56	font=sans-b size=72 fill=#000000 tracking=4
+19385_00	10,50,300,72=#ffffff	“...”	40,60,240,56	font=sans-b size=72 fill=#000000 tracking=4
 20913_00		Please wait|a moment.	90,80,140,56	custom=overprint area=146,20,28,204 ink=#080808 dark=200 rim=2 font=serif-b size=20 fill=#080808 spacing=8
 33835_00		Legend of Oracle	6,75,244,24	custom=overprint area=4,74,250,26 ink=#ffffff,#625229,#deded5 skip=#41624a font=serif-b size=22 fill=#625229 stroke=2,#ffffff tracking=1

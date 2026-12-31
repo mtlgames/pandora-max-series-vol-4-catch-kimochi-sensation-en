@@ -612,6 +612,13 @@ Every other one went in as `work/review/fix_*.tsv`, or a later edit of the line 
 - [x] waived: s39038_00f4c Needle threader for ピッカー - "Seam gripper" already removes the second right answer.
 - [x] waived: s39038_01ee8 immigration - "standard document" already rules out a driver's license.
 - [x] waived: s39038_019c0 leading "The" - the other choices have none.
+- [x] waived: s38995_022f0 (quiz05) - question 50 of sector 38995 shows the appendix question with four answers about teeth. The Japanese disc has the same slip: its pointer 2772 repeats question 49's, while the disc's second, answerless copy of the list (pointer 2816) has the right question, s38995_02338. The patch changes text, not the game's own mistakes; not seen in the emulator.
+- [x] fixed: s05204_01050 (b033) - the title is written out: "the cast of 'Mansion of the Calling Dead'".
+
+## Story pass after the second harness review (chapters 15, 16, 20)
+- [x] waived: s54843_03f80 "she sure does" - he answers Yayoi's own line, she is still there; the Japanese names no one.
+- [x] waived: s58026_00a70 "challenges" for "trials" - fits a feat against guardian deities, and the sense is the same.
+- [x] waived: s05217_00eec "What, so they don't care if I hate them?" - Chiru talks back to the letter writer, as in the Japanese; the review says it can stay.
 
 ## Story pass after the ellipsis sweep
 - [x] fixed: s40632_06f60, s39010_022b8 (dated to 2000: 120km/h is a real limit today) - the two Important notes.
