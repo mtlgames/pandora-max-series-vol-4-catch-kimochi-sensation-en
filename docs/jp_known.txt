@@ -1,0 +1,14 @@
+# Audited non-text Shift-JIS false positives in SLPS_027.12 (PS1 executable).
+# Every offset was disassembled / hex-inspected directly on work/disc/tree/SLPS_027.12.
+0076CA # MIPS code: swl v0 / jal (e2 a4 82 a8 05 0c)
+01C51E # MIPS code: sw v0 / jal (82 af e2 d6 05 0c)
+01CA1A # MIPS code: sh v0 / j (82 a7 93 70 05 08)
+01DB66 # MIPS code: sh v0 / j (82 a7 e0 74 05 08)
+032990 # MIPS code: swc2 / GTE instruction bytes (82 c2 e7 90)
+047EBB # PsyQ audio/cosine constant table (75 82 e3 b8 1c 47)
+04F433 # PsyQ libgte 16-bit fixed-point sine/cosine table (+15 step: 8272 8282 8291 ...)
+04F447 # PsyQ libgte 16-bit fixed-point sine/cosine table (continuation of 04F433)
+04F4B4 # PsyQ libgte 16-bit fixed-point sine/cosine table (continuation of 04F433)
+04FA43 # PsyQ libgte 16-bit fixed-point sine/cosine table (second copy)
+04FA57 # PsyQ libgte 16-bit fixed-point sine/cosine table (continuation of 04FA43)
+04FAC4 # PsyQ libgte 16-bit fixed-point sine/cosine table (continuation of 04FA43)

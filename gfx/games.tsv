@@ -7,7 +7,8 @@ img	clear	text	box	style
 3959_07			0,0,136,48	custom=scrub ink=rainbow
 3959_07		Peak	10,4,124,40	font=round size=30 fill=#ff0000 shadow=2,2,#080808 align=l
 60532_21			0,0,240,48	custom=scrub ink=foresight
-60532_21		Foresight	20,4,200,40	font=round size=32 fill=#291818 tracking=3
+60532_21		Foresight	36,4,200,40	font=round size=32 fill=#291818 tracking=3
+60532_22			0,0,32,48	custom=scrub ink=foresight
 3488_09			30,0,210,48	custom=scrub ink=race
 3488_09		Obstacle Race	30,3,206,42	font=round size=27 fill=#ff0000 shadow=2,2,#080808
 39077_15	23,0,73,24=none	Normal	23,0,73,24	font=round size=15 fill=#ff7b7b stroke=1,#733939 shadow=1,1,#080808 align=c

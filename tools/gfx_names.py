@@ -54,10 +54,10 @@ def tab(im, row):
             px[i, j] = old[col[i], j]
     for j in range(1, 13):
         px[0, j] = old[0, j]
-        for i in range(29, 32):
-            px[i, j] = old[i, j]
-        for i in range(1, 29):
-            t = (i / 28 + j / 12) / 2 * (len(FACE) - 1)
+        px[30, j] = gfx.colour("#734abd")
+        px[31, j] = gfx.colour(SHADE)
+        for i in range(1, 30):
+            t = (i / 29 + j / 12) / 2 * (len(FACE) - 1)
             k = int(t) + (1 if t % 1 > (0.75 if (i + j) % 2 else 0.25) else 0)
             px[i, j] = gfx.colour(FACE[min(k, len(FACE) - 1)])
     lines = row["text"].split("|")
