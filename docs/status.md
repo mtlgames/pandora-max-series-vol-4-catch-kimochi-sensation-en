@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release complete (`v1.0` built and verified; ready for user review/publish — never published automatically).
+- **Phase:** 9. `v1.0` published 2027-01-01 on GitHub at the user's request (D16). The disk was then freed with `clean.py`: run `tools/skill.py fetch_emu.py` (AGENTS.md, Commands) and `tools/build.py` before the next build or emulator run.
 - **Done:**
   - Phases 0-5: repo, recon (`docs/re/`), debug tool (44 cold-boot scenes, 4 edited saves, string viewer), identity build, extraction, marker disc. Checks in `docs/status.json`.
   - Phase 6: the whole script (25,125 entries, 61 batches) is translated and reviewed; all 20 story chapters have a current verdict. Every row of the graphics survey (`docs/re/graphics.md`) is redrawn: 1,399 images, plus the opening movie's credits, lyrics and shirt name (D9). The Japanese title logo stays (D5). `PANDORA.STR` has no Japanese.
@@ -17,4 +17,4 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Open bugs:** none known.
 - **Left Japanese on purpose:** 68 inline strings that nothing in the game points to (`docs/re/extraction.md`), two scripts nothing loads (`s61799`, `s62401`; listed in `work/insert.txt`), the `Catch! 〜気持ちセンセーション〜` title logo & menu logo watermarks (D5), and the faint decorative Japanese stationery behind Seigo's portrait in the epilogue letter CG (English text displays cleanly over it).
 - **Not verified:** keyboard input in the PCSX-Redux window (unattended run); dump hash against Redump.
-- **Waiting on the user:** nothing holds up the build. When ready to publish: review `release/CatchKimochiSensation_EN_v1.0.zip` and `README.md`, test keyboard input in `tools/pcsx/pcsx-redux.exe`, and compare the dump's hashes with Redump. Two optional rulings to confirm before publishing: the invented English on three unreadable fan postcards (`63541_05`, `63541_07`, `63604_04`, D14), and whether to keep the Japanese disc's appendix/teeth quiz slip (`s38995_022f0`, end of `docs/polish.md`).
+- **Waiting on the user:** nothing blocks. Optional: compare the dump's hashes with Redump. v1.0 shipped with two defaults the user can still overrule: the invented English on three unreadable fan postcards (`63541_05`, `63541_07`, `63604_04`, D14), and whether to keep the Japanese disc's appendix/teeth quiz slip (`s38995_022f0`, end of `docs/polish.md`).
